@@ -1,3 +1,4 @@
+<img width="888" height="849" alt="MRkaspy" src="https://github.com/user-attachments/assets/12bb8a39-d41e-430a-b621-d4416ba04c30" />
 # kas_db — Decompressed & Organized Kaspersky Database Data
 
 Complete decompressed dump of the Kaspersky update-plane databases (public update server `downloads.upd.kaspersky.com/updates`), decoded with codecs reverse-engineered from `libupdater_facade.so` (KESL 11.2.2):
