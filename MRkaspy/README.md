@@ -15,7 +15,7 @@ Complete decompressed dump of the Kaspersky update-plane databases (public updat
 ## Structure
 
 ```
-kas_db/
+MRkaspy/
 ├── fleet-decoded/        # 17,814 decoded files from 84 branches (the full fleet)
 │   ├── kcsjdb/           #   6,071 Java supply-chain artifact DBs (CSV)
 │   ├── aptsb/            #   4,788 APT signature bases (KDC1 v0x000a0100)
