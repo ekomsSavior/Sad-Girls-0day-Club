@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadLinks>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Piriform Ltd</VendorS>
+		<PatchID>1278</PatchID>
+		<SigVendorID>11863</SigVendorID>
+		<ProductS>CCleaner</ProductS>
+		<DownloadNameS>ccsetup419.exe</DownloadNameS>
+		<FileNameS>ccsetup419.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>2</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright © 2005-2014 Piriform Ltd</CopyrightS>
+		<DescriptionS>CCleaner Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>2.0.0.0</ProductVersionS>
+		<Revision>2</Revision>
+		<DescrS>CCleaner 4.x</DescrS>
+		<ID>2327</ID>
+		<FileVersionS>2.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>1797</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>7z920-x64.msi</DownloadNameS>
+		<FileNameS>7z920-x64.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>2</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>NULL</DescrS>
+		<ID>2914</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+</DownloadLinks>

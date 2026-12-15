@@ -1,0 +1,26 @@
+addr_lab_ip = 'IP-адрес'
+addr_descr_ip = 'IP-адрес контроллера'
+addr_lab_port = 'TCP-порт'
+addr_descr_port = 'TCP-порт сетевого сервиса'
+
+col_dev_address = $ip + ':' + $port
+
+dev_lab_configType                  = 'Источник списка Telnet-команд'
+dev_descr_configType                = 'Источник списка запрещенных команд протокола Telnet'
+
+dev_lab_config                      = 'Файл со списком запрещенных команд'
+dev_descr_config                    = 'Файл со списком запрещенных команд протокола Telnet'
+
+dev_val_configType_FromFile         = 'Файл'
+dev_descr_configType_FromFile       = 'Указанный файл для загрузки списка запрещенных команд протокола Telnet'
+
+dev_val_configType_FromEdit         = 'Telnet-команды'
+dev_descr_configType_FromEdit       = 'Список запрещенных команд протокола Telnet, заданный пользователем вручную построчно в формате <полная форма команды>;<сокращенная форма> (разделяющий символ и сокращенная форма команды могут быть опущены)'
+
+dev_lab_configCustom                = 'Пользовательский список запрещенных команд'
+dev_descr_configCustom              = 'Список запрещенных команд протокола Telnet, заданный пользователем вручную'
+
+telnetLoader_BadCommandsList        = 'Неверное описание Telnet-команд'
+telnetLoader_BadCommandDescription  = 'В списке запрещенных команд присутствует неверное описание: Telnet-команда ' + $shortForm + ' не является сокращенной формой команды ' + $fullForm
+telnetLoader_TooManyColumns         = 'В списке запрещенных команд присутствует неверное описание: слишком много разделителей для команды ' + $command
+telnetLoader_SymbolProhibited       = 'В списке запрещенных команд присутствует недопустимый символ ' + $symbol + ' в строке ' + $line + ' на позиции ' + $position

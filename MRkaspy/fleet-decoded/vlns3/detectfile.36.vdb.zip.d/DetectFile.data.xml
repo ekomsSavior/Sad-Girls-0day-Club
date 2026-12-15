@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DetectFiles>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>firefox.exe</NameS>
+		<ProductS>Firefox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>52838</ProductVersionID>
+		<ID>36103</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>PostgreSQL Global Development Group</VendorS>
+		<Flag>2048</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>postgres.exe</NameS>
+		<ProductS>PostgreSQL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>53548</ProductVersionID>
+		<ID>36497</ID>
+		<DescriptionS>PostgreSQL Server</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>PostgreSQL Global Development Group</VendorS>
+		<Flag>2048</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>psql.exe</NameS>
+		<ProductS>PostgreSQL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>53548</ProductVersionID>
+		<ID>36498</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Google Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>chrome.exe</NameS>
+		<ProductS>Google Chrome</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>53550</ProductVersionID>
+		<ID>36499</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+</DetectFiles>

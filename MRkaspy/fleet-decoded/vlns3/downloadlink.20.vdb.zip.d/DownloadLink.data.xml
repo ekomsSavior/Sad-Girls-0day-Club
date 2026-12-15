@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadLinks>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>4965</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>7z1604.msi</DownloadNameS>
+		<FileNameS>7z1604.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>7-Zip 16.x x32 (MSI installer)</DescrS>
+		<ID>20451</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Igor Pavlov</VendorS>
+		<PatchID>4966</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>7-Zip</ProductS>
+		<DownloadNameS>7z1604-x64.exe</DownloadNameS>
+		<FileNameS>7z1604-x64.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright (c) 1999-2016 Igor Pavlov</CopyrightS>
+		<DescriptionS>7-Zip Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>16.4.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>7-Zip 16.x x64</DescrS>
+		<ID>20452</ID>
+		<FileVersionS>16.4.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>4967</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>7z1604-x64.msi</DownloadNameS>
+		<FileNameS>7z1604-x64.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>7-Zip 16.x x64 (MSI installer)</DescrS>
+		<ID>20453</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Igor Pavlov</VendorS>
+		<PatchID>4968</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>7-Zip</ProductS>
+		<DownloadNameS>7z1604.exe</DownloadNameS>
+		<FileNameS>7z1604.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright (c) 1999-2016 Igor Pavlov</CopyrightS>
+		<DescriptionS>7-Zip Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>16.4.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>7-Zip 16.x</DescrS>
+		<ID>20454</ID>
+		<FileVersionS>16.4.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Oracle Corporation</VendorS>
+		<PatchID>5021</PatchID>
+		<SigVendorID>97</SigVendorID>
+		<ProductS>Oracle VM VirtualBox</ProductS>
+		<DownloadNameS>VirtualBox-5.0.28-111378-Win.exe</DownloadNameS>
+		<FileNameS>VirtualBox-5.0.28-111378-Win.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright (C) 2009-2016 Oracle Corporation</CopyrightS>
+		<DescriptionS>VirtualBox</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>5.0.28.11378</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Oracle VirtualBox 5.x</DescrS>
+		<ID>20513</ID>
+		<FileVersionS>5.0.28.11378</FileVersionS>
+	</DownloadLink>
+</DownloadLinks>

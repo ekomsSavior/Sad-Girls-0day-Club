@@ -1,0 +1,579 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Categories>
+	<Category Name="Browsers" Id="00000000-0000-0000-0000-000000000044" Description="Browsers">
+		<ChildCategories>
+			<ChildCategory Id="00000000-0000-0000-0000-000000000016" />
+		</ChildCategories>
+	</Category>
+	<Category Name="Office tools" Id="00000000-0000-0000-0000-00000000006d" Description="Office tools">
+		<ChildCategories>
+			<ChildCategory Id="00000000-0000-0000-0000-00008000001b" />
+			<ChildCategory Id="00000000-0000-0000-0000-00008000001c" />
+			<ChildCategory Id="00000000-0000-0000-0000-00008000001a" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080008003" />
+		</ChildCategories>
+	</Category>
+	<Category Name="Browsers\Web Browsers" Id="00000000-0000-0000-0000-000000000016" Description="Web Browsers">
+		<ChildCategories>
+			<ChildCategory Id="00000000-0000-0000-0000-000080000fb0" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000830" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000006" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000ae0" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000039" />
+			<ChildCategory Id="00000000-0000-0000-0000-00008000003b" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000adb" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000003" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000001" />
+			<ChildCategory Id="00000000-0000-0000-0000-00008000003f" />
+			<ChildCategory Id="00000000-0000-0000-0000-00008000003d" />
+			<ChildCategory Id="00000000-0000-0000-0000-00008000023d" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000af3" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000002" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000004" />
+			<ChildCategory Id="00000000-0000-0000-0000-00008000003c" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000005" />
+			<ChildCategory Id="00000000-0000-0000-0000-00008000003a" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080004000" />
+			<ChildCategory Id="00000000-0000-0000-0000-00008000003e" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000fb9" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080002ddd" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000fb2" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000019" />
+		</ChildCategories>
+	</Category>
+	<Category Name="360SafeBrowser" Id="00000000-0000-0000-0000-000080000fb0" Description="360SafeBrowser">
+		<Criteria Weight="100" Id="773b31ca-ac9f-48b8-bf51-134b77dfa36c">
+			<Or>
+				<And>
+					<And>
+						<BeginsWith Field="Vendor.Name" Value="360.CN" />
+						<BeginsWith Field="Product.Name" Value="360安全浏览器" />
+					</And>
+					<Equal Field="File.Name" Value="360se.exe" />
+				</And>
+				<And>
+					<BeginsWith Field="Vendor.Name" Value="360.CN" />
+					<Equal Field="File.Name" Value="360se.exe" />
+				</And>
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Amigo" Id="00000000-0000-0000-0000-000080000830" Description="Amigo">
+		<ChildCategories />
+	</Category>
+	<Category Name="Apple Application Support" Id="00000000-0000-0000-0000-000080000006" Description="WebKit2WebProcess.exe">
+		<Criteria Weight="100" Id="50f4efdb-c958-41d4-9851-46a5654b3529">
+			<Equal Field="File.Name" Value="WebKit2WebProcess.exe" />
+		</Criteria>
+		<Criteria Weight="90" Id="529381ad-14b0-4735-b840-f905f043fde6">
+			<EndsWith Field="File.Path" Value="\Safari\Apple Application Support\WebKit2WebProcess.exe" />
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="BlueSky Browser" Id="00000000-0000-0000-0000-000080000ae0" Description="BlueSky Browser">
+		<ChildCategories />
+	</Category>
+	<Category Name="Camino" Id="00000000-0000-0000-0000-000080000039" Description="Camino">
+		<ChildCategories />
+	</Category>
+	<Category Name="Chromium" Id="00000000-0000-0000-0000-00008000003b" Description="Chromium">
+		<Criteria Weight="102" Id="911239a3-5e34-4f5d-b64c-245816717025">
+			<And>
+				<Contains Field="Product.Name" Value="Chromium" />
+				<BeginsWith Field="File.Name" Value="chrome.exe" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Cliqz" Id="00000000-0000-0000-0000-000080000adb" Description="Cliqz Browser">
+		<ChildCategories />
+	</Category>
+	<Category Name="Google Chrome" Id="00000000-0000-0000-0000-000080000003" Description="Chrome">
+		<Criteria Weight="100" Id="a49cd917-b6f5-46ed-a059-64cd497260ec">
+			<And>
+				<Contains Field="Vendor.Name" Value="Google" />
+				<Equal Field="File.Name" Value="chrome.exe" />
+			</And>
+		</Criteria>
+		<Criteria Weight="90" Id="35d043dc-a6d1-48ce-9559-b66cbad14625">
+			<Or>
+				<Or>
+					<EndsWith Field="File.Path" Value="\Google\Chrome\Application\chrome.exe" />
+					<EndsWith Field="File.Path" Value="\Application\chrome.exe" />
+				</Or>
+				<EndsWith Field="File.Path" Value="\Google\Chrome Beta\Application\chrome.exe" />
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Internet Explorer" Id="00000000-0000-0000-0000-000080000001" Description="iExplore.exe">
+		<Criteria Weight="100" Id="50dc0c38-bb4c-4d6f-a47f-0226e4c4839e">
+			<BeginsWith Field="File.Name" Value="IEXPLORE.EXE" />
+		</Criteria>
+		<Criteria Weight="90" Id="08b0c534-cd90-49ba-8b9b-24561b9c3085">
+			<EndsWith Field="File.Path" Value="\Internet Explorer\iexplore.exe" />
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Lunascape" Id="00000000-0000-0000-0000-00008000003f" Description="Luna.exe">
+		<ChildCategories />
+	</Category>
+	<Category Name="Maxthon" Id="00000000-0000-0000-0000-00008000003d" Description="Maxthon">
+		<ChildCategories />
+	</Category>
+	<Category Name="Microsoft Edge" Id="00000000-0000-0000-0000-00008000023d" Description="Microsoft Edge">
+		<Criteria Weight="100" Id="ff7fc27b-14ce-4ff1-ba8a-b2d42f6dc497">
+			<Or>
+				<Or>
+					<Or>
+						<And>
+							<Contains Field="Vendor.Name" Value="Microsoft" />
+							<BeginsWith Field="File.Name" Value="MicrosoftEdge.exe" />
+						</And>
+						<And>
+							<BeginsWith Field="Vendor.Name" Value="Microsoft Corporation" />
+							<Equal Field="File.Name" Value="MicrosoftEdgeSH.exe" />
+						</And>
+					</Or>
+					<And>
+						<Contains Field="Vendor.Name" Value="Microsoft" />
+						<BeginsWith Field="File.Name" Value="spartan.exe" />
+					</And>
+				</Or>
+				<And>
+					<Contains Field="Vendor.Name" Value="Microsoft" />
+					<BeginsWith Field="File.Name" Value="MicrosoftEdgeCP.exe" />
+				</And>
+			</Or>
+		</Criteria>
+		<Criteria Weight="90" Id="6c0ea562-68ee-4d35-be17-b4f516d89b70">
+			<Or>
+				<Or>
+					<Or>
+						<Or>
+							<And>
+								<And>
+									<Equal Field="File.Name" Value="MicrosoftEdgeSH.exe" />
+									<EndsWith Field="File.Path" Value="\MicrosoftEdgeSH.exe" />
+								</And>
+								<Contains Field="File.Path" Value="\Windows\System32\" />
+							</And>
+							<And>
+								<And>
+									<Equal Field="File.Name" Value="MicrosoftEdgeCP.exe" />
+									<EndsWith Field="File.Path" Value="\MicrosoftEdgeCP.exe" />
+								</And>
+								<Contains Field="File.Path" Value="\Windows\System32\" />
+							</And>
+						</Or>
+						<And>
+							<Contains Field="File.Path" Value="Windows\SystemApps\Microsoft.MicrosoftEdge" />
+							<EndsWith Field="File.Path" Value="\MicrosoftEdgeCP.exe" />
+						</And>
+					</Or>
+					<And>
+						<EndsWith Field="File.Path" Value="\spartan.exe" />
+						<Contains Field="File.Path" Value="\Windows\SystemApps\Spartan" />
+					</And>
+				</Or>
+				<And>
+					<EndsWith Field="File.Path" Value="\MicrosoftEdge.exe" />
+					<Contains Field="File.Path" Value="Windows\SystemApps\Microsoft.MicrosoftEdge" />
+				</And>
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Microsoft Edge Chromium" Id="00000000-0000-0000-0000-000080000af3" Description="Microsoft Edge Chromium">
+		<Criteria Weight="100" Id="946afa38-65b4-46cd-8d9d-255e479e5c8e">
+			<Or>
+				<And>
+					<And>
+						<Contains Field="Vendor.Name" Value="Microsoft Corporation" />
+						<BeginsWith Field="Product.Name" Value="Microsoft Edge" />
+					</And>
+					<Equal Field="File.Name" Value="msedge.exe" />
+				</And>
+				<And>
+					<And>
+						<And>
+							<Equal Field="File.Name" Value="msedge.exe" />
+							<EndsWith Field="File.Path" Value="\msedge.exe" />
+						</And>
+						<Contains Field="File.Path" Value="\Application\" />
+					</And>
+					<Contains Field="File.Path" Value="\Program Files (x86)\Microsoft\" />
+				</And>
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Mozilla Firefox" Id="00000000-0000-0000-0000-000080000002" Description="Mozilla Firefox">
+		<Criteria Weight="100" Id="ade2d893-e176-4810-9879-36540b58e58d">
+			<And>
+				<And>
+					<And>
+						<BeginsWith Field="Vendor.Name" Value="Mozilla Corporation" />
+						<Equal Field="File.Name" Value="firefox.exe" />
+					</And>
+					<Not>
+						<Contains Field="File.Path" Value="KeyVaultFx.exe" />
+					</Not>
+				</And>
+				<Not>
+					<Contains Field="File.Path" Value="NetLock\firefox\KeyVaultFx.exe" />
+				</Not>
+			</And>
+		</Criteria>
+		<Criteria Weight="90" Id="3132af7c-4ecd-4051-a3e3-f8e6d31071d8">
+			<EndsWith Field="File.Path" Value="\Mozilla Firefox\firefox.exe" />
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Opera Internet Browser" Id="00000000-0000-0000-0000-000080000004" Description="Opera">
+		<Criteria Weight="100" Id="1c9cabb1-553e-420d-928e-ccf41bdaa21a">
+			<Or>
+				<Or>
+					<Or>
+						<Equal Field="File.Name" Value="Opera.exe" />
+						<And>
+							<BeginsWith Field="Vendor.Name" Value="Opera Software" />
+							<BeginsWith Field="Product.Name" Value="Opera GX Internet Browser" />
+						</And>
+					</Or>
+					<And>
+						<Contains Field="Product.Name" Value="Opera GX Internet Browser" />
+						<BeginsWith Field="File.Name" Value="launcher.exe" />
+					</And>
+				</Or>
+				<And>
+					<BeginsWith Field="Vendor.Name" Value="Opera Software" />
+					<BeginsWith Field="Product.Name" Value="Opera Internet Browser" />
+				</And>
+			</Or>
+		</Criteria>
+		<Criteria Weight="90" Id="82e83660-3aae-4052-bdce-e04ff5e5f9b2">
+			<Or>
+				<Or>
+					<Or>
+						<Or>
+							<And>
+								<BeginsWith Field="Product.Name" Value="Opera Internet Browser" />
+								<EndsWith Field="File.Path" Value="\launcher.exe" />
+							</And>
+							<EndsWith Field="File.Path" Value="\Opera\opera.exe" />
+						</Or>
+						<And>
+							<BeginsWith Field="Product.Name" Value="Opera GX Internet Browser" />
+							<EndsWith Field="File.Path" Value="\launcher.exe" />
+						</And>
+					</Or>
+					<And>
+						<BeginsWith Field="Product.Name" Value="Opera GX Internet Browser" />
+						<EndsWith Field="File.Path" Value="\opera.exe" />
+					</And>
+				</Or>
+				<And>
+					<BeginsWith Field="Product.Name" Value="Opera Internet Browser" />
+					<EndsWith Field="File.Path" Value="\opera.exe" />
+				</And>
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="RockMelt" Id="00000000-0000-0000-0000-00008000003c" Description="chrome.exe">
+		<ChildCategories />
+	</Category>
+	<Category Name="Safari" Id="00000000-0000-0000-0000-000080000005" Description="Safari">
+		<Criteria Weight="100" Id="608cff54-b94d-44b9-b70c-a424f42ffd8a">
+			<Equal Field="File.Name" Value="Safari.exe" />
+		</Criteria>
+		<Criteria Weight="100" Id="ce294fc9-471c-43db-90d5-fe25502649ef">
+			<EndsWith Field="File.Path" Value="\Safari\Safari.exe" />
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Sea Monkey" Id="00000000-0000-0000-0000-00008000003a" Description="Sea Monkey">
+		<ChildCategories />
+	</Category>
+	<Category Name="Sidekick Private Browser" Id="00000000-0000-0000-0000-000080004000" Description="Sidekick Private Browser">
+		<ChildCategories />
+	</Category>
+	<Category Name="TorBrowser" Id="00000000-0000-0000-0000-00008000003e" Description="firefox.exe">
+		<Criteria Weight="110" Id="b1ab2def-99fc-4c46-babd-34ab4d31ba2f">
+			<Or>
+				<And>
+					<Contains Field="Product.Name" Value="TorBrowser" />
+					<BeginsWith Field="File.Name" Value="firefox.exe" />
+				</And>
+				<And>
+					<Contains Field="Product.Name" Value="Tor Browser" />
+					<BeginsWith Field="File.Name" Value="firefox.exe" />
+				</And>
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="UCBrowser UWP" Id="00000000-0000-0000-0000-000080000fb9" Description="UCBrowser UWP">
+		<ChildCategories />
+	</Category>
+	<Category Name="WebTester" Id="00000000-0000-0000-0000-000080002ddd" Description="WebTester">
+		<ChildCategories />
+	</Category>
+	<Category Name="WeChat Browser" Id="00000000-0000-0000-0000-000080000fb2" Description="WeChat Browser">
+		<Criteria Weight="110" Id="b82bbc56-1592-4e38-a9e8-c06aaa477238">
+			<Or>
+				<Or>
+					<Or>
+						<And>
+							<And>
+								<BeginsWith Field="Vendor.Name" Value="TENCENT" />
+								<BeginsWith Field="Product.Name" Value="WECHAT" />
+							</And>
+							<EndsWith Field="File.Path" Value="\WeChat.exe" />
+						</And>
+						<And>
+							<And>
+								<BeginsWith Field="Vendor.Name" Value="TENCENT" />
+								<BeginsWith Field="Product.Name" Value="WECHAT" />
+							</And>
+							<EndsWith Field="File.Path" Value="\WeChat\WeChat.exe" />
+						</And>
+					</Or>
+					<And>
+						<And>
+							<BeginsWith Field="Vendor.Name" Value="Tencent" />
+							<BeginsWith Field="Product.Name" Value="Tencent Browsing" />
+						</And>
+						<Equal Field="File.Name" Value="wechatweb.exe" />
+					</And>
+				</Or>
+				<And>
+					<And>
+						<And>
+							<BeginsWith Field="Vendor.Name" Value="TENCENT" />
+							<BeginsWith Field="Product.Name" Value="WeChat" />
+						</And>
+						<Contains Field="File.Path" Value="\WindowsApps\TencentWeChatLimited" />
+					</And>
+					<EndsWith Field="File.Path" Value="\WeChatStore.exe" />
+				</And>
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="YandexBrowser" Id="00000000-0000-0000-0000-000080000019" Description="YandexBrowser">
+		<Criteria Weight="100" Id="6b91d5f9-2403-405b-9159-10a14c1a7930">
+			<Or>
+				<And>
+					<Contains Field="Vendor.Name" Value="Yandex" />
+					<Equal Field="File.Name" Value="browser.exe" />
+				</And>
+				<And>
+					<Contains Field="Product.Name" Value="Yandex" />
+					<Equal Field="File.Name" Value="browser.exe" />
+				</And>
+			</Or>
+		</Criteria>
+		<Criteria Weight="90" Id="424f2119-7754-4617-8516-2e4b388c7fbd">
+			<EndsWith Field="File.Path" Value="\Yandex\YandexBrowser\Application\browser.exe" />
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Microsoft Excel" Id="00000000-0000-0000-0000-00008000001b" Description="excel.exe">
+		<Criteria Weight="100" Id="202b9752-5d8a-40a5-a05c-b016889f5c46">
+			<And>
+				<And>
+					<BeginsWith Field="Vendor.Name" Value="Microsoft Corporation" />
+					<BeginsWith Field="Product.Name" Value="Microsoft Office" />
+				</And>
+				<Equal Field="File.Name" Value="Excel.exe" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Microsoft Powerpoint" Id="00000000-0000-0000-0000-00008000001c" Description="Microsoft Powerpoint">
+		<Criteria Weight="100" Id="20546f35-3fa9-41f2-860b-1d0e8f00be95">
+			<And>
+				<And>
+					<BeginsWith Field="Vendor.Name" Value="Microsoft Corporation" />
+					<BeginsWith Field="Product.Name" Value="Microsoft Office" />
+				</And>
+				<Equal Field="File.Name" Value="POWERPNT.EXE" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Microsoft Word &amp; Wordpad" Id="00000000-0000-0000-0000-00008000001a" Description="Microsoft Word &amp; Wordpad">
+		<Criteria Weight="100" Id="c0101af0-14b6-4213-ba7f-d46f3c0eeb15">
+			<Or>
+				<Or>
+					<And>
+						<And>
+							<BeginsWith Field="Vendor.Name" Value="Microsoft Corporation" />
+							<BeginsWith Field="Product.Name" Value="Microsoft Office" />
+						</And>
+						<Equal Field="File.Name" Value="WinWord.exe" />
+					</And>
+					<And>
+						<And>
+							<BeginsWith Field="Vendor.Name" Value="Microsoft Corporation" />
+							<BeginsWith Field="Product.Name" Value="Microsoft" />
+						</And>
+						<Equal Field="File.Name" Value="WORDPAD.EXE" />
+					</And>
+				</Or>
+				<And>
+					<And>
+						<BeginsWith Field="Vendor.Name" Value="Microsoft Corporation" />
+						<BeginsWith Field="Product.Name" Value="Microsoft" />
+					</And>
+					<Equal Field="File.Name" Value="wordpad" />
+				</And>
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="PDF Readers" Id="00000000-0000-0000-0000-000080008003" Description="PDF Readers">
+		<Criteria Weight="120" Id="61f87279-89bf-4df6-9ade-76510a368776">
+			<Or>
+				<Or>
+					<Or>
+						<Or>
+							<Or>
+								<And>
+									<BeginsWith Field="Vendor.Name" Value="Adobe Systems" />
+									<Equal Field="File.Name" Value="AcroRd32.exe" />
+								</And>
+								<And>
+									<And>
+										<BeginsWith Field="Vendor.Name" Value="Adobe Systems" />
+										<BeginsWith Field="Product.Name" Value="Adobe Acrobat Reader" />
+									</And>
+									<Equal Field="File.Name" Value="AcroRd32.exe" />
+								</And>
+							</Or>
+							<And>
+								<BeginsWith Field="Vendor.Name" Value="Google" />
+								<Equal Field="File.Name" Value="chrome.exe" />
+							</And>
+						</Or>
+						<And>
+							<BeginsWith Field="Vendor.Name" Value="Microsoft Corporation" />
+							<Equal Field="File.Name" Value="MicrosoftEdgeSH.exe" />
+						</And>
+					</Or>
+					<And>
+						<BeginsWith Field="Vendor.Name" Value="Microsoft" />
+						<Equal Field="File.Name" Value="MicrosoftEdge.exe" />
+					</And>
+				</Or>
+				<And>
+					<BeginsWith Field="Vendor.Name" Value="Microsoft" />
+					<Equal Field="File.Name" Value="MicrosoftEdgeCP.exe" />
+				</And>
+			</Or>
+		</Criteria>
+		<ChildCategories>
+			<ChildCategory Id="00000000-0000-0000-0000-000080000021" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000fe5" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000fe3" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000fe8" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000fe6" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000fe7" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000fe9" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000fe4" />
+		</ChildCategories>
+	</Category>
+	<Category Name="Adobe Acrobat Reader" Id="00000000-0000-0000-0000-000080000021" Description="">
+		<Criteria Weight="100" Id="7f8cbec2-e874-4917-ab42-5877162ba2cc">
+			<Or>
+				<Equal Field="File.Name" Value="AcroRd32.exe" />
+				<Equal Field="File.Name" Value="Acrobat.exe" />
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Expert PDF Reader" Id="00000000-0000-0000-0000-000080000fe5" Description="Expert PDF Reader">
+		<Criteria Weight="100" Id="9dda8270-06dc-46c9-8a4a-34c6f18766b1">
+			<And>
+				<BeginsWith Field="Vendor.Name" Value="Avanquest Software" />
+				<BeginsWith Field="Product.Name" Value="eXPert PDF" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Foxit Reader" Id="00000000-0000-0000-0000-000080000fe3" Description="Foxit Reader">
+		<Criteria Weight="100" Id="87fc9e3e-a584-42ff-867b-00c6b2ff3318">
+			<Or>
+				<Or>
+					<Equal Field="File.Name" Value="Foxit Reader.exe" />
+					<Equal Field="File.Name" Value="FoxitPDFReader.EXE" />
+				</Or>
+				<And>
+					<And>
+						<And>
+							<BeginsWith Field="Product.Name" Value="Foxit" />
+							<Contains Field="Product.Name" Value="Reader" />
+						</And>
+						<BeginsWith Field="File.Name" Value="Foxit" />
+					</And>
+					<Contains Field="File.Name" Value="Reader.EXE" />
+				</And>
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Javelin PDF Reader" Id="00000000-0000-0000-0000-000080000fe8" Description="Javelin PDF Reader">
+		<Criteria Weight="100" Id="4c37fab9-cdbc-4c29-9e98-4314abad7412">
+			<And>
+				<And>
+					<BeginsWith Field="Vendor.Name" Value="DrumlinSecurity" />
+					<BeginsWith Field="Product.Name" Value="JavelinNew" />
+				</And>
+				<Equal Field="File.Name" Value="Javelin3.exe" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Nitro PDF Reader" Id="00000000-0000-0000-0000-000080000fe6" Description="Nitro PDF Reader">
+		<Criteria Weight="100" Id="3813d264-89e2-451a-80ec-56d226031017">
+			<And>
+				<BeginsWith Field="Vendor.Name" Value="Nitro PDF Software" />
+				<BeginsWith Field="Product.Name" Value="Nitro" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Slim PDF Reader" Id="00000000-0000-0000-0000-000080000fe7" Description="Slim PDF Reader">
+		<Criteria Weight="100" Id="86cb40e3-51f5-479e-a3bb-e4a69b6e9fec">
+			<And>
+				<And>
+					<BeginsWith Field="Vendor.Name" Value="Investintech" />
+					<BeginsWith Field="Product.Name" Value="Slim PDF Reader" />
+				</And>
+				<Equal Field="File.Name" Value="SlimPDFReader.exe" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="STDUViewer" Id="00000000-0000-0000-0000-000080000fe9" Description="STDUViewer">
+		<Criteria Weight="100" Id="4db52a36-493c-4617-b980-800ba5004160">
+			<And>
+				<BeginsWith Field="Product.Name" Value="STDUViewer" />
+				<Equal Field="File.Name" Value="STDUViewerApp.exe" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Sumatra PDF" Id="00000000-0000-0000-0000-000080000fe4" Description="Sumatra PDF">
+		<Criteria Weight="100" Id="5ab4c5c0-1697-4b5a-8857-cf3cf96506cf">
+			<And>
+				<BeginsWith Field="Vendor.Name" Value="Krzysztof Kowalczyk" />
+				<BeginsWith Field="Product.Name" Value="SumatraPDF" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+</Categories>

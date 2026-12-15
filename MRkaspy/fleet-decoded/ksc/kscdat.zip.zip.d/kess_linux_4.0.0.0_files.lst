@@ -1,0 +1,26 @@
+[https://products.s.kaspersky-labs.com/special/KESSL/4.0.0.235/multilanguage-INT-4.0.0.235/65590bbbe18d4be59c779e55fb7fca28/kess-klever-4.0.0.235.zip]
+LCID=1033,1049
+eula_includes_pp=1
+eula_id=39780CFE51105F8CA05962FF3E05A718
+eula_sha256_1033=bb2331331aa0f10c475ed410e537acad583c647a8bb9be08f5cb49a253bc91c7
+eula_sha256_1049=da965cac8063008ab705beab3df1bab6a640111de2dcbfc936bb48a632578efc
+eula_timestamp=2026-04-03 07:55:57
+eula_url_1033=https://products.s.kaspersky-labs.com/special/KESSL/4.0.0.235/multilanguage-INT-4.0.0.235/english-INT/efefe96235ec429ca52533ffd6d0ddbd/license_en.txt
+eula_url_1049=https://products.s.kaspersky-labs.com/special/KESSL/4.0.0.235/multilanguage-INT-4.0.0.235/russian-INT/51fcea1d76bf41f1bd1255b7b25c0087/license_ru.txt
+extract_unsupported=3
+internal_version=4.0.0.0
+kscmode=6
+lang=en,ru
+platform=6
+product=kess_linux
+product_name=Kaspersky Embedded Systems Security 4.0 for Linux
+product_name_1033=Kaspersky Embedded Systems Security 4.0 for Linux (English)
+product_name_1049=Kaspersky Embedded Systems Security 4.0 для Linux (Русский)
+readme=https://products.s.kaspersky-labs.com/special/KESSL/4.0.0.235/multilanguage-INT-4.0.0.235/english-INT/8e4f22089b204b5bbe6ae69e0b8d9a45/release_notes_KESSL_4.0_en.txt
+readme_1033=https://products.s.kaspersky-labs.com/special/KESSL/4.0.0.235/multilanguage-INT-4.0.0.235/english-INT/8e4f22089b204b5bbe6ae69e0b8d9a45/release_notes_KESSL_4.0_en.txt
+readme_1049=https://products.s.kaspersky-labs.com/special/KESSL/4.0.0.235/multilanguage-INT-4.0.0.235/russian-INT/3af6d527eb374ca6893e2feab8fdb0cb/release_notes_KESSL_4.0_ru.txt
+sha256=2d9db3dcb3e8e27c7dfa03a554f052ea2e8ac13729b51dd22437c6c7fa34f384
+timestamp=2026-05-19 18:46:28
+type=1
+uid=65590bbb-e18d-4be5-9c77-9e55fb7fca28
+version=4.0.0.235

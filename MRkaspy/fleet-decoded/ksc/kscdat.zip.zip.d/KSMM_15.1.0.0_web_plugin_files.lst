@@ -1,0 +1,18 @@
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.54.4.92/multilanguage-10.54.4.92/3935323930347c44454c7c4e554c4c/on_prem_ksm_policies_10.54.4.92.zip]
+LCID=1033,1049
+extract_unsupported=2
+internal_version=15.1.0.0
+lang=en,ru
+platform=-1
+product=KSMM
+product_name=Kaspersky Secure Mobility Management
+product_name_1033=Kaspersky Secure Mobility Management
+product_name_1049=Kaspersky Secure Mobility Management
+readme=https://support.kaspersky.com/help/KSMM/6.0/en-US/254248.htm
+readme_1033=https://support.kaspersky.com/help/KSMM/6.0/en-US/254248.htm
+readme_1049=https://support.kaspersky.com/help/KSMM/6.0/ru-RU/254248.htm
+sha256=bc0dab7cdd9253e50ff31d1e26c8e3f3c3c143aee7012508218d19bf7809bef8
+timestamp=2025-01-30 16:10:31
+type=16
+uid=a522d277-a932-40e5-93cb-bdadf0ed20d5
+version=10.54.4.92

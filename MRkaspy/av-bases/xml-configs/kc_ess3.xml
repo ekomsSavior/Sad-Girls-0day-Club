@@ -1,0 +1,35 @@
+<root unique_id="3728232341">
+	<routes>
+		
+	<item_0000 unique_id="1959288175" serviceId="F">
+		<routes>
+			<item_0000 unique_id="703991726" type="tcp" address="ksn-crypto-file-geo.kaspersky-labs.com" params="" port="443" weight="1" />
+		</routes>
+	</item_0000>
+	
+	<item_0001 unique_id="1959288175" serviceId="V">
+		<routes>
+			<item_0000 unique_id="703991726" type="tcp" address="ksn-crypto-verdict-geo.kaspersky-labs.com" params="" port="443" weight="1" />
+		</routes>
+	</item_0001>
+	
+	<item_0002 unique_id="1959288175" serviceId="S">
+		<routes>
+			<item_0000 unique_id="703991726" type="tcp" address="ksn-crypto-a-stat-geo.kaspersky-labs.com" params="" port="443" weight="1" />
+		</routes>
+	</item_0002>
+
+	</routes>
+
+	<securityInfo_>
+		<item_0000 unique_id="92606202" serviceId="F" signaturePolicy="1">
+			 <categories item_0000="1" />
+		</item_0000>
+		<item_0001 unique_id="92606202" serviceId="V" signaturePolicy="0">
+			 <categories item_0000="1" />
+		</item_0001>
+		<item_0002 unique_id="92606202" serviceId="S" signaturePolicy="0">
+			 <categories item_0000="3" />
+		</item_0002>
+	</securityInfo_>
+</root>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadURLs>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>2327</DownloadLinkID>
+		<Flag>2</Flag>
+		<UrlS>NULL</UrlS>
+		<SHA256>ef8049b934a793cafe34f88e2895033637efd81fb33180ee53160e7412e1ff70</SHA256>
+		<ID>2304</ID>
+		<Size>4976456</Size>
+	</DownloadURL>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>2914</DownloadLinkID>
+		<Flag>2</Flag>
+		<UrlS>https://netcologne.dl.sourceforge.net/project/sevenzip/7-Zip/9.20/7z920-x64.msi</UrlS>
+		<SHA256>62df458bc521001cd9a947643a84810ecbaa5a16b5c8e87d80df8e34c4a16fe2</SHA256>
+		<ID>2891</ID>
+		<Size>1376768</Size>
+	</DownloadURL>
+</DownloadURLs>

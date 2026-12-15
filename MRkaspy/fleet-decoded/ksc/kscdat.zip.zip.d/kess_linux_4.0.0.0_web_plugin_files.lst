@@ -1,0 +1,18 @@
+[https://products.s.kaspersky-labs.com/special/KESSL/4.0.0.1136/multilanguage-INT-4.2.0.1136/4463ad62bb23b8413683889375000c05/kess_linux_4_0_local_4.0.0.1136.zip]
+LCID=1033,1049
+extract_unsupported=2
+internal_version=4.0.0.0
+lang=en,ru
+platform=6
+product=kess_linux
+product_name=Kaspersky Embedded Systems Security 4.0 for Linux
+product_name_1033=Kaspersky Embedded Systems Security 4.0 for Linux
+product_name_1049=Kaspersky Embedded Systems Security 4.0 for Linux
+readme=https://products.s.kaspersky-labs.com/special/KESSL/4.0.0.1136/multilanguage-INT-4.2.0.1136/english-INT/b74202d27f053b22f1013ca53302bf9a/release_notes_KESSL_4.0_en.txt
+readme_1033=https://products.s.kaspersky-labs.com/special/KESSL/4.0.0.1136/multilanguage-INT-4.2.0.1136/english-INT/b74202d27f053b22f1013ca53302bf9a/release_notes_KESSL_4.0_en.txt
+readme_1049=https://products.s.kaspersky-labs.com/special/KESSL/4.0.0.1136/multilanguage-INT-4.2.0.1136/russian-INT/5be3458a9ab5a8609d54959df98a3505/release_notes_KESSL_4.0_ru.txt
+sha256=14546f435260be88d8ca617411cff9872e91851528c3b0d62f8ee98f25d08fc5
+timestamp=2026-05-14 12:55:12
+type=16
+uid=4463ad62-bb23-b841-3683-889375000c05
+version=4.0.0.1136

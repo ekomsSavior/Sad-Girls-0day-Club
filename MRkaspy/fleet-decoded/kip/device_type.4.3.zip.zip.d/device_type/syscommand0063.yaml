@@ -1,0 +1,79 @@
+# Rules for Pnu20, stack type 63
+
+device_type_detects:
+    - device_type_detect:
+        id: Pnu20_Configure_SenderIsScada
+        device_type: 17
+        system_command: Pnu20SysCommand_Configure
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Pnu20_RegistrationRequest_ReceiverIsScada
+        device_type: 17
+        system_command: Pnu20SysCommand_RegistrationRequest
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Pnu20_RegistrationFailed_SenderIsScada
+        device_type: 17
+        system_command: Pnu20SysCommand_RegistrationFailed
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Pnu20_RegistrationAccept_SenderIsScada
+        device_type: 17
+        system_command: Pnu20SysCommand_RegistrationAccept
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Pnu20_ActiveMode_SenderIsScada
+        device_type: 17
+        system_command: Pnu20SysCommand_ActiveMode
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Pnu20_ReserveMode_SenderIsScada
+        device_type: 17
+        system_command: Pnu20SysCommand_ReserveMode
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Pnu20_Reset_SenderIsScada
+        device_type: 17
+        system_command: Pnu20SysCommand_Reset
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Pnu20_Test_SenderIsScada
+        device_type: 17
+        system_command: Pnu20SysCommand_Test
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Pnu20_Dump_SenderIsScada
+        device_type: 17
+        system_command: Pnu20SysCommand_Dump
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Pnu20_DiagnosticInfo_SenderIsScada
+        device_type: 17
+        system_command: Pnu20SysCommand_DiagnosticInfo
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Pnu20_ConfigurationError_ReceiverIsScada
+        device_type: 17
+        system_command: Pnu20SysCommand_ConfigurationError
+        target: receiver
+        confidence: 100

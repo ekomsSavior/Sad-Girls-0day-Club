@@ -1,0 +1,36 @@
+[https://products.s.kaspersky-labs.com/special/ksb/2.0.0.500/multilanguage-2.0.0.500/3439333730377c44454c7c33/ksb_web_plugin_2.0.0.500.zip]
+LCID=1033,1049
+extract_unsupported=2
+internal_version=2.0.0.0
+lang=en,ru
+product=KSB
+product_name=Kaspersky Sandbox (2.0.0.500)
+product_name_1033=Kaspersky Sandbox (2.0.0.500)
+product_name_1049=Kaspersky Sandbox (2.0.0.500)
+readme=https://products.s.kaspersky-labs.com/special/ksb/2.0.0.500/english-20211103_000002/3439373631367c44454c7c4e554c4c/ReleaseNotes-Kaspersky_Sandbox_2.0_en.txt
+readme_1033=https://products.s.kaspersky-labs.com/special/ksb/2.0.0.500/english-20211103_000002/3439373631367c44454c7c4e554c4c/ReleaseNotes-Kaspersky_Sandbox_2.0_en.txt
+readme_1049=https://products.s.kaspersky-labs.com/special/ksb/2.0.0.500/russian-20211103_000002/3439373631357c44454c7c4e554c4c/ReleaseNotes-Kaspersky_Sandbox_2.0_ru.txt
+sha256=35c5fa26fa514724be57518161fb11974b9e5f37f7321bd4262f2d114d4a382d
+timestamp=2021-11-09 13:00:00
+type=16
+uid=9f9313d7-061d-40a0-b055-fbc3de185f37
+version=2.0.0.500
+
+[https://products.s.kaspersky-labs.com/special/ksb/2.0.0.600/multilanguage-2.0.0.600/3531303330367c44454c7c33/ksb_web_plugin_2.0.0.600.zip]
+LCID=1033,1049
+extract_unsupported=2
+internal_version=2.0.0.0
+lang=en,ru
+platform=2
+product=KSB
+product_name=Kaspersky Sandbox (2.0.0.600)
+product_name_1033=Kaspersky Sandbox (2.0.0.600)
+product_name_1049=Kaspersky Sandbox (2.0.0.600)
+readme=https://products.s.kaspersky-labs.com/special/ksb/2.0.0.600/russian-20211215_130814/3530393138307c44454c7c4e554c4c/ReleaseNotes-Kaspersky_Sandbox_2.0_ru.txt
+readme_1033=https://products.s.kaspersky-labs.com/special/ksb/2.0.0.600/english-20211215_130814/3530393137367c44454c7c4e554c4c/ReleaseNotes-Kaspersky_Sandbox_2.0_en.txt
+readme_1049=https://products.s.kaspersky-labs.com/special/ksb/2.0.0.600/russian-20211215_130814/3530393138307c44454c7c4e554c4c/ReleaseNotes-Kaspersky_Sandbox_2.0_ru.txt
+sha256=cfda9dd5fb8cd522096baf4ab8267b771ba994cf414c8a53ead3e67e2deb2748
+timestamp=2022-01-13 12:18:36
+type=16
+uid=8501c7fa-9564-4834-940e-594726c10872
+version=2.0.0.600

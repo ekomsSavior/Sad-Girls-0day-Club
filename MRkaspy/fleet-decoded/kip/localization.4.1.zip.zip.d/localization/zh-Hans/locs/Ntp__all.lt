@@ -1,0 +1,9 @@
+addr_lab_ip = 'IP 地址'
+addr_descr_ip = '控制器 IP 地址'
+addr_lab_port = 'UDP 端口'
+addr_descr_port = '网络服务 UDP 端口'
+
+col_dev_address = $ip + ':' + $port
+
+dev_lab_maxCorrection = '允许的时间调整，秒'
+dev_descr_maxCorrection = '一次性调整值的最大允许秒数'

@@ -1,0 +1,46 @@
+; attribute map
+
+; OS properties
+
+os:p:normalized_name    = 0x1001
+os:p:normalized_version = 0x1002
+os:p:os_family          = 0x1003
+os:p:ecosystem_type     = 0x1004
+os:p:arch               = 0x1005
+os:p:kb_list            = 0x1007
+os:p:windows_service_pack     = 0x4001
+os:p:windows_version          = 0x4002
+os:p:windows_additional_info  = 0x4003
+os:p:is_inetpub_incorrect     = 0x4004(type:bool)
+os:p:kernel_package           = 0x4005
+os:p:kernel_version           = 0x4006
+os:p:codename           	  = 0x4007
+os:p:is_sp              	  = 0x4008(type:bool)
+os:p:wsus_enabled			  = 0x4009(type:bool)
+os:p:edition 				  = 0x4010
+os:p:not_safe_maxrequestbytes = 0x4011(type:bool)
+os:p:http3_enabled 			  = 0x4012(type:bool)
+
+; Product properties
+
+p:normalized_version                    = 0x2002
+p:normalized_name                       = 0x2003
+p:normalized_vendor                     = 0x2004
+p:arch                                  = 0x2005
+p:send_unknown_soft_statistics_to_vms_3 = 0x2006(type:bool)
+p:office_install_type				    = 0x2007
+p:office_service_pack 					= 0x2008
+p:edition 								= 0x2009
+
+; Firmware properties
+
+p:board_vendor         = 0x3001
+p:board_product        = 0x3002
+p:board_version        = 0x3003
+p:board_release_date   = 0x3004
+p:board_system_product = 0x3005
+p:board_system_vendor  = 0x3006
+
+; Test custom properties
+
+p:is_fileversion_exists_test = 0x9001(type:bool)

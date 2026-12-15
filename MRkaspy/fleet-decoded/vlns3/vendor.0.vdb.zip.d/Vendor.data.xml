@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Vendors>
+	<Vendor>
+		<NameS>Adobe Systems</NameS>
+		<Flag>2</Flag>
+		<IANA>2003</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>5</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Microsoft</NameS>
+		<Flag>2</Flag>
+		<IANA>311</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>6</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Wireshark Foundation</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>7</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Mozilla Foundation</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>9</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Sun Microsystems</NameS>
+		<Flag>2</Flag>
+		<IANA>42</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>12</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>RealVNC</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>14</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Apple</NameS>
+		<Flag>2</Flag>
+		<IANA>63</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>19</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Apache Software Foundation</NameS>
+		<Flag>2</Flag>
+		<IANA>18060</IANA>
+		<UrlS>https://www.apache.org</UrlS>
+		<ID>20</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>OpenOffice.org</NameS>
+		<Flag>2</Flag>
+		<IANA>9770</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>23</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>WinRAR Developers</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>26</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Google</NameS>
+		<Flag>2</Flag>
+		<IANA>11129</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>30</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Skype Technologies</NameS>
+		<Flag>2</Flag>
+		<IANA>26869</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>32</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Martin Prikryl</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>38</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>7-Zip Developers</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS></UrlS>
+		<ID>59</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Cerulean Studios</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>66</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Dominik Reichl</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>89</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Oracle Corporation</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>97</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Cisco</NameS>
+		<Flag>2</Flag>
+		<IANA>4857</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>103</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>VideoLAN</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>113</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Simon Tatham</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>114</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>TortoiseSVN Developers</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>121</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>The Pidgin developer community</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>136</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>TeamViewer GmbH</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>139</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Don HO don.h@free.fr</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>144</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Logitech</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>150</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Foxit Corporation</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>161</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Postgresql</NameS>
+		<Flag>10</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>211</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>GNU Project</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>226</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>EZB Systems</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>244</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Stefan Haglund, Fredrik Haglund, Florian Schmitz</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>307</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>The Document Foundation</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>311</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Roga and Kopita corp.</NameS>
+		<Flag>34</Flag>
+		<IANA>0</IANA>
+		<UrlS>http://nourl.url</UrlS>
+		<ID>319</ID>
+	</Vendor>
+</Vendors>

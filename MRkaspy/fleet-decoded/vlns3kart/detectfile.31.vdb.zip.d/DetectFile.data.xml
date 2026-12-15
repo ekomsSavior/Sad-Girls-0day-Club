@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DetectFiles>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>The Ethereal developer community, http://www.ethereal.com/</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Ethereal.exe</NameS>
+		<ProductS>Ethereal</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18146</ProductVersionID>
+		<ID>31684</ID>
+		<DescriptionS>Ethereal</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>firefox.exe</NameS>
+		<ProductS>Firefox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18151</ProductVersionID>
+		<ID>31688</ID>
+		<DescriptionS>Firefox</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>(Yoics)</ExcludePathS>
+		<VendorS>RealVNC Ltd.</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>vncviewer.exe</NameS>
+		<ProductS></ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18160</ProductVersionID>
+		<ID>31694</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Ww]in[Rr][Aa][Rr]\.[eE][xX][eE]).)*$</ExcludePathS>
+		<VendorS>Alexander Roshal</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>WinRAR.exe</NameS>
+		<ProductS>WinRAR</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18183</ProductVersionID>
+		<ID>31712</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18291</ProductVersionID>
+		<ID>31788</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Dominik Reichl</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>KeePass.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18358</ProductVersionID>
+		<ID>31851</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>firefox.exe</NameS>
+		<ProductS>Firefox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18418</ProductVersionID>
+		<ID>31909</ID>
+		<DescriptionS>Firefox</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>vlc.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18430</ProductVersionID>
+		<ID>31920</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>TortoiseProc.exe</NameS>
+		<ProductS>TortoiseSVN</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18459</ProductVersionID>
+		<ID>31947</ID>
+		<DescriptionS>TortoiseSVN client</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>The Pidgin developer community</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>pidgin.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18500</ProductVersionID>
+		<ID>31997</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+</DetectFiles>

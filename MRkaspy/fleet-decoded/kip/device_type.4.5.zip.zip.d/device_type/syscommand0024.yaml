@@ -1,0 +1,80 @@
+# Rules for OPC UA Binary, stack type 24
+
+device_type_detects:
+    - device_type_detect:
+        id: OpcUa_Hello_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcUaSysCommand_Hello
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcUa_OpenSecureChannelRequest_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcUaSysCommand_OpenSecureChannelRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcUa_CreateSessionRequest_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcUaSysCommand_CreateSessionRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcUa_ActivateSessionRequest_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcUaSysCommand_ActivateSessionRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcUa_CloseSessionRequest_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcUaSysCommand_CloseSessionRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcUa_CloseSecureChannelRequest_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcUaSysCommand_CloseSecureChannelRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcUa_BrowseRequest_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcUaSysCommand_BrowseRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcUa_CreateSubscriptionRequest_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcUaSysCommand_CreateSubscriptionRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcUa_DeleteSubscriptionsRequest_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcUaSysCommand_DeleteSubscriptionsRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcUa_CreateMonitoredItemsRequest_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcUaSysCommand_CreateMonitoredItemsRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcUa_DeleteMonitoredItemsRequest_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcUaSysCommand_DeleteMonitoredItemsRequest
+        target: sender
+        confidence: 100
+

@@ -1,0 +1,905 @@
+# Rules for HoneywellControlEdge, stack type 40
+
+device_type_detects:
+    - device_type_detect:
+        id: HoneywellControlEdge_OpenLinkRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_OpenLinkRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_OpenLinkResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_OpenLinkResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_CloseLinkRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_CloseLinkRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_CloseLinkResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_CloseLinkResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ApplyConfigRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ApplyConfigRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ApplyConfigSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ApplyConfigSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ApplyConfigFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ApplyConfigFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_PortConfigurationRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_PortConfigurationRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_PortConfigurationSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_PortConfigurationSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_PortConfigurationFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_PortConfigurationFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_SetTimeRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_SetTimeRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_SetTimeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_SetTimeSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_SetTimeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_SetTimeFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_DeleteProjectArchiveRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_DeleteProjectArchiveRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_DeleteProjectArchiveSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_DeleteProjectArchiveSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_DeleteProjectArchiveFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_DeleteProjectArchiveFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpdateSysErrorStatusRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpdateSysErrorStatusRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpdateSysErrorStatusSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpdateSysErrorStatusSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpdateSysErrorStatusFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpdateSysErrorStatusFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_StationNameWriteRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_StationNameWriteRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_StationNameWriteSucces_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_StationNameWriteSucces
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_StationNameWriteFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_StationNameWriteFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ApplicationEnableRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ApplicationEnableRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ApplicationEnableSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ApplicationEnableSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ApplicationEnableFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ApplicationEnableFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ApplicationRestartRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ApplicationRestartRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ApplicationRestartSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ApplicationRestartSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ApplicationRestartFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ApplicationRestartFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ApplicationDisableRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ApplicationDisableRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ApplicationDisableSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ApplicationDisableSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ApplicationDisableFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ApplicationDisableFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpgradeFirmwareVersionRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpgradeFirmwareVersionRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpgardeFirmwareVersionSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpgardeFirmwareVersionSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpgradeFirmwareVersionFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpgradeFirmwareVersionFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpgradeDbVersionRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpgradeDbVersionRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpgradeDbVersionSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpgradeDbVersionSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpgradeDbVersionFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpgradeDbVersionFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_SetNumOfUpgradePackRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_SetNumOfUpgradePackRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_SetNumOfUpgradePackSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_SetNumOfUpgradePackSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_SetNumOfUpgradePackFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_SetNumOfUpgradePackFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_DisableSyncRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_DisableSyncRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_DisableSyncSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_DisableSyncSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_DisableSyncFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_DisableSyncFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_EnableSyncRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_EnableSyncRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_EnableSyncSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_EnableSyncSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_EnableSyncFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_EnableSyncFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ChangePlcRoleRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ChangePlcRoleRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ChangePlcRoleSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ChangePlcRoleSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ChangePlcRoleFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ChangePlcRoleFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_SetPlcMasterRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_SetPlcMasterRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_SetPlcMasterSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_SetPlcMasterSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_SetPlcMasterFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_SetPlcMasterFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_SetPlcStandbyRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_SetPlcStandbyRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_SetPlcStandbySuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_SetPlcStandbySuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_SetPlcStandbyFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_SetPlcStandbyFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ChangeIpAddrRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ChangeIpAddrRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ChangeIpAddrSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ChangeIpAddrSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ChangeIpAddrFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ChangeIpAddrFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_RestoreBackupRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_RestoreBackupRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_RestoreBackupSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_RestoreBackupSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_RestoreBackupFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_RestoreBackupFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ProcessCrushRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ProcessCrushRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ProcessCrushSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ProcessCrushSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ProcessCrushFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ProcessCrushFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ProcessIdRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ProcessIdRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ProcessIdSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ProcessIdSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ProcessIdFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ProcessIdFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_FimwareUpgradeRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_FimwareUpgradeRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_FirmwareUpgradeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_FirmwareUpgradeSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_FirmwareUpgradeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_FirmwareUpgradeFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpdateIoConfigRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpdateIoConfigRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpdateIoConfigSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpdateIoConfigSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpdateIoConfigFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpdateIoConfigFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpdateRackInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpdateRackInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpdateRackInfoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpdateRackInfoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpdateRackInfoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpdateRackInfoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpdateIomInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpdateIomInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpdateIomInfoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpdateIomInfoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpdateIomInfoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpdateIomInfoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpdateIoChannelRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpdateIoChannelRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpdateIoChannelSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpdateIoChannelSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_UpdateIoChannelFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_UpdateIoChannelFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_WarmRestartPlcRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_WarmRestartPlcRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_WarmRestartPlcSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_WarmRestartPlcSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_WarmRestartPlcFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_WarmRestartPlcFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ColdRestartPlcRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ColdRestartPlcRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ColdRestartPlcSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ColdRestartPlcSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ColdRestartPlcFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ColdRestartPlcFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_SetupConnectionRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_SetupConnectionRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_SetupConnectionSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_SetupConnectionSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_SetupConnectionFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_SetupConnectionFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_DisconnectRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_DisconnectRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_DisconnectSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_DisconnectSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_DisconnectFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_DisconnectFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ChangePasswordRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ChangePasswordRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ChangePasswordSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ChangePasswordSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ChangePasswordFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ChangePasswordFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_CheckPermissionRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_CheckPermissionRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_CheckPermissionSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_CheckPermissionSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_CheckPermissionFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_CheckPermissionFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_FileWriteRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_FileWriteRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_FileWriteSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_FileWriteSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_FileWriteFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_FileWriteFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_FileReadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_FileReadRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_FileReadSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_FileReadSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_FileReadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_FileReadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_FileDeleteRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_FileDeleteRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_FileDeleteSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_FileDeleteSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_FileDeleteFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_FileDeleteFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_GetServiceIdRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_GetServiceIdRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_GetServiceIdSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_GetServiceIdSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_GetServiceIdFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_GetServiceIdFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_BeginFileDownloadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_BeginFileDownloadRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_FileDownloadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_FileDownloadRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_WriteToFileRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_WriteToFileRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_WriteToFileDataChunk_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_WriteToFileDataChunk
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_WriteToFileEnd_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_WriteToFileEnd
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_DebugGetCallStackChainRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_DebugGetCallStackChainRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_DebugContinueRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_DebugContinueRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_DebugDeleteAllBreakpointsRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_DebugDeleteAllBreakpointsRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_DebugResetBreakpointRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_DebugResetBreakpointRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_DebugSetBreakpointRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_DebugSetBreakpointRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ClearErrorRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ClearErrorRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_InitRetainVarRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_InitRetainVarRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_ActivateBootRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_ActivateBootRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_DeleteBootRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_DeleteBootRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_StartProjectRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_StartProjectRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_StopProjectRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_StopProjectRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellControlEdge_FullFileDownloadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlEdgeSysCommand_FullFileDownloadRequest
+        target: sender
+        confidence: 100

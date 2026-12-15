@@ -1,0 +1,44 @@
+addr_lab_ip = 'IP 地址'
+addr_descr_ip = '控制器 IP 地址'
+addr_lab_port = 'TCP 端口'
+addr_descr_port = '网络服务 TCP 端口'
+
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+col_dev_address = $ip + ':' + $port
+col_tag_address = $objectid + ':' + $variableid
+col_tag_type = $type
+col_tag_value = $value
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+
+dev_lab_config = '配置存档'
+dev_descr_config = 'COS 设备配置存档'
+dev_lab_station_name = '配置中的站名称'
+dev_descr_station_name = 'COS 设备配置中的站名称'
+
+err_dev_config = '站配置文件已损坏或格式未知'
+
+tag_lab_datatype = '数据类型'
+tag_descr_datatype = '标记值数据类型'
+tag_lab_objectid = '对象 ID'
+tag_descr_objectid = '对象 ID'
+tag_lab_variableid = '变量 ID'
+tag_descr_variableid = '变量 ID'
+
+st_ValueType_Uint32 = 'unsigned int32'
+st_ValueType_String = 'string'
+
+tag_val_datatype_Uint32 = 'unsigned int32'
+tag_val_datatype_String = 'string'
+
+cosLoader_NoSuchStation = '配置没有该名称的站。请选择以下站之一：' + $parameter
+cosLoader_FailedToReadArchive = '读取存档失败'
+cosLoader_FailedToUnpackArchive = '解压缩存档失败'
+cosLoader_RootFileNotFound = '未找到站的主配置文件'
+cosLoader_ReferencedFileNotFound = '配置引用了不存在的文件 ' + $parameter
+cosLoader_FailedToParseXml = '解析 XML 文件时出错。错误描述 ' + $parameter
+cosLoader_FailedToParseNode = '解析名为 ' + $parameter + ' 的 XML 元素时出错'
+cosLoader_ParentObjectTypeNotFound = '没有找到名为 ' + $parameter + ' 的类的父类描述'

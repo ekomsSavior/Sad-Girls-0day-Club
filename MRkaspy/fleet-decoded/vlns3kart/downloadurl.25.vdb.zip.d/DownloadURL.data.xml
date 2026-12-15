@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadURLs>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>25332</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://download.ccleaner.com/spsetup131.exe</UrlS>
+		<SHA256>f52ec93f4ea0b4d7cce5c4b495b8b2da2657ff2073a1745993d972ae8d8389f2</SHA256>
+		<ID>25302</ID>
+		<Size>6299336</Size>
+	</DownloadURL>
+</DownloadURLs>

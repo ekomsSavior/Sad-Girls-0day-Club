@@ -1,0 +1,99 @@
+st_ValueType_BinaryInput = 'Binary Input'
+st_ValueType_DoubleBitBinaryInput = 'Double-bit Binary Input'
+st_ValueType_BinaryOutput = 'Binary Output'
+st_ValueType_CROB = 'Control Relay Output Block'
+st_ValueType_Counter32 = 'Counter 32-bit'
+st_ValueType_Counter16 = 'Counter 16-bit'
+st_ValueType_AnalogInput32 = 'Analog Input 32-bit'
+st_ValueType_AnalogInput16 = 'Analog Input 16-bit'
+st_ValueType_AnalogInputFloat = 'Analog Input Float'
+st_ValueType_AnalogInputDouble = 'Analog Input Double'
+st_ValueType_AnalogOutput32 = 'Analog Output 32-bit'
+st_ValueType_AnalogOutput16 = 'Analog Output 16-bit'
+st_ValueType_AnalogOutputFloat = 'Analog Output Float'
+st_ValueType_AnalogOutputDouble = 'Analog Output Double'
+
+col_descr_ts = $timestamp
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+
+col_dev_address = $ip + ':' + $port
+col_tag_address = $index
+
+col_tag_type = $type
+col_tag_value = $value
+
+col_tag_value_BinaryInput = 'value: ' + $value + ', flags: ' + $flags___ + ', timestamp: ' + $timestamp
+col_tag_value_DoubleBitBinaryInput = 'value: ' + $value + ', flags: ' + $flags___ + ', timestamp: ' + $timestamp
+col_tag_value_BinaryOutput = 'value: ' + $value + ', flags: ' + $flags___ + ', timestamp: ' + $timestamp
+col_tag_value_CROB = 'control code: ' + $controlCode___ + ', count: ' + $count + ', on time: ' + $onTime + ', off time: ' + $offTime + ', status: ' + $status___ + ', timestamp: ' + $timestamp
+col_tag_value_Counter32 = 'value: ' + $value + ', flags: ' + $flags___ + ', timestamp: ' + $timestamp + ', delta value: ' + $delta + ', delta flags: ' + $deltaFlags___ + ', delta timestamp: ' + $deltaTimestamp + ', frozen value: ' + $frozenValue + ', frozen flags: ' + $frozenFlags___ + ', frozen timestamp: ' + $frozenTimestamp
+col_tag_value_Counter16 = 'value: ' + $value + ', flags: ' + $flags___ + ', timestamp: ' + $timestamp + ', delta value: ' + $delta + ', delta flags: ' + $deltaFlags___ + ', delta timestamp: ' + $deltaTimestamp + ', frozen value: ' + $frozenValue + ', frozen flags: ' + $frozenFlags___ + ', frozen timestamp: ' + $frozenTimestamp
+col_tag_value_AnalogInput32 = 'value: ' + $value + ', flags: ' + $flags___ + ', timestamp: ' + $timestamp + ', frozen value: ' + $frozenValue + ', frozen flags: ' + $frozenFlags___ + ', frozen timestamp: ' + $frozenTimestamp + ', deadband: ' + $deadband
+col_tag_value_AnalogInput16 = 'value: ' + $value + ', flags: ' + $flags___ + ', timestamp: ' + $timestamp + ', frozen value: ' + $frozenValue + ', frozen flags: ' + $frozenFlags___ + ', frozen timestamp: ' + $frozenTimestamp + ', deadband: ' + $deadband
+col_tag_value_AnalogInputFloat = 'value: ' + $value + ', flags: ' + $flags___ + ', timestamp: ' + $timestamp + ', frozen value: ' + $frozenValue + ', frozen flags: ' + $frozenFlags___ + ', frozen timestamp: ' + $frozenTimestamp + ', deadband: ' + $deadband
+col_tag_value_AnalogInputDouble = 'value: ' + $value + ', flags: ' + $flags___ + ', timestamp: ' + $timestamp + ', frozen value: ' + $frozenValue + ', frozen flags: ' + $frozenFlags___ + ', frozen timestamp: ' + $frozenTimestamp + ', deadband: ' + $deadband
+col_tag_value_AnalogOutput32 = 'value: ' + $value + ', flags: ' + $flags___ + ', timestamp: ' + $timestamp + ', status: ' + $status___
+col_tag_value_AnalogOutput16 = 'value: ' + $value + ', flags: ' + $flags___ + ', timestamp: ' + $timestamp + ', status: ' + $status___
+col_tag_value_AnalogOutputFloat = 'value: ' + $value + ', flags: ' + $flags___ + ', timestamp: ' + $timestamp + ', status: ' + $status___
+col_tag_value_AnalogOutputDouble = 'value: ' + $value + ', flags: ' + $flags___ + ', timestamp: ' + $timestamp + ', status: ' + $status___
+
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+col_tag_values_common_flags_i = ', online: ' + $flags__online + ', restart: ' + $flags__restart + ', comm lost: ' + $flags__commLost + ', remote forced: ' + $flags__remoteForced + ', local forced: ' + $flags__localForced + ', chatter filter: ' + $flags__chatterFiltr
+col_tag_values_common_flags_o = ', online: ' + $flags__online + ', restart: ' + $flags__restart + ', comm lost: ' + $flags__commLost + ', remote forced: ' + $flags__remoteForced + ', local forced: ' + $flags__localForced
+col_tag_values_BinaryInput = 'value: ' + $value + col_tag_values_common_flags_i + ', timestamp: ' + $timestamp
+col_tag_values_DoubleBitBinaryInput = 'value: ' + $value + col_tag_values_common_flags_i + ', timestamp: ' + $timestamp
+col_tag_values_BinaryOutput = 'value: ' + $value + col_tag_values_common_flags_o + ', timestamp: ' + $timestamp
+col_tag_values_CROB = 'operation type: ' + $controlCode__opType + ', qu: ' + $controlCode__qu + ', cr: ' + $controlCode__cr + ', tcc: ' + $controlCode__tcc + ', count: ' + $count + ', onTime: ' + $onTime + ', offTime: ' + $offTime + ', status: ' + $status__code + ', timestamp: ' + $timestamp
+col_tag_values_common_flags_c = ', online: ' + $flags__online + ', restart: ' + $flags__restart + ', comm lost: ' + $flags__commLost + ', remote forced: ' + $flags__remoteForced + ', local forced: ' + $flags__localForced + ', rollover: ' + $flags__rollover + ', discontinuity: ' + $flags__discontinuity
+col_tag_values_Counter32 = 'value: ' + $value + col_tag_values_common_flags_c + ', timestamp: ' + $timestamp + ', delta: ' + $delta + ', delta timestamp: ' + $deltaTime + ', frozen: ' + $frozen + ', frozen timestamp: ' + $frozenTime
+col_tag_values_Counter16 = 'value: ' + $value + col_tag_values_common_flags_c + ', timestamp: ' + $timestamp + ', delta: ' + $delta + ', delta timestamp: ' + $deltaTime + ', frozen: ' + $frozen + ', frozen timestamp: ' + $frozenTime
+col_tag_values_common_flags_a = ', online: ' + $flags__online + ', restart: ' + $flags__restart + ', comm lost: ' + $flags__commLost + ', remote forced: ' + $flags__remoteForced + ', local forced: ' + $flags__localForced + ', over range: ' + $flags__overRange + ', ref error: ' + $flags__refError
+col_tag_values_AnalogInput32 = 'value: ' + $value + col_tag_values_common_flags_a + ', timestamp: ' + $timestamp + ', frozen: ' + $frozen + ', frozen timestamp: ' + $frozenTime
+col_tag_values_AnalogInput16 = 'value: ' + $value + col_tag_values_common_flags_a + ', timestamp: ' + $timestamp + ', frozen: ' + $frozen + ', frozen timestamp: ' + $frozenTime
+col_tag_values_AnalogInputFloat = 'value: ' + $value + col_tag_values_common_flags_a + ', timestamp: ' + $timestamp + ', frozen: ' + $frozen + ', frozen timestamp: ' + $frozenTime
+col_tag_values_AnalogInputDouble = 'value: ' + $value + col_tag_values_common_flags_a + ', timestamp: ' + $timestamp + ', frozen: ' + $frozen + ', frozen timestamp: ' + $frozenTime
+col_tag_values_AnalogOutput32 = 'value: ' + $value + col_tag_values_common_flags_a + ', timestamp: ' + $timestamp + ', status: ' + $status__code + ', frozen: ' + $frozen + ', frozen timestamp: ' + $frozenTime
+col_tag_values_AnalogOutput16 = 'value: ' + $value + col_tag_values_common_flags_a + ', timestamp: ' + $timestamp + ', status: ' + $status__code + ', frozen: ' + $frozen + ', frozen timestamp: ' + $frozenTime
+col_tag_values_AnalogOutputFloat = 'value: ' + $value + col_tag_values_common_flags_a + ', timestamp: ' + $timestamp + ', status: ' + $status__code + ', frozen: ' + $frozen + ', frozen timestamp: ' + $frozenTime
+col_tag_values_AnalogOutputDouble = 'value: ' + $value + col_tag_values_common_flags_a + ', timestamp: ' + $timestamp + ', status: ' + $status__code + ', frozen: ' + $frozen + ', frozen timestamp: ' + $frozenTime
+
+addr_lab_ip = 'IP-адрес'
+addr_descr_ip = 'IP-адрес контроллера'
+addr_lab_port = 'TCP-порт'
+addr_descr_port = 'TCP-порт сетевого сервиса'
+
+tag_lab_datatype = 'Тип данных'
+tag_descr_datatype = 'Тип данных значения тега'
+tag_lab_address = 'Адрес'
+tag_descr_address = 'Адрес тега'
+tag_lab_index = 'Индекс'
+tag_descr_index = 'Индекс тега'
+
+tag_val_datatype_BinaryInput = 'Binary Input'
+tag_val_datatype_DoubleBitBinaryInput = 'Double-bit Binary Input'
+tag_val_datatype_BinaryOutput = 'Binary Output'
+tag_val_datatype_CROB = 'Control Relay Output Block'
+tag_val_datatype_Counter32 = 'Counter 32-bit'
+tag_val_datatype_Counter16 = 'Counter 16-bit'
+tag_val_datatype_AnalogInput32 = 'Analog Input 32-bit'
+tag_val_datatype_AnalogInput16 = 'Analog Input 16-bit'
+tag_val_datatype_AnalogInputFloat = 'Analog Input Float'
+tag_val_datatype_AnalogInputDouble = 'Analog Input Double'
+tag_val_datatype_AnalogOutput32 = 'Analog Output 32-bit'
+tag_val_datatype_AnalogOutput16 = 'Analog Output 16-bit'
+tag_val_datatype_AnalogOutputFloat = 'Analog Output Float'
+tag_val_datatype_AnalogOutputDouble = 'Analog Output Double'
+
+st_TCC_NUL = 'NULL'
+st_TCC_CLOSE = 'CLOSE'
+st_TCC_TRIP = 'TRIP'
+st_TCC_RESERVED = 'RESERVED'
+
+st_OpType_NUL = 'NULL'
+st_OpType_PULSE_ON = 'PULSE ON'
+st_OpType_PULSE_OFF = 'PULSE OFF'
+st_OpType_LATCH_ON = 'LATCH ON'
+st_OpType_LATCH_OFF = 'LATCH OFF'

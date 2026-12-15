@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VulnDetects>
+	<VulnDetect>
+		<VulnID>62202</VulnID>
+		<EndVulnVerS>8.0.910.14</EndVulnVerS>
+		<SecureVersionS>8.0.910.14</SecureVersionS>
+		<Flag>262290</Flag>
+		<VulnVerS>8.0.770.3</VulnVerS>
+		<ProductVersionID>68826</ProductVersionID>
+		<ID>319241</ID>
+		<FileID>38248</FileID>
+	</VulnDetect>
+	<VulnDetect>
+		<VulnID>61290</VulnID>
+		<EndVulnVerS>9.3.3.0</EndVulnVerS>
+		<SecureVersionS>9.3.3.0</SecureVersionS>
+		<Flag>262162</Flag>
+		<VulnVerS>9.3.</VulnVerS>
+		<ProductVersionID>18928</ProductVersionID>
+		<ID>319242</ID>
+		<FileID>32447</FileID>
+	</VulnDetect>
+</VulnDetects>

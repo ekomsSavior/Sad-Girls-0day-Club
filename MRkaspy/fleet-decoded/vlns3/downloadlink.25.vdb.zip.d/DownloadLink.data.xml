@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadLinks>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Piriform Ltd</VendorS>
+		<PatchID>5837</PatchID>
+		<SigVendorID>11863</SigVendorID>
+		<ProductS>Speccy</ProductS>
+		<DownloadNameS>spsetup131.exe</DownloadNameS>
+		<FileNameS>spsetup131.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright © 2006-2017 Piriform Ltd</CopyrightS>
+		<DescriptionS>Speccy Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Speccy 1.x</DescrS>
+		<ID>25332</ID>
+		<FileVersionS>1.0.0.0</FileVersionS>
+	</DownloadLink>
+</DownloadLinks>

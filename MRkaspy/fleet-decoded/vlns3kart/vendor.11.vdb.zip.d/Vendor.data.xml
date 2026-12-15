@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Vendors>
+	<Vendor>
+		<NameS>EverNote</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>11572</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Piriform</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>11863</ID>
+	</Vendor>
+</Vendors>

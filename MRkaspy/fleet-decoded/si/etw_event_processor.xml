@@ -1,0 +1,2782 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<etw xmlns="http://kaspersky.com/schemas/ETWConfig">
+  <!-- Processed Versions:
+	10.0.17134.1 	10.0.17763.107 	10.0.17763.7131 	10.0.17763.7314 	10.0.19041.208
+	10.0.19041.844 	10.0.19041.906 	10.0.19041.928 	10.0.19041.1052 	10.0.19041.1151
+	10.0.19041.1288 	10.0.19041.1865 	10.0.19041.1889 	10.0.19041.1949 	10.0.19041.2006
+	10.0.19041.3448 	10.0.19041.3693 	10.0.19041.3996 	10.0.19041.4044 	10.0.19041.4593
+	10.0.19041.5072 	10.0.19041.5247 	10.0.19041.5737 	10.0.19041.5794 	10.0.19041.5965
+	10.0.19041.6093 	10.0.19041.6276 	10.0.19041.6456 	10.0.19041.6575 	10.0.19044.1151
+	10.0.19044.5854 	10.0.19044.5856 	10.0.19045.1865 	10.0.19045.1949 	10.0.19045.2075
+	10.0.19045.2728 	10.0.19045.3448 	10.0.19045.3996 	10.0.19045.5131 	10.0.19045.5968
+	10.0.20277.1 	10.0.20348.2849 	10.0.20348.4171 	10.0.21286.1000 	10.0.21301.1000
+	10.0.21313.1000 	10.0.21318.1000 	10.0.21322.1000 	10.0.21327.1000 	10.0.21332.1000
+	10.0.21337.1000 	10.0.21359.1 	10.0.21364.1 	10.0.21370.1 	10.0.21390.1
+	10.0.22000.1 	10.0.22000.100 	10.0.22000.132 	10.0.22000.176 	10.0.22000.184
+	10.0.22000.194 	10.0.22000.2777 	10.0.22000.2895 	10.0.22427.1002 	10.0.22454.1000
+	10.0.22478.1000 	10.0.22489.1000 	10.0.22494.1000 	10.0.22499.1000 	10.0.22504.1000
+	10.0.22509.1000 	10.0.22518.1000 	10.0.22523.1000 	10.0.22526.1000 	10.0.22533.1001
+	10.0.22538.1000 	10.0.22543.1000 	10.0.22557.1 	10.0.22563.1 	10.0.22567.1
+	10.0.22572.1 	10.0.22579.1 	10.0.22581.1 	10.0.22593.1 	10.0.22598.1
+	10.0.22606.1 	10.0.22610.1 	10.0.22616.1 	10.0.22621.1 	10.0.22621.382
+	10.0.22621.521 	10.0.22621.1616 	10.0.22621.1700 	10.0.22621.1972 	10.0.22621.2048
+	10.0.22621.2050 	10.0.22621.2129 	10.0.22621.2191 	10.0.22621.2199 	10.0.22621.2215
+	10.0.22621.2262 	10.0.22621.2265 	10.0.22621.2271 	10.0.22621.2283 	10.0.22621.2340
+	10.0.22621.2361 	10.0.22621.2419 	10.0.22621.2552 	10.0.22621.2700 	10.0.22621.2776
+	10.0.22621.2850 	10.0.22621.2915 	10.0.22621.3061 	10.0.22621.3082 	10.0.22621.3139
+	10.0.22621.3140 	10.0.22621.3209 	10.0.22621.3212 	10.0.22621.3227 	10.0.22621.3447
+	10.0.22621.3720 	10.0.22621.3733 	10.0.22621.3737 	10.0.22621.3785 	10.0.22621.3790
+	10.0.22621.3858 	10.0.22621.3958 	10.0.22621.4169 	10.0.22621.4249 	10.0.22621.4309
+	10.0.22621.4391 	10.0.22621.4830 	10.0.22621.5090 	10.0.22621.5415 	10.0.22624.1690
+	10.0.22631.2215 	10.0.22631.5189 	10.0.22635.4249 	10.0.22635.6199 	10.0.23545.1000
+	10.0.23565.1000 	10.0.25099.1000 	10.0.25126.1000 	10.0.25131.1000 	10.0.25136.1000
+	10.0.25140.1000 	10.0.25145.1000 	10.0.25151.1000 	10.0.25158.1000 	10.0.25163.1000
+	10.0.25169.1000 	10.0.25174.1000 	10.0.25179.1000 	10.0.25182.1000 	10.0.25188.1000
+	10.0.25193.1000 	10.0.25201.1000 	10.0.25211.1001 	10.0.25217.1000 	10.0.25227.1000
+	10.0.25231.0 	10.0.25236.0 	10.0.25247.0 	10.0.25247.1000 	10.0.25252.0
+	10.0.25262.0 	10.0.25267.0 	10.0.25272.0 	10.0.25276.1000 	10.0.25281.1000
+	10.0.25284.1000 	10.0.25295.1000 	10.0.25300.1000 	10.0.25309.1000 	10.0.25314.1000
+	10.0.25330.1000 	10.0.25336.1000 	10.0.25346.1001 	10.0.25352.1 	10.0.25357.1
+	10.0.25375.1 	10.0.25387.1 	10.0.25393.1 	10.0.25915.1000 	10.0.25921.1000
+	10.0.25926.1000 	10.0.25931.1000 	10.0.25936.1000 	10.0.25941.1000 	10.0.25947.1000
+	10.0.25967.1000 	10.0.25977.1000 	10.0.25982.1000 	10.0.25992.1000 	10.0.25997.1000
+	10.0.26002.1000 	10.0.26010.1000 	10.0.26020.1000 	10.0.26040.1000 	10.0.26052.1000
+	10.0.26063.1 	10.0.26074.1 	10.0.26080.1 	10.0.26085.1 	10.0.26090.1
+	10.0.26100.1 	10.0.26100.863 	10.0.26100.1150 	10.0.26100.1455 	10.0.26100.1742
+	10.0.26100.1876 	10.0.26100.1882 	10.0.26100.2155 	10.0.26100.2314 	10.0.26100.2416
+	10.0.26100.2702 	10.0.26100.2705 	10.0.26100.2992 	10.0.26100.3000 	10.0.26100.3037
+	10.0.26100.3073 	10.0.26100.3194 	10.0.26100.3281 	10.0.26100.3291 	10.0.26100.3323
+	10.0.26100.3380 	10.0.26100.3576 	10.0.26100.3613 	10.0.26100.3775 	10.0.26100.3872
+	10.0.26100.4161 	10.0.26100.4351 	10.0.26100.4656 	10.0.26100.4946 	10.0.26100.5061
+	10.0.26100.5074 	10.0.26100.5562 	10.0.26100.5570 	10.0.26100.5603 	10.0.26100.5661
+	10.0.26100.5702 	10.0.26100.5710 	10.0.26100.5722 	10.0.26100.5761 	10.0.26100.6584
+	10.0.26100.6725 	10.0.26100.6899 	10.0.26100.7171 	10.0.26100.7462 	10.0.26100.7705
+	10.0.26100.7755 	10.0.26100.7922 	10.0.26120.2033 	10.0.26120.2130 	10.0.26120.2161
+	10.0.26120.2222 	10.0.26120.4520 	10.0.26200.5742 	10.0.26200.6901 	10.0.26200.7019
+	10.0.26200.7309 	10.0.26200.7840 	10.0.26220.7628 	10.0.26231.5000 	10.0.26252.5000
+	10.0.26257.5000 	10.0.26491.1001 	10.0.27686.1000 	10.0.27718.1000 	10.0.27723.1000
+	10.0.27729.1000 	10.0.27744.1000 	10.0.27754.1000 	10.0.27758.1000 	10.0.27764.1000
+	10.0.27768.1000 	10.0.27774.1000 	10.0.27783.1000 	10.0.27788.1000 	10.0.27802.1000
+	10.0.27808.1000 	10.0.27813.1000 	10.0.27823.1000 	10.0.27842.1000 	10.0.27858.1000
+	10.0.27868.1000 	10.0.27871.1000 	10.0.27881.1000 	10.0.27902.1000 	10.0.27909.1000
+	10.0.27919.1000 	10.0.27924.1000 	10.0.27934.1 	10.0.27938.1 	10.0.27943.1
+	10.0.27950.1 	10.0.27954.1 	10.0.27959.1 	10.0.27965.1 	10.0.27971.1
+	10.0.27975.1 	10.0.27982.1 	10.0.28000.1 	10.0.28000.1340 	10.0.29531.1000-->
+  <version>20.3.16.0</version>
+  <defines>
+    <define name = "EVENT_TERMINATE_PROCESS" value = "0x33" />
+    <define name = "EVENT_FREEZE_PROCESS" value = "0x133" />
+    <define name = "EVENT_THAW_PROCESS" value = "0x233" />
+    <define name = "EVENT_THREAD_SET_CONTEXT" value = "0x333" />
+    <define name = "EVENT_CREATE_SYMLINK_OBJECT" value = "0x433" />
+    <define name = "EVENT_SET_WINEVENT_HOOK_EX" value = "0x533" />
+    <define name = "EVENT_SYSTEM_SHUTDOWN" value = "0x633" />
+    <define name = "EVENT_FOCUS_CHANGE" value = "0x733" />
+    <define name = "EVENT_FOCUSED_PROCESS_CHANGE" value = "0x833" />
+    <define name = "EVENT_REGISTER_RAW_INPUT_DEVICES" value = "0x933" />
+    <define name = "EVENT_LOAD_NOTIFICATION_PACKAGE" value = "0xa33" />
+    <define name = "EVENT_CREATE_PROCESS" value = "0xb33" />
+    <define name = "EVENT_INSTALL_SERVICE" value = "0xc33" />
+    <define name = "EVENT_CREATE_SCHEDULED_TASK" value = "0xd33" />
+    <define name = "EVENT_UPDATE_SCHEDULED_TASK" value = "0xe33" />
+    <define name = "EVENT_CREATE_USER_ACCOUNT" value = "0xf33" />
+    <define name = "EVENT_ADD_GLOBAL_SECURITY_GROUP_MEMBER" value = "0x1033" />
+    <define name = "EVENT_ADD_LOCAL_SECURITY_GROUP_MEMBER" value = "0x1133" />
+    <define name = "EVENT_ADD_FIREWALL_RULE" value = "0x1233" />
+    <define name = "EVENT_ADD_PRINTER_DRIVER" value = "0x1333" />
+    <define name = "EVENT_INSTALL_PRINTER_DRIVER" value = "0x1433" />
+    <define name = "EVENT_ATTEMPT_TCP4_CONNECTION" value = "0x1533" />
+    <define name = "EVENT_ATTEMPT_TCP6_CONNECTION" value = "0x1633" />
+    <define name = "EVENT_DNS_QUERY_COMPLETED" value = "0x1733" />
+    <define name = "EVENT_CHANGE_PROXY_CONFIG" value = "0x1833" />
+    <define name = "EVENT_TRACE_WMI_ACTIVITY" value = "0x1933" />
+    <define name = "EVENT_MALWARE_DETECTED_1" value = "0x1a33" />
+    <define name = "EVENT_MALWARE_DETECTED_2" value = "0x1b33" />
+    <define name = "EVENT_CREATE_POWERSHELL_SCRIPT_BLOCK" value = "0x1c33" />
+    <define name = "EVENT_WININET_USAGE_LOG_REQUEST" value = "0x1d33" />
+    <define name = "EVENT_ETW_PROVIDER_REGISTERED" value = "0x1e33" />
+    <define name = "EVENT_ETW_PROVIDER_UNREGISTERED" value = "0x1f33" />
+    <define name = "EVENT_ETW_SESSION_STARTED" value = "0x2033" />
+    <define name = "EVENT_ETW_SESSION_STOPPED" value = "0x2133" />
+    <define name = "EVENT_ETW_PROVIDER_ENABLED" value = "0x2233" />
+    <define name = "EVENT_ETW_PROVIDER_DISABLED" value = "0x2333" />
+    <define name = "EVENT_ETW_CORRELATED_STACK_TRACE" value = "0x2433" />
+    <define name = "EVENT_ACCOUNT_LOGON" value = "0x2533" />
+    <define name = "EVENT_ACCOUNT_LOGOFF" value = "0x2633" />
+    <define name = "EVENT_ALLOCVM_REMOTE" value = "0x2733" />
+    <define name = "EVENT_PROTECTVM_REMOTE" value = "0x2833" />
+    <define name = "EVENT_MAPVIEW_REMOTE" value = "0x2933" />
+    <define name = "EVENT_QUEUEUSERAPC_REMOTE" value = "0x2a33" />
+    <define name = "EVENT_SETTHREADCONTEXT_REMOTE" value = "0x2b33" />
+    <define name = "EVENT_ALLOCVM_LOCAL" value = "0x2c33" />
+    <define name = "EVENT_PROTECTVM_LOCAL" value = "0x2d33" />
+    <define name = "EVENT_MAPVIEW_LOCAL" value = "0x2e33" />
+    <define name = "EVENT_QUEUEUSERAPC_LOCAL" value = "0x2f33" />
+    <define name = "EVENT_SETTHREADCONTEXT_LOCAL" value = "0x3033" />
+    <define name = "EVENT_READVM_LOCAL" value = "0x3133" />
+    <define name = "EVENT_WRITEVM_LOCAL" value = "0x3233" />
+    <define name = "EVENT_READVM_REMOTE" value = "0x3333" />
+    <define name = "EVENT_WRITEVM_REMOTE" value = "0x3433" />
+    <define name = "EVENT_SERVICE_STATUS_CHANGED" value = "0x3533" />
+    <define name = "EVENT_SYNC_MESSAGE" value = "0x3633" />
+    <define name = "EVENT_WEBAUTHN_GET_VERSION" value = "0x3733" />
+    <define name = "EVENT_WEBAUTHN_CTAP_GET_ASSERTION_START" value = "0x3833" />
+    <define name = "PARAM_OBJECT_ACCESSATTR" value = "3" />
+    <define name = "PARAM_OBJECT_URL_W" value = "11" />
+    <define name = "PARAM_OBJECT_URL_DEST_W" value = "12" />
+    <define name = "PARAM_RET_STATUS" value = "26" />
+    <define name = "PARAM_OBJECT_CREATION_TIME" value = "82" />
+    <define name = "PARAM_PARENT_PROCESS_UID" value = "953" />
+    <define name = "PARAM_EVENT_ID_MIN" value = "1251" />
+    <define name = "PARAM_EVENT_ID_MAX" value = "1252" />
+    <define name = "PARAM_TARGET_PROCESS_ID" value = "1253" />
+    <define name = "PARAM_TARGET_THREAD_ID" value = "1254" />
+    <define name = "PARAM_WINEVENT_FLAGS" value = "1255" />
+    <define name = "PARAM_FUNCTION_ADDR" value = "1256" />
+    <define name = "PARAM_SHUTDOWN_TIME" value = "1257" />
+    <define name = "PARAM_OLD_PROCESS_ID" value = "1258" />
+    <define name = "PARAM_OLD_PROCESS_UID" value = "1259" />
+    <define name = "PARAM_TARGET_PROCESS_UID" value = "1260" />
+    <define name = "PARAM_TARGET_THREAD_UID" value = "1261" />
+    <define name = "PARAM_OLD_THREAD_ID" value = "1264" />
+    <define name = "PARAM_OLD_THREAD_UID" value = "1265" />
+    <define name = "PARAM_OBJECT_NAME" value = "1424" />
+    <define name = "PARAM_SUBJECT_USER_SID" value = "1425" />
+    <define name = "PARAM_SUBJECT_USER_NAME" value = "1426" />
+    <define name = "PARAM_SUBJECT_DOMAIN_NAME" value = "1427" />
+    <define name = "PARAM_SUBJECT_LOGON_ID" value = "1428" />
+    <define name = "PARAM_TARGET_PROCESS_NAME" value = "1429" />
+    <define name = "PARAM_TOKEN_ELEVATION_TYPE" value = "1430" />
+    <define name = "PARAM_PARENT_PROCESS_ID" value = "1431" />
+    <define name = "PARAM_COMMAND_LINE" value = "1432" />
+    <define name = "PARAM_TARGET_USER_SID" value = "1433" />
+    <define name = "PARAM_TARGET_USER_NAME" value = "1434" />
+    <define name = "PARAM_TARGET_DOMAIN_NAME" value = "1435" />
+    <define name = "PARAM_TARGET_LOGON_ID" value = "1436" />
+    <define name = "PARAM_PARENT_PROCESS_NAME" value = "1437" />
+    <define name = "PARAM_MANDATORY_LABEL" value = "1438" />
+    <define name = "PARAM_SERVICE_TYPE" value = "1439" />
+    <define name = "PARAM_SERVICE_START_TYPE" value = "1440" />
+    <define name = "PARAM_SERVICE_ACCOUNT" value = "1441" />
+    <define name = "PARAM_SCHEDULED_TASK_NAME" value = "1442" />
+    <define name = "PARAM_SCHEDULED_TASK_CONTENT" value = "1443" />
+    <define name = "PARAM_PRIVILEGE_LIST" value = "1444" />
+    <define name = "PARAM_SAM_ACCOUNT_NAME" value = "1445" />
+    <define name = "PARAM_DISPLAY_NAME" value = "1446" />
+    <define name = "PARAM_USER_PRINCIPAL_NAME" value = "1447" />
+    <define name = "PARAM_ACCOUNT_HOME_DIRECTORY" value = "1448" />
+    <define name = "PARAM_ACCOUNT_HOME_PATH" value = "1449" />
+    <define name = "PARAM_ACCOUNT_SCRIPT_PATH" value = "1450" />
+    <define name = "PARAM_ACCOUNT_PROFILE_PATH" value = "1451" />
+    <define name = "PARAM_USER_WORKSTATIONS" value = "1452" />
+    <define name = "PARAM_PASSWORD_LAST_SET" value = "1453" />
+    <define name = "PARAM_EXPIRATION_TIME" value = "1454" />
+    <define name = "PARAM_PRIMARY_GROUP_ID" value = "1455" />
+    <define name = "PARAM_ALLOWED_TO_DELEGATE_TO" value = "1456" />
+    <define name = "PARAM_OLD_UAC_VALUE" value = "1457" />
+    <define name = "PARAM_NEW_UAC_VALUE" value = "1458" />
+    <define name = "PARAM_USER_ACCOUNT_CONTROL" value = "1459" />
+    <define name = "PARAM_USER_PARAMETERS" value = "1460" />
+    <define name = "PARAM_SID_HISTORY" value = "1461" />
+    <define name = "PARAM_LOGON_HOURS" value = "1462" />
+    <define name = "PARAM_TARGET_GROUP_NAME" value = "1463" />
+    <define name = "PARAM_TARGET_GROUP_DOMAIN_NAME" value = "1464" />
+    <define name = "PARAM_TARGET_GROUP_SID" value = "1465" />
+    <define name = "PARAM_PROFILE_NAME" value = "1466" />
+    <define name = "PARAM_RULE_ID" value = "1467" />
+    <define name = "PARAM_RULE_NAME" value = "1468" />
+    <define name = "PARAM_OBJECT_LABEL" value = "1469" />
+    <define name = "PARAM_MESSAGE_TEXT" value = "1470" />
+    <define name = "PARAM_ADDITIONAL_INFO" value = "1471" />
+    <define name = "PARAM_INF_FILE_PATH" value = "1472" />
+    <define name = "PARAM_DRIVER_NAME" value = "1473" />
+    <define name = "PARAM_INSTALL_SECTION" value = "1474" />
+    <define name = "PARAM_PROCCESSOR_ARCH" value = "1475" />
+    <define name = "PARAM_PACKAGE_AWARE" value = "1476" />
+    <define name = "PARAM_DRIVER_DEPENDENCIES" value = "1477" />
+    <define name = "PARAM_LAST_ERROR" value = "1478" />
+    <define name = "PARAM_DESTINATION_ADDR" value = "1479" />
+    <define name = "PARAM_SOURCE_ADDR" value = "1480" />
+    <define name = "PARAM_DESTINATION_PORT" value = "1481" />
+    <define name = "PARAM_SOURCE_PORT" value = "1482" />
+    <define name = "PARAM_MAXIMUM_SEGMENT_SIZE" value = "1483" />
+    <define name = "PARAM_ACK_OPT" value = "1484" />
+    <define name = "PARAM_TIMESTAMP_OPT" value = "1485" />
+    <define name = "PARAM_WINDOW_SIZE" value = "1486" />
+    <define name = "PARAM_RECV_WINDOW_SCALE" value = "1487" />
+    <define name = "PARAM_SND_WINDOW_SCALE" value = "1488" />
+    <define name = "PARAM_SEQUENCE_NUMBER" value = "1489" />
+    <define name = "PARAM_CONNECTION_ID" value = "1490" />
+    <define name = "PARAM_QUERY_TYPE" value = "1491" />
+    <define name = "PARAM_QUERY_OPTIONS" value = "1492" />
+    <define name = "PARAM_QUERY_STATUS" value = "1493" />
+    <define name = "PARAM_QUERY_RESULT" value = "1494" />
+    <define name = "PARAM_IS_AUTO_DETECT" value = "1495" />
+    <define name = "PARAM_AUTO_CONFIG_URL" value = "1496" />
+    <define name = "PARAM_PROXY" value = "1497" />
+    <define name = "PARAM_PROXY_BYPASS" value = "1498" />
+    <define name = "PARAM_WMI_CORRELATION_ID" value = "1499" />
+    <define name = "PARAM_WMI_GROUP_OPERATION_ID" value = "1500" />
+    <define name = "PARAM_WMI_OPERATION_ID" value = "1501" />
+    <define name = "PARAM_WMI_OPERATION" value = "1502" />
+    <define name = "PARAM_MACHINE_NAME" value = "1503" />
+    <define name = "PARAM_WMI_NAMESPACE_NAME" value = "1504" />
+    <define name = "PARAM_PRODUCT_NAME" value = "1505" />
+    <define name = "PARAM_PRODUCT_VERSION" value = "1506" />
+    <define name = "PARAM_DETECT_ID" value = "1507" />
+    <define name = "PARAM_DETECT_SOURCE_INDEX" value = "1508" />
+    <define name = "PARAM_DETECT_SOURCE" value = "1509" />
+    <define name = "PARAM_UNUSED" value = "1510" />
+    <define name = "PARAM_THREAT_NAME" value = "1511" />
+    <define name = "PARAM_THREAT_ID" value = "1512" />
+    <define name = "PARAM_SEVERITY_ID" value = "1513" />
+    <define name = "PARAM_CATEGORY_ID" value = "1514" />
+    <define name = "PARAM_FW_LINK" value = "1515" />
+    <define name = "PARAM_DETECT_ORIGIN_INDEX" value = "1516" />
+    <define name = "PARAM_DETECT_ORIGIN" value = "1517" />
+    <define name = "PARAM_EXECUTION_STATUS_INDEX" value = "1518" />
+    <define name = "PARAM_EXECUTION_STATUS" value = "1519" />
+    <define name = "PARAM_DETECT_TYPE_INDEX" value = "1520" />
+    <define name = "PARAM_DETECT_TYPE" value = "1521" />
+    <define name = "PARAM_UNUSED2" value = "1522" />
+    <define name = "PARAM_UNUSED3" value = "1523" />
+    <define name = "PARAM_SEVERITY_NAME" value = "1524" />
+    <define name = "PARAM_CATEGORY_NAME" value = "1525" />
+    <define name = "PARAM_SIGNATURE_VERSION" value = "1526" />
+    <define name = "PARAM_ENGINE_VERSION" value = "1527" />
+    <define name = "PARAM_DETECT_TIME" value = "1528" />
+    <define name = "PARAM_STATUS_CODE" value = "1529" />
+    <define name = "PARAM_STATUS_DESCRIPTION" value = "1530" />
+    <define name = "PARAM_STATE" value = "1531" />
+    <define name = "PARAM_SOURCE_ID" value = "1532" />
+    <define name = "PARAM_SOURCE_NAME" value = "1533" />
+    <define name = "PARAM_PROCESS_NAME" value = "1534" />
+    <define name = "PARAM_DETECT_USER" value = "1535" />
+    <define name = "PARAM_ORIGIN_ID" value = "1536" />
+    <define name = "PARAM_ORIGIN_NAME" value = "1537" />
+    <define name = "PARAM_EXECUTION_ID" value = "1538" />
+    <define name = "PARAM_EXECUTION_NAME" value = "1539" />
+    <define name = "PARAM_TYPE_ID" value = "1540" />
+    <define name = "PARAM_TYPE_NAME" value = "1541" />
+    <define name = "PARAM_PRE_EXECUTION_STATUS" value = "1542" />
+    <define name = "PARAM_ACTION_ID" value = "1543" />
+    <define name = "PARAM_ACTION_NAME" value = "1544" />
+    <define name = "PARAM_UNUSED4" value = "1545" />
+    <define name = "PARAM_ERROR_CODE" value = "1546" />
+    <define name = "PARAM_ERROR_DESCRIPTION" value = "1547" />
+    <define name = "PARAM_UNUSED5" value = "1548" />
+    <define name = "PARAM_POST_CLEANUP_STATUS" value = "1549" />
+    <define name = "PARAM_ADDITIONAL_ACTION_ID" value = "1550" />
+    <define name = "PARAM_ADDITIONAL_ACTION_STRING" value = "1551" />
+    <define name = "PARAM_REMEDATION_USER" value = "1552" />
+    <define name = "PARAM_UNUSED6" value = "1553" />
+    <define name = "PARAM_MESSAGE_NUMBER" value = "1554" />
+    <define name = "PARAM_MESSAGE_TOTAL" value = "1555" />
+    <define name = "PARAM_SCRIPT_BLOCK_TEXT" value = "1556" />
+    <define name = "PARAM_SCRIPT_BLOCK_ID" value = "1557" />
+    <define name = "PARAM_OBJECT_SIZE" value = "1558" />
+    <define name = "PARAM_WS_OPT" value = "1559" />
+    <define name = "PARAM_SUBJECT_PROCESS_ID" value = "1560" />
+    <define name = "PARAM_SUBJECT_PROCESS_UID" value = "1561" />
+    <define name = "PARAM_VERB" value = "1562" />
+    <define name = "PARAM_REQUEST_HEADERS" value = "1563" />
+    <define name = "PARAM_RESPONSE_HEADERS" value = "1564" />
+    <define name = "PARAM_CACHE" value = "1565" />
+    <define name = "PARAM_TARGET_SESSION_ID" value = "1566" />
+    <define name = "PARAM_ETW_PROVIDER_ID" value = "1567" />
+    <define name = "PARAM_ETW_SESSION_ID" value = "1568" />
+    <define name = "PARAM_ETW_SESSION_NAME" value = "1569" />
+    <define name = "PARAM_ETW_LOGGER_MODE" value = "1570" />
+    <define name = "PARAM_MINIMUM_BUFFERS" value = "1571" />
+    <define name = "PARAM_MAXIMUM_BUFFERS" value = "1572" />
+    <define name = "PARAM_BUFFER_SIZE" value = "1573" />
+    <define name = "PARAM_PEAK_BUFFERS_COUNT" value = "1574" />
+    <define name = "PARAM_CURRENT_BUFFERS_COUNT" value = "1575" />
+    <define name = "PARAM_FLUSH_THRESHOLD" value = "1576" />
+    <define name = "PARAM_MATCH_ANY_KEYWORDS" value = "1577" />
+    <define name = "PARAM_MATCH_ALL_KEYWORDS" value = "1578" />
+    <define name = "PARAM_PROPERTY_FLAGS" value = "1579" />
+    <define name = "PARAM_VERBOSITY_LEVEL" value = "1580" />
+    <define name = "PARAM_LOGON_TYPE" value = "1591" />
+    <define name = "PARAM_LOGON_PROCESS_NAME" value = "1592" />
+    <define name = "PARAM_AUTH_PACKAGE_NAME" value = "1593" />
+    <define name = "PARAM_WORKSTATION_NAME" value = "1594" />
+    <define name = "PARAM_LOGON_GUID" value = "1595" />
+    <define name = "PARAM_TRANSMITTED_SERVICES" value = "1596" />
+    <define name = "PARAM_LM_PACKAGE_NAME" value = "1597" />
+    <define name = "PARAM_KEY_LENGTH" value = "1598" />
+    <define name = "PARAM_IP_ADDRESS" value = "1599" />
+    <define name = "PARAM_CREATE_DISPOSITION" value = "1600" />
+    <define name = "PARAM_IP_PORT" value = "1601" />
+    <define name = "PARAM_IMPERSONATION_LEVEL" value = "1602" />
+    <define name = "PARAM_RESTRICTED_ADMIN_MODE" value = "1603" />
+    <define name = "PARAM_TARGET_OUTBOUND_USER_NAME" value = "1604" />
+    <define name = "PARAM_TARGET_OUTBOUND_DOMAIN_NAME" value = "1605" />
+    <define name = "PARAM_VIRTUAL_ACCOUNT" value = "1606" />
+    <define name = "PARAM_TARGET_LINKED_LOGON_ID" value = "1607" />
+    <define name = "PARAM_ELEVATED_TOKEN" value = "1608" />
+    <define name = "PARAM_EVENTS_LOST" value = "1609" />
+    <define name = "PARAM_BUFFERS_LOST" value = "1610" />
+    <define name = "PARAM_REALTIME_BUFFERS_LOST" value = "1611" />
+    <define name = "PARAM_LOGGER_ID" value = "1612" />
+    <define name = "PARAM_CALLING_PROCESS_ID" value = "1631" />
+    <define name = "PARAM_CALLING_PROCESS_CREATE_TIME" value = "1632" />
+    <define name = "PARAM_CALLING_PROCESS_START_KEY" value = "1633" />
+    <define name = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" value = "1634" />
+    <define name = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" value = "1635" />
+    <define name = "PARAM_CALLING_PROCESS_PROTECTION" value = "1636" />
+    <define name = "PARAM_CALLING_THREAD_ID" value = "1637" />
+    <define name = "PARAM_CALLING_THREAD_CREATE_TIME" value = "1638" />
+    <define name = "PARAM_TARGET_PROCESS_CREATE_TIME" value = "1639" />
+    <define name = "PARAM_TARGET_PROCESS_START_KEY" value = "1640" />
+    <define name = "PARAM_TARGET_PROCESS_CREATION_TIME" value = "1697" />
+    <define name = "PARAM_TARGET_ADDRESS" value = "1698" />
+    <define name = "PARAM_FULL_REGION_SIZE" value = "1699" />
+    <define name = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" value = "1641" />
+    <define name = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" value = "1642" />
+    <define name = "PARAM_TARGET_PROCESS_PROTECTION" value = "1643" />
+    <define name = "PARAM_BASE_ADDRESS" value = "1644" />
+    <define name = "PARAM_REGION_SIZE" value = "1645" />
+    <define name = "PARAM_ALLOCATION_TYPE" value = "1646" />
+    <define name = "PARAM_PROTECTION_MASK" value = "1647" />
+    <define name = "PARAM_LAST_PROTECTION_MASK" value = "1648" />
+    <define name = "PARAM_VIEW_SIZE" value = "1649" />
+    <define name = "PARAM_TARGET_THREAD_CREATE_TIME" value = "1650" />
+    <define name = "PARAM_APC_ROUTINE" value = "1651" />
+    <define name = "PARAM_APC_ARGUMENT_1" value = "1652" />
+    <define name = "PARAM_APC_ARGUMENT_2" value = "1653" />
+    <define name = "PARAM_APC_ARGUMENT_3" value = "1654" />
+    <define name = "PARAM_APC_ROUTINE_VAD_QUERY_RESULT" value = "1655" />
+    <define name = "PARAM_APC_ROUTINE_VAD_ALLOCATION_BASE" value = "1656" />
+    <define name = "PARAM_APC_ROUTINE_VAD_ALLOCATION_PROTECT" value = "1657" />
+    <define name = "PARAM_APC_ROUTINE_VAD_REGION_TYPE" value = "1658" />
+    <define name = "PARAM_APC_ROUTINE_VAD_REGION_SIZE" value = "1659" />
+    <define name = "PARAM_APC_ROUTINE_VAD_COMMIT_SIZE" value = "1660" />
+    <define name = "PARAM_APC_ROUTINE_VAD_MMF_NAME" value = "1661" />
+    <define name = "PARAM_APC_ARGUMENT_1_VAD_QUERY_RESULT" value = "1662" />
+    <define name = "PARAM_APC_ARGUMENT_1_VAD_ALLOCATION_BASE" value = "1663" />
+    <define name = "PARAM_APC_ARGUMENT_1_VAD_ALLOCATION_PROTECT" value = "1664" />
+    <define name = "PARAM_APC_ARGUMENT_1_VAD_REGION_TYPE" value = "1665" />
+    <define name = "PARAM_APC_ARGUMENT_1_VAD_REGION_SIZE" value = "1666" />
+    <define name = "PARAM_APC_ARGUMENT_1_VAD_COMMIT_SIZE" value = "1667" />
+    <define name = "PARAM_APC_ARGUMENT_1_VAD_MMF_NAME" value = "1668" />
+    <define name = "PARAM_CONTEXT_MASK" value = "1669" />
+    <define name = "PARAM_REG_PC" value = "1670" />
+    <define name = "PARAM_REG_SP" value = "1671" />
+    <define name = "PARAM_REG_LR" value = "1672" />
+    <define name = "PARAM_REG_FP" value = "1673" />
+    <define name = "PARAM_REG_0" value = "1674" />
+    <define name = "PARAM_REG_1" value = "1675" />
+    <define name = "PARAM_REG_2" value = "1676" />
+    <define name = "PARAM_REG_3" value = "1677" />
+    <define name = "PARAM_REG_4" value = "1678" />
+    <define name = "PARAM_REG_5" value = "1679" />
+    <define name = "PARAM_REG_6" value = "1680" />
+    <define name = "PARAM_REG_7" value = "1681" />
+    <define name = "PARAM_PC_VAD_QUERY_RESULT" value = "1682" />
+    <define name = "PARAM_PC_VAD_ALLOCATION_BASE" value = "1683" />
+    <define name = "PARAM_PC_VAD_ALLOCATION_PROTECT" value = "1684" />
+    <define name = "PARAM_PC_REGION_TYPE" value = "1685" />
+    <define name = "PARAM_PC_VAD_REGION_SIZE" value = "1686" />
+    <define name = "PARAM_PC_VAD_COMMIT_SIZE" value = "1687" />
+    <define name = "PARAM_PC_MMF_NAME" value = "1688" />
+    <define name = "PARAM_BYTES_COPIED" value = "1689" />
+    <define name = "PARAM_CALLING_PROCESS_UID" value = "1690" />
+    <define name = "PARAM_CALLING_THREAD_UID" value = "1691" />
+    <define name = "PARAM_MACHINE_NAME_FQDN" value = "1692" />
+    <define name = "PARAM_SUBJECT_PROCESS_CREATE_TIME" value = "1693" />
+    <define name = "PARAM_IS_LOCAL" value = "1694" />
+    <define name = "PARAM_EXECUTION_PHASE" value = "1695" />
+    <define name = "PARAM_SERVICE_STATUS" value = "1696" />
+    <define name = "PARAM_ORIGINAL_PROCESS_ID" value = "1701" />
+    <define name = "PARAM_ORIGINAL_PROCESS_CREATE_TIME" value = "1702" />
+    <define name = "PARAM_ORIGINAL_PROCESS_START_KEY" value = "1703" />
+    <define name = "PARAM_ORIGINAL_PROCESS_SIGNATURE_LEVEL" value = "1704" />
+    <define name = "PARAM_ORIGINAL_PROCESS_SECTION_SIGNATURE_LEVEL" value = "1705" />
+    <define name = "PARAM_ORIGINAL_PROCESS_PROTECTION" value = "1706" />
+    <define name = "PARAM_ORIGINAL_PROCESS_UID" value = "1707" />
+    <define name = "PARAM_TARGET_THREAD_ALERTABLE" value = "1708" />
+    <define name = "PARAM_REAL_EVENT_TIME" value = "1709" />
+    <define name = "PARAM_CONTEXT_FLAGS" value = "1710" />
+    <define name = "PARAM_RPC_CALL_CLIENT_LOCALITY" value = "1711" />
+    <define name = "PARAM_CALL_ID" value = "2101" />
+    <define name = "PARAM_REMOTE_CREDENTIAL_GUARD" value = "3030" />
+    <define name = "PARAM_VA_VAD_QUERY_RESULT" value = "3400" />
+    <define name = "PARAM_VA_VAD_ALLOCATION_BASE" value = "3401" />
+    <define name = "PARAM_VA_VAD_ALLOCATION_PROTECT" value = "3402" />
+    <define name = "PARAM_VA_VAD_REGION_TYPE" value = "3403" />
+    <define name = "PARAM_VA_VAD_REGION_SIZE" value = "3404" />
+    <define name = "PARAM_VA_VAD_COMMIT_SIZE" value = "3405" />
+    <define name = "PARAM_VA_VAD_MMF_NAME" value = "3406" />
+    <define name = "PARAM_API_VERSION" value = "3407" />
+    <define name = "PARAM_TRANSACTION_ID" value = "3408" />
+  </defines>
+  <events>
+    <!-- Microsoft-Windows-Kernel-Audit-API-Calls, Win10+ -->
+    <provider id = "e02a841c-75a3-4fa7-afc8-ae09cf9b7f23" osversion = "[10,)">
+      <event id = "2" level = "4" output = "EVENT_TERMINATE_PROCESS">
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+        </schema>
+        <translations>
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+        <schema version = "1">
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATION_TIME" />
+        </schema>
+      </event>
+      <event id = "3" level = "4" output = "EVENT_CREATE_SYMLINK_OBJECT">
+        <schema version = "0">
+          <field type = "UnicodeString" output = "PARAM_OBJECT_URL_W" />
+          <field type = "UnicodeString" output = "PARAM_OBJECT_URL_DEST_W" />
+          <field type = "Uint32" output = "PARAM_OBJECT_ACCESSATTR" />
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+        </schema>
+      </event>
+      <event id = "4" level = "4" output = "EVENT_THREAD_SET_CONTEXT">
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+        </schema>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-Win32k, Win7 -->
+    <provider id = "e7ef96be-969f-414f-97d7-3ddb7b558ccc" osversion = "6.1">
+      <event id = "2" level = "4" keywords = "0x2000" output = "EVENT_FOCUS_CHANGE" ignorecontext = "true">
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_OLD_THREAD_ID" />
+          <field type = "Uint32" output = "PARAM_TARGET_THREAD_ID" />
+        </schema>
+        <translations>
+          <field input = "PARAM_OLD_THREAD_ID" type = "Tid2Uid" output = "PARAM_OLD_THREAD_UID" />
+          <field input = "PARAM_TARGET_THREAD_ID" type = "Tid2Uid" output = "PARAM_TARGET_THREAD_UID" />
+        </translations>
+      </event>
+      <event id = "26" level = "4" keywords = "0x20000" output = "EVENT_FOCUSED_PROCESS_CHANGE" ignorecontext = "true">
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_TARGET_SESSION_ID" />
+          <field type = "Uint32" output = "PARAM_OLD_PROCESS_ID" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+        </schema>
+        <translations>
+          <field input = "PARAM_OLD_PROCESS_ID" type = "Pid2Uid" output = "PARAM_OLD_PROCESS_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-Win32k, Win8+ -->
+    <provider id = "8c416c79-d49b-4f01-a467-e56d3aa8234c" osversion = "[6.2,)">
+      <event id = "2" level = "4" keywords = "0x2000" output = "EVENT_FOCUS_CHANGE" ignorecontext = "true">
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_OLD_THREAD_ID" />
+          <field type = "Uint32" output = "PARAM_TARGET_THREAD_ID" />
+        </schema>
+        <translations>
+          <field input = "PARAM_OLD_THREAD_ID" type = "Tid2Uid" output = "PARAM_OLD_THREAD_UID" />
+          <field input = "PARAM_TARGET_THREAD_ID" type = "Tid2Uid" output = "PARAM_TARGET_THREAD_UID" />
+        </translations>
+      </event>
+      <event id = "26" level = "4" keywords = "0x20000" output = "EVENT_FOCUSED_PROCESS_CHANGE" ignorecontext = "true">
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_TARGET_SESSION_ID" />
+          <field type = "Uint32" output = "PARAM_OLD_PROCESS_ID" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+        </schema>
+        <translations>
+          <field input = "PARAM_OLD_PROCESS_ID" type = "Pid2Uid" output = "PARAM_OLD_PROCESS_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-Win32k, Win10+ -->
+    <provider id = "8c416c79-d49b-4f01-a467-e56d3aa8234c" osversion = "[10,)">
+      <event id = "1000" level = "4" keywords = "0x400" output = "EVENT_SET_WINEVENT_HOOK_EX">
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_EVENT_ID_MIN" />
+          <field type = "Uint32" output = "PARAM_EVENT_ID_MAX" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Uint32" output = "PARAM_TARGET_THREAD_ID" />
+          <field type = "Uint32" output = "PARAM_WINEVENT_FLAGS" />
+          <field type = "Pointer" output = "PARAM_FUNCTION_ADDR" />
+        </schema>
+        <translations>
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+          <field input = "PARAM_TARGET_THREAD_ID" type = "Tid2Uid" output = "PARAM_TARGET_THREAD_UID" />
+        </translations>
+      </event>
+      <event id = "1001" level = "4" keywords = "0x400" output = "EVENT_REGISTER_RAW_INPUT_DEVICES">
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <!-- <field type = "Uint16" output = "PARAM_USAGE_PAGE" /> -->
+          <!-- <field type = "Uint16" output = "PARAM_USAGE" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_FLAGS" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_TARGET" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_THREAD_START_ADDRESS" /> -->
+          <!-- <field type = "Filetime" output = "PARAM_THREAD_CREATE_TIME" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_THREAD_ID" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_WINDOWS" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_VIS_WINDOWS" /> -->
+          <!-- <field type = "Uint64" output = "PARAM_THREAD_INFO_FLAGS" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_PROCESS_ID" /> -->
+          <!-- <field type = "Filetime" output = "PARAM_PROCESS_CREATE_TIME" /> -->
+          <!-- <field type = "Uint64" output = "PARAM_PROCESS_START_KEY" /> -->
+          <!-- <field type = "UnicodeString" output = "PARAM_THREAD_START_ADDRESS_MAPPED_MODULE_NAME" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_THREAD_START_ADDRESS_QUERY_RESULT" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_THREAD_START_ADDRESS_VAD_ALLOCATION_BASE" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_THREAD_START_ADDRESS_VAD_ALLOCATION_PROTECT" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_THREAD_START_ADDRESS_VAD_REGION_TYPE" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_THREAD_START_ADDRESS_VAD_REGION_SIZE" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_THREAD_START_ADDRESS_VAD_PROTECT" /> -->
+        </schema>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-Security-Auditing, Win7+ -->
+    <provider id = "54849625-5478-4994-a5ba-3e3b0328c30d" session = "EventLog-Security" osversion = "[6.1,)">
+      <event id = "4614" level = "4" output = "EVENT_LOAD_NOTIFICATION_PACKAGE">
+        <schema version = "0">
+          <field type = "UnicodeString" output = "PARAM_OBJECT_NAME" />
+        </schema>
+      </event>
+      <event id = "4624" level = "4" output = "EVENT_ACCOUNT_LOGON">
+        <schema version = "0">
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "Sid" output = "PARAM_TARGET_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_TARGET_LOGON_ID" />
+          <field type = "Uint32" output = "PARAM_LOGON_TYPE" />
+          <field type = "UnicodeString" output = "PARAM_LOGON_PROCESS_NAME" />
+          <field type = "UnicodeString" output = "PARAM_AUTH_PACKAGE_NAME" />
+          <field type = "UnicodeString" output = "PARAM_WORKSTATION_NAME" />
+          <field type = "Guid" output = "PARAM_LOGON_GUID" />
+          <field type = "UnicodeString" output = "PARAM_TRANSMITTED_SERVICES" />
+          <field type = "UnicodeString" output = "PARAM_LM_PACKAGE_NAME" />
+          <field type = "Uint32" output = "PARAM_KEY_LENGTH" />
+          <field type = "Pointer" output = "PARAM_SUBJECT_PROCESS_ID" />
+          <field type = "UnicodeString" output = "PARAM_PROCESS_NAME" />
+          <field type = "UnicodeString" output = "PARAM_IP_ADDRESS" />
+          <field type = "UnicodeString" output = "PARAM_IP_PORT" />
+        </schema>
+        <schema version = "1">
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "Sid" output = "PARAM_TARGET_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_TARGET_LOGON_ID" />
+          <field type = "Uint32" output = "PARAM_LOGON_TYPE" />
+          <field type = "UnicodeString" output = "PARAM_LOGON_PROCESS_NAME" />
+          <field type = "UnicodeString" output = "PARAM_AUTH_PACKAGE_NAME" />
+          <field type = "UnicodeString" output = "PARAM_WORKSTATION_NAME" />
+          <field type = "Guid" output = "PARAM_LOGON_GUID" />
+          <field type = "UnicodeString" output = "PARAM_TRANSMITTED_SERVICES" />
+          <field type = "UnicodeString" output = "PARAM_LM_PACKAGE_NAME" />
+          <field type = "Uint32" output = "PARAM_KEY_LENGTH" />
+          <field type = "Pointer" output = "PARAM_SUBJECT_PROCESS_ID" />
+          <field type = "UnicodeString" output = "PARAM_PROCESS_NAME" />
+          <field type = "UnicodeString" output = "PARAM_IP_ADDRESS" />
+          <field type = "UnicodeString" output = "PARAM_IP_PORT" />
+          <field type = "UnicodeString" output = "PARAM_IMPERSONATION_LEVEL" />
+        </schema>
+        <schema version = "2">
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "Sid" output = "PARAM_TARGET_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_TARGET_LOGON_ID" />
+          <field type = "Uint32" output = "PARAM_LOGON_TYPE" />
+          <field type = "UnicodeString" output = "PARAM_LOGON_PROCESS_NAME" />
+          <field type = "UnicodeString" output = "PARAM_AUTH_PACKAGE_NAME" />
+          <field type = "UnicodeString" output = "PARAM_WORKSTATION_NAME" />
+          <field type = "Guid" output = "PARAM_LOGON_GUID" />
+          <field type = "UnicodeString" output = "PARAM_TRANSMITTED_SERVICES" />
+          <field type = "UnicodeString" output = "PARAM_LM_PACKAGE_NAME" />
+          <field type = "Uint32" output = "PARAM_KEY_LENGTH" />
+          <field type = "Pointer" output = "PARAM_SUBJECT_PROCESS_ID" />
+          <field type = "UnicodeString" output = "PARAM_PROCESS_NAME" />
+          <field type = "UnicodeString" output = "PARAM_IP_ADDRESS" />
+          <field type = "UnicodeString" output = "PARAM_IP_PORT" />
+          <field type = "UnicodeString" output = "PARAM_IMPERSONATION_LEVEL" />
+          <field type = "UnicodeString" output = "PARAM_RESTRICTED_ADMIN_MODE" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_OUTBOUND_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_OUTBOUND_DOMAIN_NAME" />
+          <field type = "UnicodeString" output = "PARAM_VIRTUAL_ACCOUNT" />
+          <field type = "Uint64" output = "PARAM_TARGET_LINKED_LOGON_ID" />
+          <field type = "UnicodeString" output = "PARAM_ELEVATED_TOKEN" />
+        </schema>
+        <translations>
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+        <schema version = "3">
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "Sid" output = "PARAM_TARGET_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_TARGET_LOGON_ID" />
+          <field type = "Uint32" output = "PARAM_LOGON_TYPE" />
+          <field type = "UnicodeString" output = "PARAM_LOGON_PROCESS_NAME" />
+          <field type = "UnicodeString" output = "PARAM_AUTH_PACKAGE_NAME" />
+          <field type = "UnicodeString" output = "PARAM_WORKSTATION_NAME" />
+          <field type = "Guid" output = "PARAM_LOGON_GUID" />
+          <field type = "UnicodeString" output = "PARAM_TRANSMITTED_SERVICES" />
+          <field type = "UnicodeString" output = "PARAM_LM_PACKAGE_NAME" />
+          <field type = "Uint32" output = "PARAM_KEY_LENGTH" />
+          <field type = "Pointer" output = "PARAM_SUBJECT_PROCESS_ID" />
+          <field type = "UnicodeString" output = "PARAM_PROCESS_NAME" />
+          <field type = "UnicodeString" output = "PARAM_IP_ADDRESS" />
+          <field type = "UnicodeString" output = "PARAM_IP_PORT" />
+          <field type = "UnicodeString" output = "PARAM_IMPERSONATION_LEVEL" />
+          <field type = "UnicodeString" output = "PARAM_RESTRICTED_ADMIN_MODE" />
+          <field type = "UnicodeString" output = "PARAM_REMOTE_CREDENTIAL_GUARD" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_OUTBOUND_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_OUTBOUND_DOMAIN_NAME" />
+          <field type = "UnicodeString" output = "PARAM_VIRTUAL_ACCOUNT" />
+          <field type = "Uint64" output = "PARAM_TARGET_LINKED_LOGON_ID" />
+          <field type = "UnicodeString" output = "PARAM_ELEVATED_TOKEN" />
+        </schema>
+      </event>
+      <event id = "4634" level = "4" output = "EVENT_ACCOUNT_LOGOFF">
+        <schema version = "0">
+          <field type = "Sid" output = "PARAM_TARGET_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_TARGET_LOGON_ID" />
+          <field type = "Uint32" output = "PARAM_LOGON_TYPE" />
+        </schema>
+      </event>
+      <event id = "4688" level = "4" output = "EVENT_CREATE_PROCESS">
+        <schema version = "0">
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "Pointer" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_PROCESS_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TOKEN_ELEVATION_TYPE" />
+          <field type = "Pointer" output = "PARAM_PARENT_PROCESS_ID" />
+        </schema>
+        <schema version = "1">
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "Pointer" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_PROCESS_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TOKEN_ELEVATION_TYPE" />
+          <field type = "Pointer" output = "PARAM_PARENT_PROCESS_ID" />
+          <field type = "UnicodeString" output = "PARAM_COMMAND_LINE" />
+        </schema>
+        <schema version = "2">
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "Pointer" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_PROCESS_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TOKEN_ELEVATION_TYPE" />
+          <field type = "Pointer" output = "PARAM_PARENT_PROCESS_ID" />
+          <field type = "UnicodeString" output = "PARAM_COMMAND_LINE" />
+          <field type = "Sid" output = "PARAM_TARGET_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_TARGET_LOGON_ID" />
+          <field type = "UnicodeString" output = "PARAM_PARENT_PROCESS_NAME" />
+          <field type = "Sid" output = "PARAM_MANDATORY_LABEL" />
+        </schema>
+        <translations>
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+          <field input = "PARAM_PARENT_PROCESS_ID" type = "Pid2Uid" output = "PARAM_PARENT_PROCESS_UID" />
+        </translations>
+      </event>
+      <event id = "4697" level = "4" output = "EVENT_INSTALL_SERVICE">
+        <schema version = "0">
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "UnicodeString" output = "PARAM_OBJECT_NAME" />
+          <field type = "UnicodeString" output = "PARAM_OBJECT_URL_W" />
+          <field type = "Uint32" output = "PARAM_SERVICE_TYPE" />
+          <field type = "Uint32" output = "PARAM_SERVICE_START_TYPE" />
+          <field type = "UnicodeString" output = "PARAM_SERVICE_ACCOUNT" />
+        </schema>
+        <schema version = "1">
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "UnicodeString" output = "PARAM_OBJECT_NAME" />
+          <field type = "UnicodeString" output = "PARAM_OBJECT_URL_W" />
+          <field type = "Uint32" output = "PARAM_SERVICE_TYPE" />
+          <field type = "Uint32" output = "PARAM_SERVICE_START_TYPE" />
+          <field type = "UnicodeString" output = "PARAM_SERVICE_ACCOUNT" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint32" output = "PARAM_SUBJECT_PROCESS_ID" />
+          <field type = "Uint32" output = "PARAM_ORIGINAL_PROCESS_ID" />
+        </schema>
+      </event>
+      <event id = "4698" level = "4" output = "EVENT_CREATE_SCHEDULED_TASK">
+        <schema version = "0">
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "UnicodeString" output = "PARAM_SCHEDULED_TASK_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SCHEDULED_TASK_CONTENT" />
+        </schema>
+        <schema version = "1">
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "UnicodeString" output = "PARAM_SCHEDULED_TASK_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SCHEDULED_TASK_CONTENT" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Uint32" output = "PARAM_ORIGINAL_PROCESS_ID" />
+          <field type = "Uint32" output = "PARAM_RPC_CALL_CLIENT_LOCALITY" />
+          <field type = "UnicodeString" output = "PARAM_MACHINE_NAME_FQDN" />
+        </schema>
+      </event>
+      <event id = "4702" level = "4" output = "EVENT_UPDATE_SCHEDULED_TASK">
+        <schema version = "0">
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "UnicodeString" output = "PARAM_SCHEDULED_TASK_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SCHEDULED_TASK_CONTENT" />
+        </schema>
+        <schema version = "1">
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "UnicodeString" output = "PARAM_SCHEDULED_TASK_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SCHEDULED_TASK_CONTENT" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Uint32" output = "PARAM_ORIGINAL_PROCESS_ID" />
+          <field type = "Uint32" output = "PARAM_RPC_CALL_CLIENT_LOCALITY" />
+          <field type = "UnicodeString" output = "PARAM_MACHINE_NAME_FQDN" />
+        </schema>
+      </event>
+      <event id = "4720" level = "4" output = "EVENT_CREATE_USER_ACCOUNT">
+        <schema version = "0">
+          <field type = "UnicodeString" output = "PARAM_TARGET_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_DOMAIN_NAME" />
+          <field type = "Sid" output = "PARAM_TARGET_USER_SID" />
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "UnicodeString" output = "PARAM_PRIVILEGE_LIST" />
+          <field type = "UnicodeString" output = "PARAM_SAM_ACCOUNT_NAME" />
+          <field type = "UnicodeString" output = "PARAM_DISPLAY_NAME" />
+          <field type = "UnicodeString" output = "PARAM_USER_PRINCIPAL_NAME" />
+          <field type = "UnicodeString" output = "PARAM_ACCOUNT_HOME_DIRECTORY" />
+          <field type = "UnicodeString" output = "PARAM_ACCOUNT_HOME_PATH" />
+          <field type = "UnicodeString" output = "PARAM_ACCOUNT_SCRIPT_PATH" />
+          <field type = "UnicodeString" output = "PARAM_ACCOUNT_PROFILE_PATH" />
+          <field type = "UnicodeString" output = "PARAM_USER_WORKSTATIONS" />
+          <field type = "UnicodeString" output = "PARAM_PASSWORD_LAST_SET" />
+          <field type = "UnicodeString" output = "PARAM_EXPIRATION_TIME" />
+          <field type = "UnicodeString" output = "PARAM_PRIMARY_GROUP_ID" />
+          <field type = "UnicodeString" output = "PARAM_ALLOWED_TO_DELEGATE_TO" />
+          <field type = "UnicodeString" output = "PARAM_OLD_UAC_VALUE" />
+          <field type = "UnicodeString" output = "PARAM_NEW_UAC_VALUE" />
+          <field type = "UnicodeString" output = "PARAM_USER_ACCOUNT_CONTROL" />
+          <field type = "UnicodeString" output = "PARAM_USER_PARAMETERS" />
+          <field type = "UnicodeString" output = "PARAM_SID_HISTORY" />
+          <field type = "UnicodeString" output = "PARAM_LOGON_HOURS" />
+        </schema>
+      </event>
+      <event id = "4728" level = "4" output = "EVENT_ADD_GLOBAL_SECURITY_GROUP_MEMBER">
+        <schema version = "0">
+          <field type = "UnicodeString" output = "PARAM_TARGET_USER_NAME" />
+          <field type = "Sid" output = "PARAM_TARGET_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_GROUP_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_GROUP_DOMAIN_NAME" />
+          <field type = "Sid" output = "PARAM_TARGET_GROUP_SID" />
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "UnicodeString" output = "PARAM_PRIVILEGE_LIST" />
+        </schema>
+        <schema version = "1">
+          <field type = "UnicodeString" output = "PARAM_TARGET_USER_NAME" />
+          <field type = "Sid" output = "PARAM_TARGET_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_GROUP_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_GROUP_DOMAIN_NAME" />
+          <field type = "Sid" output = "PARAM_TARGET_GROUP_SID" />
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "UnicodeString" output = "PARAM_PRIVILEGE_LIST" />
+          <field type = "Filetime" output = "PARAM_EXPIRATION_TIME" />
+        </schema>
+      </event>
+      <event id = "4732" level = "4" output = "EVENT_ADD_LOCAL_SECURITY_GROUP_MEMBER">
+        <schema version = "0">
+          <field type = "UnicodeString" output = "PARAM_TARGET_USER_NAME" />
+          <field type = "Sid" output = "PARAM_TARGET_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_GROUP_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_GROUP_DOMAIN_NAME" />
+          <field type = "Sid" output = "PARAM_TARGET_GROUP_SID" />
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "UnicodeString" output = "PARAM_PRIVILEGE_LIST" />
+        </schema>
+        <schema version = "1">
+          <field type = "UnicodeString" output = "PARAM_TARGET_USER_NAME" />
+          <field type = "Sid" output = "PARAM_TARGET_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_GROUP_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_GROUP_DOMAIN_NAME" />
+          <field type = "Sid" output = "PARAM_TARGET_GROUP_SID" />
+          <field type = "Sid" output = "PARAM_SUBJECT_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_DOMAIN_NAME" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_LOGON_ID" />
+          <field type = "UnicodeString" output = "PARAM_PRIVILEGE_LIST" />
+          <field type = "Filetime" output = "PARAM_EXPIRATION_TIME" />
+        </schema>
+      </event>
+      <event id = "4946" level = "4" output = "EVENT_ADD_FIREWALL_RULE">
+        <schema version = "0">
+          <field type = "UnicodeString" output = "PARAM_PROFILE_NAME" />
+          <field type = "UnicodeString" output = "PARAM_RULE_ID" />
+          <field type = "UnicodeString" output = "PARAM_RULE_NAME" />
+        </schema>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-PrintService, Win7+ -->
+    <provider id = "747ef6fd-e535-4d16-b510-42c90f6873a1" osversion = "[6.1,)">
+      <event id = "114" level = "5" keywords = "0x100" output = "EVENT_ADD_PRINTER_DRIVER">
+        <schema version = "0">
+          <field type = "UnicodeString" output = "PARAM_OBJECT_LABEL" />
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "UnicodeString" output = "PARAM_OBJECT_NAME" />
+        </schema>
+      </event>
+      <event id = "214" level = "4" keywords = "0x200" output = "EVENT_INSTALL_PRINTER_DRIVER">
+        <schema version = "0">
+          <field type = "UnicodeString" output = "PARAM_OBJECT_LABEL" />
+          <field type = "UnicodeString" output = "PARAM_MESSAGE_TEXT" />
+          <field type = "UnicodeString" output = "PARAM_ADDITIONAL_INFO" />
+          <field type = "UnicodeString" output = "PARAM_INF_FILE_PATH" />
+          <field type = "UnicodeString" output = "PARAM_DRIVER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_INSTALL_SECTION" />
+          <field type = "UnicodeString" output = "PARAM_PROCCESSOR_ARCH" />
+          <field type = "UnicodeString" output = "PARAM_PACKAGE_AWARE" />
+          <field type = "UnicodeString" output = "PARAM_DRIVER_DEPENDENCIES" />
+          <field type = "Uint32" output = "PARAM_LAST_ERROR" />
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+        </schema>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-Kernel-Process, Win8+ -->
+    <provider id = "22fb2cd6-0e7b-422b-a0c7-2fad1fd0e716" osversion = "[6.2,)">
+      <event id = "11" level = "4" keywords = "0x200" output = "EVENT_FREEZE_PROCESS">
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+        </schema>
+        <schema version = "1">
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_OBJECT_CREATION_TIME" />
+        </schema>
+        <translations>
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+      <event id = "12" level = "4" keywords = "0x200" output = "EVENT_THAW_PROCESS">
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+        </schema>
+        <schema version = "1">
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_OBJECT_CREATION_TIME" />
+        </schema>
+        <translations>
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-Kernel-General, Win7+ -->
+    <provider id = "a68ca8b7-004f-d7b6-a698-07e2de0f1f5d" osversion = "[6.1,)">
+      <event id = "13" level = "4" output = "EVENT_SYSTEM_SHUTDOWN">
+        <schema version = "0">
+          <field type = "Filetime" output = "PARAM_SHUTDOWN_TIME" />
+        </schema>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-Kernel-Network, Win7+ -->
+    <provider id = "7dd42a49-5329-4832-8dfd-43d979153a88" osversion = "[6.1,)">
+      <event id = "12" level = "4" keywords = "0x10" output = "EVENT_ATTEMPT_TCP4_CONNECTION">
+        <context pid = "PARAM_TARGET_PROCESS_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Uint32" output = "PARAM_OBJECT_SIZE" />
+          <field type = "Uint32" output = "PARAM_DESTINATION_ADDR" />
+          <field type = "Uint32" output = "PARAM_SOURCE_ADDR" />
+          <field type = "Uint16" output = "PARAM_DESTINATION_PORT" />
+          <field type = "Uint16" output = "PARAM_SOURCE_PORT" />
+          <field type = "Uint16" output = "PARAM_MAXIMUM_SEGMENT_SIZE" />
+          <field type = "Uint16" output = "PARAM_ACK_OPT" />
+          <field type = "Uint16" output = "PARAM_TIMESTAMP_OPT" />
+          <field type = "Uint16" output = "PARAM_WS_OPT" />
+          <field type = "Uint32" output = "PARAM_WINDOW_SIZE" />
+          <field type = "Uint16" output = "PARAM_RECV_WINDOW_SCALE" />
+          <field type = "Uint16" output = "PARAM_SND_WINDOW_SCALE" />
+          <field type = "Uint32" output = "PARAM_SEQUENCE_NUMBER" />
+          <field type = "Uint32" output = "PARAM_CONNECTION_ID" />
+        </schema>
+        <translations>
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+      <event id = "28" level = "4" keywords = "0x20" output = "EVENT_ATTEMPT_TCP6_CONNECTION">
+        <context pid = "PARAM_TARGET_PROCESS_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Uint32" output = "PARAM_OBJECT_SIZE" />
+          <field type = "Binary" output = "PARAM_DESTINATION_ADDR" length = "16" />
+          <field type = "Binary" output = "PARAM_SOURCE_ADDR" length = "16" />
+          <field type = "Uint16" output = "PARAM_DESTINATION_PORT" />
+          <field type = "Uint16" output = "PARAM_SOURCE_PORT" />
+          <field type = "Uint16" output = "PARAM_MAXIMUM_SEGMENT_SIZE" />
+          <field type = "Uint16" output = "PARAM_ACK_OPT" />
+          <field type = "Uint16" output = "PARAM_TIMESTAMP_OPT" />
+          <field type = "Uint16" output = "PARAM_WS_OPT" />
+          <field type = "Uint32" output = "PARAM_WINDOW_SIZE" />
+          <field type = "Uint16" output = "PARAM_RECV_WINDOW_SCALE" />
+          <field type = "Uint16" output = "PARAM_SND_WINDOW_SCALE" />
+          <field type = "Uint32" output = "PARAM_SEQUENCE_NUMBER" />
+          <field type = "Uint32" output = "PARAM_CONNECTION_ID" />
+        </schema>
+        <translations>
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+    </provider>
+    <!--  Microsoft-Windows-DNS-Client, Win8.1+ -->
+    <provider id = "1c95126e-7eea-49a9-a3fe-a378b03ddb4d" osversion = "[6.3,)">
+      <event id = "3008" level = "4" output = "EVENT_DNS_QUERY_COMPLETED">
+        <schema version = "0">
+          <field type = "UnicodeString" output = "PARAM_OBJECT_URL_W" />
+          <field type = "Uint32" output = "PARAM_QUERY_TYPE" />
+          <field type = "Uint64" output = "PARAM_QUERY_OPTIONS" />
+          <field type = "Uint32" output = "PARAM_QUERY_STATUS" />
+          <field type = "UnicodeString" output = "PARAM_QUERY_RESULT" />
+        </schema>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-WinINet-Config, Win8.1+ -->
+    <provider id = "5402e5ea-1bdd-4390-82be-e108f1e634f5" osversion = "[6.3,)">
+      <event id = "5600" level = "4" output = "EVENT_CHANGE_PROXY_CONFIG">
+        <schema version = "0">
+          <field type = "Boolean" output = "PARAM_IS_AUTO_DETECT" />
+          <field type = "UnicodeString" output = "PARAM_AUTO_CONFIG_URL" />
+          <field type = "UnicodeString" output = "PARAM_PROXY" />
+          <field type = "UnicodeString" output = "PARAM_PROXY_BYPASS" />
+        </schema>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-WMI-Activity, [Win8, Win10Rs4) -->
+    <provider id = "1418ef04-b0b4-4623-bf7e-d74ab47bbdaa" osversion = "[6.2,10.0.17133)">
+      <context pid = "PARAM_SUBJECT_PROCESS_ID" />
+      <event id = "11" level = "4" output = "EVENT_TRACE_WMI_ACTIVITY">
+        <schema version = "0">
+          <field type = "UnicodeString" output = "PARAM_WMI_CORRELATION_ID" />
+          <field type = "Uint32" output = "PARAM_WMI_GROUP_OPERATION_ID" />
+          <field type = "Uint32" output = "PARAM_WMI_OPERATION_ID" />
+          <field type = "UnicodeString" output = "PARAM_WMI_OPERATION" />
+          <field type = "UnicodeString" output = "PARAM_MACHINE_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "Uint32" output = "PARAM_SUBJECT_PROCESS_ID" />
+          <field type = "UnicodeString" output = "PARAM_WMI_NAMESPACE_NAME" />
+        </schema>
+        <translations>
+          <field input = "PARAM_SUBJECT_PROCESS_ID" type = "Pid2Uid" output = "PARAM_SUBJECT_PROCESS_UID" />
+        </translations>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-WMI-Activity, Win10Rs4+ -->
+    <provider id = "1418ef04-b0b4-4623-bf7e-d74ab47bbdaa" osversion = "[10.0.17133,)">
+      <context pid = "PARAM_SUBJECT_PROCESS_ID" />
+      <event id = "11" level = "4" output = "EVENT_TRACE_WMI_ACTIVITY">
+        <schema version = "0">
+          <field type = "UnicodeString" output = "PARAM_WMI_CORRELATION_ID" />
+          <field type = "Uint32" output = "PARAM_WMI_GROUP_OPERATION_ID" />
+          <field type = "Uint32" output = "PARAM_WMI_OPERATION_ID" />
+          <field type = "UnicodeString" output = "PARAM_WMI_OPERATION" />
+          <field type = "UnicodeString" output = "PARAM_MACHINE_NAME" />
+          <field type = "UnicodeString" output = "PARAM_MACHINE_NAME_FQDN" />
+          <field type = "UnicodeString" output = "PARAM_SUBJECT_USER_NAME" />
+          <field type = "Uint32" output = "PARAM_SUBJECT_PROCESS_ID" />
+          <field type = "Uint64" output = "PARAM_SUBJECT_PROCESS_CREATE_TIME" />
+          <field type = "UnicodeString" output = "PARAM_WMI_NAMESPACE_NAME" />
+          <field type = "Boolean" output = "PARAM_IS_LOCAL" />
+        </schema>
+        <translations>
+          <field input = "PARAM_SUBJECT_PROCESS_ID" type = "Pid2Uid" output = "PARAM_SUBJECT_PROCESS_UID" />
+        </translations>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-Windows Defender, Win7 -->
+    <provider id = "11cd958a-c507-4ef3-b3f2-5fd9dfbd2c78" osversion = "6.1">
+      <event id = "1006" level = "3" output = "EVENT_MALWARE_DETECTED_1">
+        <schema version = "0">
+          <field type = "UnicodeString" output = "PARAM_PRODUCT_NAME" />
+          <field type = "UnicodeString" output = "PARAM_PRODUCT_VERSION" />
+          <field type = "UnicodeString" output = "PARAM_DETECT_ID" />
+          <field type = "UnicodeString" output = "PARAM_DETECT_SOURCE_INDEX" />
+          <field type = "UnicodeString" output = "PARAM_DETECT_SOURCE" />
+          <field type = "UnicodeString" output = "PARAM_UNUSED" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_PROCESS_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_DOMAIN_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_THREAT_NAME" />
+          <field type = "UnicodeString" output = "PARAM_THREAT_ID" />
+          <field type = "UnicodeString" output = "PARAM_SEVERITY_ID" />
+          <field type = "UnicodeString" output = "PARAM_CATEGORY_ID" />
+          <field type = "UnicodeString" output = "PARAM_FW_LINK" />
+          <field type = "UnicodeString" output = "PARAM_OBJECT_URL_W" />
+          <field type = "UnicodeString" output = "PARAM_DETECT_ORIGIN_INDEX" />
+          <field type = "UnicodeString" output = "PARAM_DETECT_ORIGIN" />
+          <field type = "UnicodeString" output = "PARAM_EXECUTION_STATUS_INDEX" />
+          <field type = "UnicodeString" output = "PARAM_EXECUTION_STATUS" />
+          <field type = "UnicodeString" output = "PARAM_DETECT_TYPE_INDEX" />
+          <field type = "UnicodeString" output = "PARAM_DETECT_TYPE" />
+          <field type = "UnicodeString" output = "PARAM_UNUSED2" />
+          <field type = "UnicodeString" output = "PARAM_UNUSED3" />
+          <field type = "UnicodeString" output = "PARAM_SEVERITY_NAME" />
+          <field type = "UnicodeString" output = "PARAM_CATEGORY_NAME" />
+        </schema>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-Windows Defender, Win8+ -->
+    <provider id = "11cd958a-c507-4ef3-b3f2-5fd9dfbd2c78" osversion = "[6.2,)">
+      <event id = "1006" level = "3" output = "EVENT_MALWARE_DETECTED_1">
+        <schema version = "0">
+          <field type = "UnicodeString" output = "PARAM_PRODUCT_NAME" />
+          <field type = "UnicodeString" output = "PARAM_PRODUCT_VERSION" />
+          <field type = "UnicodeString" output = "PARAM_DETECT_ID" />
+          <field type = "UnicodeString" output = "PARAM_DETECT_SOURCE_INDEX" />
+          <field type = "UnicodeString" output = "PARAM_DETECT_SOURCE" />
+          <field type = "UnicodeString" output = "PARAM_UNUSED" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_PROCESS_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_DOMAIN_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_USER_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TARGET_USER_SID" />
+          <field type = "UnicodeString" output = "PARAM_THREAT_NAME" />
+          <field type = "UnicodeString" output = "PARAM_THREAT_ID" />
+          <field type = "UnicodeString" output = "PARAM_SEVERITY_ID" />
+          <field type = "UnicodeString" output = "PARAM_CATEGORY_ID" />
+          <field type = "UnicodeString" output = "PARAM_FW_LINK" />
+          <field type = "UnicodeString" output = "PARAM_OBJECT_URL_W" />
+          <field type = "UnicodeString" output = "PARAM_DETECT_ORIGIN_INDEX" />
+          <field type = "UnicodeString" output = "PARAM_DETECT_ORIGIN" />
+          <field type = "UnicodeString" output = "PARAM_EXECUTION_STATUS_INDEX" />
+          <field type = "UnicodeString" output = "PARAM_EXECUTION_STATUS" />
+          <field type = "UnicodeString" output = "PARAM_DETECT_TYPE_INDEX" />
+          <field type = "UnicodeString" output = "PARAM_DETECT_TYPE" />
+          <field type = "UnicodeString" output = "PARAM_UNUSED2" />
+          <field type = "UnicodeString" output = "PARAM_UNUSED3" />
+          <field type = "UnicodeString" output = "PARAM_SEVERITY_NAME" />
+          <field type = "UnicodeString" output = "PARAM_CATEGORY_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SIGNATURE_VERSION" />
+          <field type = "UnicodeString" output = "PARAM_ENGINE_VERSION" />
+        </schema>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-Windows Defender, Win8.1+ -->
+    <provider id = "11cd958a-c507-4ef3-b3f2-5fd9dfbd2c78" osversion = "[6.3,)">
+      <event id = "1116" level = "3" output = "EVENT_MALWARE_DETECTED_2">
+        <schema version = "0">
+          <field type = "UnicodeString" output = "PARAM_PRODUCT_NAME" />
+          <field type = "UnicodeString" output = "PARAM_PRODUCT_VERSION" />
+          <field type = "UnicodeString" output = "PARAM_DETECT_ID" />
+          <field type = "UnicodeString" output = "PARAM_DETECT_TIME" />
+          <field type = "UnicodeString" output = "PARAM_UNUSED" />
+          <field type = "UnicodeString" output = "PARAM_UNUSED2" />
+          <field type = "UnicodeString" output = "PARAM_THREAT_ID" />
+          <field type = "UnicodeString" output = "PARAM_THREAT_NAME" />
+          <field type = "UnicodeString" output = "PARAM_SEVERITY_ID" />
+          <field type = "UnicodeString" output = "PARAM_SEVERITY_NAME" />
+          <field type = "UnicodeString" output = "PARAM_CATEGORY_ID" />
+          <field type = "UnicodeString" output = "PARAM_CATEGORY_NAME" />
+          <field type = "UnicodeString" output = "PARAM_FW_LINK" />
+          <field type = "UnicodeString" output = "PARAM_STATUS_CODE" />
+          <field type = "UnicodeString" output = "PARAM_STATUS_DESCRIPTION" />
+          <field type = "UnicodeString" output = "PARAM_STATE" />
+          <field type = "UnicodeString" output = "PARAM_SOURCE_ID" />
+          <field type = "UnicodeString" output = "PARAM_SOURCE_NAME" />
+          <field type = "UnicodeString" output = "PARAM_PROCESS_NAME" />
+          <field type = "UnicodeString" output = "PARAM_DETECT_USER" />
+          <field type = "UnicodeString" output = "PARAM_UNUSED3" />
+          <field type = "UnicodeString" output = "PARAM_OBJECT_URL_W" />
+          <field type = "UnicodeString" output = "PARAM_ORIGIN_ID" />
+          <field type = "UnicodeString" output = "PARAM_ORIGIN_NAME" />
+          <field type = "UnicodeString" output = "PARAM_EXECUTION_ID" />
+          <field type = "UnicodeString" output = "PARAM_EXECUTION_NAME" />
+          <field type = "UnicodeString" output = "PARAM_TYPE_ID" />
+          <field type = "UnicodeString" output = "PARAM_TYPE_NAME" />
+          <field type = "UnicodeString" output = "PARAM_PRE_EXECUTION_STATUS" />
+          <field type = "UnicodeString" output = "PARAM_ACTION_ID" />
+          <field type = "UnicodeString" output = "PARAM_ACTION_NAME" />
+          <field type = "UnicodeString" output = "PARAM_UNUSED4" />
+          <field type = "UnicodeString" output = "PARAM_ERROR_CODE" />
+          <field type = "UnicodeString" output = "PARAM_ERROR_DESCRIPTION" />
+          <field type = "UnicodeString" output = "PARAM_UNUSED5" />
+          <field type = "UnicodeString" output = "PARAM_POST_CLEANUP_STATUS" />
+          <field type = "UnicodeString" output = "PARAM_ADDITIONAL_ACTION_ID" />
+          <field type = "UnicodeString" output = "PARAM_ADDITIONAL_ACTION_STRING" />
+          <field type = "UnicodeString" output = "PARAM_REMEDATION_USER" />
+          <field type = "UnicodeString" output = "PARAM_UNUSED6" />
+          <field type = "UnicodeString" output = "PARAM_SIGNATURE_VERSION" />
+          <field type = "UnicodeString" output = "PARAM_ENGINE_VERSION" />
+        </schema>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-PowerShell, Win10+ -->
+    <provider id = "a0c1853b-5c40-4b15-8766-3cf1c58f985a" osversion = "[10,)">
+      <event id = "4104" level = "5" keywords = "0x1" output = "EVENT_CREATE_POWERSHELL_SCRIPT_BLOCK">
+        <schema version = "1">
+          <field type = "Uint32" output = "PARAM_MESSAGE_NUMBER" />
+          <field type = "Uint32" output = "PARAM_MESSAGE_TOTAL" />
+          <field type = "UnicodeString" output = "PARAM_SCRIPT_BLOCK_TEXT" />
+          <field type = "UnicodeString" output = "PARAM_SCRIPT_BLOCK_ID" />
+          <field type = "UnicodeString" output = "PARAM_OBJECT_URL_W" />
+        </schema>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-WinINet, Win7 -->
+    <provider id = "43d1a55c-76d6-4f7e-995c-64c711e5cafe" osversion = "[6.1,)">
+      <event id = "1057" level = "4" keywords = "0x4000000000000000" output = "EVENT_WININET_USAGE_LOG_REQUEST">
+        <schema version = "0">
+          <field type = "AnsiString" output = "PARAM_OBJECT_URL_W" />
+          <field type = "AnsiString" output = "PARAM_VERB" />
+          <field type = "AnsiString" output = "PARAM_REQUEST_HEADERS" />
+          <field type = "AnsiString" output = "PARAM_RESPONSE_HEADERS" />
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CACHE" />
+        </schema>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-Kernel-EventTracing -->
+    <provider id = "b675ec37-bdb6-4648-bc92-f3fdc74d3ca2" osversion = "[6.1,)">
+      <event id = "8" level = "5" keywords = "0x20" output = "EVENT_ETW_PROVIDER_REGISTERED">
+        <schema version = "0">
+          <field type = "Guid" output = "PARAM_ETW_PROVIDER_ID" />
+        </schema>
+      </event>
+      <event id = "9" level = "5" keywords = "0x20" output = "EVENT_ETW_PROVIDER_UNREGISTERED">
+        <schema version = "0">
+          <field type = "Guid" output = "PARAM_ETW_PROVIDER_ID" />
+        </schema>
+      </event>
+      <event id = "10" level = "5" keywords = "0x10" output = "EVENT_ETW_SESSION_STARTED">
+        <schema version = "0">
+          <field type = "Guid" output = "PARAM_ETW_SESSION_ID" />
+          <field type = "Uint32" output = "PARAM_ETW_LOGGER_MODE" />
+          <field type = "UnicodeString" output = "PARAM_ETW_SESSION_NAME" />
+          <field type = "UnicodeString" output = "PARAM_OBJECT_URL_W" />
+        </schema>
+        <schema version = "1">
+          <field type = "Guid" output = "PARAM_ETW_SESSION_ID" />
+          <field type = "Uint32" output = "PARAM_ETW_LOGGER_MODE" />
+          <field type = "UnicodeString" output = "PARAM_ETW_SESSION_NAME" />
+          <field type = "UnicodeString" output = "PARAM_OBJECT_URL_W" />
+          <field type = "Uint32" output = "PARAM_MINIMUM_BUFFERS" />
+          <field type = "Uint32" output = "PARAM_MAXIMUM_BUFFERS" />
+          <field type = "Uint32" output = "PARAM_BUFFER_SIZE" />
+          <field type = "Uint32" output = "PARAM_PEAK_BUFFERS_COUNT" />
+          <field type = "Uint32" output = "PARAM_CURRENT_BUFFERS_COUNT" />
+          <field type = "Uint32" output = "PARAM_FLUSH_THRESHOLD" />
+        </schema>
+      </event>
+      <event id = "11" level = "5" keywords = "0x10" output = "EVENT_ETW_SESSION_STOPPED">
+        <schema version = "0">
+          <field type = "Guid" output = "PARAM_ETW_SESSION_ID" />
+          <field type = "Uint32" output = "PARAM_ETW_LOGGER_MODE" />
+          <field type = "UnicodeString" output = "PARAM_ETW_SESSION_NAME" />
+          <field type = "UnicodeString" output = "PARAM_OBJECT_URL_W" />
+        </schema>
+        <schema version = "1">
+          <field type = "Guid" output = "PARAM_ETW_SESSION_ID" />
+          <field type = "Uint32" output = "PARAM_ETW_LOGGER_MODE" />
+          <field type = "UnicodeString" output = "PARAM_ETW_SESSION_NAME" />
+          <field type = "UnicodeString" output = "PARAM_OBJECT_URL_W" />
+          <field type = "Uint32" output = "PARAM_MINIMUM_BUFFERS" />
+          <field type = "Uint32" output = "PARAM_MAXIMUM_BUFFERS" />
+          <field type = "Uint32" output = "PARAM_BUFFER_SIZE" />
+          <field type = "Uint32" output = "PARAM_PEAK_BUFFERS_COUNT" />
+          <field type = "Uint32" output = "PARAM_CURRENT_BUFFERS_COUNT" />
+          <field type = "Uint32" output = "PARAM_FLUSH_THRESHOLD" />
+        </schema>
+        <schema version = "2">
+          <field type = "Guid" output = "PARAM_ETW_SESSION_ID" />
+          <field type = "Uint32" output = "PARAM_ETW_LOGGER_MODE" />
+          <field type = "UnicodeString" output = "PARAM_ETW_SESSION_NAME" />
+          <field type = "UnicodeString" output = "PARAM_OBJECT_URL_W" />
+          <field type = "Uint32" output = "PARAM_MINIMUM_BUFFERS" />
+          <field type = "Uint32" output = "PARAM_MAXIMUM_BUFFERS" />
+          <field type = "Uint32" output = "PARAM_BUFFER_SIZE" />
+          <field type = "Uint32" output = "PARAM_PEAK_BUFFERS_COUNT" />
+          <field type = "Uint32" output = "PARAM_CURRENT_BUFFERS_COUNT" />
+          <field type = "Uint32" output = "PARAM_FLUSH_THRESHOLD" />
+          <field type = "Uint32" output = "PARAM_EVENTS_LOST" />
+          <field type = "Uint32" output = "PARAM_BUFFERS_LOST" />
+          <field type = "Uint32" output = "PARAM_REALTIME_BUFFERS_LOST" />
+          <field type = "Uint32" output = "PARAM_LOGGER_ID" />
+        </schema>
+      </event>
+      <event id = "14" level = "5" keywords = "0x20" output = "EVENT_ETW_PROVIDER_ENABLED">
+        <schema version = "0">
+          <field type = "Guid" output = "PARAM_ETW_PROVIDER_ID" />
+          <field type = "UnicodeString" output = "PARAM_ETW_SESSION_NAME" />
+        </schema>
+        <schema version = "1">
+          <field type = "Guid" output = "PARAM_ETW_PROVIDER_ID" />
+          <field type = "UnicodeString" output = "PARAM_ETW_SESSION_NAME" />
+          <field type = "Uint64" output = "PARAM_MATCH_ANY_KEYWORDS" />
+          <field type = "Uint64" output = "PARAM_MATCH_ALL_KEYWORDS" />
+          <field type = "Uint32" output = "PARAM_PROPERTY_FLAGS" />
+          <field type = "Uint8" output = "PARAM_VERBOSITY_LEVEL" />
+        </schema>
+      </event>
+      <event id = "15" level = "5" keywords = "0x20" output = "EVENT_ETW_PROVIDER_DISABLED">
+        <schema version = "0">
+          <field type = "Guid" output = "PARAM_ETW_PROVIDER_ID" />
+          <field type = "UnicodeString" output = "PARAM_ETW_SESSION_NAME" />
+        </schema>
+      </event>
+      <event id = "18" level = "4" output = "EVENT_ETW_CORRELATED_STACK_TRACE">
+        <schema version = "0">
+          <!-- Stack trace acquired from corresponding etw property. Don`t forget to enable 'StackTraceRequired' flag for filter object. -->
+          <!-- Output parameters are: -->
+          <!-- _PARAM_STACK_TRACE_MATCH_ID (1583) type: Uint64 -->
+          <!-- _PARAM_ETW_STACK_TRACE (1584) type: Uint64[] -->
+        </schema>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-Threat-Intelligence, [Win10 RS2, Win10Rs5) -->
+    <provider id = "f4e1897c-bb5d-5668-f1d8-040f4d8dd344" osversion = "[10.0.15063,10.0.17763)">
+      <event id = "1" level = "0" output = "EVENT_ALLOCVM_REMOTE">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_REGION_SIZE" />
+          <field type = "Uint32" output = "PARAM_ALLOCATION_TYPE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+      <event id = "2" level = "0" output = "EVENT_PROTECTVM_REMOTE">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_REGION_SIZE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+          <field type = "Uint32" output = "PARAM_LAST_PROTECTION_MASK" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+      <event id = "3" level = "0" output = "EVENT_MAPVIEW_REMOTE">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_VIEW_SIZE" />
+          <field type = "Uint32" output = "PARAM_ALLOCATION_TYPE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+      <event id = "4" level = "0" output = "EVENT_QUEUEUSERAPC_REMOTE">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_TARGET_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_THREAD_CREATE_TIME" />
+          <field type = "Pointer" output = "PARAM_APC_ROUTINE" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_1" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_2" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_3" />
+          <field type = "Uint32" output = "PARAM_APC_ROUTINE_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_APC_ROUTINE_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_APC_ROUTINE_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_APC_ROUTINE_VAD_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_APC_ROUTINE_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_APC_ROUTINE_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_APC_ROUTINE_VAD_MMF_NAME" />
+          <field type = "Uint32" output = "PARAM_APC_ARGUMENT_1_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_1_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_APC_ARGUMENT_1_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_APC_ARGUMENT_1_VAD_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_1_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_1_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_APC_ARGUMENT_1_VAD_MMF_NAME" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+          <field input = "PARAM_TARGET_THREAD_ID" type = "Tid2Uid" output = "PARAM_TARGET_THREAD_UID" />
+        </translations>
+      </event>
+      <event id = "5" level = "0" output = "EVENT_SETTHREADCONTEXT_REMOTE">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_TARGET_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_THREAD_CREATE_TIME" />
+          <field type = "Uint16" output = "PARAM_CONTEXT_MASK" />
+          <field type = "Pointer" output = "PARAM_REG_PC" />
+          <field type = "Pointer" output = "PARAM_REG_SP" />
+          <field type = "Pointer" output = "PARAM_REG_LR" />
+          <field type = "Pointer" output = "PARAM_REG_FP" />
+          <field type = "Pointer" output = "PARAM_REG_0" />
+          <field type = "Pointer" output = "PARAM_REG_1" />
+          <field type = "Pointer" output = "PARAM_REG_2" />
+          <field type = "Pointer" output = "PARAM_REG_3" />
+          <field type = "Pointer" output = "PARAM_REG_4" />
+          <field type = "Pointer" output = "PARAM_REG_5" />
+          <field type = "Pointer" output = "PARAM_REG_6" />
+          <field type = "Pointer" output = "PARAM_REG_7" />
+          <field type = "Uint32" output = "PARAM_PC_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_PC_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_PC_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_PC_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_PC_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_PC_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_PC_MMF_NAME" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+          <field input = "PARAM_TARGET_THREAD_ID" type = "Tid2Uid" output = "PARAM_TARGET_THREAD_UID" />
+        </translations>
+      </event>
+      <event id = "6" level = "0" output = "EVENT_ALLOCVM_LOCAL">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_REGION_SIZE" />
+          <field type = "Uint32" output = "PARAM_ALLOCATION_TYPE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+      <event id = "7" level = "0" output = "EVENT_PROTECTVM_LOCAL">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_REGION_SIZE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+          <field type = "Uint32" output = "PARAM_LAST_PROTECTION_MASK" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+      <event id = "8" level = "0" output = "EVENT_MAPVIEW_LOCAL">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_VIEW_SIZE" />
+          <field type = "Uint32" output = "PARAM_ALLOCATION_TYPE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+      <event id = "9" level = "0" output = "EVENT_QUEUEUSERAPC_LOCAL">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_TARGET_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_THREAD_CREATE_TIME" />
+          <field type = "Pointer" output = "PARAM_APC_ROUTINE" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_1" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_2" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_3" />
+          <field type = "Uint32" output = "PARAM_APC_ROUTINE_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_APC_ROUTINE_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_APC_ROUTINE_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_APC_ROUTINE_VAD_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_APC_ROUTINE_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_APC_ROUTINE_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_APC_ROUTINE_VAD_MMF_NAME" />
+          <field type = "Uint32" output = "PARAM_APC_ARGUMENT_1_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_1_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_APC_ARGUMENT_1_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_APC_ARGUMENT_1_VAD_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_1_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_1_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_APC_ARGUMENT_1_VAD_MMF_NAME" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+          <field input = "PARAM_TARGET_THREAD_ID" type = "Tid2Uid" output = "PARAM_TARGET_THREAD_UID" />
+        </translations>
+      </event>
+      <event id = "10" level = "0" output = "EVENT_SETTHREADCONTEXT_LOCAL">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_TARGET_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_THREAD_CREATE_TIME" />
+          <field type = "Uint16" output = "PARAM_CONTEXT_MASK" />
+          <field type = "Pointer" output = "PARAM_REG_PC" />
+          <field type = "Pointer" output = "PARAM_REG_SP" />
+          <field type = "Pointer" output = "PARAM_REG_LR" />
+          <field type = "Pointer" output = "PARAM_REG_FP" />
+          <field type = "Pointer" output = "PARAM_REG_0" />
+          <field type = "Pointer" output = "PARAM_REG_1" />
+          <field type = "Pointer" output = "PARAM_REG_2" />
+          <field type = "Pointer" output = "PARAM_REG_3" />
+          <field type = "Pointer" output = "PARAM_REG_4" />
+          <field type = "Pointer" output = "PARAM_REG_5" />
+          <field type = "Pointer" output = "PARAM_REG_6" />
+          <field type = "Pointer" output = "PARAM_REG_7" />
+          <field type = "Uint32" output = "PARAM_PC_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_PC_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_PC_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_PC_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_PC_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_PC_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_PC_MMF_NAME" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+          <field input = "PARAM_TARGET_THREAD_ID" type = "Tid2Uid" output = "PARAM_TARGET_THREAD_UID" />
+        </translations>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-Threat-Intelligence, [Win10 RS3, Win10Rs5) -->
+    <provider id = "f4e1897c-bb5d-5668-f1d8-040f4d8dd344" osversion = "[10.0.16299,10.0.17763)">
+      <event id = "11" level = "0" output = "EVENT_READVM_LOCAL">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_BYTES_COPIED" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+      <event id = "12" level = "0" output = "EVENT_WRITEVM_LOCAL">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_BYTES_COPIED" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+      <event id = "13" level = "0" output = "EVENT_READVM_REMOTE">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_BYTES_COPIED" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+      <event id = "14" level = "0" output = "EVENT_WRITEVM_REMOTE">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_BYTES_COPIED" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-Threat-Intelligence, Win10 RS5+ -->
+    <provider id = "f4e1897c-bb5d-5668-f1d8-040f4d8dd344" osversion = "[10.0.17763,)">
+      <event id = "1" level = "4" keywords = "0x4" output = "EVENT_ALLOCVM_REMOTE">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_ORIGINAL_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_ORIGINAL_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_ORIGINAL_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_REGION_SIZE" />
+          <field type = "Uint32" output = "PARAM_ALLOCATION_TYPE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+        </schema>
+        <schema version = "1">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_ORIGINAL_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_ORIGINAL_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_ORIGINAL_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_REGION_SIZE" />
+          <field type = "Uint32" output = "PARAM_ALLOCATION_TYPE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+          <field input = "PARAM_ORIGINAL_PROCESS_ID" type = "Pid2Uid" output = "PARAM_ORIGINAL_PROCESS_UID" />
+        </translations>
+      </event>
+      <event id = "2" level = "4" keywords = "0x40" output = "EVENT_PROTECTVM_REMOTE">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_ORIGINAL_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_ORIGINAL_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_ORIGINAL_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_REGION_SIZE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+          <field type = "Uint32" output = "PARAM_LAST_PROTECTION_MASK" />
+        </schema>
+        <schema version = "1">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_ORIGINAL_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_ORIGINAL_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_ORIGINAL_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_REGION_SIZE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+          <field type = "Uint32" output = "PARAM_LAST_PROTECTION_MASK" />
+          <!-- <field type = "Uint32" output = "PARAM_VA_VAD_QUERY_RESULT" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_VA_VAD_ALLOCATION_BASE" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_VA_VAD_ALLOCATION_PROTECT" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_VA_VAD_REGION_TYPE" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_VA_VAD_REGION_SIZE" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_VA_VAD_COMMIT_SIZE" /> -->
+          <!-- <field type = "UnicodeString" output = "PARAM_VA_VAD_MMF_NAME" /> -->
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+          <field input = "PARAM_ORIGINAL_PROCESS_ID" type = "Pid2Uid" output = "PARAM_ORIGINAL_PROCESS_UID" />
+        </translations>
+        <schema version = "2">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_ORIGINAL_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_ORIGINAL_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_ORIGINAL_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_REGION_SIZE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+          <field type = "Uint32" output = "PARAM_LAST_PROTECTION_MASK" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_VA_VAD_MMF_NAME" />
+        </schema>
+        <schema version = "3">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_ORIGINAL_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_ORIGINAL_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_ORIGINAL_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Uint64" output = "PARAM_REGION_SIZE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+          <field type = "Uint32" output = "PARAM_LAST_PROTECTION_MASK" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_VA_VAD_MMF_NAME" />
+          <field type = "Pointer" output = "PARAM_TARGET_ADDRESS" />
+          <field type = "Uint64" output = "PARAM_FULL_REGION_SIZE" />
+        </schema>
+      </event>
+      <event id = "3" level = "4" keywords = "0x400" output = "EVENT_MAPVIEW_REMOTE">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_VIEW_SIZE" />
+          <field type = "Uint32" output = "PARAM_ALLOCATION_TYPE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+        </schema>
+        <schema version = "1">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_VIEW_SIZE" />
+          <field type = "Uint32" output = "PARAM_ALLOCATION_TYPE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+      <event id = "4" level = "4" keywords = "0x1000" output = "EVENT_QUEUEUSERAPC_REMOTE">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_TARGET_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_ORIGINAL_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_ORIGINAL_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_ORIGINAL_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_PROTECTION" />
+          <field type = "Uint8" output = "PARAM_TARGET_THREAD_ALERTABLE" />
+          <field type = "Pointer" output = "PARAM_APC_ROUTINE" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_1" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_2" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_3" />
+          <field type = "Filetime" output = "PARAM_REAL_EVENT_TIME" />
+          <field type = "Uint32" output = "PARAM_APC_ROUTINE_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_APC_ROUTINE_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_APC_ROUTINE_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_APC_ROUTINE_VAD_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_APC_ROUTINE_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_APC_ROUTINE_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_APC_ROUTINE_VAD_MMF_NAME" />
+          <field type = "Uint32" output = "PARAM_APC_ARGUMENT_1_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_1_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_APC_ARGUMENT_1_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_APC_ARGUMENT_1_VAD_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_1_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_1_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_APC_ARGUMENT_1_VAD_MMF_NAME" />
+        </schema>
+        <schema version = "1">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_TARGET_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_ORIGINAL_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_ORIGINAL_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_ORIGINAL_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_PROTECTION" />
+          <field type = "Uint8" output = "PARAM_TARGET_THREAD_ALERTABLE" />
+          <field type = "Pointer" output = "PARAM_APC_ROUTINE" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_1" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_2" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_3" />
+          <field type = "Filetime" output = "PARAM_REAL_EVENT_TIME" />
+          <field type = "Uint32" output = "PARAM_APC_ROUTINE_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_APC_ROUTINE_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_APC_ROUTINE_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_APC_ROUTINE_VAD_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_APC_ROUTINE_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_APC_ROUTINE_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_APC_ROUTINE_VAD_MMF_NAME" />
+          <field type = "Uint32" output = "PARAM_APC_ARGUMENT_1_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_1_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_APC_ARGUMENT_1_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_APC_ARGUMENT_1_VAD_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_1_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_APC_ARGUMENT_1_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_APC_ARGUMENT_1_VAD_MMF_NAME" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+          <field input = "PARAM_TARGET_THREAD_ID" type = "Tid2Uid" output = "PARAM_TARGET_THREAD_UID" />
+          <field input = "PARAM_ORIGINAL_PROCESS_ID" type = "Pid2Uid" output = "PARAM_ORIGINAL_PROCESS_UID" />
+        </translations>
+      </event>
+      <event id = "5" level = "4" keywords = "0x4000" output = "EVENT_SETTHREADCONTEXT_REMOTE">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_TARGET_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_CONTEXT_FLAGS" />
+          <field type = "Uint16" output = "PARAM_CONTEXT_MASK" />
+          <field type = "Pointer" output = "PARAM_REG_PC" />
+          <field type = "Pointer" output = "PARAM_REG_SP" />
+          <field type = "Pointer" output = "PARAM_REG_LR" />
+          <field type = "Pointer" output = "PARAM_REG_FP" />
+          <field type = "Pointer" output = "PARAM_REG_0" />
+          <field type = "Pointer" output = "PARAM_REG_1" />
+          <field type = "Pointer" output = "PARAM_REG_2" />
+          <field type = "Pointer" output = "PARAM_REG_3" />
+          <field type = "Pointer" output = "PARAM_REG_4" />
+          <field type = "Pointer" output = "PARAM_REG_5" />
+          <field type = "Pointer" output = "PARAM_REG_6" />
+          <field type = "Pointer" output = "PARAM_REG_7" />
+          <field type = "Filetime" output = "PARAM_REAL_EVENT_TIME" />
+          <field type = "Uint32" output = "PARAM_PC_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_PC_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_PC_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_PC_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_PC_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_PC_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_PC_MMF_NAME" />
+        </schema>
+        <schema version = "1">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_TARGET_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_CONTEXT_FLAGS" />
+          <field type = "Uint16" output = "PARAM_CONTEXT_MASK" />
+          <field type = "Pointer" output = "PARAM_REG_PC" />
+          <field type = "Pointer" output = "PARAM_REG_SP" />
+          <field type = "Pointer" output = "PARAM_REG_LR" />
+          <field type = "Pointer" output = "PARAM_REG_FP" />
+          <field type = "Pointer" output = "PARAM_REG_0" />
+          <field type = "Pointer" output = "PARAM_REG_1" />
+          <field type = "Pointer" output = "PARAM_REG_2" />
+          <field type = "Pointer" output = "PARAM_REG_3" />
+          <field type = "Pointer" output = "PARAM_REG_4" />
+          <field type = "Pointer" output = "PARAM_REG_5" />
+          <field type = "Pointer" output = "PARAM_REG_6" />
+          <field type = "Pointer" output = "PARAM_REG_7" />
+          <field type = "Filetime" output = "PARAM_REAL_EVENT_TIME" />
+          <field type = "Uint32" output = "PARAM_PC_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_PC_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_PC_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_PC_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_PC_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_PC_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_PC_MMF_NAME" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+          <field input = "PARAM_TARGET_THREAD_ID" type = "Tid2Uid" output = "PARAM_TARGET_THREAD_UID" />
+        </translations>
+      </event>
+      <event id = "6" level = "4" keywords = "0x1" output = "EVENT_ALLOCVM_LOCAL">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_ORIGINAL_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_ORIGINAL_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_ORIGINAL_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_REGION_SIZE" />
+          <field type = "Uint32" output = "PARAM_ALLOCATION_TYPE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+        </schema>
+        <schema version = "1">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_ORIGINAL_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_ORIGINAL_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_ORIGINAL_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_REGION_SIZE" />
+          <field type = "Uint32" output = "PARAM_ALLOCATION_TYPE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+          <field input = "PARAM_ORIGINAL_PROCESS_ID" type = "Pid2Uid" output = "PARAM_ORIGINAL_PROCESS_UID" />
+        </translations>
+      </event>
+      <event id = "7" level = "4" keywords = "0x10" output = "EVENT_PROTECTVM_LOCAL">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_ORIGINAL_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_ORIGINAL_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_ORIGINAL_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_REGION_SIZE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+          <field type = "Uint32" output = "PARAM_LAST_PROTECTION_MASK" />
+        </schema>
+        <schema version = "1">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_ORIGINAL_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_ORIGINAL_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_ORIGINAL_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_REGION_SIZE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+          <field type = "Uint32" output = "PARAM_LAST_PROTECTION_MASK" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+          <field input = "PARAM_ORIGINAL_PROCESS_ID" type = "Pid2Uid" output = "PARAM_ORIGINAL_PROCESS_UID" />
+        </translations>
+        <schema version = "2">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_ORIGINAL_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_ORIGINAL_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_ORIGINAL_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_REGION_SIZE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+          <field type = "Uint32" output = "PARAM_LAST_PROTECTION_MASK" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_VA_VAD_MMF_NAME" />
+        </schema>
+        <schema version = "3">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_ORIGINAL_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_ORIGINAL_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_ORIGINAL_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_ORIGINAL_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Uint64" output = "PARAM_REGION_SIZE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+          <field type = "Uint32" output = "PARAM_LAST_PROTECTION_MASK" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_VA_VAD_MMF_NAME" />
+          <field type = "Pointer" output = "PARAM_TARGET_ADDRESS" />
+          <field type = "Uint64" output = "PARAM_FULL_REGION_SIZE" />
+        </schema>
+      </event>
+      <event id = "8" level = "4" keywords = "0x100" output = "EVENT_MAPVIEW_LOCAL">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_VIEW_SIZE" />
+          <field type = "Uint32" output = "PARAM_ALLOCATION_TYPE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+        </schema>
+        <schema version = "1">
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_VIEW_SIZE" />
+          <field type = "Uint32" output = "PARAM_ALLOCATION_TYPE" />
+          <field type = "Uint32" output = "PARAM_PROTECTION_MASK" />
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+      <event id = "11" level = "4" keywords = "0x10000" output = "EVENT_READVM_LOCAL">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_BYTES_COPIED" />
+        </schema>
+        <schema version = "1">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_BYTES_COPIED" />
+          <!-- <field type = "Uint32" output = "PARAM_VA_VAD_QUERY_RESULT" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_VA_VAD_ALLOCATION_BASE" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_VA_VAD_ALLOCATION_PROTECT" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_VA_VAD_REGION_TYPE" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_VA_VAD_REGION_SIZE" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_VA_VAD_COMMIT_SIZE" /> -->
+          <!-- <field type = "UnicodeString" output = "PARAM_VA_VAD_MMF_NAME" /> -->
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+        <schema version = "2">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_BYTES_COPIED" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_VA_VAD_MMF_NAME" />
+        </schema>
+      </event>
+      <event id = "12" level = "4" keywords = "0x40000" output = "EVENT_WRITEVM_LOCAL">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_BYTES_COPIED" />
+        </schema>
+        <schema version = "1">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_BYTES_COPIED" />
+          <!-- <field type = "Uint32" output = "PARAM_VA_VAD_QUERY_RESULT" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_VA_VAD_ALLOCATION_BASE" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_VA_VAD_ALLOCATION_PROTECT" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_VA_VAD_REGION_TYPE" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_VA_VAD_REGION_SIZE" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_VA_VAD_COMMIT_SIZE" /> -->
+          <!-- <field type = "UnicodeString" output = "PARAM_VA_VAD_MMF_NAME" /> -->
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+        <schema version = "2">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_BYTES_COPIED" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_VA_VAD_MMF_NAME" />
+        </schema>
+      </event>
+      <event id = "13" level = "4" keywords = "0x20000" output = "EVENT_READVM_REMOTE">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_BYTES_COPIED" />
+        </schema>
+        <schema version = "1">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_BYTES_COPIED" />
+          <!-- <field type = "Uint32" output = "PARAM_VA_VAD_QUERY_RESULT" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_VA_VAD_ALLOCATION_BASE" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_VA_VAD_ALLOCATION_PROTECT" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_VA_VAD_REGION_TYPE" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_VA_VAD_REGION_SIZE" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_VA_VAD_COMMIT_SIZE" /> -->
+          <!-- <field type = "UnicodeString" output = "PARAM_VA_VAD_MMF_NAME" /> -->
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+        <schema version = "2">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_BYTES_COPIED" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_VA_VAD_MMF_NAME" />
+        </schema>
+      </event>
+      <event id = "14" level = "4" keywords = "0x80000" output = "EVENT_WRITEVM_REMOTE">
+        <context pid = "PARAM_CALLING_PROCESS_ID" tid = "PARAM_CALLING_THREAD_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_BYTES_COPIED" />
+        </schema>
+        <schema version = "1">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_BYTES_COPIED" />
+          <!-- <field type = "Uint32" output = "PARAM_VA_VAD_QUERY_RESULT" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_VA_VAD_ALLOCATION_BASE" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_VA_VAD_ALLOCATION_PROTECT" /> -->
+          <!-- <field type = "Uint32" output = "PARAM_VA_VAD_REGION_TYPE" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_VA_VAD_REGION_SIZE" /> -->
+          <!-- <field type = "Pointer" output = "PARAM_VA_VAD_COMMIT_SIZE" /> -->
+          <!-- <field type = "UnicodeString" output = "PARAM_VA_VAD_MMF_NAME" /> -->
+        </schema>
+        <translations>
+          <field input = "PARAM_CALLING_PROCESS_ID" type = "Pid2Uid" output = "PARAM_CALLING_PROCESS_UID" />
+          <field input = "PARAM_CALLING_THREAD_ID" type = "Tid2Uid" output = "PARAM_CALLING_THREAD_UID" />
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+        <schema version = "2">
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+          <field type = "Uint32" output = "PARAM_CALLING_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_CALLING_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_CALLING_PROCESS_PROTECTION" />
+          <field type = "Uint32" output = "PARAM_CALLING_THREAD_ID" />
+          <field type = "Filetime" output = "PARAM_CALLING_THREAD_CREATE_TIME" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "Filetime" output = "PARAM_TARGET_PROCESS_CREATE_TIME" />
+          <field type = "Uint64" output = "PARAM_TARGET_PROCESS_START_KEY" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_SECTION_SIGNATURE_LEVEL" />
+          <field type = "Uint8" output = "PARAM_TARGET_PROCESS_PROTECTION" />
+          <field type = "Pointer" output = "PARAM_BASE_ADDRESS" />
+          <field type = "Pointer" output = "PARAM_BYTES_COPIED" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_QUERY_RESULT" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_ALLOCATION_BASE" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_ALLOCATION_PROTECT" />
+          <field type = "Uint32" output = "PARAM_VA_VAD_REGION_TYPE" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_REGION_SIZE" />
+          <field type = "Pointer" output = "PARAM_VA_VAD_COMMIT_SIZE" />
+          <field type = "UnicodeString" output = "PARAM_VA_VAD_MMF_NAME" />
+        </schema>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-Services, Win7+ -->
+    <provider id = "0063715b-eeda-4007-9429-ad526f62696e" osversion = "[6.1,)">
+      <event id = "105" level = "4" keywords = "0x10000" output = "EVENT_SERVICE_STATUS_CHANGED">
+        <context pid = "PARAM_TARGET_PROCESS_ID" />
+        <schema version = "0">
+          <field type = "Uint32" output = "PARAM_EXECUTION_PHASE" />
+          <field type = "Uint32" output = "PARAM_SERVICE_STATUS" />
+          <field type = "Uint32" output = "PARAM_SERVICE_START_TYPE" />
+          <field type = "Uint32" output = "PARAM_TARGET_PROCESS_ID" />
+          <field type = "UnicodeString" output = "PARAM_OBJECT_NAME" />
+          <field type = "UnicodeString" output = "PARAM_OBJECT_URL_W" />
+        </schema>
+        <translations>
+          <field input = "PARAM_TARGET_PROCESS_ID" type = "Pid2Uid" output = "PARAM_TARGET_PROCESS_UID" />
+        </translations>
+      </event>
+    </provider>
+    <!-- Microsoft-Windows-WebAuthN, Win10+ -->
+    <provider id = "3ae1ea61-c002-47fb-b06c-4022a8c98929" osversion = "[10.0.17134,)">
+      <event id = "1071" level = "4" output = "EVENT_WEBAUTHN_GET_VERSION">
+        <schema version = "0">
+          <field type = "UnicodeString" output = "PARAM_API_VERSION" />
+          <field type = "Uint32" output = "PARAM_ERROR_CODE" />
+          <field type = "Uint32" output = "PARAM_RET_STATUS" />
+        </schema>
+      </event>
+      <event id = "1003" level = "4" output = "EVENT_WEBAUTHN_CTAP_GET_ASSERTION_START">
+        <schema version = "0">
+          <field type = "Guid" output = "PARAM_TRANSACTION_ID" />
+        </schema>
+      </event>
+    </provider>
+    <!-- Kaspersky services (CR #3121941 rejected) -->
+    <!-- provider id = "E0C7E830-9147-4B29-9120-A32A31564BB6">
+    <event id = "1" level = "4" keywords = "0x10000" output = "EVENT_SYNC_MESSAGE" ignorecontext = "true">
+      <schema version = "0">
+        <field type = "Uint32" output = "PARAM_CALL_ID" />
+      </schema>
+    </event>
+  </provider -->
+  </events>
+</etw>

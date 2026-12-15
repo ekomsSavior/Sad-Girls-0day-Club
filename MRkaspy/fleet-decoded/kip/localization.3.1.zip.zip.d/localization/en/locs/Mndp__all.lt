@@ -1,0 +1,5 @@
+addr_lab_ip = 'IP address'
+addr_descr_ip = 'Controller IP address'
+addr_lab_port = 'UDP port'
+addr_descr_port = 'Network service UDP port'
+

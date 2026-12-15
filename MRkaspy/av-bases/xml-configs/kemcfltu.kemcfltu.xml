@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CFDoc xmlns="http://www.ashmanov.com/cf/1.0/">
+<Category ID="Spam" title="SPAM">
+<Category ID="Recent_Terms_UTF8" title="Spam &gt; Recent Terms UTF8">
+<Terms>
+<Term text="必須在中國唯一的檢測測試垃圾短語" strict="true" morph="none" caps="any" where="all" />
+<Term text="电 话：15914119009" strict="true" morph="none" caps="any" where="all" />
+<Term text="社 会 保 险 法》、《工 伤 保 险 条 例》实 操 应 对 策 略" strict="true" morph="none" caps="any" where="all" />
+<Term text="セックスしませんか？" strict="true" morph="none" caps="native" where="subject" />
+<Term text="發）/ ▇（嘌" strict="true" morph="none" caps="any" where="subject" />
+<Term text="小玉歩　公式メールマガジン ┃ ┃　【発行責任者】　小玉　歩 ┃　【公式ブログ" strict="true" morph="none" caps="any" where="all" />
+<Term text="すみません。口座番号、文字化けしないので教えて貰えますか？" strict="true" morph="none" caps="native" where="subject" />
+<Term text="久而久之麻木倦怠！ 新任经理全面管理技能提升训练培训帮助新任经理" strict="true" morph="none" caps="any" where="all" />
+<Term text="86154193、86154194" strict="true" morph="none" caps="any" where="all" />
+<Term text="13929577231王小姐QQ2014935964欢迎来电咨 询" strict="true" morph="none" caps="any" where="subject" />
+</Terms>
+</Category>
+</Category>
+</CFDoc>

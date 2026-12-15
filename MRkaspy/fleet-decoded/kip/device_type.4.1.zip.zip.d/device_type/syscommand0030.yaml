@@ -1,0 +1,150 @@
+# Rules for Beckhoff ADS/AMS over TCP, stack type 30
+
+device_type_detects:
+    - device_type_detect:
+        id: Beckhoff_AttemptOpenFile_SenderIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptOpenFile
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptOpenFileSucess_ReceiverIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptOpenFileSucess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptOpenFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptOpenFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptCloseFile_SenderIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptCloseFile
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptCloseFileSucess_ReceiverIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptCloseFileSucess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptCloseFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptCloseFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptWriteBlockDataToFile_SenderIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptWriteBlockDataToFile
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptWriteBlockDataToFileSucess_ReceiverIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptWriteBlockDataToFileSucess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptWriteBlockDataToFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptWriteBlockDataToFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptReadBlockDataOfFile_SenderIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptReadBlockDataOfFile
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptReadBlockDataOfFileSucess_ReceiverIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptReadBlockDataOfFileSucess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptReadBlockDataOfFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptReadBlockDataOfFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptDeleteFile_SenderIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptDeleteFile
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptDeleteFileSucess_ReceiverIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptDeleteFileSucess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptDeleteFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptDeleteFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptRenameFile_SenderIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptRenameFile
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptRenameFileSucess_ReceiverIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptRenameFileSucess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptRenameFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptRenameFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptFindFile_SenderIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptFindFile
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptFindFileSucess_ReceiverIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptFindFileSucess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Beckhoff_AttemptFindFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: BeckhoffSysCommand_AttemptFindFileFailed
+        target: receiver
+        confidence: 100
+

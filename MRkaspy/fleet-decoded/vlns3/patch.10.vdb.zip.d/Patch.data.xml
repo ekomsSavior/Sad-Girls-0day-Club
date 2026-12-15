@@ -1,0 +1,973 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patchs>
+	<Patch>
+		<ProductVersionID>71786</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>1</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>1.0</VersionAfterS>
+		<DescrS>VATG ignore os sample 1.0</DescrS>
+		<ID>10011</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71786</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>1</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>1.5</VersionAfterS>
+		<DescrS>VATG ignore os sample 1.5</DescrS>
+		<ID>10012</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71787</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>1.0</VersionAfterS>
+		<DescrS>VATG ignore os sample 1.0 x64</DescrS>
+		<ID>10013</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71787</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>1.5</VersionAfterS>
+		<DescrS>VATG ignore os sample 1.5 x64</DescrS>
+		<ID>10014</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71784</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>73.0.1</VersionAfterS>
+		<DescrS>Mozilla Firefox 73.0.1</DescrS>
+		<ID>10041</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71785</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>73.0.1</VersionAfterS>
+		<DescrS>Mozilla Firefox 73.0.1 x64</DescrS>
+		<ID>10042</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70114</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>1</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>9.4.26.1</VersionAfterS>
+		<DescrS>PostgreSQL 9.4.26.1 x32</DescrS>
+		<ID>10055</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70115</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>9.4.26.1</VersionAfterS>
+		<DescrS>PostgreSQL 9.4.26.1 x64</DescrS>
+		<ID>10056</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71789</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>91.4.548</VersionAfterS>
+		<DescrS>Dropbox KSC 91.4.548</DescrS>
+		<ID>10061</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71793</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>92.4.382</VersionAfterS>
+		<DescrS>Dropbox KSC 92.4.382</DescrS>
+		<ID>10107</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71671</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>6.3.5.2</VersionAfterS>
+		<DescrS>LibreOffice 6.3.5.2</DescrS>
+		<ID>10133</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71672</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>6.3.5.2</VersionAfterS>
+		<DescrS>LibreOffice 6.3.5.2 x64</DescrS>
+		<ID>10134</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71681</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>6.3.5.2</VersionAfterS>
+		<DescrS>LibreOfficeHelpPack 6.3.5.2</DescrS>
+		<ID>10135</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71682</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>6.3.5.2</VersionAfterS>
+		<DescrS>LibreOfficeHelpPack 6.3.5.2 x64</DescrS>
+		<ID>10136</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71799</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>93.4.273</VersionAfterS>
+		<DescrS>Dropbox KSC 93.4.273</DescrS>
+		<ID>10197</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71801</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>94.4.384</VersionAfterS>
+		<DescrS>Dropbox KSC 94.4.384</DescrS>
+		<ID>10230</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71796</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>74.0.1</VersionAfterS>
+		<DescrS>Mozilla Firefox 74.0.1</DescrS>
+		<ID>10231</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71797</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>74.0.1</VersionAfterS>
+		<DescrS>Mozilla Firefox 74.0.1 x64</DescrS>
+		<ID>10234</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71769</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>80.0.3987.163</VersionAfterS>
+		<DescrS>Google Chrome 80.0.3987.163</DescrS>
+		<ID>10238</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71771</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>80.0.3987.163</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 80.0.3987.163</DescrS>
+		<ID>10240</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71772</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>80.0.3987.163</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 80.0.3987.163 x64</DescrS>
+		<ID>10241</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71776</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>80.0.3987.163</VersionAfterS>
+		<DescrS>Google Chrome 80.0.3987.163 x64</DescrS>
+		<ID>10245</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71806</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>75.0</VersionAfterS>
+		<DescrS>Mozilla Firefox 75.0</DescrS>
+		<ID>10261</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71807</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>75.0</VersionAfterS>
+		<DescrS>Mozilla Firefox 75.0 x64</DescrS>
+		<ID>10264</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71819</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>6.69.126</VersionAfterS>
+		<DescrS>SetPoint x64 6.69.126</DescrS>
+		<ID>10280</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71820</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>17</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>6.69.126</VersionAfterS>
+		<DescrS>SetPoint x32 6.69.126</DescrS>
+		<ID>10281</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71830</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>95.4.441</VersionAfterS>
+		<DescrS>Dropbox KSC 95.4.441</DescrS>
+		<ID>10329</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70984</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>306</Flag>
+		<VersionAfterS>9.7.2.29539</VersionAfterS>
+		<DescrS>Foxit Reader 9.7.2.29539</DescrS>
+		<ID>10332</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71838</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>96.4.172</VersionAfterS>
+		<DescrS>Dropbox KSC 96.4.172</DescrS>
+		<ID>10413</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71824</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>2.7.1.108</VersionAfterS>
+		<DescrS>OpenVPN2 2.7.1.108</DescrS>
+		<ID>10414</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71808</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>81.0.4044.138</VersionAfterS>
+		<DescrS>Google Chrome 81.0.4044.138</DescrS>
+		<ID>10423</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71810</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>81.0.4044.138</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 81.0.4044.138</DescrS>
+		<ID>10425</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71811</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>81.0.4044.138</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 81.0.4044.138 x64</DescrS>
+		<ID>10426</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71815</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>81.0.4044.138</VersionAfterS>
+		<DescrS>Google Chrome 81.0.4044.138 x64</DescrS>
+		<ID>10430</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71839</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>76.0.1</VersionAfterS>
+		<DescrS>Mozilla Firefox 76.0.1</DescrS>
+		<ID>10442</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71840</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>76.0.1</VersionAfterS>
+		<DescrS>Mozilla Firefox 76.0.1 x64</DescrS>
+		<ID>10443</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71845</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>97.4.467</VersionAfterS>
+		<DescrS>Dropbox KSC 97.4.467</DescrS>
+		<ID>10461</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71702</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>8.5</VersionAfterS>
+		<DescrS>Apple Application Support 8.5</DescrS>
+		<ID>10526</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71703</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>8.5</VersionAfterS>
+		<DescrS>Apple Application Support 8.5 x64</DescrS>
+		<ID>10527</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71695</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>17</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>13.5.1.2</VersionAfterS>
+		<DescrS>Apple Mobile Device Support 13.5.1.2 x32</DescrS>
+		<ID>10528</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71696</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>13.5.1.2</VersionAfterS>
+		<DescrS>Apple Mobile Device Support 13.5.1.2 x64</DescrS>
+		<ID>10529</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71671</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>6.3.6.2</VersionAfterS>
+		<DescrS>LibreOffice 6.3.6.2</DescrS>
+		<ID>10537</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71672</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>6.3.6.2</VersionAfterS>
+		<DescrS>LibreOffice 6.3.6.2 x64</DescrS>
+		<ID>10538</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71681</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>6.3.6.2</VersionAfterS>
+		<DescrS>LibreOfficeHelpPack 6.3.6.2</DescrS>
+		<ID>10539</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71682</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>6.3.6.2</VersionAfterS>
+		<DescrS>LibreOfficeHelpPack 6.3.6.2 x64</DescrS>
+		<ID>10540</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71824</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>2.7.1.110</VersionAfterS>
+		<DescrS>OpenVPN2 2.7.1.110</DescrS>
+		<ID>10551</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71861</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>98.4.158</VersionAfterS>
+		<DescrS>Dropbox KSC 98.4.158</DescrS>
+		<ID>10555</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71862</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>8</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>6.4.4.2</VersionAfterS>
+		<DescrS>LibreOfficeHelpPack 6.4.4.2</DescrS>
+		<ID>10569</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71863</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>8</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>6.4.4.2</VersionAfterS>
+		<DescrS>LibreOfficeHelpPack 6.4.4.2 x64</DescrS>
+		<ID>10570</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71864</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>77.0.1</VersionAfterS>
+		<DescrS>Mozilla Firefox 77.0.1</DescrS>
+		<ID>10578</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71865</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>77.0.1</VersionAfterS>
+		<DescrS>Mozilla Firefox 77.0.1 x64</DescrS>
+		<ID>10579</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71868</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>99.4.501</VersionAfterS>
+		<DescrS>Dropbox KSC 99.4.501</DescrS>
+		<ID>10636</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>18736</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>9.73</VersionAfterS>
+		<DescrS>UltraISO 9.73</DescrS>
+		<ID>10644</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71846</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>83.0.4103.116</VersionAfterS>
+		<DescrS>Google Chrome 83.0.4103.116</DescrS>
+		<ID>10645</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71848</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>83.0.4103.116</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 83.0.4103.116</DescrS>
+		<ID>10647</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71849</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>83.0.4103.116</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 83.0.4103.116 x64</DescrS>
+		<ID>10648</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71853</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>83.0.4103.116</VersionAfterS>
+		<DescrS>Google Chrome 83.0.4103.116 x64</DescrS>
+		<ID>10652</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71867</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>100.4.409</VersionAfterS>
+		<DescrS>Dropbox KSC 100.4.409</DescrS>
+		<ID>10668</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>67533</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>5.91.0</VersionAfterS>
+		<DescrS>WinRAR 5.91.0</DescrS>
+		<ID>10687</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>68907</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>5.91.0</VersionAfterS>
+		<DescrS>WinRAR 5.91.0 x64</DescrS>
+		<ID>10688</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71874</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>1.1</VersionAfterS>
+		<DescrS>VATG important update sample 1.1</DescrS>
+		<ID>10699</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71874</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>1.5</VersionAfterS>
+		<DescrS>VATG important update sample 1.5</DescrS>
+		<ID>10700</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71858</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>8</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>6.4.5.2</VersionAfterS>
+		<DescrS>LibreOffice 6.4.5.2</DescrS>
+		<ID>10703</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71859</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>8</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>6.4.5.2</VersionAfterS>
+		<DescrS>LibreOffice 6.4.5.2 x64</DescrS>
+		<ID>10704</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71862</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>6.4.5.2</VersionAfterS>
+		<DescrS>LibreOfficeHelpPack 6.4.5.2</DescrS>
+		<ID>10705</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71863</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>6.4.5.2</VersionAfterS>
+		<DescrS>LibreOfficeHelpPack 6.4.5.2 x64</DescrS>
+		<ID>10706</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71877</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>101.4.434</VersionAfterS>
+		<DescrS>Dropbox KSC 101.4.434</DescrS>
+		<ID>10724</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71872</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>78.0.2</VersionAfterS>
+		<DescrS>Mozilla Firefox 78.0.2</DescrS>
+		<ID>10731</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71873</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>78.0.2</VersionAfterS>
+		<DescrS>Mozilla Firefox 78.0.2 x64</DescrS>
+		<ID>10732</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71565</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>1</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>6.0.24</VersionAfterS>
+		<DescrS>Oracle VirtualBox 6.0.24</DescrS>
+		<ID>10758</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71022</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>5.2.44</VersionAfterS>
+		<DescrS>Oracle VirtualBox 5.2.44</DescrS>
+		<ID>10782</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71890</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>102.4.431</VersionAfterS>
+		<DescrS>Dropbox KSC 102.4.431</DescrS>
+		<ID>10790</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71891</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>79.0</VersionAfterS>
+		<DescrS>Mozilla Firefox 79.0</DescrS>
+		<ID>10811</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71892</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>79.0</VersionAfterS>
+		<DescrS>Mozilla Firefox 79.0 x64</DescrS>
+		<ID>10814</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>18736</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>9.75</VersionAfterS>
+		<DescrS>UltraISO 9.75</DescrS>
+		<ID>10829</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71702</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>8.6</VersionAfterS>
+		<DescrS>Apple Application Support 8.6</DescrS>
+		<ID>10830</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71703</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>8.6</VersionAfterS>
+		<DescrS>Apple Application Support 8.6 x64</DescrS>
+		<ID>10831</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71896</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>103.4.383</VersionAfterS>
+		<DescrS>Dropbox KSC 103.4.383</DescrS>
+		<ID>10834</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71900</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>104.4.175</VersionAfterS>
+		<DescrS>Dropbox KSC 104.4.175</DescrS>
+		<ID>10884</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71858</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>6.4.6.2</VersionAfterS>
+		<DescrS>LibreOffice 6.4.6.2</DescrS>
+		<ID>10890</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71859</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>6.4.6.2</VersionAfterS>
+		<DescrS>LibreOffice 6.4.6.2 x64</DescrS>
+		<ID>10891</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70510</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>1</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>9.5.23.1</VersionAfterS>
+		<DescrS>PostgreSQL 9.5.23.1</DescrS>
+		<ID>10907</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71468</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>9.5.23.1</VersionAfterS>
+		<DescrS>PostgreSQL 9.5.23.1 x64</DescrS>
+		<ID>10908</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71880</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>84.0.4147.135</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 84.0.4147.135</DescrS>
+		<ID>10915</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71881</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>84.0.4147.135</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 84.0.4147.135 x64</DescrS>
+		<ID>10916</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71878</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>84.0.4147.135</VersionAfterS>
+		<DescrS>Google Chrome 84.0.4147.135</DescrS>
+		<ID>10923</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71885</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>84.0.4147.135</VersionAfterS>
+		<DescrS>Google Chrome 84.0.4147.135 x64</DescrS>
+		<ID>10926</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71667</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>68.12.0</VersionAfterS>
+		<DescrS>Mozilla Firefox ESR 68.12.0</DescrS>
+		<ID>10936</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71668</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>68.12.0</VersionAfterS>
+		<DescrS>Mozilla Firefox ESR 68.12.0 x64</DescrS>
+		<ID>10937</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>67957</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>24.8.0</VersionAfterS>
+		<DescrS>Mozilla Firefox ESR 24.8.0</DescrS>
+		<ID>10960</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>68014</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>1</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>17.0.10</VersionAfterS>
+		<DescrS>Mozilla Firefox ESR 17.0.10</DescrS>
+		<ID>10969</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>69280</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>31.8.0</VersionAfterS>
+		<DescrS>Mozilla Firefox ESR 31.8.0</DescrS>
+		<ID>10971</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70252</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>38.8.0</VersionAfterS>
+		<DescrS>Mozilla Firefox ESR 38.8.0</DescrS>
+		<ID>10973</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>68007</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>1</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>10.0.0</VersionAfterS>
+		<DescrS>Mozilla Firefox ESR 10.0.0</DescrS>
+		<ID>10975</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71907</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>80.0.1</VersionAfterS>
+		<DescrS>Mozilla Firefox 80.0.1</DescrS>
+		<ID>10978</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71908</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>80.0.1</VersionAfterS>
+		<DescrS>Mozilla Firefox 80.0.1 x64</DescrS>
+		<ID>10979</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71674</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>68.12.0</VersionAfterS>
+		<DescrS>Mozilla Thunderbird 68.12.0</DescrS>
+		<ID>10991</ID>
+	</Patch>
+</Patchs>

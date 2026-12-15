@@ -1,0 +1,34 @@
+! KL ADB processed on 2026-08-24 11:31 build 20260824.2
+! WDPA locally created hidden subscription
+! i.e. Postfix
+! Licence: KL Proprietary
+[Adblock Plus 2.0]
+! KL exceptions rule
+@@$document,domain=whims.com.hk|viruslistjp.com|viruslist.com|threatpost.ru|threatpost.com|thinksecurityguide.com|shop.nts.com.vn|shop.kltec.kr|securelist.ru|securelist.pl|securelist.lat|securelist.it|securelist.fr|securelist.com|safertomorrow.online|newsroom.kaspersky.eu|kltec.kr|kasperskystore.jp|kasperskyracingasia.com|kasperskypartners.com|kasperskylabs.jp|kasperskykorner.com|kasperskyestore.co.kr|kasperskyasia.com|kasperskyamericas.com|kaspersky.ua|kaspersky.se|kaspersky.ru|kaspersky.ro|kaspersky.pt|kaspersky.pl|kaspersky.nl|kaspersky.kz|kaspersky.it|kaspersky.ie|kaspersky.hu|kaspersky.gr|kaspersky.fr|kaspersky.fi|kaspersky.es|kaspersky.dk|kaspersky.de|kaspersky.com.vn|kaspersky.com.tw|kaspersky.com.tr|kaspersky.com.sg|kaspersky.com.ph|kaspersky.com.my|kaspersky.com.mx|kaspersky.com.hk|kaspersky.com.cn|kaspersky.com.br|kaspersky.com.au|kaspersky.com|kaspersky.co.za|kaspersky.co.uk|kaspersky.co.th|kaspersky.co.kr|kaspersky.co.jp|kaspersky.co.in|kaspersky.co.id|kaspersky.ca|kaspersky.be|kaspersky.ae|kaspersky-tanks.ru|kaspersky-sea.com|kaspersky-labs.com|kaspersky-cyberstat.com|kasotech.com|kas.pr|kaba365.com|k-asap.uz|k-asap.ru|k-asap.kz|k-asap.eu|k-asap.com|hkishop.com|getsysteminfo.com|estore-kaspersky.weblink.com.tw|buykaspersky.com.au|antivirus365.net|2c.hk
+! Postfix-ADB
+! ******************************************
+! *		Added by Konstantin Ignatev		   *
+! *****************************************
+! content.rbc.medialand.ru/google
+! content.rbc.medialand.ru/adblock
+! pagead2.googlesyndication.com/pagead
+! content.rbc.medialand.ru/global
+gotogirlzzz.com/image/73155403296966241850735576338968279355
+@@||fs.to^$elemhide
+@@||vk.com/ads_rotate.php?$xmlhttprequest,domain=vk.com
+!@@||ad.mail.ru/adq^$image,domain=vk.com
+!@@||ad.mail.ru^$domain=vk.com
+! bugs reported
+cdn.skycdnhost.com
+@@||tns-counter.ru$domain=vk.com
+@@||vk.com/ads_light.php?$xmlhttprequest,domain=vk.com
+! *****************************************
+! *		   Added by Flavio Negrini	      *
+! ****************************************
+@@||wi-fi.ru$generichide
+@@||vmet.ro$generichide
+! ***********************************************
+! *		End of Flavio Negrini's part			*
+! **********************************************
+! end of postfix!
+! KL ADB EOF 2026-08-24 11:31 build 20260824.2

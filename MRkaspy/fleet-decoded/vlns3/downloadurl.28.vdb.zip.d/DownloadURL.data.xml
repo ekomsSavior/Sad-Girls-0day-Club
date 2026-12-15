@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadURLs>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>28325</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>NULL</UrlS>
+		<SHA256>083e7911712589e68084c87c6a843bd66d67cf0ead499761d6262cfd14312122</SHA256>
+		<ID>28144</ID>
+		<Size>5882880</Size>
+	</DownloadURL>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>28326</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://download.radmin.com/download/files/Radmin_Viewer_3.5.2.1_RU.msi</UrlS>
+		<SHA256>40acb989844db046bd91d21bae4253f8c911677e0769a807e377769a58ba7ed8</SHA256>
+		<ID>28145</ID>
+		<Size>5103104</Size>
+	</DownloadURL>
+</DownloadURLs>

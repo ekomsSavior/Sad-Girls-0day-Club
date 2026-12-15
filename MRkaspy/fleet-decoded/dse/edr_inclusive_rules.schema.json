@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "inclusiveRules": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "eventType": {
+                "type": "string",
+                "enum": [
+                  "File Read"
+                ],
+                "title": "File Read event filter"
+              },
+              "filters": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string",
+                  "title": "FileFullname"
+                }
+              }
+            },
+            "required": [
+              "eventType",
+              "filters"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "eventType": {
+                "type": "string",
+                "enum": [
+                  "Process Access"
+                ],
+                "title": "Process Access event filter"
+              },
+              "filters": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string",
+                  "title": "TargetProcessFileFullname"
+                }
+              }
+            },
+            "required": [
+              "eventType",
+              "filters"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "eventType": {
+                "type": "string",
+                "enum": [
+                  "Windows Event Log"
+                ],
+                "title": "Windows Event Log event filter"
+              },
+              "filters": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "eventId": {
+                      "type": "integer",
+                      "title": "SystemLogEventId"
+                    },
+                    "providerName": {
+                      "type": "string",
+                      "title": "SystemLogProviderName"
+                    },
+                    "logName": {
+                      "type": "string",
+                      "title": "SystemLogChannelName"
+                    },
+                    "omitQualifiers": {
+                      "type": "boolean",
+                      "title": "OmitQualifiers"
+                    }
+                  },
+                  "anyOf": [
+                    {
+                      "required": [
+                        "providerName"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "logName"
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            "required": [
+              "eventType",
+              "filters"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "inclusiveRules"
+  ]
+}

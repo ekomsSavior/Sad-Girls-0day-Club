@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Records>
+	<Record>
+		<ID>1</ID>
+		<NameS>VLC</NameS>
+	</Record>
+	<Record>
+		<ID>2</ID>
+		<NameS>IDM</NameS>
+	</Record>
+	<Record>
+		<ID>4</ID>
+		<NameS>AdvancedSystemCare</NameS>
+	</Record>
+	<Record>
+		<ID>5</ID>
+		<NameS>KometaLaunchPanel</NameS>
+	</Record>
+	<Record>
+		<ID>9</ID>
+		<NameS>Vapm test system IA</NameS>
+	</Record>
+</Records>

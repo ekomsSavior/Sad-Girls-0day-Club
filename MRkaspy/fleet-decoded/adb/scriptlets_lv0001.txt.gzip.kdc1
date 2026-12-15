@@ -1,0 +1,5 @@
+liepajniekiem.lv##+js(nano-setInterval-booster.js)
+!kl_scriptletV2:liepajniekiem.lv##+js(set.js,window.LIEPAJNIEKIEM_ADBLOCK,null)
+!kl_scriptletV2:liepajniekiem.lv##+js(set.js,window.LIEPAJNIEKIEM_ADBLOCK_COUNTER,999)
+!kl_scriptletV2:liepajniekiem.lv##+js(set.js,window.LIEPAJNIEKIEM_HAS_ADBLOCK,0)
+!kl_scriptletV3:liepajniekiem.lv##+js(set.js,window.liepajniekiemStats.event,function() {})

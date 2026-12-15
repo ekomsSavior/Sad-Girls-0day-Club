@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DetectFiles>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>firefox.exe</NameS>
+		<ProductS>Firefox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19098</ProductVersionID>
+		<ID>33086</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>firefox.exe</NameS>
+		<ProductS>Firefox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19100</ProductVersionID>
+		<ID>33088</ID>
+		<DescriptionS>Firefox</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>1120</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>firefox.exe</NameS>
+		<ProductS>Firefox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19144</ProductVersionID>
+		<ID>33110</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>33285</ProductVersionID>
+		<ID>33364</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Google Inc.</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>chrome.exe</NameS>
+		<ProductS>Google Chrome</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>33056</ProductVersionID>
+		<ID>33971</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+</DetectFiles>

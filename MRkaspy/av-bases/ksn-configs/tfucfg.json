@@ -1,0 +1,1956 @@
+{
+  "campaign": [
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "en"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "f3804457-a80d-173f-7b6b-510094d3c562",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/en/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "en-AU"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "e7a575e0-61a0-0d33-4623-16c10fc4a84b",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/en-AU/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "en-CA"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "3b94515b-03ee-dd35-5fab-db1824f45b60",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/en-CA_fr-CA/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "en-EE"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "c65b125e-752d-347c-4b28-d26200cbff4c",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/et-EE_ru-EE_en-EE/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "en-HK"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "66cf2d8a-ed94-1797-f1b5-00a25cd632f5",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/en-HK_zh-Hant-HK/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "en-IL"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "79cb27a4-85ea-e617-4262-bc57d028adeb",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/en-IL/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "en-LT"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "120aaa07-8257-f035-0151-78a621f8b69a",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/lt-LT_ru-LT_en-LT/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "en-LV"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "32b474f8-359d-8be8-02d5-d73ceddfd2c1",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/lv-LV_ru-LV_en-LV/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "en-US"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "17890d24-108e-d8ce-5a04-771e1e566648",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/en-US_es-US/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "es-US"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "9351d989-139c-7ba9-c6a5-4b9b9bdd04a2",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/en-US_es-US/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "et-EE"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "4ffd25fa-e6f0-623c-5161-d8c7c17c9f8d",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/et-EE_ru-EE_en-EE/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "fr-CA"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "33064d11-4336-b0ac-6126-f176d3aa7512",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/en-CA_fr-CA/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "id-ID"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "f27dadfc-eb93-173d-4e22-2fee66379f79",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/_14d1cef00943c98cc88ca98da147a6e2/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "lt-LT"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "b280da68-7340-3607-4dc3-bfc8bc037a97",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/lt-LT_ru-LT_en-LT/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "lv-LV"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "5f1fe8fd-3855-f1bc-2116-5190c1343cbb",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/lv-LV_ru-LV_en-LV/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "ru-EE"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "42e0a1c2-f1b6-fcce-a2a6-80eec2895e47",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/et-EE_ru-EE_en-EE/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "ru-LT"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "916fd413-1cd1-214d-2c0e-17702c8e466c",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/lt-LT_ru-LT_en-LT/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "ru-LV"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "5474b6e1-aa9f-e9c5-8c04-28fd1f244721",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/lv-LV_ru-LV_en-LV/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "ru-RU"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "79ebc4cf-3b45-5fe9-4a6c-481ea672c87c",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/ru-RU/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "zh-Hant-HK"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "46f2a571-5f9f-89a9-0611-36f2340e314a",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/en-HK_zh-Hant-HK/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "cs-CZ"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "d349c4e0-2b7d-7350-cc06-8ab6241e54d9",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/cs-CZ/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "pt-PT"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "46bccd47-efc2-0970-5268-af22258768fb",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/pt-PT/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "pl-PL"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "a6431b17-2c9b-0125-5c4a-8f9ad6825229",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/pl-PL/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "el-GR"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "f0c7b305-f66a-a12d-ad24-c93248eec4c2",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/el-GR/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "hu-HU"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "d5afa6f5-173e-7ac9-3192-52f82449d7c7",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/hu-HU/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "ro-RO"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "e3730589-adc0-75d5-7c07-051985a3263d",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/ro-RO/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "en-MY"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "80073f2c-50d7-d00b-4b3c-5e4a1d7f0369",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/en-MY/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "ko-KR"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "3d53f7b3-4640-8281-d070-516152bd6bfa",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/_14d1cef00943c98cc88ca98da147a6e2/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "th-TH"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "0aee77b3-ffd5-02c3-d72c-6ee2eb9790ab",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/_14d1cef00943c98cc88ca98da147a6e2/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "da-DK"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "1fbcc177-7f46-7807-e5cd-a1668543a482",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/da-DK/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "vi-VN"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "a8a04fd6-b162-ad01-724e-b435bf5a5e94",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/vi-VN/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "fi-FI"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "2b5fc159-9a62-4173-d235-eb2a96b30c31",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/fi-FI/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "sr-Cyrl-RS"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "cd68a338-4492-a057-d8d9-081432831d71",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/sr-Cyrl-RS_sr-Latn-RS/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "sr-Latn-RS"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "00e1fe83-d524-761e-462e-05554339e372",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/sr-Cyrl-RS_sr-Latn-RS/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "nb-NO"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "5b4a214b-aafc-a683-77ba-27ef91c99768",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/nb-NO/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "bg-BG"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "e25d171d-f737-be0f-332e-68e118c50412",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/bg-BG/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "zh-Hant-TW"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "b2b0ec02-ae1a-a785-c1b2-245ee88b9f8c",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/_14d1cef00943c98cc88ca98da147a6e2/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "es-MX"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "d6af0f78-8187-8ab3-349e-b25e08032b87",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/es-MX/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "tr-TR"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "4a782590-bbb8-2b0a-fb24-5cec3014edcb",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/tr-TR/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "fr-FR"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "286245ed-48a2-1cc2-d03e-b95b1cd63834",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/fr-FR/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "en-GB"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "29e7f6b9-9520-c03c-efc3-1c29d4f8539c",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/en-GB/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "de-DE"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "5c325812-589e-ff8a-4bf3-75cc37d53d24",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/de-DE/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "it-IT"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "849dbff2-6306-1672-aef3-69f077dd3b84",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/it-IT/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "pt-BR"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "cb2f8529-f303-3153-c9cb-604984777f41",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/pt-BR/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "nl-NL"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "1c3bc9af-0186-11fd-566d-7c8212c19fe0",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/nl-NL_fr-BE_de-LU/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "fr-BE"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "56fd4577-f9db-8a44-d719-5112f9d3c361",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/nl-NL_fr-BE_de-LU/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "es-ES"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "34a91c74-1afe-da42-fc5f-d5950b50762f",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/es-ES/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "ja-JP"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "3b6e7a8f-a9bf-0b69-f836-7af5bf3071ac",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/_14d1cef00943c98cc88ca98da147a6e2/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "sv-SE"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "928b35e9-0ea9-6460-4520-a034488da27f",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/sv-SE/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "fr-ZA"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "e01b96ec-26e1-c68d-5931-3a0ae553bdb4",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/fr-ZA/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "pt-ZA"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "136b6ffa-1ed1-479d-6211-89e62dc051c5",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/en-ZA_pt-ZA/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "en-ZA"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "0fd59395-9a88-faf4-2d19-21faf1ca8a6c",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/en-ZA_pt-ZA/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "de-CH"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "cab07cf8-0645-5f83-5e51-805accb8c023",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/de-CH_fr-CH_it-CH/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "fr-CH"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "eb4c9c5c-4692-2473-d37d-b5a936069ce6",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/de-CH_fr-CH_it-CH/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "it-CH"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "8208c812-8d6f-ae4b-6fc5-dca1a3101e25",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/de-CH_fr-CH_it-CH/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "de-LU"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "44bd378f-76c4-ecdf-5393-51ac36806b59",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/nl-NL_fr-BE_de-LU/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "en-AE"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "082e5fe5-670b-d334-e5b7-20ebae002da1",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/en-AE_ar-AE/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "ar-AE"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "688d20e7-2c1f-2a0d-ef5a-e6c5533ccfb4",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/en-AE_ar-AE/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "en-US-xnotgdpr"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "e64a9138-4b22-dc1f-fce6-2fe6cb1dde08",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/en-US-xnotgdpr_es-US-xnotgdpr/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "es-US-xnotgdpr"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "355d0794-f107-c1ed-bf28-c6d5cbec0f86",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/en-US-xnotgdpr_es-US-xnotgdpr/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    },
+    {
+      "filter": [
+        {
+          "name": "Localization",
+          "val": "ru-UN"
+        },
+        {
+          "name": "ProductType",
+          "val": "ksde"
+        },
+        {
+          "name": "ProductVersionMin",
+          "val": "21.0.44.1537"
+        },
+        {
+          "name": "ProductVersionMax",
+          "val": "21.25.7.504"
+        },
+        {
+          "name": "OsVersionMin",
+          "val": "6.1.7601.0"
+        }
+      ],
+      "vercheck": {
+        "applicationId": 1816,
+        "applicationVersion": "21.26.4.406",
+        "contentId": "5bc07e23-0d84-179c-44e6-282bcd4c29d3",
+        "distributiveDownloadUrl": "https://tfu.s.kaspersky-labs.com/ru-UN/KSDE/21.26.4.406/startup.bin",
+        "internalProductName": "VPN",
+        "showMessageInDays": 1
+      }
+    }
+  ]
+}

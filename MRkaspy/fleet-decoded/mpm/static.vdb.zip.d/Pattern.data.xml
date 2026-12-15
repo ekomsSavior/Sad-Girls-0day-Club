@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patterns>
+	<Pattern>
+		<RecordID>1</RecordID>
+		<PatternS>EngineVersion=&quot;1.8.0.0&quot;MSAA:Window{Pane{Button(){push}Button()Text{}Pane{Text{}Text{}}}}MSAA:Window{Pane{Button()Button(){push}Button()Text{}Text{}Text{}Text{}Text{}Pane{Text{}RadioButton()RadioButton()}}}MSAA:Window{Pane{Button()Button()Button()Text{}Pane{Text{}Text{}CheckBox(){off}Button()}}}MSAA:Window{Pane{Button()Button(){push}Button()Text{}Pane{Text{}Text{}CheckBox()Button()}}}</PatternS>
+		<ID>1</ID>
+		<ProcessNameS>NULL</ProcessNameS>
+	</Pattern>
+	<Pattern>
+		<RecordID>2</RecordID>
+		<PatternS>EngineVersion=&quot;1.8.0.0&quot;MSAA:Window{Pane{Button(){push}Button()Text{Pane{Text{}Text{}Text{}Text{}}}}}MSAA:Window{Pane{Button()Button()Button()Text{Pane{Window{Edit()}CheckBox(){on}}}}}MSAA:Window{Pane{Button()Button(){push}Button()Text{Pane{Window{Edit()}CheckBox()}}}}MSAA:Window{Pane{Button()Button(){push}Button()Text{Pane{Text{}Text{}Text{}Button()CheckBox()}}}}MSAA:Window{Pane{Button()Button(){push}Button()Text{Pane{Text{}}}}}MSAA:Window{Pane{Button()Button(){push}Button()Text{Pane{Text(text=&quot;.*Internet Download.*&quot;){}Text{}Text{}}}}}</PatternS>
+		<ID>2</ID>
+		<ProcessNameS>IDM1\.tmp</ProcessNameS>
+	</Pattern>
+	<Pattern>
+		<RecordID>2</RecordID>
+		<PatternS>EngineVersion=&quot;1.8.0.0&quot;MSAA:Window{Pane{Button()Button(){push}Text{}}}</PatternS>
+		<ID>4</ID>
+		<ProcessNameS>IDMan\.exe</ProcessNameS>
+	</Pattern>
+	<Pattern>
+		<RecordID>4</RecordID>
+		<PatternS>EngineVersion=&quot;1.8.0.0&quot;Native:Pane{Pane{Pane{Pane{Pane[14%,92%]{}}}}}</PatternS>
+		<ID>5</ID>
+		<ProcessNameS>asc\.exe</ProcessNameS>
+	</Pattern>
+	<Pattern>
+		<RecordID>2</RecordID>
+		<PatternS>EngineVersion=&quot;1.8.0.0&quot;MSAA:Window{Pane{Button(){push}Text{}Text{}}}</PatternS>
+		<ID>6</ID>
+		<ProcessNameS>IDMan\.exe</ProcessNameS>
+	</Pattern>
+	<Pattern>
+		<RecordID>5</RecordID>
+		<PatternS>EngineVersion=&quot;1.8.0.0&quot;MSAA:Window{Pane{Button(){push}Button()Text{}}}</PatternS>
+		<ID>7</ID>
+		<ProcessNameS>panelremove\.exe</ProcessNameS>
+	</Pattern>
+	<Pattern>
+		<RecordID>9</RecordID>
+		<PatternS>EngineVersion=&quot;1.8.0.0&quot;MSAA:AnyLevel{Button(text=&quot;[ОоOo][КкKk]&quot;){push}Button()Text{}}</PatternS>
+		<ID>8</ID>
+		<ProcessNameS></ProcessNameS>
+	</Pattern>
+</Patterns>

@@ -1,0 +1,731 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DetectPatchWindows>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>7-Zip [\d\.]+ Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71572</ProductVersionID>
+		<ID>1</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>7-Zip [\d\.]+ Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71573</ProductVersionID>
+		<ID>2</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Apache Tomcat Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>49729</ProductVersionID>
+		<ID>10</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Apache Tomcat Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>69764</ProductVersionID>
+		<ID>11</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Apache Tomcat Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>70712</ProductVersionID>
+		<ID>12</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Apache Tomcat Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71002</ProductVersionID>
+		<ID>13</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>CCleaner v[\d\.]+ Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>69796</ProductVersionID>
+		<ID>15</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>WixStdBA</ClassName>
+		<TitleRegex>Cyberduck Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71818</ProductVersionID>
+		<ID>16</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>SunAwtFrame</ClassName>
+		<TitleRegex>Setup - DbVisualizer [\d\.]+</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71826</ProductVersionID>
+		<ID>17</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>SunAwtFrame</ClassName>
+		<TitleRegex>Setup - DbVisualizer [\d\.]+</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71825</ProductVersionID>
+		<ID>18</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Dropbox Installer</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71934</ProductVersionID>
+		<ID>20</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>TSelectLanguageForm</ClassName>
+		<TitleRegex>Select Setup Language</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71410</ProductVersionID>
+		<ID>21</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Electrum </TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71875</ProductVersionID>
+		<ID>22</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>FastStone Image Viewer [\d\.]+ Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71601</ProductVersionID>
+		<ID>27</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Progress Telerik Fiddler: License Agreement</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71001</ProductVersionID>
+		<ID>28</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Foxit Reader Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71842</ProductVersionID>
+		<ID>29</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>TWizardForm</ClassName>
+		<TitleRegex>Git [\d\.]+ Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71488</ProductVersionID>
+		<ID>33</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>TWizardForm</ClassName>
+		<TitleRegex>Setup - Git LFS version [\d\.]+</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71498</ProductVersionID>
+		<ID>35</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Установка Gpg4win</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>70995</ProductVersionID>
+		<ID>36</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>TSelectLanguageForm</ClassName>
+		<TitleRegex>Select Setup Language</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>18358</ProductVersionID>
+		<ID>44</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>TSelectLanguageForm</ClassName>
+		<TitleRegex>Select Setup Language</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>68719</ProductVersionID>
+		<ID>45</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Mozilla Thunderbird Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71888</ProductVersionID>
+		<ID>47</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Installer Language</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>70731</ProductVersionID>
+		<ID>48</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Installer Language</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>70730</ProductVersionID>
+		<ID>49</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>Oracle VM VirtualBox [\d\.]+ Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71754</ProductVersionID>
+		<ID>53</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>TWizardForm</ClassName>
+		<TitleRegex>Setup - PDF24 Creator [\d\.]+</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71822</ProductVersionID>
+		<ID>54</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Installer Language</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>18500</ProductVersionID>
+		<ID>55</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Installer Language</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>70996</ProductVersionID>
+		<ID>57</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>os::Window::Dialog</ClassName>
+		<TitleRegex>VNC Server Installer</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71037</ProductVersionID>
+		<ID>59</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>os::Window::Dialog</ClassName>
+		<TitleRegex>VNC Viewer Installer</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>70760</ProductVersionID>
+		<ID>60</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>.*</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>36270</ProductVersionID>
+		<ID>61</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>SetPoint™ Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71820</ProductVersionID>
+		<ID>62</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>TWizardForm</ClassName>
+		<TitleRegex>Setup - Skype version [\d\.]+</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71075</ProductVersionID>
+		<ID>63</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>TWizardForm</ClassName>
+		<TitleRegex>Setup - Sublime Text.*</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71415</ProductVersionID>
+		<ID>65</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>TWizardForm</ClassName>
+		<TitleRegex>Setup - Sublime Text.*</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71416</ProductVersionID>
+		<ID>66</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>TeamViewer Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71723</ProductVersionID>
+		<ID>67</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>TeamViewer Host Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71724</ProductVersionID>
+		<ID>68</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>TSelectLanguageForm</ClassName>
+		<TitleRegex>.*</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71802</ProductVersionID>
+		<ID>69</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>TWizardForm</ClassName>
+		<TitleRegex>.*Setup - TeraCopy.*</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71526</ProductVersionID>
+		<ID>70</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>TWizardForm</ClassName>
+		<TitleRegex>.*Setup - TeraCopy.*</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71527</ProductVersionID>
+		<ID>71</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>Trillian: Setup</ClassName>
+		<TitleRegex>Trillian Installer</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>70809</ProductVersionID>
+		<ID>72</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>TWizardForm</ClassName>
+		<TitleRegex>Setup - UltraISO</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>18736</ProductVersionID>
+		<ID>73</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>TWizardForm</ClassName>
+		<TitleRegex>Setup - VATG ignore os version [\d\.]+</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71787</ProductVersionID>
+		<ID>74</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>TWizardForm</ClassName>
+		<TitleRegex>Setup - VATG ignore os version [\d\.]+</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71786</ProductVersionID>
+		<ID>75</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>TWizardForm</ClassName>
+		<TitleRegex>Setup - VATG reboot exe sample version [\d\.]+</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71779</ProductVersionID>
+		<ID>76</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Installer Language</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71048</ProductVersionID>
+		<ID>77</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Installer Language</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71047</ProductVersionID>
+		<ID>78</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>WinRAR [\d\.]+</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>68907</ProductVersionID>
+		<ID>80</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>WinRAR [\d\.]+</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>67533</ProductVersionID>
+		<ID>81</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>TWizardForm</ClassName>
+		<TitleRegex>Setup - WinSCP [\d\.]+</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>69792</ProductVersionID>
+		<ID>82</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Wireshark .* Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71756</ProductVersionID>
+		<ID>83</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>#32770</ClassName>
+		<TitleRegex>Wireshark .* Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71755</ProductVersionID>
+		<ID>84</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>Установка 2ГИС [\d\.]+</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>68062</ProductVersionID>
+		<ID>85</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>7-Zip .* Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71596</ProductVersionID>
+		<ID>86</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>7-Zip .* Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71595</ProductVersionID>
+		<ID>87</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>Bonjour</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>70230</ProductVersionID>
+		<ID>88</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogNoCloseClass</ClassName>
+		<TitleRegex>Bonjour</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>19168</ProductVersionID>
+		<ID>89</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>iTunes</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>69737</ProductVersionID>
+		<ID>92</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>iTunes</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>69736</ProductVersionID>
+		<ID>93</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>Apple Mobile Device Support</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71926</ProductVersionID>
+		<ID>94</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>Apple Mobile Device Support</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71927</ProductVersionID>
+		<ID>95</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>Apple Software Update</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>70296</ProductVersionID>
+		<ID>96</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>Far Manager 3.* Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>68059</ProductVersionID>
+		<ID>99</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>Far Manager 3.* Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>51773</ProductVersionID>
+		<ID>100</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>LogMeIn Hamachi Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>38841</ProductVersionID>
+		<ID>104</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>Inkscape Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71857</ProductVersionID>
+		<ID>105</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>Inkscape Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71856</ProductVersionID>
+		<ID>106</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>LibreOffice [\d\.]+ - Installation Wizard</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71672</ProductVersionID>
+		<ID>107</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>LibreOffice [\d\.]+ - Installation Wizard</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71671</ProductVersionID>
+		<ID>108</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>LibreOffice [\d\.]+ - Installation Wizard</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71859</ProductVersionID>
+		<ID>109</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>LibreOffice [\d\.]+ - Installation Wizard</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71858</ProductVersionID>
+		<ID>110</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>LibreOffice [\d\.]+ - Installation Wizard</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71906</ProductVersionID>
+		<ID>111</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>LibreOffice [\d\.]+ - Installation Wizard</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71905</ProductVersionID>
+		<ID>112</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>LibreOffice [\d\.]+ Help Pack.*Installation Wizard</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71682</ProductVersionID>
+		<ID>113</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>LibreOffice [\d\.]+ Help Pack.*Installation Wizard</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71681</ProductVersionID>
+		<ID>114</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>LibreOffice [\d\.]+ Help Pack.*Installation Wizard</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71863</ProductVersionID>
+		<ID>115</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>LibreOffice [\d\.]+ Help Pack.*Installation Wizard</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71862</ProductVersionID>
+		<ID>116</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>LibreOffice [\d\.]+ Help Pack.*Installation Wizard</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71904</ProductVersionID>
+		<ID>117</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>LibreOffice [\d\.]+ Help Pack.*Installation Wizard</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71903</ProductVersionID>
+		<ID>118</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>LogMeIn </TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>49716</ProductVersionID>
+		<ID>119</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>OpenVPN Connect Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71827</ProductVersionID>
+		<ID>121</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>OpenVPN Connect Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71828</ProductVersionID>
+		<ID>122</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>PDF24 Creator Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71821</ProductVersionID>
+		<ID>123</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>PDFsam Basic Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71921</ProductVersionID>
+		<ID>124</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>PuTTY release [\d\.]+.*Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>70899</ProductVersionID>
+		<ID>125</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>PuTTY release [\d\.]+.*Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>70898</ProductVersionID>
+		<ID>126</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>TightVNC Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>49890</ProductVersionID>
+		<ID>127</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>TightVNC Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>49889</ProductVersionID>
+		<ID>128</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>Installer Information</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>18459</ProductVersionID>
+		<ID>129</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>TortoiseSVN [\d\.]+.*Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>53547</ProductVersionID>
+		<ID>130</ID>
+	</DetectPatchWindow>
+	<DetectPatchWindow>
+		<Style>268435456</Style>
+		<ClassName>MsiDialogCloseClass</ClassName>
+		<TitleRegex>VATG msi always return 3010 Setup</TitleRegex>
+		<Flag>0</Flag>
+		<ProductVersionID>71780</ProductVersionID>
+		<ID>131</ID>
+	</DetectPatchWindow>
+</DetectPatchWindows>

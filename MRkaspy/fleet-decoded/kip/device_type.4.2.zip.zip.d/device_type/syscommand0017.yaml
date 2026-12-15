@@ -1,0 +1,385 @@
+# Rules for AC800M_Mms, stack type 17
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_InitialRequest_SenderIsEngineering
+        device_type: 22
+        system_command: AC800M_MmsSysCommand_InitialRequest
+        target: sender
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_InitialSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: AC800M_MmsSysCommand_InitialSuccess
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_InitialFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: AC800M_MmsSysCommand_InitialFailed
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_GetCapabilityList_SenderIsEngineering
+        device_type: 22
+        system_command: AC800M_MmsSysCommand_GetCapabilityList
+        target: sender
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_InitiateUploadSequence_SenderIsEngineering
+        device_type: 22
+        system_command: AC800M_MmsSysCommand_InitiateUploadSequence
+        target: sender
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_UploadSegment_SenderIsEngineering
+        device_type: 22
+        system_command: AC800M_MmsSysCommand_UploadSegment
+        target: sender
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_TerminateUploadSegment_SenderIsEngineering
+        device_type: 22
+        system_command: AC800M_MmsSysCommand_TerminateUploadSegment
+        target: sender
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_InitiateDownloadSequence_SenderIsEngineering
+        device_type: 22
+        system_command: AC800M_MmsSysCommand_InitiateDownloadSequence
+        target: sender
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_DownloadSegment_SenderIsEngineering
+        device_type: 22
+        system_command: AC800M_MmsSysCommand_DownloadSegment
+        target: sender
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_TerminateDownloadSegment_SenderIsEngineering
+        device_type: 22
+        system_command: AC800M_MmsSysCommand_TerminateDownloadSegment
+        target: sender
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_Identify_SenderIsEngineering
+        device_type: 22
+        system_command: AC800M_MmsSysCommand_Identify
+        target: sender
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_CreateProgramInvocation_SenderIsEngineering
+        device_type: 22
+        system_command: AC800M_MmsSysCommand_CreateProgramInvocation
+        target: sender
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_PlcResume_SenderIsEngineering
+        device_type: 22
+        system_command: AC800M_MmsSysCommand_PlcResume
+        target: sender
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_PlcKill_SenderIsEngineering
+        device_type: 22
+        system_command: AC800M_MmsSysCommand_PlcKill
+        target: sender
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_RelinquishControl_SenderIsEngineering
+        device_type: 22
+        system_command: AC800M_MmsSysCommand_RelinquishControl
+        target: sender
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_TakeControl_SenderIsEngineering
+        device_type: 22
+        system_command: AC800M_MmsSysCommand_TakeControl
+        target: sender
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_GetCapabilityListSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetCapabilityListSuccess
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_GetCapabilityListFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetCapabilityListFailed
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_InitiateUploadSequenceSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsInitiateUploadSequenceSuccess
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_InitiateUploadSequenceFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsInitiateUploadSequenceFailed
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_UploadSegmentSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsUploadSegmentSuccess
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_UploadSegmentFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsUploadSegmentFailed
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_TerminateUploadSequenceSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTerminateUploadSequenceSuccess
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_TerminateUploadSequenceFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTerminateUploadSequenceFailed
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_InitiateDownloadSequenceSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsInitiateDownloadSequenceSuccess
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_InitiateDownloadSequenceFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsInitiateDownloadSequenceFailed
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_DownloadSegmentSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDownloadSegmentSuccess
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_DownloadSegmentFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDownloadSegmentFailed
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_TerminateDownloadSequenceSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTerminateDownloadSequenceSuccess
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_TerminateDownloadSequenceFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTerminateDownloadSequenceFailed
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_IdentifySuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsIdentifySuccess
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_IdentifyFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsIdentifyFailed
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_CreateProgramInvocationSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsCreateProgramInvocationSuccess
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_CreateProgramInvocationFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsCreateProgramInvocationFailed
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_RelinquishControlSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsRelinquishControlSuccess
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_RelinquishControlFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsRelinquishControlFailed
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_TakeControlSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTakeControlSuccess
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_TakeControlFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTakeControlFailed
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_StartSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsStartSuccess
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_StartFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsStartFailed
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_StopSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsStopSuccess
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_StopFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsStopFailed
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_ResumeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsResumeSuccess
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_ResumeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsResumeFailed
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_ResetSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsResetSuccess
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_ResetFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsResetFailed
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_KillSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsKillSuccess
+        target: receiver
+        confidence: 100
+
+device_type_detects:
+    - device_type_detect:
+        id: AC800M_Mms_KillFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsKillFailed
+        target: receiver
+        confidence: 100

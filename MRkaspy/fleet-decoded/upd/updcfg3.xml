@@ -1,0 +1,91 @@
+<?xml version="1.0"?>
+<UpdaterSettingsSection>
+
+<secure_sites_list>
+
+<site url="https://s00.upd.kaspersky.com" weight="100000"/>
+<site url="https://s01.upd.kaspersky.com" weight="100000"/>
+<site url="https://s02.upd.kaspersky.com" weight="100000"/>
+<site url="https://s03.upd.kaspersky.com" weight="100000"/>
+<site url="https://s04.upd.kaspersky.com" weight="100000"/>
+<site url="https://s05.upd.kaspersky.com" weight="100000"/>
+<site url="https://s06.upd.kaspersky.com" weight="100000"/>
+<site url="https://s07.upd.kaspersky.com" weight="100000"/>
+<site url="https://s08.upd.kaspersky.com" weight="100000"/>
+<site url="https://s09.upd.kaspersky.com" weight="100000"/>
+<site url="https://s10.upd.kaspersky.com" weight="100000"/>
+<site url="https://s11.upd.kaspersky.com" weight="100000"/>
+<site url="https://s12.upd.kaspersky.com" weight="100000"/>
+<site url="https://s13.upd.kaspersky.com" weight="100000"/>
+<site url="https://s14.upd.kaspersky.com" weight="100000"/>
+<site url="https://s15.upd.kaspersky.com" weight="100000"/>
+<site url="https://s16.upd.kaspersky.com" weight="100000"/>
+<site url="https://s17.upd.kaspersky.com" weight="100000"/>
+<site url="https://s18.upd.kaspersky.com" weight="100000"/>
+<site url="https://s19.upd.kaspersky.com" weight="100000"/>
+<site url="http://4.28.136.54" weight="1"/>
+<site url="http://38.77.64.67" weight="1"/>
+<site url="http://130.117.190.139" weight="1"/>
+<site url="http://80.239.174.62" weight="1"/>
+<site url="http://212.73.221.217" weight="1"/>
+<site url="http://94.75.236.122" weight="1"/>
+
+</secure_sites_list>
+
+<insecure_sites_list>
+
+<site url="http://p00.upd.kaspersky.com" weight="100000"/>
+<site url="http://p01.upd.kaspersky.com" weight="100000"/>
+<site url="http://p02.upd.kaspersky.com" weight="100000"/>
+<site url="http://p03.upd.kaspersky.com" weight="100000"/>
+<site url="http://p04.upd.kaspersky.com" weight="100000"/>
+<site url="http://p05.upd.kaspersky.com" weight="100000"/>
+<site url="http://p06.upd.kaspersky.com" weight="100000"/>
+<site url="http://p07.upd.kaspersky.com" weight="100000"/>
+<site url="http://p08.upd.kaspersky.com" weight="100000"/>
+<site url="http://p09.upd.kaspersky.com" weight="100000"/>
+<site url="http://p10.upd.kaspersky.com" weight="100000"/>
+<site url="http://p11.upd.kaspersky.com" weight="100000"/>
+<site url="http://p12.upd.kaspersky.com" weight="100000"/>
+<site url="http://p13.upd.kaspersky.com" weight="100000"/>
+<site url="http://p14.upd.kaspersky.com" weight="100000"/>
+<site url="http://p15.upd.kaspersky.com" weight="100000"/>
+<site url="http://p16.upd.kaspersky.com" weight="100000"/>
+<site url="http://p17.upd.kaspersky.com" weight="100000"/>
+<site url="http://p18.upd.kaspersky.com" weight="100000"/>
+<site url="http://p19.upd.kaspersky.com" weight="100000"/>
+<site url="http://4.28.136.54" weight="1000"/>
+<site url="http://38.77.64.67" weight="1000"/>
+<site url="http://130.117.190.139" weight="1000"/>
+<site url="http://80.239.174.62" weight="1000"/>
+<site url="http://212.73.221.217" weight="1000"/>
+<site url="http://94.75.236.122" weight="1000"/>
+
+</insecure_sites_list>
+
+<urgent_sites_list>
+<site url="https://62.115.64.234/" weight="100000" />
+<site url="https://62.115.64.250/" weight="100000" />
+<site url="https://62.115.64.235/" weight="100000" />
+</urgent_sites_list>
+
+<insecure_urgent_sites_list>
+<site url="http://62.115.64.234/" weight="100000" />
+<site url="http://62.115.64.250/" weight="100000" />
+<site url="http://62.115.64.235/" weight="100000" />
+</insecure_urgent_sites_list>
+
+<urgent_sites_settings delay_before_use="86400" />
+
+<dga_settings seed="0" total_domains_number="1000" domains_to_use="3" domain_ttl="259200" second_level_domain_words="3">
+<tld>ru</tld>
+<tld>digital</tld>
+<tld>cyou</tld>
+<dictionary>absolute,absorption,abstract,abundant,abyssal,acceleration,accretion,accretionary,action,active,adjusted,aeolian,age,albatross,albedo,algebra,algebraic,algol,algorithm,alkali,alligator,allochthonous,alluvial,alluvium,alpine,alternative,altitude,amicable,analysis,analytic,ancova,and,angelfish,angle,angles,angular,anisotropy,anova,ant,antimatter,apparent,approach,approximation,aquifer,arc,arcade,architrave,area,arete,arid,arithmetic,armadillo,artesian,ash,ashfall,asteroid,astronomical,asymmetry,athena,atoll,atom,atrium,authigenic,automorphism,average,axial,back,backfill,background,backthrust,badger,balustrade,band,bar,barite,barracuda,basalt,basement,basin,basis,bat,bayesian,beam,bear,beaver,bed,bedding,bedrock,bee,beetle,belt,bench,benthic,bernoulli,beta,betta,bias,big,bijection,binary,binomial,bioclastic,bioherm,biosphere,bipartite,bisector,blazar,block,blueshift,bok,bolide,bootstrap,borehole,borel,boson,boundary,box,breccia,brittle,broglie,brown,bryozoan,buffer,bulge,burst,butterfly,buttress,calcareous,calcrete,calculation,calculus,caldera,camel,canary,candle,capacitance,carbonate,carbonatite,cardinality,carp,cartesian,case,cat,catagenesis,catchment,catclaw,categorical,category,catfish,cation,cationic,census,center,centipede,central,centroid,cepheid,chain,characteristic,charge,chart,charting,cheetah,chi,chipmunk,chord,circle,circumcenter,circumference,class,classical,classification,clerestory,climate,closed,cloud,clownfish,cluster,code,coefficient,cohort,collection,colonnade,color,column,combination,combinatorics,comet,common,compactness,complement,complete,complex,composite,composition,computation,concave,condition,conditional,conductivity,cone,confidence,confounding,congruence,conjunction,connected,connectedness,connective,conservation,consistency,constant,contact,continuity,continuous,contradiction,control,controlled,convection,convenience,convergence,convex,convolution,cooperative,coordinate,core,cornice,correlation,cosecant,cosecants,cosine,cosines,cosmic,cotangent,cotangents,count,courtyard,covariance,coverage,covering,cow,coyote,crab,crane,cricket,critical,crocodile,cross,crow,cube,cuckoo,cumulative,curl,current,curve,cutting,cycle,cylinder,dashboard,data,de,debye,decay,decomposition,deer,deficient,deformation,degrees,density,dependent,deposit,derivative,descriptive,design,detection,determinant,deviation,diagonal,diagonalization,diagonals,diagram,diameter,differentiability,differential,differentiation,diffraction,diffusion,dilation,dimension,diophantine,directed,directional,disconnected,discrete,disjunction,disk,dispersion,disruption,distance,distribution,divergence,divisibility,divisor,dolphin,domain,dome,dominant,doppler,dot,dragonfly,dredging,dwarf,dynamics,eagle,eaves,eclipse,eclipsing,edge,edges,eel,effect,effects,efficiency,eigen,eigenvalue,eigenvalues,eigenvector,eigenvectors,electric,electromagnetic,electromagnetism,elephant,elliptical,embedding,emission,emu,energy,entanglement,entropy,equation,equations,equilibrium,equivalence,error,estimation,estimator,euclidean,even,event,evolution,exchange,exoplanet,expansion,expectation,expected,experiment,experimental,explanatory,exploratory,exponent,exponential,exponentiation,extrapolation,eye,factor,factorial,factorization,fan,fermions,fibonacci,field,finch,finding,firefly,first,fission,fit,fixed,flamingo,flare,flow,flux,fold,folding,force,forces,forecasting,form,formal,fourier,fox,frame,framework,frequency,frequentist,friction,frog,function,functional,functions,functor,fusion,gable,galactic,game,gamma,gargoyle,generating,geometric,geometry,giraffe,globule,goat,goldfish,goodness,gradient,graph,graphing,grasshopper,gravitation,gravitational,greatest,grid,groundhog,group,guppy,habitable,halo,hamster,hawk,heat,heating,hedgehog,heron,hertzsprung,hexagon,higgs,histogram,homeomorphism,homology,homomorphism,homotopy,horizon,hornet,horse,hubble,hummingbird,hypergeometric,hypergiant,hypernova,hypothesis,ia,identification,identity,ii,imaginary,implication,incenter,independence,independent,index,indicator,induction,inequality,inertia,inertial,inference,inferential,inflation,information,initial,injection,inner,integer,integral,integration,interacting,interaction,interpolation,interpretation,interquartile,intersecting,intersection,interval,inverse,inversion,irrational,irregular,isomorphism,isotope,jaguar,jellyfish,joining,joule,kangaroo,kinetic,kolmogorov,kookaburra,kruskal,kuiper,kurtosis,ladder,ladybug,lagoon,lagrange,laplace,laplacian,lasso,latent,lattice,law,laws,least,lebesgue,lensing,lenticula,leopard,level,light,likelihood,limit,line,linear,lines,lion,lizard,lobster,local,locking,logarithm,logic,logical,logistic,longitudinal,lorentz,lower,lu,luminosity,lunar,lurking,macaw,maclaurin,magnetic,magnitude,main,manifold,mann,map,mapping,margin,marmot,mass,mathematical,mathematics,matrix,maximum,mean,measurable,measure,measurement,measures,mechanics,median,merging,mesh,metallicity,meteor,meteorite,meteoroid,method,methods,metric,micronova,microwave,migration,milky,millipede,mineral,mining,mixed,mode,model,modeling,modular,modulation,modulo,mole,moment,moments,momentum,monkey,morphism,moth,motion,mouse,multiple,multiplication,multivariable,nash,natural,nebula,negation,network,neutron,nighthawk,nightingale,node,noise,nominal,non,nonresponse,nonsampling,norm,normal,notation,nova,nuclear,nucleosynthesis,nucleus,null,number,numbers,numerical,nurseries,object,observational,octopus,odd,one,oort,open,operations,operator,opossum,optimization,orbital,orca,order,ordinal,ordinality,ordinary,origin,orthocenter,oscillation,ostrich,otter,outcome,outer,outlier,overfitting,owl,package,packing,paired,panther,paradox,parallax,parallel,parameter,parametric,parapet,parity,parrot,parsec,partial,partitioning,path,pediment,pelican,penguin,pentagon,percentiles,perfect,perimeter,permutation,perpendicular,photoelectric,photon,physics,pie,pigeon,piranha,placebo,plain,plan,plane,planetary,planetesimal,platform,platypus,plot,point,poisson,poll,pollster,polygon,polygonal,polyhedron,polynomial,population,porcupine,portico,posterior,potential,predicate,prediction,predictor,pressure,prime,prior,prism,probability,problem,procedure,process,processing,product,programming,progression,projection,prominence,propagation,proper,proportion,propositional,protoplanetary,protostar,pulsar,pure,pyramid,pythagorean,qr,quadratic,quadrilateral,qualitative,quantifier,quantitative,quantum,quartiles,quasar,quotient,rabbit,raccoon,radial,radians,radio,radius,random,randomization,randomized,range,rank,rat,ratio,rational,raven,ray,real,redshift,reflection,refractive,region,regression,regular,regularization,relation,relativity,remainder,remnant,repeated,reporting,representation,resampling,research,residual,residue,resistance,resonance,response,ridge,ring,robin,robust,roche,rock,root,rotation,rotunda,russell,salamander,salmon,sample,sampling,scalar,scaling,scatter,science,score,scorpion,sea,seagull,seal,secant,secants,second,sectional,sector,segment,sequence,series,set,seyfert,shape,shapiro,shark,sheep,shielding,shower,shrew,shrimp,sides,signal,significance,similarity,simple,simulation,sine,sines,singular,singularity,size,skewness,skunk,slug,small,smirnov,snail,snake,snowball,software,solar,solution,source,space,span,sparrow,spectral,spectrum,speed,sphere,spheroidal,spider,spin,spire,splitting,square,squared,squid,squirrel,stability,standard,star,starburst,starfish,state,statistic,statistical,statistics,steeple,stellar,stork,strain,strategy,stratified,structure,study,subset,subspace,sufficiency,sum,supercluster,supernova,superset,surface,surjection,survey,symbol,symmetry,synthesis,system,systematic,table,tackle,tangent,tangents,tautology,taylor,technique,tensor,termite,tessellation,test,testing,theorem,theory,thermal,thermodynamics,tidal,tiger,tilapia,tiling,tool,topological,topology,torque,tortoise,toucan,trace,transcendental,transform,transformation,translation,transport,transpose,transversal,traversal,treatment,tree,trial,triangle,triangular,triangulation,trigonometric,trigonometry,triple,trisection,trojan,trout,tuna,turtle,two,type,un,unconformity,underfitting,undirected,unfolding,uniform,union,unit,unweighted,upper,urchin,value,variability,variable,variance,vector,velocity,vertex,vertices,virgo,visualization,volume,wallis,walrus,wasp,wave,wavelength,waves,way,wedge,weighted,well,whale,whitney,wilcoxon,wilk,wind,wolf,work,year,zebra,zero,zone</dictionary>
+</dga_settings>
+
+<UpdatePeriod SuccPeriod="120" FailPeriod="20"/>
+
+<UpdateShufflePeriod TTL="-1"/>
+
+</UpdaterSettingsSection>

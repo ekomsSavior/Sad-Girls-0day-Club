@@ -1,0 +1,65 @@
+# Rules for EmersonDeltaVFw, stack type 61
+
+device_type_detects:
+    - device_type_detect:
+        id: EmersonDeltaVFw_InitUpdate_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVFwSysCommand_InitUpdate
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaVFw_InitUpdateSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DeltaVFwSysCommand_InitUpdateSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaVFw_InitUpdateFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DeltaVFwSysCommand_InitUpdateFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaVFw_FinishUpdate_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVFwSysCommand_FinishUpdate
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaVFw_FinishUpdateSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DeltaVFwSysCommand_FinishUpdateSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaVFw_FinishUpdateFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DeltaVFwSysCommand_FinishUpdateFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaVFw_SendDataReq_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVFwSysCommand_SendDataReq
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaVFw_SendDataSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DeltaVFwSysCommand_SendDataSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaVFw_SendDataFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DeltaVFwSysCommand_SendDataFailed
+        target: receiver
+        confidence: 100

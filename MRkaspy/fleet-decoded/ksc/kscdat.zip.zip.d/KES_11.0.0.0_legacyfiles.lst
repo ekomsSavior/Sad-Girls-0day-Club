@@ -1,0 +1,67 @@
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/japanese-21.21.7.384.0.159.0/3938373939317c44454c7c31/keswin_12.9.0.384_ja_aes56.zip]
+LCID=1041
+encodingmode=2
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=2
+lang=ja
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.9.0) (日本語) (Lite encryption)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/japanese-21.21.7.384.0.159.0/3938383030307c44454c7c4e554c4c/Release_notes_kes_ja.txt
+sha256=0e187530660fdbca93d7c347011b33b4e592fcda9a9157fb27abea907f3586bb
+timestamp=2025-04-22 23:56:59
+type=1
+uid=8a7a5c1f-f4f4-f793-160a-ced250bd028a
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/japanese-21.22.7.466.0.192.0/313030373037367c44454c7c31/keswin_12.10.0.466_ja_aes56.zip]
+LCID=1041
+encodingmode=2
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=2
+lang=ja
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.10.0) (日本語) (Lite encryption)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/japanese-21.22.7.466.0.192.0/313030373038357c44454c7c4e554c4c/Release_notes_kes_ja.txt
+sha256=2ecaf3d4d076c84513ef709f3c65ff27f5d9a7a417927c1bccd119efa5c3dff2
+timestamp=2025-07-22 12:48:16
+type=1
+uid=473c3015-4c2f-a709-16c7-11df937986bf
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.637/japanese-INT-21.23.8.637.0.68.0/b71d0c1d4e596257a0ee5bf246292e40/keswin_12.11.0.637_ja_aes56.zip]
+LCID=1041
+encodingmode=2
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=2
+lang=ja
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows 12.11.0 (日本語) (Lite encryption)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.637/japanese-INT-21.23.8.637.0.68.0/8334b769f119308eef6b3eb2e5828df1/Release_notes_kes_ja.txt
+sha256=2277ed570297a1acfc23a2b95f4fc48f0f6d7d0b918f0dfffb0eb52eb18495a5
+timestamp=2025-11-06 11:59:51
+type=1
+uid=b71d0c1d-4e59-6257-a0ee-5bf246292e40
+version=12.11.0.637
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.522/japanese-INT-21.24.8.522.0.98.0/ad70d1eafa04ef9ec679a635382da3af/keswin_12.12.0.522_ja_aes56.zip]
+LCID=1041
+encodingmode=2
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=2
+lang=ja
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows 12.12.0 (日本語) (Lite encryption)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.522/japanese-INT-21.24.8.522.0.98.0/bd3eb95238ea18cb2799261587f09740/Release_notes_kes_ja.txt
+sha256=d6e322e5511941e205254a0138954a8ab3a33f5aa68ecc6506d8588dda1a99d5
+timestamp=2026-01-28 15:15:18
+type=1
+uid=ad70d1ea-fa04-ef9e-c679-a635382da3af
+version=12.12.0.522

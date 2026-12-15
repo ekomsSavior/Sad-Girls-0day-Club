@@ -1,0 +1,30 @@
+st_ValueType_Bool   = 'bool'
+st_ValueType_Int32  = 'int32'
+st_ValueType_Uint32 = 'unsigned int32'
+st_ValueType_Float  = 'float'
+st_ValueType_String = 'string'
+
+col_descr_ts                    = ''
+col_descr_ts_status             = ''
+col_descr_data_status           = ''
+col_descr_initiator             = ''
+col_descr_cause_of_transmission = ''
+col_dev_address                 = $mac
+col_tag_address                 = $identifier
+col_tag_type                    = $type
+col_tag_value                   = $value
+col_tag_values                  = 'value: ' + $value + ', type: ' + $type
+
+addr_lab_mac             = 'MAC 地址'
+addr_descr_mac           = '控制器 MAC 地址'
+
+tag_lab_datatype      = '数据类型'
+tag_descr_datatype    = '标记值数据类型'
+tag_lab_identifier    = '地址'
+tag_descr_identifier  = '标记地址'
+
+tag_val_datatype_Bool   = 'bool'
+tag_val_datatype_Int32  = 'int32'
+tag_val_datatype_Uint32 = 'unsigned int32'
+tag_val_datatype_Float  = 'float'
+tag_val_datatype_String = 'string'

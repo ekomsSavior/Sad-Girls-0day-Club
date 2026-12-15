@@ -1,0 +1,199 @@
+yandex.ru#@##AdBanner
+yandex.ru#@#.ad_300x100
+yandex.ru#@#.ad_banner
+!
+!
+! Bug 6555967 mail.ru ads
+!
+!
+! rbc.ru
+rbc.ru##body.free div[class^="style_promo_"]
+rbc.ru##[data-name="SimplePromoCard"]
+!
+!Bug 9717832 yandex.ru
+##[aria-label="Рекламный баннер"]
+!
+!
+!Тестовые правила для дзена
+!
+dzen.ru##[aria-label="Контент страницы сюжета"] > [class*="discrete"] > div > div > div[id]
+dzen.ru##[id*="_R-I-"]
+dzen.ru##[id*="_R-N-"]
+dzen.ru##[id*="_tsar"]
+dzen.ru##[id*="news_discrete_right"]
+sportsdzen.ru##div[class*="-sports-button-ad_"]
+dzen.ru##div[class*="DirectAdvert"]
+dzen.ru##div[class*="Item-desktop__ad-"]
+dzen.ru##div[class*="MyTargetAdvert"]
+dzen.ru##div[class*="_advertItem"]
+sportsdzen.ru##div[class*="bookmakerOdds"]
+sportsdzen.ru,dzen.ru##div[class*="mascot-banner"]
+dzen.ru##div[class*="news-advert"]
+dzen.ru##div[class*="news_branding"]
+sportsdzen.ru,dzen.ru##div[class^="news-"][class*="Branding"]
+dzen.ru##div[class^="news-"][class*="_banner"]
+dzen.ru##div[class^="news-"][class*="banger"]
+dzen.ru##div[class^="news-"][class*="tsar"]
+sportsdzen.ru,dzen.ru##div[class^="news-mt-advert"]
+dzen.ru##div[class^="news-site--news-"]::after
+dzen.ru##div[class^="news-site--news-"][class*="__container-"]
+dzen.ru##div[data-ad-index]
+dzen.ru##div[id*="discrete-feed-banner"]
+dzen.ru##div[id*="story-skeleton"]
+dzen.ru##div[id][class*="news-"][class*="-advert"]
+dzen.ru##div[id][class*="news-"][class*="_loaded"]
+dzen.ru###branded-banner
+dzen.ru##.adv-skeleton___main
+dzen.ru##.mini-suggest__popup-extra .slices
+dzen.ru##[aria-label^="Peкл"]
+dzen.ru##[aria-label^="Карточк"][aria-label*=" p"][aria-label*="кл"]
+dzen.ru##[aria-label^="Карточк"][aria-label*=" рекл"]
+dzen.ru##[aria-label^="Карточк"][aria-label*="мы"]
+dzen.ru##[aria-label^="Рeкл"]
+dzen.ru##[aria-label^="Рекл"]
+dzen.ru##[data-testid="bottom-ad"]
+dzen.ru##[data-testid="right-ad-block"]
+dzen.ru##[data-type="rtb_card"]
+dzen.ru##[id*="-teaser"] > div[id]
+dzen.ru##a[href*="://t.mail.ru/redir/"]
+dzen.ru##a[href^="https://trk.mail.ru/"]
+dzen.ru##div[class*="-top-ad-"]
+dzen.ru##div[class*="_isRtb-"]
+dzen.ru##div[class*="_rightAdWrapper"]
+dzen.ru##div[class*="main-page-top-of-the-day-ad"]
+dzen.ru##div[class*="topBanner"]
+dzen.ru##div[class*="tsar__container"]
+dzen.ru##div[class^="dzen-desktop--feed-one-column-ad_"]
+dzen.ru##div[class^="dzen-desktop--top-app__dummy-"]:empty
+dzen.ru##.article-render-mobile__embed_embed-type_yandex-direct
+dzen.ru##[data-ssr]
+dzen.ru##[data-testid="dzen-pro-fullscreen"]
+dzen.ru##div[class^="ad-link"]
+dzen.ru##div[class^="dzen-mobile__"] > div[id$="-fullscreen"]
+dzen.ru##div[class^="dzen-mobile__topContentBackgroundBottom"]
+dzen.ru##div[style*=" !important; "][style$=" !important;"]
+@@||ad.mail.ru/static/admanhtml/*rbadman-html5.min.js$script,domain=paymentnew.ok.ru|my.mail.ru|dzen.ru
+dzen.ru##[class*="CardRtb"]
+dzen.ru##[class*="card-rtb"]
+dzen.ru##[class*="desktop"] ~ [id*="teaser"]
+dzen.ru##[class*="dzen-desktop--flash-modal"]
+dzen.ru##[data-is-rendered="false"]
+dzen.ru##[data-testid*="-ad-block"]
+dzen.ru##[id*="card-rtb"]
+dzen.ru##a[href*="://yandex.ru/an/count/"]
+dzen.ru##a[href*="://yandex.ru/an/count/"] ~ a[href*="://yandex.ru/an/count/"] ~ div
+dzen.ru##article[data-card-type*="-promo"]
+dzen.ru##div[class*=" dzen-"] [style^="--top-padding:"]
+dzen.ru##div[class*="--corner-banner_"]
+dzen.ru##div[class*="__bannerContainer"]
+dzen.ru##div[class*="dzen-"][class*="-banner-"]
+dzen.ru##div[class*="dzen-desktop--"][class*="__ad-"]
+dzen.ru##div[class*="dzen-desktop--top-sidebar-desktop-ad__root"]
+dzen.ru##div[id*="splashscreen"]
+dzen.ru##div[style*="important"] div[class*="__main"]
+dzen.ru##div[class*="watch-page-content"] [aria-label] > div[id]
+dzen.ru##.content--styles__banner-cc + [aria-label] ~ div
+dzen.ru##[class*="yandex-direct"]
+dzen.ru##[data-testid="dzenpro-banner"]
+dzen.ru##div[class*="-ad-block_"]
+dzen.ru##div[class*="-ad-branding-"]
+dzen.ru##div[class*="-right-ad-column"]
+dzen.ru##div[class*="_advertDoc2Doc-"]
+dzen.ru##div[class*="adContentWrapper"]
+dzen.ru##div[class*="adSplitEmbed"]
+dzen.ru##div[class*="bannerMain"]
+dzen.ru##div[class*="dzenProBanner"]
+dzen.ru##div[class*="multiEmbedMode"]
+dzen.ru##div[class^="content--article-bottom-single-"]
+dzen.ru##div[id$="-rtb"]
+dzen.ru##div[id^="article-showcase-"]
+dzen.ru###ad-feed
+dzen.ru##.news-page-layout__content > div[class*="position"]
+dzen.ru##.news-page-layout__rubricator ~ [id]
+dzen.ru##.news-rubric-desktop__adv-column
+dzen.ru##.news-rubric-desktop__news > section > div > div[id]
+dzen.ru##.news-secondary-layout-column__secondary div[id]
+dzen.ru##.news-sticky__inner > div > div[id]
+sportsdzen.ru,dzen.ru##[aria-label*="ра"][aria-label*="овост"] > div[class] > div > div[id] ~ div[id]
+sportsdzen.ru,dzen.ru##[aria-label*="ра"][aria-label*="овост"] > div[class] > div > div[id]:first-child + div[class^="news"]:not([class*="-rubric-"]):not(:last-child):not([aria-label])
+dzen.ru##[aria-label] div[id][class*="-desktop__ad-"]
+dzen.ru##div[class*="AdvertTsar"]
+dzen.ru##div[class*="BrandingAdvertLayoutColumn-"]
+dzen.ru##div[class*="_content_with-new-"] > div[id] ~ div[class*="withDiscreteScroll"]
+dzen.ru##div[class*="body_branding"] > div[style*="background-color:"]
+dzen.ru##div[class*="new"] [class$="__rubricator"] + div[class*=" "] > div:only-child
+sportsdzen.ru,dzen.ru##div[class^="news-"][style^="margin-top: 0px; height: calc(99.998% "]
+dzen.ru##div[id] > div[class*="-desktop-"] > div[class*="__image-"]:empty
+dzen.ru##div[id] > div[class*="-desktop-"] > div[class*="__image-"]:empty + div[class*="__content-"]
+dzen.ru##div[id^="ad-"][class*=" news-"]
+dzen.ru##div[style*="12.362637362637"]
+dzen.ru##.adv-ecom
+dzen.ru##[class*="segment__container"] > div > article[class^="card "] ~ div:last-child
+yandex.uz,yandex.ru,yandex.kz,yandex.by,ya.ru,dzen.ru##[class*="mini-suggest__item"] > a[href*="://yabs.yandex."][href*="/count/"]
+yandex.uz,yandex.ru,yandex.kz,yandex.by,ya.ru,dzen.ru##[class*="mini-suggest__item"] > a[href*="://yandex."][href*="/clck/"]
+yandex.uz,yandex.ru,yandex.kz,yandex.by,ya.ru,dzen.ru##[class*="mini-suggest__item"] > a[href][target="_blank"]
+yandex.uz,yandex.ru,yandex.kz,yandex.by,ya.ru,dzen.ru##[id^="suggest-item-"] > a[href*="://yabs.yandex."][href*="/count/"]
+yandex.uz,yandex.ru,yandex.kz,yandex.by,ya.ru,dzen.ru##[id^="suggest-item-"] > a[href][target="_blank"]
+||dzen.ru/zen-partner/$third-party
+@@||dzen.ru^$generichide
+@@||sportsdzen.ru^$generichide
+!
+!Альтернативные правила match-path
+dzen.ru/a##main div[itemscope] div[id]
+dzen.ru/a##div[style="opacity: 1;"]
+dzen.ru/a##div[class*="Doc2Doc"]
+dzen.ru/news##div:not([id]) > div[id*="feed"]
+dzen.ru/articles##div[class^="article-feed--"] > div[class] ~ div[id]
+dzen.ru/video/watch##[class*="_withBottomSpace-"]
+dzen.ru/video/watch##[class*="doc2doc-after"]
+dzen.ru/news/search##[aria-label="Страница с новостями"] > div:only-child > div > div:first-child:not([style]):not([aria-label])
+sportsdzen.ru,dzen.ru##[data-is-bo80i_eamxjg="false"]
+sportsdzen.ru,dzen.ru##[id="ad-discrete_digest_inner"]
+sportsdzen.ru,dzen.ru##[id*="_discrete_digest_inner"]
+sportsdzen.ru,dzen.ru##[data-ng3qzl6_4="misc-card"]
+dzen.ru##[class*="doc2doc"]
+dzen.ru##div[class^="article-feed--"] > div[class] ~ div[id]
+dzen.ru/a/##div[style="opacity: 1;"]
+dzen.ru##div[class*="Doc2Doc"]
+!
+!Убирает блокировку панели со статьями Дзена на главной странице mail.ru
+@@||dzen.ru/zen-partner/$third-party,domain=mail.ru
+!
+!убирает рекламные элементы на статьях mail.ru
+sportmail.ru,mail.ru##[class*="navigationContainer_"] .entered.lazy-contentroll-group
+!
+!Удаляет рекламу на страницах dzen.ru
+!фикс редиректа на пиксель на сайте joyreactor.cc
+||joyreactor.cc^$subdocument,domain=~joyreactor.cc
+!правила для блокировки рекламы на сайте mail.yandex.ru
+mail.yandex.ru##.b-direct-stripe
+mail.yandex.ru##.RightColumnRoot.WithGlobalBar
+mail.yandex.ru##div[class*="DirectLine"]
+||mail.yandex.ru/monitoring_*?event=ads-blocked&type=
+||mail.yandex.ru/monitoring_liza.txt
+! ***********************************************
+! *		End of Svyatoslav Kravtsov's part	    *
+! *******************************************
+! *****************************************
+! *		   Added by Noura Afaneh	      *
+! ****************************************
+! Fix INC000015301694
+@@||m24.ru/live$document
+! Fix INC000015346405
+acomix.ru#@#[id^="bannerId"]
+! ***********************************************
+! *		End of Noura Afaneh's part	    *
+! *******************************************
+! ***********************************************
+! *		Added by Lama Saqqour	    *
+! *******************************************
+! ***********************************************
+! *		End of Lama Saqqour's part	    *
+! *******************************************
+! ***********************************************
+! *		Added by Natasha	    *
+! *******************************************
+! ***********************************************
+! *		End of Natasha's part	    *
+! *******************************************
+! KL ADB EOF 2026-08-24 11:19 build 20260824.2

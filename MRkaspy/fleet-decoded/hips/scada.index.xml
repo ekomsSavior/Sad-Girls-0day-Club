@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <Description PackageVersion="2013-01-28T21:25:08.8730330Z" />
+  <Links>
+    <Link File="scada.xms" />
+  </Links>
+</Package>

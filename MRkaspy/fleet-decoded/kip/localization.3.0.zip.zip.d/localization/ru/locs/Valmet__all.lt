@@ -1,0 +1,67 @@
+addr_lab_ip      = 'IP-адрес'
+addr_descr_ip    = 'IP-адрес контроллера'
+addr_lab_port    = 'UDP-порт PCS'
+addr_descr_port  = 'UDP-порт сетевого сервиса PCS'
+addr_lab_port2   = 'UDP-порт FBCL'
+addr_descr_port2 = 'UDP-порт сетевого сервиса FBCL'
+
+dev_lab_config   = 'Файл конфигурации Valmet DNA'
+dev_descr_config = 'Архив с конфигурацией устройств Valmet DNA'
+
+st_ValueType_Float  = 'float'
+st_ValueType_Double = 'double'
+st_ValueType_Bin    = 'bin'
+st_ValueType_Bo     = 'bo'
+st_ValueType_Fails  = 'fails'
+st_ValueType_Ints   = 'ints'
+st_ValueType_Intl   = 'intl'
+st_ValueType_Ana    = 'ana'
+st_ValueType_Binev  = 'binev'
+st_ValueType_Intsev = 'intsev'
+st_ValueType_Intlev = 'intlev'
+st_ValueType_Anaev  = 'anaev'
+
+col_descr_ts                    = ''
+col_descr_ts_status             = ''
+col_descr_data_status           = ''
+col_descr_initiator             = ''
+col_descr_cause_of_transmission = ''
+col_dev_address                 = $ip + ':' + $port + ',' + $port2
+col_tag_address                 = $identifier
+col_tag_type                    = $type
+col_tag_value                   = $value
+col_tag_values                  = 'value: ' + $value + ', type: ' + $type
+
+col_tag_values_Bo     = 'value: ' + $value + ', pw: ' + $pw + ', type: ' + $type
+col_tag_values_Ints   = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+col_tag_values_Intl   = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+col_tag_values_Ana    = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+col_tag_values_Intsev = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+col_tag_values_Intlev = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+col_tag_values_Anaev  = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+
+tag_lab_datatype      = 'Тип данных'
+tag_descr_datatype    = 'Тип данных значения тега'
+tag_lab_identifier    = 'Адрес'
+tag_descr_identifier  = 'Адрес тега'
+
+tag_val_datatype_Float  = 'float'
+tag_val_datatype_Double = 'double'
+tag_val_datatype_Bin    = 'bin'
+tag_val_datatype_Bo     = 'bo'
+tag_val_datatype_Fails  = 'fails'
+tag_val_datatype_Ints   = 'ints'
+tag_val_datatype_Intl   = 'intl'
+tag_val_datatype_Ana    = 'ana'
+tag_val_datatype_Binev  = 'binev'
+tag_val_datatype_Intsev = 'intsev'
+tag_val_datatype_Intlev = 'intlev'
+tag_val_datatype_Anaev  = 'anaev'
+
+valmetLoader_FailedToGenerateServiceMap  = 'Не удалось сформировать таблицу используемых сетевых сервисов'
+valmetLoader_FailedToParseLog            = 'Ошибка при разборе журнала инициализации сетевых сервисов'
+valmetLoader_FailedToParseProcesses      = 'Ошибка при разборе файла с адресами сетевых сервисов'
+valmetLoader_FailedToReadArchive         = 'Не удалось прочитать архив'
+valmetLoader_FailedToReadArchiveContents = 'Ошибка при распаковке содержимого архива'
+valmetLoader_LogMissed                   = 'Отсутствует журнал инициализации сетевых сервисов'
+valmetLoader_UnknownVersion              = 'Неизвестная версия оборудования. Требуется файл с адресами сетевых сервисов'

@@ -1,0 +1,13 @@
+addr_lab_mac = 'MAC 地址'
+addr_descr_mac = '控制器 MAC 地址'
+
+addr_lab_svId = 'SV ID'
+addr_descr_svId = 'SV 流 ID'
+
+dev_lab_confRev = '配置版本'
+dev_lab_smpRate = '离散化率'
+dev_lab_noAsdu = 'noASDU 值'
+dev_lab_duration = '偏差，%'
+
+col_dev_address = $svId
+

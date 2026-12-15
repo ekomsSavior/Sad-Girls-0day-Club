@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DetectFiles>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>firefox.exe</NameS>
+		<ProductS>Firefox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>53489</ProductVersionID>
+		<ID>37915</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Google Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>chrome.exe</NameS>
+		<ProductS>Google Chrome</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>67297</ProductVersionID>
+		<ID>37927</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>firefox.exe</NameS>
+		<ProductS>Firefox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>66969</ProductVersionID>
+		<ID>37948</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Google Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>chrome.exe</NameS>
+		<ProductS>Google Chrome</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>67698</ProductVersionID>
+		<ID>37968</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>1024</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>firefox.exe</NameS>
+		<ProductS>Firefox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>67581</ProductVersionID>
+		<ID>37988</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>(VisualSVNServer.exe|Terminotix|Yoics)</ExcludePathS>
+		<VendorS>Apache Software Foundation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>httpd.exe</NameS>
+		<ProductS>Apache HTTP Server</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>67992</ProductVersionID>
+		<ID>37994</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+</DetectFiles>

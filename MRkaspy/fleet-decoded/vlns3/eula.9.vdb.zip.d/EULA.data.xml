@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EULAs>
+	<EULA>
+		<EulaGroupID>226</EulaGroupID>
+		<IntNameS>AnyDesk EULA</IntNameS>
+		<LangCode>1033</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://download.anydesk.com/docs/legal/2025_10_10_Terms_and_Conditions_EN.pdf</URLS>
+		<ID>226</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>227</EulaGroupID>
+		<IntNameS>MyOffice EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://myoffice.ru/eula_home_edition_en/</URLS>
+		<ID>227</ID>
+		<DataS>				
+		</DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>228</EulaGroupID>
+		<IntNameS>Microsoft SQL Server Management Studio eula English</IntNameS>
+		<LangCode>1033</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://learn.microsoft.com/en-us/Legal/sql/sql-server-management-studio-license-terms</URLS>
+		<ID>228</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>228</EulaGroupID>
+		<IntNameS>Microsoft SQL Server Management Studio eula Chinese (Simplified)</IntNameS>
+		<LangCode>2052</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://learn.microsoft.com/zh-cn/Legal/sql/sql-server-management-studio-license-terms</URLS>
+		<ID>229</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>228</EulaGroupID>
+		<IntNameS>Microsoft SQL Server Management Studio eula Chinese (Traditional)</IntNameS>
+		<LangCode>1028</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://learn.microsoft.com/zh-tw/Legal/sql/sql-server-management-studio-license-terms</URLS>
+		<ID>230</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>228</EulaGroupID>
+		<IntNameS>Microsoft SQL Server Management Studio eula French</IntNameS>
+		<LangCode>1036</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://learn.microsoft.com/fr-fr/Legal/sql/sql-server-management-studio-license-terms</URLS>
+		<ID>231</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>228</EulaGroupID>
+		<IntNameS>Microsoft SQL Server Management Studio eula German</IntNameS>
+		<LangCode>1031</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://learn.microsoft.com/de-de/Legal/sql/sql-server-management-studio-license-terms</URLS>
+		<ID>232</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>228</EulaGroupID>
+		<IntNameS>Microsoft SQL Server Management Studio eula Italian</IntNameS>
+		<LangCode>1040</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://learn.microsoft.com/it-it/Legal/sql/sql-server-management-studio-license-terms</URLS>
+		<ID>233</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>228</EulaGroupID>
+		<IntNameS>Microsoft SQL Server Management Studio eula Japanese</IntNameS>
+		<LangCode>1041</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://learn.microsoft.com/ja-jp/Legal/sql/sql-server-management-studio-license-terms</URLS>
+		<ID>234</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>228</EulaGroupID>
+		<IntNameS>Microsoft SQL Server Management Studio eula Korean</IntNameS>
+		<LangCode>1042</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://learn.microsoft.com/ko-kr/Legal/sql/sql-server-management-studio-license-terms</URLS>
+		<ID>235</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>228</EulaGroupID>
+		<IntNameS>Microsoft SQL Server Management Studio eula Brazil</IntNameS>
+		<LangCode>1046</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://learn.microsoft.com/pt-br/Legal/sql/sql-server-management-studio-license-terms</URLS>
+		<ID>236</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>228</EulaGroupID>
+		<IntNameS>Microsoft SQL Server Management Studio eula Russian</IntNameS>
+		<LangCode>1049</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://learn.microsoft.com/ru-ru/Legal/sql/sql-server-management-studio-license-terms</URLS>
+		<ID>237</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>228</EulaGroupID>
+		<IntNameS>Microsoft SQL Server Management Studio eula Spanish</IntNameS>
+		<LangCode>1034</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://learn.microsoft.com/es-es/Legal/sql/sql-server-management-studio-license-terms</URLS>
+		<ID>238</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>229</EulaGroupID>
+		<IntNameS>Wireshark EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>0</Flag>
+		<URLS>https://www.wireshark.org/docs/wsdg_html_chunked/AppGPL.html</URLS>
+		<ID>240</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>230</EulaGroupID>
+		<IntNameS>VLC media player EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>0</Flag>
+		<URLS>https://www.videolan.org/legal.html</URLS>
+		<ID>241</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>231</EulaGroupID>
+		<IntNameS>TortoiseSVN EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>0</Flag>
+		<URLS>https://tortoisesvn.net/docs/release/TortoiseSVN_en/tsvn-preface-source.html</URLS>
+		<ID>242</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>232</EulaGroupID>
+		<IntNameS>TightVNC EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>0</Flag>
+		<URLS>https://www.tightvnc.com/licensing.php</URLS>
+		<ID>243</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>233</EulaGroupID>
+		<IntNameS>Oracle Virtual Image License</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>0</Flag>
+		<URLS>https://www.oracle.com/downloads/licenses/virtual-image-oel-vb-license.html</URLS>
+		<ID>244</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>234</EulaGroupID>
+		<IntNameS>Nodepad-plus-plus EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>0</Flag>
+		<URLS>https://github.com/notepad-plus-plus/notepad-plus-plus/blob/master/LICENSE</URLS>
+		<ID>245</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>235</EulaGroupID>
+		<IntNameS>Cyberduck EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>0</Flag>
+		<URLS>https://cyberduck.io/license/</URLS>
+		<ID>246</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>236</EulaGroupID>
+		<IntNameS>Keepass EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>0</Flag>
+		<URLS>https://keepass.info/help/base/terms.html</URLS>
+		<ID>247</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>237</EulaGroupID>
+		<IntNameS>qBit GNU2 EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>0</Flag>
+		<URLS>https://github.com/qbittorrent/qBittorrent/blob/master/COPYING.GPLv2</URLS>
+		<ID>248</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>237</EulaGroupID>
+		<IntNameS>qBit GNU3 EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>0</Flag>
+		<URLS>https://github.com/qbittorrent/qBittorrent/blob/master/COPYING.GPLv3</URLS>
+		<ID>249</ID>
+		<DataS></DataS>
+	</EULA>
+</EULAs>

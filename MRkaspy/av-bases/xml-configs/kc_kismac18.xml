@@ -1,0 +1,90 @@
+<root unique_id="3728232341">
+  <routes>
+    
+	<item_0000 unique_id="1959288175" serviceId="S">
+      <routes>
+		<item_0000 unique_id="703991726" type="tcp" address="ksn-crypto-stat-geo.kaspersky-labs.com" params="" port="443" weight="1" />
+		<item_0001 unique_id="703991726" type="tcp" address="ksn-crypto-stat-geo.kas-labs.com" params="" port="443" weight="1" />
+      </routes>
+    </item_0000>
+
+	<item_0001 unique_id="1959288175" serviceId="Z">
+      <routes>
+		<item_0000 unique_id="703991726" type="tcp" address="ksn-crypto-stat-geo.kaspersky-labs.com" params="" port="443" weight="1" />
+		<item_0001 unique_id="703991726" type="tcp" address="ksn-crypto-stat-geo.kas-labs.com" params="" port="443" weight="1" />
+      </routes>
+    </item_0001>
+
+	<item_0002 unique_id="1959288175" serviceId="V">
+      <routes>
+        <item_0000 unique_id="703991726" type="tcp" address="ksn-crypto-verdict-geo.kaspersky-labs.com" params="" port="443" weight="1" />
+		<item_0001 unique_id="703991726" type="tcp" address="ksn-crypto-verdict-geo.kas-labs.com" params="" port="443" weight="1" />
+      </routes>
+    </item_0002>
+      
+	<item_0003 unique_id="1959288175" serviceId="U">
+      <routes>
+        <item_0000 unique_id="703991726" type="tcp" address="ksn-crypto-url-geo.kaspersky-labs.com" params="" port="443" weight="1" />
+		<item_0001 unique_id="703991726" type="tcp" address="ksn-crypto-url-geo.kas-labs.com" params="" port="443" weight="1" />
+      </routes>
+    </item_0003>
+	
+	<item_0004 unique_id="1959288175" serviceId="P2P">
+      <routes>
+        <item_0000 unique_id="703991726" type="tcp" address="ksn-pp.kaspersky-labs.com" params="" port="443" weight="1" />
+      </routes>
+    </item_0004>
+
+    <item_0005 unique_id="1959288175" serviceId="TC">
+      <routes>
+        <item_0000 unique_id="703991726" type="tcp" address="ksn-crypto-tcert-geo.kaspersky-labs.com" params="" port="443" weight="1" />
+		<item_0001 unique_id="703991726" type="tcp" address="ksn-crypto-tcert-geo.kas-labs.com" params="" port="443" weight="1" />
+      </routes>
+    </item_0005>
+
+	<item_0006 unique_id="1959288175" serviceId="PTC">
+      <routes>
+        <item_0000 unique_id="703991726" type="tcp" address="ksn-crypto-tcert-geo.kaspersky-labs.com" params="" port="443" weight="1" />
+		<item_0001 unique_id="703991726" type="tcp" address="ksn-crypto-tcert-geo.kas-labs.com" params="" port="443" weight="1" />
+      </routes>
+    </item_0006>
+	
+	<item_0007 unique_id="1959288175" serviceId="WFP">
+      <routes>
+        <item_0000 unique_id="703991726" type="tcp" address="ksn-crypto-wifiplus-geo.kaspersky-labs.com"	params="" port="443" weight="1" />
+		<item_0001 unique_id="703991726" type="tcp" address="ksn-crypto-wifiplus-geo.kas-labs.com"	params="" port="443" weight="1" />
+	  </routes>
+    </item_0007>
+
+	<item_0008 unique_id="1959288175" serviceId="FR">
+      <routes>
+        <item_0000 unique_id="703991726" type="tcp" address="ksn-fr-geo.kaspersky-labs.com" params="" port="443" weight="1" />
+		<item_0001 unique_id="703991726" type="tcp" address="ksn-fr-geo.kas-labs.com"	params="" port="443" weight="1" />
+	  </routes>
+    </item_0008>
+  
+  </routes>
+
+  <securityInfo_>
+    <item_0000 unique_id="92606202" serviceId="S" signaturePolicy="0">
+       <categories item_0000="3" />
+    </item_0000>
+    <item_0001 unique_id="92606202" serviceId="Z" signaturePolicy="0">
+       <categories item_0000="3" />
+    </item_0001>
+    <item_0002 unique_id="92606202" serviceId="P2P" signaturePolicy="0">
+       <categories item_0000="1" item_0001="3" />
+    </item_0002>
+    <item_0003 unique_id="92606202" serviceId="U" signaturePolicy="0">
+       <categories item_0000="2" />
+    </item_0003>
+    <item_0004 unique_id="92606202" serviceId="V" signaturePolicy="0">
+       <categories item_0000="1" />
+    </item_0004>
+    <item_0005 unique_id="92606202" serviceId="TC" signaturePolicy="1" reliable="1" />
+	<item_0006 unique_id="92606202" serviceId="FR" signaturePolicy="1" reliable="1">
+       <categories item_0000="1" />
+    </item_0006>
+	<item_0007 unique_id="92606202" serviceId="PTC" signaturePolicy="0" reliable="1" />
+  </securityInfo_>
+</root>

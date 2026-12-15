@@ -1,0 +1,104 @@
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.3.0.1162/chinese_simplified-20250627_173159/3939393235327c44454c7c31/klcfginst.msi]
+LCID=2052
+extract_unsupported=2
+internal_version=12.3.0.0
+lang=zh-hans
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 12.3 for Linux
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.3.0.1162/chinese_simplified-20250627_173159/3939393235317c44454c7c4e554c4c/release_notes_KESL_12.3_zh-Hans.txt
+sha256=0fead43c34e897e69e7d442a314afeaf6ff65087aa727f15c3d4a51a02d474e4
+timestamp=2025-07-02 00:45:27
+type=2
+uid=3f8f719a-5211-4d5e-86a3-9591d9b7c248
+version=12.3.0.593
+
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.3.0.1162/chinese_traditional-20250627_173159/3939393235367c44454c7c31/klcfginst.msi]
+LCID=1028
+extract_unsupported=2
+internal_version=12.3.0.0
+lang=zh-hant
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 12.3 for Linux
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.3.0.1162/chinese_traditional-20250627_173159/3939393235357c44454c7c4e554c4c/release_notes_KESL_12.3_zh-Hant.txt
+sha256=16b8366a840f21bd6ea3110e72c46576b05bd946d0b03274314d2e473931c5c5
+timestamp=2025-07-02 00:45:27
+type=2
+uid=54543a35-3ba0-4556-bdcc-2fdb54901ffc
+version=12.3.0.593
+
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.3.0.1162/english-20250627_173159/3939393233387c44454c7c31/klcfginst.msi]
+LCID=1033
+extract_unsupported=2
+internal_version=12.3.0.0
+lang=en
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 12.3 for Linux
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.3.0.1162/english-20250627_173159/3939393233377c44454c7c4e554c4c/release_notes_KESL_12.3_en.txt
+sha256=2b9339e9f9c289c7e442fcf2fc995bdbd489bd550ce0f41d445cb045996220e7
+timestamp=2025-07-02 00:45:27
+type=2
+uid=053b9343-ee80-429a-871d-6bbb2eade579
+version=12.3.0.593
+
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.3.0.1162/french-20250627_173159/3939393234317c44454c7c31/klcfginst.msi]
+LCID=1036
+extract_unsupported=2
+internal_version=12.3.0.0
+lang=fr
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 12.3 for Linux
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.3.0.1162/french-20250627_173159/3939393234307c44454c7c4e554c4c/release_notes_KESL_12.3_fr.txt
+sha256=f05d7e706125a1d6f29cf7c0cb0ece86e9b9b8066f97e28488c79d6dc4800b97
+timestamp=2025-07-02 00:45:27
+type=2
+uid=2dbf384d-2bed-4901-aed0-34135a42c865
+version=12.3.0.593
+
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.3.0.1162/german-20250627_173159/3939393233357c44454c7c31/klcfginst.msi]
+LCID=1031
+extract_unsupported=2
+internal_version=12.3.0.0
+lang=de
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 12.3 für Linux
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.3.0.1162/german-20250627_173159/3939393233347c44454c7c4e554c4c/release_notes_KESL_12.3_de.txt
+sha256=b5cb6f8749b87b1feb288998156e0ff4ea62e7ec460630cbf428bd140a1bf17b
+timestamp=2025-07-02 00:45:27
+type=2
+uid=1a383082-d597-42ad-af23-26ab3938feb8
+version=12.3.0.593
+
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.3.0.1162/japanese-20250627_173159/3939393234347c44454c7c31/klcfginst.msi]
+LCID=1041
+extract_unsupported=2
+internal_version=12.3.0.0
+lang=ja
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 12.3 for Linux
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.3.0.1162/japanese-20250627_173159/3939393234337c44454c7c4e554c4c/release_notes_KESL_12.3_ja.txt
+sha256=462d906ccc105cf43d049b492fbabb2ba6fed6183267ef412d4b5d8eed92c83a
+timestamp=2025-07-02 00:45:27
+type=2
+uid=be612331-7e9d-423b-911e-c53dad101446
+version=12.3.0.593
+
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.3.0.1162/russian-20250627_173159/3939393234377c44454c7c31/klcfginst.msi]
+LCID=1049
+extract_unsupported=2
+internal_version=12.3.0.0
+lang=ru
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 12.3 для Linux
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.3.0.1162/russian-20250627_173159/3939393234367c44454c7c4e554c4c/release_notes_KESL_12.3_ru.txt
+sha256=062bb3773da2cac4d642fee20d51a0c6e564b597db26319f238fcd805fe5e180
+timestamp=2025-07-02 00:45:27
+type=2
+uid=bc8ea1eb-123e-4a99-994c-6aa553eaede2
+version=12.3.0.593

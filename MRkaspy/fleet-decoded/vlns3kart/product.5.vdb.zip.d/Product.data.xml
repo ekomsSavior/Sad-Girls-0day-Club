@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Products>
+	<Product>
+		<VendorID>10725</VendorID>
+		<Flag>2</Flag>
+		<ID>25990</ID>
+		<NameS>LogMeIn</NameS>
+	</Product>
+	<Product>
+		<VendorID>11572</VendorID>
+		<Flag>2</Flag>
+		<ID>26942</ID>
+		<NameS>EverNote</NameS>
+	</Product>
+	<Product>
+		<VendorID>14</VendorID>
+		<Flag>2</Flag>
+		<ID>27681</ID>
+		<NameS>RealVNC Viewer</NameS>
+	</Product>
+	<Product>
+		<VendorID>11863</VendorID>
+		<Flag>2</Flag>
+		<ID>27712</ID>
+		<NameS>Recuva</NameS>
+	</Product>
+</Products>

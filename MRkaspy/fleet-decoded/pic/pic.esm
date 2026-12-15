@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<root>
+  <component clsid="0x846F8EAD" name="PIC" module="pupsinfocollector" category="PIC" module_category="PIC" tracer_prefix="pic">
+	  <interface iid="0xE0300608" name="snapshot_provider::ISystemInfoSnapshotCollector"/>
+  </component>
+</root>

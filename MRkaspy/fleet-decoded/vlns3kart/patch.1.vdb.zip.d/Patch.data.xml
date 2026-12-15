@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patchs>
+	<Patch>
+		<ProductVersionID>68358</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>11.4.0.18</VersionAfterS>
+		<DescrS>Apple iTunes 11.4.0.18 x64</DescrS>
+		<ID>1068</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>51187</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>17</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>11.4.0.18</VersionAfterS>
+		<DescrS>Apple iTunes 11.4.0.18 x32</DescrS>
+		<ID>1070</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>68159</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>9.0.32494</VersionAfterS>
+		<DescrS>TeamViewer 9.0.32494</DescrS>
+		<ID>1117</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>69481</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>24</Flag>
+		<VersionAfterS>37.0.2062.124</VersionAfterS>
+		<DescrS>Google Chrome 37.0.2062.124 x32</DescrS>
+		<ID>1134</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>69524</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>32.0.3</VersionAfterS>
+		<DescrS>Mozilla Firefox 32.0.3</DescrS>
+		<ID>1139</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>52655</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>4.19.0</VersionAfterS>
+		<DescrS>CCleaner 4.19.0</DescrS>
+		<ID>1278</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>69637</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>24</Flag>
+		<VersionAfterS>38.0.2125.122</VersionAfterS>
+		<DescrS>Google Chrome 38.0.2125.122 x32</DescrS>
+		<ID>1317</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>69711</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>33.1.1</VersionAfterS>
+		<DescrS>Mozilla Firefox 33.1.1</DescrS>
+		<ID>1340</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>51098</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>274</Flag>
+		<VersionAfterS>6.22.107</VersionAfterS>
+		<DescrS>Skype for Windows 6.22.107</DescrS>
+		<ID>1389</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>69828</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>34.0</VersionAfterS>
+		<DescrS>Mozilla Firefox 34.0</DescrS>
+		<ID>1404</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>69791</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>24</Flag>
+		<VersionAfterS>39.0.2171.99</VersionAfterS>
+		<DescrS>Google Chrome 39.0.2171.99 x32</DescrS>
+		<ID>1595</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>69934</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>35.0.1</VersionAfterS>
+		<DescrS>Mozilla Firefox 35.0.1</DescrS>
+		<ID>1644</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>69940</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>24</Flag>
+		<VersionAfterS>40.0.2214.115</VersionAfterS>
+		<DescrS>Google Chrome 40.0.2214.115 x32</DescrS>
+		<ID>1757</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>69941</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>40.0.2214.115</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 40.0.2214.115 x32</DescrS>
+		<ID>1758</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>33053</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>274</Flag>
+		<VersionAfterS>9.20</VersionAfterS>
+		<DescrS>7-Zip (MSI installer) 9.20 x64</DescrS>
+		<ID>1797</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70097</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>36.0.4</VersionAfterS>
+		<DescrS>Mozilla Firefox 36.0.4</DescrS>
+		<ID>1872</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70119</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>41.0.2272.118</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 41.0.2272.118 x32</DescrS>
+		<ID>1913</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70118</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>24</Flag>
+		<VersionAfterS>41.0.2272.118</VersionAfterS>
+		<DescrS>Google Chrome 41.0.2272.118 x32</DescrS>
+		<ID>1914</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>19168</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>8</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>3.0.0.10</VersionAfterS>
+		<DescrS>Apple Bonjour for Windows 3.0.0.10</DescrS>
+		<ID>1944</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70230</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>8</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>3.0.0.10</VersionAfterS>
+		<DescrS>Apple Bonjour for Windows 3.0.0.10 x64</DescrS>
+		<ID>1945</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>36270</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>12</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>1.52</VersionAfterS>
+		<DescrS>Recuva 1.52</DescrS>
+		<ID>1966</ID>
+	</Patch>
+</Patchs>

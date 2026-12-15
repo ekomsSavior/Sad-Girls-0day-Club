@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadURLs>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>22083</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://redirector.gvt1.com/edgedl/earth/client/GE7/release_7_1_8/googleearth-win-7.1.8.3036.exe</UrlS>
+		<SHA256>b64ffc6f31e3e42f154e7d19dfa301376de987403a9c50b575dac04022e06576</SHA256>
+		<ID>22053</ID>
+		<Size>30589432</Size>
+	</DownloadURL>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>22535</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://dl.google.com/release2/5d2ymto5cu0732x7whtdxj4eg4eh3vizgj2yoqeg8t5syby9vmpbu68s3nf6zzdy4koq02usuvochbagkdewuwgk82ix5j9xufb/56.0.2924.87_chrome_installer.exe</UrlS>
+		<SHA256>9a1195eb23a06fc9764dbd5d5db86cfbcd13bbe94947b7a96d1a851b74d188c4</SHA256>
+		<ID>22505</ID>
+		<Size>44364392</Size>
+	</DownloadURL>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>22542</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://dl.google.com/release2/110fb9j73isv6qq0kzo3hm3zaw2cylu2um9byrt742yh742ckjjarokqn8v0n404wdyoj9uksu78hp8y8004jwfd1kgd1a8fk13q/56.0.2924.87_chrome_installer.exe</UrlS>
+		<SHA256>fa992294e8a7c8143b01c41d1aeed682c43a598f3f41e77cb595209a92f68e64</SHA256>
+		<ID>22512</ID>
+		<Size>48698472</Size>
+	</DownloadURL>
+</DownloadURLs>

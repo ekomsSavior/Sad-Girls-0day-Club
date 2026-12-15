@@ -1,0 +1,631 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EulaGroups>
+	<EulaGroup>
+		<ID>88</ID>
+		<NameS>Safari_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>89</ID>
+		<NameS>Apple Bonjour</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>90</ID>
+		<NameS>OpenCandy_EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>91</ID>
+		<NameS>IrfanView</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>92</ID>
+		<NameS>AppleMobileDevice</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>93</ID>
+		<NameS>Winrar_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>94</ID>
+		<NameS>Opera_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>95</ID>
+		<NameS>JRE_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>96</ID>
+		<NameS>Skype_PP_new</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>97</ID>
+		<NameS>Java6</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>98</ID>
+		<NameS>RealVNC_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>99</ID>
+		<NameS>baidu eula</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>100</ID>
+		<NameS>Google Picasa en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>101</ID>
+		<NameS>Air_eula_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>102</ID>
+		<NameS>Yandex_Online_Eula</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>103</ID>
+		<NameS>FAR Manager 3 en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>104</ID>
+		<NameS>RealTimes</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>105</ID>
+		<NameS>Firebird_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>106</ID>
+		<NameS>Adobe Reader 9 en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>107</ID>
+		<NameS>WinSCP</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>108</ID>
+		<NameS></NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>109</ID>
+		<NameS></NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>110</ID>
+		<NameS>UltraISO</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>111</ID>
+		<NameS>FoxitReader_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>112</ID>
+		<NameS>MozyHome en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>113</ID>
+		<NameS>Yahoo_Messenger_en_new</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>114</ID>
+		<NameS>Paint.NET 3.x</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>115</ID>
+		<NameS>Fiddler</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>116</ID>
+		<NameS>Splashtop_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>117</ID>
+		<NameS>VMWare_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>118</ID>
+		<NameS>InternetDownloadManager_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>119</ID>
+		<NameS>FlashPlayer_new</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>120</ID>
+		<NameS>LGPL_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>121</ID>
+		<NameS>Dropbox_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>122</ID>
+		<NameS>7-zip_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>123</ID>
+		<NameS>Firefox_English</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>124</ID>
+		<NameS>WinZip_TOU</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>125</ID>
+		<NameS>CCleaner_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>126</ID>
+		<NameS>GPL_2</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>127</ID>
+		<NameS></NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>128</ID>
+		<NameS>Air_eula_en_new</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>129</ID>
+		<NameS>Skype6_privacy_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>130</ID>
+		<NameS>CDburner</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>131</ID>
+		<NameS>2GIS</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>132</ID>
+		<NameS>GNU_FDL</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>133</ID>
+		<NameS>GPL_3</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>134</ID>
+		<NameS>PDFCreator:End User’s Software License Agreement</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>135</ID>
+		<NameS>Apache License, Version 2.0</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>136</ID>
+		<NameS>WinZip_privacy_policy</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>137</ID>
+		<NameS>ImgBurn</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>138</ID>
+		<NameS>Defraggler_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>139</ID>
+		<NameS>OpenOffice_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>140</ID>
+		<NameS></NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>141</ID>
+		<NameS>QuickTime_en_new</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>142</ID>
+		<NameS>TeamViewer_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>143</ID>
+		<NameS>Python_2</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>144</ID>
+		<NameS>LogMeIn_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>145</ID>
+		<NameS>AIM_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>146</ID>
+		<NameS>ReaderX_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>147</ID>
+		<NameS>aGPL-3.0</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>148</ID>
+		<NameS>Trillian_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>149</ID>
+		<NameS>uTorrent_privacy_policy</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>150</ID>
+		<NameS>PostgreSQL</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>151</ID>
+		<NameS>Recuva_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>152</ID>
+		<NameS>Yandex_desktop_software_agreement</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>153</ID>
+		<NameS>CCleaner_privacy_policy</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>154</ID>
+		<NameS>Speccy_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>155</ID>
+		<NameS>Python_3</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>156</ID>
+		<NameS>Evernote_en_new</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>157</ID>
+		<NameS>Evernote_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>158</ID>
+		<NameS>PDFCreator:pdfforge Freeware License Version 1.1</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>159</ID>
+		<NameS>JDK_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>160</ID>
+		<NameS>seamonkey_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>161</ID>
+		<NameS>Hamachi</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>162</ID>
+		<NameS>LogMeIn_Cloud_Services</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>163</ID>
+		<NameS>Reader DC</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>164</ID>
+		<NameS>Adobe_Shockwave_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>165</ID>
+		<NameS>Google_Privacy_Policy</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>166</ID>
+		<NameS>Google Earth en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>167</ID>
+		<NameS>iTunes_new_multi</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>168</ID>
+		<NameS>Putty_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>169</ID>
+		<NameS>uTorrent_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>170</ID>
+		<NameS>Adobe Flash all</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>171</ID>
+		<NameS>Classic Shell</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>172</ID>
+		<NameS>Splashtop_Connect_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>173</ID>
+		<NameS>Opera_desktop</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>174</ID>
+		<NameS>AskToolbar_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>175</ID>
+		<NameS>Notepad_new_eula</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>176</ID>
+		<NameS>Yandex_Browser</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>177</ID>
+		<NameS>Winamp_en</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>178</ID>
+		<NameS>Gpg4win</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>179</ID>
+		<NameS>DropBox EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>180</ID>
+		<NameS>Mit licence</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>181</ID>
+		<NameS>FBackup EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>182</ID>
+		<NameS>FastStone Viewer</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>183</ID>
+		<NameS>Jaxx EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>184</ID>
+		<NameS>Spotify EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>185</ID>
+		<NameS>mSIGNA Eula</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>186</ID>
+		<NameS>Etherium MIST</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>187</ID>
+		<NameS>EasyUS</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>188</ID>
+		<NameS>Sublime EUla</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>189</ID>
+		<NameS>Adobe Universal EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>190</ID>
+		<NameS>K-lite EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>191</ID>
+		<NameS>Apple Software Updater</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>192</ID>
+		<NameS>Git for Windows EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>193</ID>
+		<NameS>Telegram Desktop EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>194</ID>
+		<NameS>DbVisualizer EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>195</ID>
+		<NameS>Git LFS EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>196</ID>
+		<NameS>Altap Salamander EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>197</ID>
+		<NameS>Everything EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>198</ID>
+		<NameS>AIMP EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>199</ID>
+		<NameS>foobar2000 EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>200</ID>
+		<NameS>Apple iCloud EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>201</ID>
+		<NameS>Adobe Reader DC Japanese EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>202</ID>
+		<NameS>Inkscape EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>203</ID>
+		<NameS>TeraCopy Eula</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>204</ID>
+		<NameS>Registry Repair EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>205</ID>
+		<NameS>Glary Tracks Eraser EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>206</ID>
+		<NameS>Glary Duplicate Cleaner EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>207</ID>
+		<NameS>Glary Disk Cleaner EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>208</ID>
+		<NameS>Disk SpeedUp EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>209</ID>
+		<NameS>Glary Undelete EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>210</ID>
+		<NameS>Absolute Uninstaller EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>211</ID>
+		<NameS>Quick Startup EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>212</ID>
+		<NameS>Quick Search EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>213</ID>
+		<NameS>Glary Disk Explorer EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>214</ID>
+		<NameS>Software Update EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>215</ID>
+		<NameS>Glary Utilities EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>216</ID>
+		<NameS>WhatsApp EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>217</ID>
+		<NameS>Exodus EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>218</ID>
+		<NameS>ZOOM EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>219</ID>
+		<NameS>Logitech EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>220</ID>
+		<NameS>PDF24 EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>221</ID>
+		<NameS>Signal EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>222</ID>
+		<NameS>PDFsam Visual</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>223</ID>
+		<NameS>Cisco EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>224</ID>
+		<NameS>Iperius EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>225</ID>
+		<NameS>WRIKE EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>226</ID>
+		<NameS>AnyDesk EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>227</ID>
+		<NameS>MyOffice EULA</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>228</ID>
+		<NameS>Microsoft SQL Server Management Studio eula</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>229</ID>
+		<NameS>Wireshark</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>230</ID>
+		<NameS>VLC media player</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>231</ID>
+		<NameS>TortoiseSVN</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>232</ID>
+		<NameS>TightVNC</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>233</ID>
+		<NameS>Oracle Virtual Image</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>234</ID>
+		<NameS>Notepad-p-p</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>235</ID>
+		<NameS>Cyberduck</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>236</ID>
+		<NameS>Keepass</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>237</ID>
+		<NameS>qBittorrent</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>238</ID>
+		<NameS>Flameshot</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>239</ID>
+		<NameS>GIMP</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>240</ID>
+		<NameS>OpenVPN</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>241</ID>
+		<NameS>PDFsam Basic</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>242</ID>
+		<NameS>7-Zip</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>243</ID>
+		<NameS>VSCode</NameS>
+	</EulaGroup>
+	<EulaGroup>
+		<ID>244</ID>
+		<NameS>Bitrix24</NameS>
+	</EulaGroup>
+</EulaGroups>

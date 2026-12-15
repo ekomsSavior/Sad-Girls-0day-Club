@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScriptTypes>
+	<ScriptType>
+		<ID>1</ID>
+		<NameS>Install automation</NameS>
+	</ScriptType>
+	<ScriptType>
+		<ID>2</ID>
+		<NameS>Detection version</NameS>
+	</ScriptType>
+	<ScriptType>
+		<ID>3</ID>
+		<NameS>Detection Lang</NameS>
+	</ScriptType>
+	<ScriptType>
+		<ID>4</ID>
+		<NameS>Disable updater</NameS>
+	</ScriptType>
+	<ScriptType>
+		<ID>6</ID>
+		<NameS>Enable updater</NameS>
+	</ScriptType>
+	<ScriptType>
+		<ID>7</ID>
+		<NameS>Check updater</NameS>
+	</ScriptType>
+	<ScriptType>
+		<ID>10</ID>
+		<NameS>Uninstall automation</NameS>
+	</ScriptType>
+	<ScriptType>
+		<ID>11</ID>
+		<NameS>Control updater</NameS>
+	</ScriptType>
+	<ScriptType>
+		<ID>12</ID>
+		<NameS>Logfile parse</NameS>
+	</ScriptType>
+	<ScriptType>
+		<ID>13</ID>
+		<NameS>Get InstallLocation</NameS>
+	</ScriptType>
+	<ScriptType>
+		<ID>14</ID>
+		<NameS>Add\Change registry field</NameS>
+	</ScriptType>
+	<ScriptType>
+		<ID>15</ID>
+		<NameS>x32/x64 Detection</NameS>
+	</ScriptType>
+	<ScriptType>
+		<ID>16</ID>
+		<NameS>Undefined</NameS>
+	</ScriptType>
+</ScriptTypes>

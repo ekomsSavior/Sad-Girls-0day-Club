@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<component name="WDPA.ChildDetector" module="child_detector" clsid="0x971d7301" category="DDUC" module_category="DDUC" bases_category="DDUC" tracer_prefix="wdpa.child_detector">
+		   <interface name="cf.child_activity.IChildActivityEventsSubscription" iid="0x78c333b4"/>
+	</component>
+</root>

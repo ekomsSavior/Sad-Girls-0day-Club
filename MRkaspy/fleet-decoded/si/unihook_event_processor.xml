@@ -1,0 +1,233 @@
+<root unique_id="3793004771" version="20.2.3.0">
+
+  <versions>
+    <!-- windows xp sp0, sp1, sp2, sp3 -->
+    <item_0000 unique_id="1964555342" id="1" arch="0" major="5" minor="1" build="2600" spMajor="0" spMinor="0" />
+    <item_0001 unique_id="1964555342" id="1" arch="0" major="5" minor="1" build="2600" spMajor="1" spMinor="0" />
+    <item_0002 unique_id="1964555342" id="1" arch="0" major="5" minor="1" build="2600" spMajor="2" spMinor="0" />
+    <item_0003 unique_id="1964555342" id="1" arch="0" major="5" minor="1" build="2600" spMajor="3" spMinor="0" />
+    <!-- windows vista sp0, sp1, sp2 -->
+    <item_0004 unique_id="1964555342" id="2" arch="0" major="6" minor="0" build="6000" spMajor="0" spMinor="0" />
+    <item_0005 unique_id="1964555342" id="6" arch="0" major="6" minor="0" build="6001" spMajor="1" spMinor="0" />
+    <item_0006 unique_id="1964555342" id="6" arch="0" major="6" minor="0" build="6002" spMajor="2" spMinor="0" />
+    <!-- windows 7 rc, sp0, sp1 -->
+    <item_0007 unique_id="1964555342" id="3" arch="0" major="6" minor="1" build="7100" spMajor="0" spMinor="0" />
+    <item_0008 unique_id="1964555342" id="3" arch="0" major="6" minor="1" build="7600" spMajor="0" spMinor="0" />
+    <item_0009 unique_id="1964555342" id="3" arch="0" major="6" minor="1" build="7601" spMajor="1" spMinor="0" />
+    <!-- windows 8 -->
+    <item_0010 unique_id="1964555342" id="4" arch="0" major="6" minor="2" build="9200" spMajor="0" spMinor="0" />
+    <!-- windows 8.1 -->
+    <item_0011 unique_id="1964555342" id="5" arch="0" major="6" minor="3" build="9431" spMajor="0" spMinor="0" />
+    <item_0012 unique_id="1964555342" id="5" arch="0" major="6" minor="3" build="9600" spMajor="0" spMinor="0" />
+  </versions>
+
+  <arguments>
+    <!-- out PHANDLE, ULONG, OBJECT_ATTRIBUTES, PUNICODE_STRING (NtCreateSymbolicLinkObject) -->
+    <item_0000 unique_id="3057038155" id="1">
+      <list>
+        <item_0000 unique_id="3724966604" type="9"  flags="0x06" size="0" vaIndex="0" />
+        <item_0001 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0002 unique_id="3724966604" type="13" flags="0x07" size="0" vaIndex="0" />
+        <item_0003 unique_id="3724966604" type="12" flags="0x07" size="0" vaIndex="0" />
+      </list>
+    </item_0000>
+
+    <!-- ULONG, VAR_ARRAY&2, ULONG (NtPlugPlayControl) -->
+    <item_0001 unique_id="3057038155" id="2">
+      <list>
+        <item_0000 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0001 unique_id="3724966604" type="11" flags="0x06" size="1" vaIndex="2" />
+        <item_0002 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+      </list>
+    </item_0001>
+
+    <!-- HANDLE, HANDLE, out PVOID, ULONG, ULONG, out PSTRUCT 8 byte, out PULONG, ULONG, ULONG, ULONG (NtMapViewOfSection) -->
+    <item_0002 unique_id="3057038155" id="3">
+      <list>
+        <item_0000 unique_id="3724966604" type="4"  flags="0x03" size="0" vaIndex="0" />
+        <item_0001 unique_id="3724966604" type="4"  flags="0x03" size="0" vaIndex="0" />
+        <item_0002 unique_id="3724966604" type="8"  flags="0x02" size="0" vaIndex="0" />
+        <item_0003 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0004 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0005 unique_id="3724966604" type="10" flags="0x06" size="8" vaIndex="0" />
+        <item_0006 unique_id="3724966604" type="7"  flags="0x02" size="0" vaIndex="0" />
+        <item_0007 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0008 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0009 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+      </list>
+    </item_0002>
+
+    <!-- ULONG, PSTRUCT 16 byte, PSTRUCT 16 byte, PSTRUCT 16 byte, ULONG, ULONG, ULONG, ULONG, ULONG, ULONG, ULONG, PVOID, PVOID, ULONG, PVOID (NtUserCreateWindowEx) -->
+    <item_0003 unique_id="3057038155" id="4">
+      <list>
+        <item_0000 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0001 unique_id="3724966604" type="10" flags="0x03" size="16" vaIndex="0" />
+        <item_0002 unique_id="3724966604" type="10" flags="0x03" size="16" vaIndex="0" />
+        <item_0003 unique_id="3724966604" type="10" flags="0x03" size="16" vaIndex="0" />
+        <item_0004 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0005 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0006 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0007 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0008 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0009 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0010 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0011 unique_id="3724966604" type="3"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0012 unique_id="3724966604" type="3"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0013 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0014 unique_id="3724966604" type="3"  flags="0x03" size="0"  vaIndex="0" />
+      </list>
+    </item_0003>
+
+    <!-- ULONG, PLARGE_STRING, PLARGE_STRING, PLARGE_STRING, ULONG, ULONG, ULONG, ULONG, ULONG, ULONG, ULONG, PVOID, PVOID, ULONG, PVOID (NtUserCreateWindowEx) -->
+    <item_0004 unique_id="3057038155" id="5">
+      <list>
+        <item_0000 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0001 unique_id="3724966604" type="14" flags="0x03" size="0" vaIndex="0" />
+        <item_0002 unique_id="3724966604" type="14" flags="0x03" size="0" vaIndex="0" />
+        <item_0003 unique_id="3724966604" type="14" flags="0x03" size="0" vaIndex="0" />
+        <item_0004 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0005 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0006 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0007 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0008 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0009 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0010 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0011 unique_id="3724966604" type="3"  flags="0x03" size="0" vaIndex="0" />
+        <item_0012 unique_id="3724966604" type="3"  flags="0x03" size="0" vaIndex="0" />
+        <item_0013 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0014 unique_id="3724966604" type="3"  flags="0x03" size="0" vaIndex="0" />
+      </list>
+    </item_0004>
+
+    <!-- ULONG (NtGdiFlattenPath) -->
+    <item_0005 unique_id="3057038155" id="6">
+      <list>
+        <item_0000 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+      </list>
+    </item_0005>
+
+    <!-- ULONG, out PULONG (NtQueryIntervalProfile) -->
+    <item_0006 unique_id="3057038155" id="7">
+      <list>
+        <item_0000 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0001 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+      </list>
+    </item_0006>
+
+    <!-- HANDLE (NtResumeProcess) -->
+    <item_0007 unique_id="3057038155" id="8">
+      <list>
+        <item_0000 unique_id="3724966604" type="4"  flags="0x03" size="0" vaIndex="0" />
+      </list>
+    </item_0007>
+
+
+    <!-- 8.1 -->
+    <!-- ULONG, PSTRUCT 16 byte, PSTRUCT 16 byte, PSTRUCT 16 byte, ULONG, ULONG, ULONG, ULONG, ULONG, ULONG, ULONG, PVOID, PVOID, ULONG, ULONG, PVOID (NtUserCreateWindowEx) -->
+    <item_0008 unique_id="3057038155" id="9">
+      <list>
+        <item_0000 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0001 unique_id="3724966604" type="10" flags="0x03" size="16" vaIndex="0" />
+        <item_0002 unique_id="3724966604" type="10" flags="0x03" size="16" vaIndex="0" />
+        <item_0003 unique_id="3724966604" type="10" flags="0x03" size="16" vaIndex="0" />
+        <item_0004 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0005 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0006 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0007 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0008 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0009 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0010 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0011 unique_id="3724966604" type="3"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0012 unique_id="3724966604" type="3"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0013 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0014 unique_id="3724966604" type="2"  flags="0x03" size="0"  vaIndex="0" />
+        <item_0015 unique_id="3724966604" type="3"  flags="0x03" size="0"  vaIndex="0" />
+      </list>
+    </item_0008>
+
+    <!-- 8.1 -->
+    <!-- ULONG, PLARGE_STRING, PLARGE_STRING, PLARGE_STRING, ULONG, ULONG, ULONG, ULONG, ULONG, ULONG, ULONG, PVOID, PVOID, ULONG, ULONG, PVOID (NtUserCreateWindowEx) -->
+    <item_0009 unique_id="3057038155" id="10">
+      <list>
+        <item_0000 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0001 unique_id="3724966604" type="14" flags="0x03" size="0" vaIndex="0" />
+        <item_0002 unique_id="3724966604" type="14" flags="0x03" size="0" vaIndex="0" />
+        <item_0003 unique_id="3724966604" type="14" flags="0x03" size="0" vaIndex="0" />
+        <item_0004 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0005 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0006 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0007 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0008 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0009 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0010 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0011 unique_id="3724966604" type="3"  flags="0x03" size="0" vaIndex="0" />
+        <item_0012 unique_id="3724966604" type="3"  flags="0x03" size="0" vaIndex="0" />
+        <item_0013 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0014 unique_id="3724966604" type="2"  flags="0x03" size="0" vaIndex="0" />
+        <item_0015 unique_id="3724966604" type="3"  flags="0x03" size="0" vaIndex="0" />
+      </list>
+    </item_0009>
+
+
+  </arguments>
+
+  <services>
+    <!-- NtCreateSymbolicLinkObject (xp) sp0, sp1, sp2, sp3, (vista) sp0, sp1, sp2, (7) rc, sp0, sp1 -->
+    <item_0000 unique_id="1287515906" serviceId="2" ssdtIndex="52"   flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000022" argumentListId="1" systemVersionId="1" />
+    <item_0001 unique_id="1287515906" serviceId="2" ssdtIndex="77"   flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000022" argumentListId="1" systemVersionId="2" />
+    <item_0002 unique_id="1287515906" serviceId="2" ssdtIndex="77"   flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000022" argumentListId="1" systemVersionId="6" />
+    <item_0003 unique_id="1287515906" serviceId="2" ssdtIndex="86"   flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000022" argumentListId="1" systemVersionId="3" />
+    <item_0004 unique_id="1287515906" serviceId="2" ssdtIndex="334"   flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000022" argumentListId="1" systemVersionId="4" />
+    <item_0005 unique_id="1287515906" serviceId="2" ssdtIndex="338"   flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000022" argumentListId="1" systemVersionId="5" />
+    <!-- NtPlugPlayControl (xp) sp0, sp1, sp2, sp3, (vista) sp0, sp1, sp2, (7) rc, sp0, sp1 -->
+    <item_0006 unique_id="1287515906" serviceId="3" ssdtIndex="132"  flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000061" argumentListId="2" systemVersionId="1" />
+    <item_0007 unique_id="1287515906" serviceId="3" ssdtIndex="205"  flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000061" argumentListId="2" systemVersionId="2" />
+    <item_0008 unique_id="1287515906" serviceId="3" ssdtIndex="205"  flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000061" argumentListId="2" systemVersionId="6" />
+    <item_0009 unique_id="1287515906" serviceId="3" ssdtIndex="204"  flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000061" argumentListId="2" systemVersionId="3" />
+    <item_0010 unique_id="1287515906" serviceId="3" ssdtIndex="207"  flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000061" argumentListId="2" systemVersionId="4" />
+    <item_0011 unique_id="1287515906" serviceId="3" ssdtIndex="210"  flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000061" argumentListId="2" systemVersionId="5" />
+    <!-- NtMapViewOfSection (xp) sp0, sp1, sp2, sp3, (vista) sp0, sp1, sp2, (7) rc, sp0, sp1 -->
+    <item_0012 unique_id="1287515906" serviceId="4" ssdtIndex="108"  flags="0x04" denyWin32Error="0x0" denyReturnValue="0xC0000022" argumentListId="3" systemVersionId="1" />
+    <item_0013 unique_id="1287515906" serviceId="4" ssdtIndex="177"  flags="0x04" denyWin32Error="0x0" denyReturnValue="0xC0000022" argumentListId="3" systemVersionId="2" />
+    <item_0014 unique_id="1287515906" serviceId="4" ssdtIndex="177"  flags="0x04" denyWin32Error="0x0" denyReturnValue="0xC0000022" argumentListId="3" systemVersionId="6" />
+    <item_0015 unique_id="1287515906" serviceId="4" ssdtIndex="168"  flags="0x04" denyWin32Error="0x0" denyReturnValue="0xC0000022" argumentListId="3" systemVersionId="3" />
+    <item_0016 unique_id="1287515906" serviceId="4" ssdtIndex="243"  flags="0x04" denyWin32Error="0x0" denyReturnValue="0xC0000022" argumentListId="3" systemVersionId="4" />
+    <item_0017 unique_id="1287515906" serviceId="4" ssdtIndex="246"  flags="0x04" denyWin32Error="0x0" denyReturnValue="0xC0000022" argumentListId="3" systemVersionId="5" />
+    <!-- NtUserCreateWindowEx[old] (xp) sp0, sp1, sp2, sp3, (vista) sp0, sp1, sp2, (7) rc, sp0, sp1 -->
+    <item_0018 unique_id="1287515906" serviceId="5" ssdtIndex="4439" flags="0x08" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="4" systemVersionId="1" />
+    <item_0019 unique_id="1287515906" serviceId="5" ssdtIndex="4452" flags="0x08" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="4" systemVersionId="2" />
+    <item_0020 unique_id="1287515906" serviceId="5" ssdtIndex="4452" flags="0x08" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="4" systemVersionId="6" />
+    <item_0021 unique_id="1287515906" serviceId="5" ssdtIndex="4457" flags="0x08" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="4" systemVersionId="3" />
+    <item_0022 unique_id="1287515906" serviceId="5" ssdtIndex="4418" flags="0x08" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="4" systemVersionId="4" />
+    <item_0023 unique_id="1287515906" serviceId="5" ssdtIndex="4420" flags="0x08" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="9" systemVersionId="5" />
+    <!-- NtUserCreateWindowEx[new] (xp) sp0, sp1, sp2, sp3, (vista) sp0, sp1, sp2, (7) rc, sp0, sp1 -->
+    <item_0024 unique_id="1287515906" serviceId="6" ssdtIndex="4439" flags="0x08" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="5" systemVersionId="1" />
+    <item_0025 unique_id="1287515906" serviceId="6" ssdtIndex="4452" flags="0x08" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="5" systemVersionId="2" />
+    <item_0026 unique_id="1287515906" serviceId="6" ssdtIndex="4452" flags="0x08" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="5" systemVersionId="6" />
+    <item_0027 unique_id="1287515906" serviceId="6" ssdtIndex="4457" flags="0x08" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="5" systemVersionId="3" />
+    <item_0028 unique_id="1287515906" serviceId="6" ssdtIndex="4418" flags="0x08" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="5" systemVersionId="4" />
+    <item_0029 unique_id="1287515906" serviceId="6" ssdtIndex="4420" flags="0x08" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="10" systemVersionId="5" />
+    <!-- NtGdiFlattenPath (xp) sp0, sp1, sp2, sp3, (vista) sp0, sp1, sp2, (7) rc, sp0, sp1 -->
+    <item_0030 unique_id="1287515906" serviceId="7" ssdtIndex="4245" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="6" systemVersionId="1" />
+    <item_0031 unique_id="1287515906" serviceId="7" ssdtIndex="4248" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="6" systemVersionId="2" />
+    <item_0032 unique_id="1287515906" serviceId="7" ssdtIndex="4248" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="6" systemVersionId="6" />
+    <item_0033 unique_id="1287515906" serviceId="7" ssdtIndex="4248" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="6" systemVersionId="3" />
+    <item_0034 unique_id="1287515906" serviceId="7" ssdtIndex="4258" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="6" systemVersionId="4" />
+    <item_0035 unique_id="1287515906" serviceId="7" ssdtIndex="4260" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="6" systemVersionId="5" />
+    <!-- NtQueryIntervalProfile (xp) sp0, sp1, sp2, sp3, (vista) sp0, sp1, sp2, (7) rc, sp0, sp1, (8) -->
+    <item_0036 unique_id="1287515906" serviceId="8" ssdtIndex="158" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="7" systemVersionId="1" />
+    <item_0037 unique_id="1287515906" serviceId="8" ssdtIndex="232" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="7" systemVersionId="2" />
+    <item_0038 unique_id="1287515906" serviceId="8" ssdtIndex="232" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="7" systemVersionId="6" />
+    <item_0039 unique_id="1287515906" serviceId="8" ssdtIndex="242" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="7" systemVersionId="3" />
+    <item_0040 unique_id="1287515906" serviceId="8" ssdtIndex="168" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="7" systemVersionId="4" />
+    <item_0041 unique_id="1287515906" serviceId="8" ssdtIndex="171" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="7" systemVersionId="5" />
+    <!-- NtResumeProcess (xp) sp0, sp1, sp2, sp3, (vista) sp0, (vista) sp1, sp2, (7) rc, sp0, sp1, (8), (8.1) -->
+    <item_0042 unique_id="1287515906" serviceId="9" ssdtIndex="205" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="8" systemVersionId="1" />
+    <item_0043 unique_id="1287515906" serviceId="9" ssdtIndex="280" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="8" systemVersionId="2" />
+    <item_0044 unique_id="1287515906" serviceId="9" ssdtIndex="281" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="8" systemVersionId="6" />
+    <item_0045 unique_id="1287515906" serviceId="9" ssdtIndex="303" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="8" systemVersionId="3" />
+    <item_0046 unique_id="1287515906" serviceId="9" ssdtIndex="105" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="8" systemVersionId="4" />
+    <item_0047 unique_id="1287515906" serviceId="9" ssdtIndex="108" flags="0x00" denyWin32Error="0x0" denyReturnValue="0xC0000001" argumentListId="8" systemVersionId="5" />
+  </services>
+
+</root>

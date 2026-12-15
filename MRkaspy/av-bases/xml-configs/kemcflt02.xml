@@ -1,0 +1,1072 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CFDoc xmlns="http://www.ashmanov.com/cf/1.0/">
+<Category ID="Obscene" title="OBSCENE" hidden="false" rellimit="40">
+	<Category ID="English" title="Obscene &gt; English" hidden="false">
+	<Terms lang="ru" morph="none" caps="any" where="all">
+	<Term text="f_ck | f_cking | f_cked | f_cks" morph="none"/>
+	<Term text="motherfucker" strict="true"/>
+	<Term text="f@ck | f@cking | f@cked | f@cks" morph="none"/>
+	<Term text="f*ck | f*cking | f*cked | f*cks" morph="none"/>
+	<Term text="f^ck | f^cking | f^cked | f^cks" morph="none"/>
+	<Term text="f#ck | f#cking | f#cked | f#cks" morph="none"/>
+	<Term text="cocksucking"/>
+	<Term text="fuckin" morph="none"/>
+	<Term text="f@#k | f@#king | f@#ked | f@#ks" strict="true" morph="none"/>
+	<Term text="f#@k | f#@king | f#@ked | f#@ks" strict="true" morph="none"/>
+	<Term text="fu*k | fu*king | fu*ked | fu*ks" morph="none"/>
+	<Term text="f$%ck | f$%cking | f$%cked | f$%cks" strict="true" morph="none"/>
+	<Term text="fuc* | fuc*ing | fuc*ed | fuc*s"/>
+	<Term text="fuc&apos;king" morph="none"/>
+	<Term text="mutha fucka" morph="none"/>
+	<Term text="muthafucka" morph="none"/>
+	<Term text="f u c k" morph="none"/>
+	<Term text="fuck | fucking | fucked | fucks" strict="true" where="subject"/>
+	<Term text="fucker" strict="true"/>
+	<Term text="fuck | fucking | fucked | fucks" strict="true" where="body"/>
+	<Term text="w@nker" weight="2"/>
+	<Term text="wanker" weight="5"/>
+	<Term text="whore" weight="5"/>
+	<Term text="whoredog" weight="5"/>
+	<Term text="son-of-a-bitch"/>
+	<Term text="sh1t" weight="5"/>
+	<Term text="sh1ter" weight="5"/>
+	<Term text="sh1tter" weight="5"/>
+	<Term text="shytty" weight="5"/>
+	<Term text="skanck" weight="2"/>
+	<Term text="skank" weight="2"/>
+	<Term text="skankee" weight="2"/>
+	<Term text="schlong" weight="5"/>
+	<Term text="phukker" weight="5"/>
+	<Term text="peeenus" weight="5"/>
+	<Term text="peenus" weight="5"/>
+	<Term text="peinus" weight="5"/>
+	<Term text="pen1s" weight="5"/>
+	<Term text="penis-breath"/>
+	<Term text="phuc" weight="5"/>
+	<Term text="phuck" weight="5"/>
+	<Term text="phuk" weight="5"/>
+	<Term text="phuker" weight="5"/>
+	<Term text="nigur" weight="5"/>
+	<Term text="nigger" weight="5"/>
+	<Term text="niiger" weight="5"/>
+	<Term text="jerk-off"/>
+	<Term text="motha fuker"/>
+	<Term text="motha fukkah"/>
+	<Term text="motha fukker"/>
+	<Term text="mother fukah"/>
+	<Term text="mother fuker"/>
+	<Term text="mother fukkah"/>
+	<Term text="mother fukker"/>
+	<Term text="mutha fukah"/>
+	<Term text="mutha fuker"/>
+	<Term text="mutha fukkah"/>
+	<Term text="mutha fukker"/>
+	<Term text="jackoff" weight="5"/>
+	<Term text="cocksucker" weight="60"/>
+	<Term text="cock-sucker" weight="60"/>
+	<Term text="butthole" weight="5"/>
+	<Term text="asholes" weight="5"/>
+	<Term text="bitch" weight="5"/>
+	<Term text="assface" weight="5"/>
+	<Term text="asshole" weight="5"/>
+	<Term text="fuck" strict="true"/>
+	<Term text="F**ck | F**cking | F**cked | F**cks" morph="none"/>
+	</Terms>
+	</Category>
+	<Category ID="Russian" title="Obscene &gt; Russian" hidden="false">
+	<Terms lang="ru" morph="any" caps="any" where="all">
+	<Term text="блядища" strict="true"/>
+	<Term text="блядун" strict="true"/>
+	<Term text="блядь" strict="true"/>
+	<Term text="блятство" strict="true"/>
+	<Term text="блять"/>
+	<Term text="выблядок | выблядка | выблядку | выблядком | выблядке | выблядки | выблядков | выблядкам | выблядками | выблядках" strict="true"/>
+	<Term text="выжопить" strict="true"/>
+	<Term text="гавно | гавна | гавну | гавном | гавне" morph="none"/>
+	<Term text="говенный"/>
+	<Term text="говеный | говеного | говеному | говеным | говеном | говеная | говеной | говеную | говеное | говеные | говеных | говеными" morph="none"/>
+	<Term text="говно | говна | говну | говном | говне | говны | говнам | говнах | говнами" morph="none"/>
+	<Term text="говняный"/>
+	<Term text="гондон"/>
+	<Term text="гондонов" morph="none"/>
+	<Term text="жопа"/>
+	<Term text="залупень" strict="true"/>
+	<Term text="залупиться | залуплюсь | залупишься | залупится | залупимся | залупился | залупилась | залупилось | залупились" strict="true" morph="none"/>
+	<Term text="залупляться | залупляюсь | залупляешься | залупляется | залупляемся | залупляетесь | залупляются | залупляясь | залуплялся | залуплялась | залуплялось | залуплялись" strict="true" morph="none"/>
+	<Term text="мандавошка" strict="true"/>
+	<Term text="мандовошка" strict="true"/>
+	<Term text="насравший"/>
+	<Term text="насрать | насру | насрешь | насрет | насрем | насрете | насрут | насри | насрите | насрал | насрала | насрало | насрали | насрав | насравши" morph="none"/>
+	<Term text="пидарас" strict="true"/>
+	<Term text="пидор"/>
+	<Term text="пидорас" strict="true"/>
+	<Term text="сравший"/>
+	<Term text="срака | сраки | сраку | сракой | сракою | сраке | срак | сракам | сраками | сраках" morph="none"/>
+	<Term text="сраный | сраного | сраному | сраным | сраном | сраная | сраную | сраной | сраною | сраное | сраные | сраных | сраными" morph="none"/>
+	<Term text="срущий"/>
+	<Term text="ссавший"/>
+	<Term text="ссаный"/>
+	<Term text="ссать | ссешь | ссет | ссем | ссым | ссете | ссыте | ссут | ссите | ссал | ссала | ссало | ссали" morph="none"/>
+	<Term text="ссущий"/>
+	<Term text="блядьми" strict="true" morph="none"/>
+	<Term text="блядунов" strict="true" morph="none"/>
+	<Term text="гандонов" morph="none"/>
+	<Term text="мандавошек" strict="true" morph="none"/>
+	<Term text="мандовошек" strict="true" morph="none"/>
+	<Term text="залупаться | залупаюсь | залупаешься | залупается | залупаемся | залупаетесь | залупаются | залупаясь | залупался | залупалась | залупалось | залупались" strict="true" morph="none"/>
+	<Term text="залупавшийся" strict="true"/>
+	<Term text="залупившийся" strict="true"/>
+	<Term text="залуплявшийся" strict="true"/>
+	<Term text="педорас" strict="true"/>
+	<Term text="педарас" strict="true"/>
+	<Term text="жопка"/>
+	<Term text="жопок" morph="none"/>
+	<Term text="срань | срани | сранью" morph="none"/>
+	<Term text="обосрать | обосру | обосрешь | обосрет | обосрем | обосрете | обосрут | обосри | обосрите | обосрал | обосрала | обосрало | обосрали" morph="none"/>
+	<Term text="засрать | засру | засрешь | засрет | засрем | засрете | засрут | засри | засрите | засрал | засрала | засрало | засрали" morph="none"/>
+	<Term text="обосравший"/>
+	<Term text="засравший"/>
+	<Term text="обосраться | обосрусь | обосрешься | обосрется | обосремся | обосретесь | обосрутся | обосрись | обосритесь | обосрался | обосралась | обосралось | обосрались" morph="none"/>
+	<Term text="усраться | усрусь | усрешься | усрется | усремся | усретесь | усрутся | усрись | усритесь | усрался | усралась | усралось | усрались" morph="none"/>
+	<Term text="обоссаться | обоссать| обоссусь | обоссешься | обоссышься | обоссется | обоссытся | обоссемся | обоссымся | обоссетесь | обоссытесь | обоссутся | обоссысь | обоссись | обосситесь | обоссался | обоссалась | обоссалось | обоссались" morph="none"/>
+	<Term text="уссаться | уссусь | уссешься | уссышься | уссется | уссытся | уссемся | уссымся | уссетесь | уссытесь | уссутся | уссысь | уссись | усситесь | уссался | уссалась | уссалось | уссались" morph="none"/>
+	<Term text="обоссавший"/>
+	<Term text="уссавший "/>
+	<Term text="педарасов" strict="true" morph="none"/>
+	<Term text="пидарасов" strict="true" morph="none"/>
+	<Term text="пидоров" morph="none"/>
+	<Term text="педорасов" strict="true" morph="none"/>
+	<Term text="пидорасов" strict="true" morph="none"/>
+	<Term text="педрила" strict="true"/>
+	<Term text="пидрила" strict="true"/>
+	<Term text="обосраный"/>
+	<Term text="обосранный"/>
+	<Term text="обоссаный"/>
+	<Term text="обоссанный"/>
+	<Term text="усравший "/>
+	<Term text="дрочить | дрочу | дрочишь | дрочит | дрочим | дрочите | дрочат | дрочи | дроча | дрочил | дрочила | дрочило | дрочили | дрочив" morph="none"/>
+	<Term text="дрочащий"/>
+	<Term text="дрочивший"/>
+	<Term text="дроченый"/>
+	<Term text="дроченный"/>
+	<Term text="подрочить | подрочу | подрочишь | подрочит | подрочим | подрочите | подрочат | подрочи | подроча | подрочил | подрочила | подрочило | подрочили | подрочив" morph="none"/>
+	<Term text="надрочить | надрочу | надрочишь | надрочит | надрочим | надрочите | надрочат | надрочи | надроча | надрочил | надрочила | надрочило | надрочили | надрочив" morph="none"/>
+	<Term text="подрочивший"/>
+	<Term text="надрочивший"/>
+	<Term text="надроченый"/>
+	<Term text="надроченный"/>
+	<Term text="дристать | дрищу | дрищешь | дрищет | дрищем | дрищете | дрищут | дрищи | дрищите | дрища | дристал | дристала | дристало | дристали | дристав" morph="none"/>
+	<Term text="дриставший"/>
+	<Term text="обдристать | обдрищу | обдрищешь | обдрищет | обдрищем | обдрищете | обдрищут | обдрищи | обдрищите | обдрища | обдристал | обдристала | обдристало | обдристали | обдристав" morph="none"/>
+	<Term text="обдриставший"/>
+	<Term text="обдристанный"/>
+	<Term text="обдристаный"/>
+	<Term text="обдристаться | обдрищуся | обдрищешься | обдрищется | обдрищемся | обдрищетесь | обдрищутся | обдрищись | обдрищитесь | обдристался | обдристалась | обдристалось | обдристались" morph="none"/>
+	<Term text="дристануть | дристану | дристанешь | дристанет | дристанем | дристанете | дристанут | дристани | дристаните | дристанул | дристанула | дристануло | дристанули" morph="none"/>
+	<Term text="зассать | зассешь | зассет | зассем | зассым | зассете | зассыте | зассут | зассите | зассал | зассала | зассало | зассали | зассав" morph="none"/>
+	<Term text="зассавший"/>
+	<Term text="зассаный"/>
+	<Term text="зассанный"/>
+	<Term text="пед@раст" strict="true" morph="none"/>
+	<Term text="черножопый"/>
+	<Term text="пед@растов" strict="true" morph="none"/>
+	<Term text="гавеный"/>
+	<Term text="гавенный" strict="true"/>
+	<Term text="говнюк | гавнюк" strict="true"/>
+	<Term text="говнюков | гавнюков" strict="true" morph="none"/>
+	<Term text="говняшка | гавняшка" strict="true"/>
+	<Term text="обсирание"/>
+	<Term text="обсираться | обсираюсь | обсираешься | обсирается | обсираемся | обсираетесь | обсираются | обсирайся | обсирайтесь | обсирался | обсиралась | обсиралось | обсирались | обсираясь | обсиравшись" morph="none"/>
+	<Term text="обсирать | обсираю | обсираешь | обсирает | обсираем | обсираете | обсирают | обсирай | обсирайте | обсирал | обсирала | обсирало | обсирали | обсирая | обсирав" morph="none"/>
+	<Term text="обсирающий | обсиравший | обсираемый"/>
+	<Term text="на хер" strict="true" morph="none"/>
+	<Term text="бLядь | бLять" strict="true"/>
+	<Term text="3,14дар | 3,14дара | 3,14дару | 3,14даром | 3,14даре | 3,14дары | 3,14даров | 3,14дарам | 3,14дарами | 3,14дарах" strict="true" morph="none"/>
+	<Term text="$ука"/>
+	<Term text="херня | херни | херне | херню | херней | хернею " strict="true" morph="none"/>
+	<Term text="б*ядь | б*яди | б*ядью | б*ядей | б*ядям | б*ядями | б*ядьми | б*ядях" strict="true" morph="none"/>
+	<Term text="поблядки" strict="true"/>
+	<Term text="поблядун" strict="true"/>
+	<Term text="проблядун" strict="true"/>
+	<Term text="блядунья" strict="true"/>
+	<Term text="поблядунья" strict="true"/>
+	<Term text="проблядунья" strict="true"/>
+	<Term text="блядинка" strict="true"/>
+	<Term text="блядушка" strict="true"/>
+	<Term text="блядуха" strict="true"/>
+	<Term text="выблядыш" strict="true"/>
+	<Term text="блядовство" strict="true"/>
+	<Term text="блядовитость" strict="true"/>
+	<Term text="членоблядский" strict="true"/>
+	<Term text="блядовской" strict="true"/>
+	<Term text="блядливый" strict="true"/>
+	<Term text="блядовать | блядую | блядуешь | блядует | блядуем | блядуете | блядуют | блядовал | блядовала | блядовало | блядовали | блядуй | блядуйте | блядуя | блядуючи | блядовав | блядовавши" strict="true" morph="none"/>
+	<Term text="блядующий" strict="true"/>
+	<Term text="блядовавший" strict="true"/>
+	<Term text="блядствовать | блядствую | блядствуешь | блядствует | блядствуем | блядствуете | блядствуют | блядствовал | блядствовала | блядствовало | блядствовали | блядствуй | блядствуйте | блядствуя | блядствовав | блядствовавши" strict="true" morph="none"/>
+	<Term text="блядствующий" strict="true"/>
+	<Term text="блядствовавший" strict="true"/>
+	<Term text="сблядовать | сблядую | сблядуешь | сблядует | сблядуем | сблядуете | сблядуют | сблядовал | сблядовала | сблядовало | сблядовали | сблядуй | сблядуйте | сблядовав | сблядовавши" strict="true" morph="none"/>
+	<Term text="сблядовавший" strict="true"/>
+	<Term text="облядовать | облядую | облядуешь | облядует | облядуем | облядуете | облядуют | облядовал | облядовала | облядовало | облядовали | облядуй | облядуйте | облядовав | облядовавши" strict="true" morph="none"/>
+	<Term text="облядовавший" strict="true"/>
+	<Term text="заблядоваться | заблядуюсь | заблядуешься | заблядуется | заблядуемся | заблядуетесь | заблядуются | заблядовался | заблядовалась | заблядовалось | заблядовались | заблядуйся | заблядуйтесь | заблядуясь | заблядовавшись" strict="true" morph="none"/>
+	<Term text="заблядовавшийся" strict="true"/>
+	<Term text="сблядоваться | сблядуюсь | сблядуешься | сблядуется | сблядуемся | сблядуетесь | сблядуются | сблядовался | сблядовалась | сблядовалось | сблядовались | сблядуйся | сблядуйтесь | сблядуясь | сблядовавшись" strict="true" morph="none"/>
+	<Term text="бляядь" strict="true"/>
+	<Term text="нихера" strict="true" morph="none"/>
+	<Term text="нахер" strict="true" morph="none"/>
+	<Term text="дохера" strict="true" morph="none"/>
+	<Term text="похеру" strict="true" morph="none"/>
+	<Term text="нехер" strict="true" morph="none"/>
+	<Term text="бл*дь | бл*ди | бл*дью | бл*дей | бл*дям | бл*дями | бл*дях" morph="none"/>
+	<Term text="хеRня | хеRни | хеRне | хеRней | хеRню" morph="none"/>
+	<Term text="пид@р | пид@ра | пид@ру | пид@ром | пид@ре | пид@ры | пид@ров | пид@рам | пид@рами | пид@рах" strict="true" morph="none"/>
+	<Term text="посрать | посру | посрешь | посрет | посрем | посрете | посрут | посри | посрите | посрал | посрала | посрало | посрали | посрав" morph="none"/>
+	<Term text="бл@дь | бл@ди | бл@дью | бл@дей | бл@дям | бл@дями | бл@дьми | бл@дях" morph="none"/>
+	<Term text="бля" morph="none"/>
+	<Term text="надрочиться | надрочусь | надрочишься | надрочится | надрочимся | надрочитесь | надрочатся | надрочись | надрочась | надрочился | надрочилась | надрочилось | надрочились | надрочившись" morph="none"/>
+	<Term text="хером" strict="true" morph="none"/>
+	<Term text="поблядушка" strict="true"/>
+	<Term text="дерьмо"/>
+	<Term text="дерьмецо"/>
+	<Term text="дерьмище"/>
+	<Term text="дерьмоед"/>
+	<Term text="ссука"/>
+	<Term text="целка" weight="5"/>
+	<Term text="блядина" weight="60"/>
+	<Term text="педик"/>
+	<Term text="оттраханый | оттраханный"/>
+	<Term text="обдрочить | обдрочу | обдрочишь | обдрочит | обдрочим | обдрочите | обдрочат | обдрочи | обдроча | обдрочил | обдрочила | обдрочило | обдрочили | обдрочив" morph="none"/>
+	<Term text="жопный"/>
+	<Term text="целочка" weight="5"/>
+	<Term text="отраханый | отраханный"/>
+	<Term text="поблядок" strict="true" morph="none"/>
+	<Term text="блядок" strict="true" morph="none"/>
+	<Term text="блядинок" strict="true" morph="none"/>
+	<Term text="поблядушек" strict="true" morph="none"/>
+	<Term text="говняшек | гавняшек" strict="true" morph="none"/>
+	<Term text="блядушек" strict="true" morph="none"/>
+	<Term text="проблядунов" strict="true" morph="none"/>
+	<Term text="целок" morph="none" weight="5"/>
+	<Term text="целочек" morph="none" weight="5"/>
+	<Term text="хуй" weight="5"/>
+	<Term text="пизда" weight="5"/>
+	<Term text="Блядовитый" strict="true"/>
+	<Term text="Блядский" strict="true"/>
+	<Term text="Блядство" strict="true"/>
+	<Term text="Блядюга" strict="true"/>
+	<Term text="Еблан" strict="true"/>
+	<Term text="Проблядь" strict="true"/>
+	<Term text="БЛЯДКИ" strict="true"/>
+	<Term text="на хуй" strict="true" morph="none"/>
+	<Term text="ебаный" strict="true" morph="none"/>
+	<Term text="ебучий" strict="true" morph="none"/>
+	</Terms>
+		<Category ID="Mat" title="Obscene &gt; Russian &gt; Mat" hidden="false">
+		<Terms lang="ru" morph="any" caps="any" where="all">
+		<Term text="pizda | pizdy | pizdu | pizde | pizdoi | pizdoj | pizdoy | pizd | pizdam | pizdami | pizdakh | pizdah | pizdax" morph="none"/>
+		<Term text="выебать | выебу | выебешь | выебет | выебем | выебете | выебут | выеби | выебите | выебал | выебала | выебало | выебали | выебя | выебав | выебавши" strict="true" morph="none"/>
+		<Term text="выебываться | выебываюсь | выебываешься | выебывается | выебываемся | выебываетесь | выебываются | выебывайся | выебывайтесь | выебывался | выебывалась | выебывалось | выебывались | выебываясь" strict="true" morph="none"/>
+		<Term text="ебавший" strict="true"/>
+		<Term text="ебальник" strict="true"/>
+		<Term text="ебаный | ебаного | ебаному | ебаным | ебаном | ебаная | ебаной | ебаную | ебаною | ебаное | ебаные | ебаных | ебаными | ебана | ебано | ебаны" strict="true" morph="none"/>
+		<Term text="ебатся" strict="true" morph="none"/>
+		<Term text="ебать | ебу | ебешь | ебеш | ебет | ебем | ебете | ебут | еби | ебите | ебал | ебала | ебало | ебали | ебав | ебавши " morph="none"/>
+		<Term text="ебаться | ебусь | ебуся | ебешься | ебешся | ебется | ебемся | ебетесь | ебутся | ебался | ебалась | ебалось | ебались | ебись | ебитесь | ебясь | ебався | ебавшись" strict="true" morph="none"/>
+		<Term text="ебля | ебли | еблю | еблей | еблям | еблями | еблях" morph="none"/>
+		<Term text="ебущий" strict="true"/>
+		<Term text="залупа | залупы | залупу | залупой | залупе | залуп | залупам | залупами | залупах" strict="true" morph="none"/>
+		<Term text="мудак" strict="true"/>
+		<Term text="муде | муды | мудей | мудям | мудями | мудях " morph="none"/>
+		<Term text="мудила" strict="true"/>
+		<Term text="мудозвон" strict="true"/>
+		<Term text="мудозвонство" strict="true"/>
+		<Term text="опиздохуеть | опиздохуею | опиздохуеешь | опиздохует | опиздохуеем | опиздохуеете | опиздохуеют | опиздохуей | опиздохуейте | опиздохуел | опиздохуела | опиздохуело | опиздохуели | опиздохуев" strict="true" morph="none"/>
+		<Term text="отебать | отебу | отебешь | отебет | отебем | отебете | отебут | отеби | отебите | отебал | отебала | отебало | отебали | отебав | отебан" strict="true" morph="none"/>
+		<Term text="охуеть | охуею | охуеешь | охуеет | охуеем | охуеете | охуеют | охуей | охуейте | охуел | охуела | охуело | охуели | охуев" strict="true" morph="none"/>
+		<Term text="охуевать | охуеваю | охуеваешь | охуевает | охуеваем | охуеваете | охуевают | охуевай | охуевайте | охуевая | охуевал | охуевала | охуевало | охуевали | охуевав" strict="true" morph="none"/>
+		<Term text="охуевавший" strict="true"/>
+		<Term text="пизда | пизды | пизду | пизде | пиздой | пиздою | пизд | пиздам | пиздами | пиздах" strict="true" morph="none"/>
+		<Term text="пиздец" strict="true"/>
+		<Term text="пиздобол" strict="true"/>
+		<Term text="пиздабол" strict="true"/>
+		<Term text="пиздорванец | пиздорванца | пиздорванцу | пиздорванцем | пиздорванце | пиздорванцы | пиздорванцев | пиздорванцам | пиздорванцами | пиздорванцах" strict="true" morph="none"/>
+		<Term text="пиздюк" strict="true"/>
+		<Term text="поебатся" strict="true" morph="none"/>
+		<Term text="поебать | поебу | поебешь | поебет | поебем | поебете | поебут | поеби | поебите | поебал | поебала | поебало | поебали | поебя | поебав | поебавши" strict="true" morph="none"/>
+		<Term text="разебай" strict="true"/>
+		<Term text="разебайство" strict="true"/>
+		<Term text="разпиздяй" strict="true"/>
+		<Term text="разпиздяйство" strict="true"/>
+		<Term text="разъебайство" strict="true"/>
+		<Term text="разьебайство" strict="true"/>
+		<Term text="распиздяйничать | распиздяйничаю | распиздяйничаешь | распиздяйничает | распиздяйничаем | распиздяйничаете | распиздяйничают | распиздяйничай | распиздяйничайте | распиздяйничая | распиздяйничал | распиздяйничала | распиздяйничало | распиздяйничали" strict="true" morph="none"/>
+		<Term text="тряхомудие" strict="true"/>
+		<Term text="хуеть | хуею | хуеешь | хуеет | хуеем | хуеете | хуеют | хуея | хуел | хуела | хуело | хуели" strict="true" morph="none"/>
+		<Term text="хуй | хуя | хую | хуем | хуев | хуям | хуями | хуях" strict="true" morph="none"/>
+		<Term text="хуйли" strict="true" morph="none"/>
+		<Term text="хуйский" strict="true"/>
+		<Term text="мудозвонов" strict="true" morph="none"/>
+		<Term text="мудазвон" strict="true"/>
+		<Term text="мудазвонов" strict="true" morph="none"/>
+		<Term text="мудазвонство" strict="true"/>
+		<Term text="мудозвонский" strict="true"/>
+		<Term text="мудазвонский" strict="true"/>
+		<Term text="переебанный | переебаный" strict="true"/>
+		<Term text="переебавший" strict="true"/>
+		<Term text="отебаться | отебусь | отебешься | отебется | отебемся | отебетесь | отебутся | отебись | отебитесь | отебался | отебалась | отебалось | отебались | отебався" strict="true" morph="none"/>
+		<Term text="выебаный | выебанный | выебавший" strict="true"/>
+		<Term text="опиздохуевший" strict="true"/>
+		<Term text="пиздарванец | пиздарванца | пиздарванцу | пиздарванцем | пиздарванце | пиздарванцы | пиздарванцев | пиздарванцам | пиздарванцами | пиздарванцах" strict="true" morph="none"/>
+		<Term text="разебайский" strict="true"/>
+		<Term text="разъебайский" strict="true"/>
+		<Term text="поебаться | поебусь | поебуся | поебешься | поебется | поебемся | поебетесь | поебутся | поебался | поебалась | поебалось | поебались | поебись | поебитесь | поебясь | поебався | поебавшись" strict="true" morph="none"/>
+		<Term text="поебавший" strict="true"/>
+		<Term text="разпиздяйский" strict="true"/>
+		<Term text="разьебайский" strict="true"/>
+		<Term text="распиздяйский" strict="true"/>
+		<Term text="распиздяйничающий" strict="true"/>
+		<Term text="распиздяйничавший" strict="true"/>
+		<Term text="разпиздяйничать | разпиздяйничаю | разпиздяйничаешь | разпиздяйничает | разпиздяйничаем | разпиздяйничаете | разпиздяйничают | разпиздяйничай | разпиздяйничайте | разпиздяйничая | разпиздяйничал | разпиздяйничала | разпиздяйничало | разпиздяйничали" strict="true" morph="none"/>
+		<Term text="разпиздяйничающий" strict="true"/>
+		<Term text="разпиздяйничавший" strict="true"/>
+		<Term text="пиздеж" strict="true"/>
+		<Term text="пиздить | пиздю | пизжу | пиздишь | пиздит | пиздим | пиздите | пиздят | пизди | пиздя | пиздил | пиздила | пиздило | пиздили | пиздив" strict="true" morph="none"/>
+		<Term text="пиздящий" strict="true"/>
+		<Term text="пиздевший" strict="true"/>
+		<Term text="пиздивший" strict="true"/>
+		<Term text="отпиздеть | отпиздить | отпиздю | отпизжу | отпиздишь | отпиздиш | отпиздит | отпиздим | отпиздите | отпиздете | отпиздят | отпизди | отпиздил | отпиздила | отпиздило | отпиздили | отпиздив" strict="true" morph="none"/>
+		<Term text="пиздеть | пиздел | пиздела | пиздело | пиздели | пиздев" strict="true" morph="none"/>
+		<Term text="выпиздить | выпиздю | выпизжу | выпиздишь | выпиздит | выпиздим | выпиздите | выпиздят | выпизди | выпиздя | выпиздил | выпиздила | выпиздило | выпиздили | выпиздив" strict="true" morph="none"/>
+		<Term text="отпизженный | отпизженый" strict="true"/>
+		<Term text="выпизженный | выпизженый" strict="true"/>
+		<Term text="отпиздивший | отпиздевший" strict="true"/>
+		<Term text="выпиздивший | выпиздевший" strict="true"/>
+		<Term text="попиздить | попиздю | попизжу | попиздишь | попиздит | попиздим | попиздите | попиздят | попизди | попиздя | попиздил | попиздила | попиздило | попиздили | попиздив" strict="true" morph="none"/>
+		<Term text="спиздить | спиздю | спизжу | спиздишь | спиздит | спиздим | спиздите | спиздят | спизди | спиздя | спиздил | спиздила | спиздило | спиздили | спиздив" strict="true" morph="none"/>
+		<Term text="спиздивший | спиздевший" strict="true"/>
+		<Term text="спизженный | спизженый" strict="true"/>
+		<Term text="3,14здец | 3,14здеца | 3,14здецу | 3,14здецом | 3,14здеце | 3,14здецы | 3,14здецов | 3,14здецам | 3,14здецами | 3,14здецах" strict="true" morph="none"/>
+		<Term text="е@аться | е@усь | е@уся | е@ешься | е@ется | е@емся | е@етесь | е@утся | е@ался | е@алась | е@алось | е@ались | е@ись | е@итесь | е@ясь | е@ався | е@авшись" morph="none"/>
+		<Term text="вые@ать | вые@у | вые@ешь | вые@ет | вые@ем | вые@ете | вые@ут | вые@и | вые@ите | вые@ал | вые@ала | вые@ало | вые@али | вые@я | вые@ав" strict="true" morph="none"/>
+		<Term text="заебать | заебу | заебешь | заебет | заебем | заебете | заебут | заеби | заебите | заебал | заеб | заебала | заебало | заебали | заебя | заебав | заебавши" strict="true" morph="none"/>
+		<Term text="е@анный | е@аный"/>
+		<Term text="е@авший"/>
+		<Term text="вые&amp;ать | вые&amp;у | вые&amp;ешь | вые&amp;ет | вые&amp;ем | вые&amp;ете | вые&amp;ут | вые&amp;и | вые&amp;ите | вые&amp;ал | вые&amp;ала | вые&amp;ало | вые&amp;али | вые&amp;я | вые&amp;ав" morph="none"/>
+		<Term text="вые@аный | вые@анный | вые@авший"/>
+		<Term text="вые&amp;аный | вые&amp;анный | вые&amp;авший" strict="true"/>
+		<Term text="е@учий"/>
+		<Term text="е#учий"/>
+		<Term text="@баться | @бусь | @бешься | @бется | @бемся | @бетесь | @бутся | @бался | @балась | @балось | @бались | @бись | @битесь | @бясь" strict="true" morph="none"/>
+		<Term text="@баный | &amp;баный "/>
+		<Term text="@банный | &amp;банный "/>
+		<Term text="@бавший | &amp;бавший | *бавший"/>
+		<Term text="хуек | хуйка | хуйку | хуйком | хуйке | хуйки |хуйкам | хуйками | хуйках |хуйков" strict="true" morph="none"/>
+		<Term text="охуеный " strict="true"/>
+		<Term text="хуевенький" strict="true"/>
+		<Term text="пиздища" strict="true"/>
+		<Term text="наебать | наебу | наебешь | наебет | наебем | наебете | наебут | наеби | наебите | наебал | наебала | наебало | наебали | наебав | наебавши" strict="true" morph="none"/>
+		<Term text="пиZда | пиZды | пиZду | пиZдой | пиZдою | пиZде | пиZд | пиZдам | пиZдами | пиZдах" strict="true"/>
+		<Term text="ебнуть | ебну | ебнешь | ебнет | ебнем | ебнете | ебнут | ебни | ебните | ебнул | ебнула | ебнуло | ебнули | ебнув" morph="none"/>
+		<Term text="ебнувший" strict="true"/>
+		<Term text="&amp;баться | &amp;бусь | &amp;бешься | &amp;бется | &amp;бемся | &amp;бетесь | &amp;бутся | &amp;бался | &amp;балась | &amp;балось | &amp;бались | &amp;бись | &amp;битесь | &amp;бясь" strict="true" morph="none"/>
+		<Term text="@бнуть | @бну | @бнешь | @бнет | @бнем | @бнете | @бнут | @бни | @бните | @бнул | @бнула | @бнуло | @бнули | @бнув" morph="none"/>
+		<Term text="&amp;бнуть | &amp;бну | &amp;бнешь | &amp;бнет | &amp;бнем | &amp;бнете | &amp;бнут | &amp;бни | &amp;бните | &amp;бнул | &amp;бнула | &amp;бнуло | &amp;бнули | &amp;бнув" morph="none"/>
+		<Term text="наебаться | наебусь | наебешься | наебется | наебемся | наебетесь | наебутся | наебись | наебитесь | наебался | наебалась | наебалось | наебались | наебавшись" strict="true" morph="none"/>
+		<Term text="хYевый | хYевого | хYевому | хYевым | хYевом | хYевое | хYевая | хYевую | хYевой | хYевые | хYевых | хYевыми" strict="true" morph="none"/>
+		<Term text="пиZдатый | пиZдатого | пиZдатому | пиZдатым | пиZдатом | пиZдатое | пиZдатая | пиZдатую | пиZдатой | пиZдатые | пиZдатых | пиZдатыми" strict="true" morph="none"/>
+		<Term text="мудацкий" strict="true"/>
+		<Term text="пизDа | пизDу | пизDы | пизDе | пизDой | пизDою | пизD | пизDам | пизDами | пизDах" strict="true" morph="none"/>
+		<Term text="пиZDа | пиZDу | пиZDы | пиZDе | пиZDой | пиZDою | пиZD | пиZDам | пиZDами | пиZDах" strict="true" morph="none"/>
+		<Term text="пизDатый | пизDатого | пизDатому | пизDатым | пизDатом | пизDатое | пизDатая | пизDатую | пизDатой | пизDатые | пизDатых | пизDатыми" strict="true" morph="none"/>
+		<Term text="пиZDатый | пиZDатого | пиZDатому | пиZDатым | пиZDатом | пиZDатое | пиZDатая | пиZDатую | пиZDатой | пиZDатые | пиZDатых |  пиZDатыми" strict="true" morph="none"/>
+		<Term text="за&amp;бем | за&amp;бете | за&amp;бут | за&amp;би | за&amp;бите | за&amp;бал | за&amp;б | за&amp;бала | за&amp;бало | за&amp;бали | за&amp;бя | за&amp;бав | за&amp;бавши" morph="none"/>
+		<Term text="уебать | уебу | уебешь | уебет | уебем | уебете | уебут | уеби | уебите | уебал | уебала | уебало | уебали | уебя | уебав | уебавши" strict="true" morph="none"/>
+		<Term text="уебаный | уебанный | уебавший" strict="true"/>
+		<Term text="уебывать | уебываю | уебываешь | уебывает | уебываем | уебываете | уебывают | уебывай | уебывайте | уебывал | уебывала | уебывало | уебывали | уебывая" strict="true" morph="none"/>
+		<Term text="уебывавший | уебывающий" strict="true"/>
+		<Term text="муDак | муDака | муDаку | муDаком | муDаке | муDаки | муDаков | муDакам | муDаками | муDаках" morph="none"/>
+		<Term text="еб-т" morph="none"/>
+		<Term text="нах-й" morph="none"/>
+		<Term text="нах#й" strict="true" morph="none"/>
+		<Term text="нах*й" strict="true" morph="none"/>
+		<Term text="епта" morph="none"/>
+		<Term text="ебаца | ебуца | ебеца" strict="true" morph="none"/>
+		<Term text="ебацца | ебуцца | ебецца" strict="true" morph="none"/>
+		<Term text="поебаца | поебуца | поебеца" strict="true" morph="none"/>
+		<Term text="поебацца | поебуцца | поебецца" strict="true" morph="none"/>
+		<Term text="заебацца | заебуцца | заебецца" strict="true" morph="none"/>
+		<Term text="заебаца | заебуца | заебеца" strict="true" morph="none"/>
+		<Term text="наебаца | наебуца | наебеца" strict="true" morph="none"/>
+		<Term text="наебацца | наебуцца | наебецца" strict="true" morph="none"/>
+		<Term text="доебацца | доебуцца | доебецца" strict="true" morph="none"/>
+		<Term text="доебаца | доебуца | доебеца" strict="true" morph="none"/>
+		<Term text="доебаться | доебусь | доебуся | доебешься | доебется | доебемся | доебетесь | доебутся | доебался | доебалась | доебалось | доебались | доебись | доебитесь | доебясь | доебався | доебавшись" strict="true" morph="none"/>
+		<Term text="доебывавшийся" strict="true"/>
+		<Term text="доебываемый" strict="true"/>
+		<Term text="доебывающий" strict="true"/>
+		<Term text="доебавший" strict="true"/>
+		<Term text="доебанный" strict="true"/>
+		<Term text="доебаный" strict="true"/>
+		<Term text="пиздопроебина" strict="true"/>
+		<Term text="пидар"/>
+		<Term text="3,14здить | 3,14зжу | 3,14жжу | 3,14здишь | 3,14здите | 3,14здит | 3,14здят | 3,14здил | 3,14здила | 3,14здило | 3,14здили | 3,14здевший | 3,14здивший | 3,14здев | 3,14здя" strict="true" morph="none"/>
+		<Term text="пи$дец" strict="true" morph="none"/>
+		<Term text="беспезды | беспесты" strict="true" morph="none"/>
+		<Term text="уебацца | уебуцца | уебецца" strict="true" morph="none"/>
+		<Term text="хуяк" strict="true" morph="none"/>
+		<Term text="х*йли" morph="none"/>
+		<Term text="&amp;бaнyтый | @бaнyтый" strict="true"/>
+		<Term text="&amp;бнyтый |@бнyтый | *бнутый"/>
+		<Term text="*бнуть | *бну | *бнешь | *бнет | *бнем | *бнете | *бнут | *бни | *бните | *бнул | *бнула | *бнуло | *бнули | *бнув | *бнувши" morph="none"/>
+		<Term text="*баться | *бусь | *бешься | *бется | *бемся | *бетесь | *бутся | *бись | *битесь | *бался | *балась | *балось | *бались | *бясь | *бавшись" morph="none"/>
+		<Term text="за*бать | за*бу | за*бешь | за*бет | за*бем | за*бете | за*бут | за*би | за*бите | за*бал | за*бала | за*бало | за*бали | за*бя | за*бав | за*бавши" morph="none"/>
+		<Term text="вы*бать | вы*бу | вы*бешь | вы*бет | вы*бем | вы*бете | вы*бут | вы*би | вы*бите | вы*бал | вы*бала | вы*бало | вы*бали | вы*бя | вы*бав | вы*бавши" morph="none"/>
+		<Term text="за*баться | за*бусь | за*бешься | за*бется | за*бемся | за*бетесь | за*бутся | за*бись | за*битесь | за*бался | за*балась | за*балось | за*бались | за*бясь | за*бавшись" morph="none"/>
+		<Term text="вы*бываться | вы*бываюсь | вы*бываешься | вы*бывается | вы*бываемся | вы*бываетесь | вы*бываются | вы*бывайся | вы*бывайтесь | вы*бывался | вы*бывалась | вы*бывалось | вы*бывались | вы*бываясь" strict="true" morph="none"/>
+		<Term text="выебаться | выебусь | выебешься | выебется | выебемся | выебетесь | выебутся | выебись | выебитесь | выебался | выебалась | выебалось | выебались | выебясь | выебавшись" strict="true" morph="none"/>
+		<Term text="вы*баться | вы*бусь | вы*бешься | вы*бется | вы*бемся | вы*бетесь | вы*бутся | вы*бись | вы*битесь | вы*бался | вы*балась | вы*балось | вы*бались | вы*бясь | вы*бавшись" strict="true" morph="none"/>
+		<Term text="Ахуительный"/>
+		<Term text="проебать | проебу | проебешь | проебет | проебем | проебете | проебут | проеби | проебите | проебал | проеб | проебала | проебало | проебали | проебя | проебав | проебавши" strict="true" morph="none"/>
+		<Term text="проебаться | проебусь | проебешься | проебется | проебемся | проебетесь | проебутся | проебись | проебитесь | проебался | проебалась | проебалось | проебались | проебясь | проебавшись" strict="true" morph="none"/>
+		<Term text="хуище" strict="true"/>
+		<Term text="хуишко" strict="true"/>
+		<Term text="хуевейший" strict="true"/>
+		<Term text="прехуевейший | прихуевейший" strict="true"/>
+		<Term text="прехуевый | прихуевый" strict="true"/>
+		<Term text="наихуевейший" strict="true"/>
+		<Term text="прихуеть | прихуею | прихуеешь | прихуеет | прихуеем | прихуеете | прихуеют | прихуел | прихуела | прихуело | прихуели | прихуев | прихуевшись | прихуей | прихуейте" strict="true" morph="none"/>
+		<Term text="хуякнуться | хуякнусь | хуякнешься | хуякнется | хуякнемся | хуякнетесь | хуякнутся | хуякнулся | хуякнулась | хуякнулось | хуякнулись | хуякнись | хуякнитесь | хуякнувшись" strict="true" morph="none"/>
+		<Term text="прихуевший" strict="true"/>
+		<Term text="хуякнувшийся" strict="true"/>
+		<Term text="опизденеть | опизденею | опизденеешь | опизденеет | опизденеем | опизденеете | опизденеют | опизденел | опизденела | опизденело | опизденели | опизденей | опизднейте | опизденев | опизденевши" strict="true" morph="none"/>
+		<Term text="опизденение" strict="true"/>
+		<Term text="пиздюли | пиздюлей | пиздюлям | пиздюлями | пиздюлях" strict="true" morph="none"/>
+		<Term text="выебон" strict="true"/>
+		<Term text="ахуенный"/>
+		<Term text="дохуя" strict="true" morph="none"/>
+		<Term text="нахуй" strict="true" morph="none"/>
+		<Term text="хуятор" strict="true"/>
+		<Term text="уебищный" strict="true"/>
+		<Term text="припизженный" strict="true"/>
+		<Term text="муд@к | муд@ка | муд@ку | муд@ком | муд@ке | муд@ки | муд@ков | муд@кам | муд@ками | муд@ках" strict="true" morph="none"/>
+		<Term text="му*ак | му*ака | му*аку | му*аком | му*аке | му*аки | му*аков | му*акам | му*аками | му*аках" morph="none"/>
+		<Term text="ябло | ябла | яблу | яблом | ябле" morph="none"/>
+		<Term text="пиздоблядь " strict="true"/>
+		<Term text="пиздаблядь " strict="true"/>
+		<Term text="хуеблядие" strict="true"/>
+		<Term text="хуеблядство" strict="true"/>
+		<Term text="мудохуеблядство" strict="true"/>
+		<Term text="мудохуеблядский" strict="true"/>
+		<Term text="хуеблядский" strict="true"/>
+		<Term text="пиздоблядский" strict="true"/>
+		<Term text="пиздаблядский" strict="true"/>
+		<Term text="взьебка" strict="true"/>
+		<Term text="говноеб" strict="true"/>
+		<Term text="гавноеб" strict="true"/>
+		<Term text="гавнаеб" strict="true"/>
+		<Term text="долбоеб" strict="true"/>
+		<Term text="далбоеб" strict="true"/>
+		<Term text="долбаеб" strict="true"/>
+		<Term text="далбаеб" strict="true"/>
+		<Term text="дерьмоеб" strict="true"/>
+		<Term text="дерьмаеб" strict="true"/>
+		<Term text="ебака" strict="true"/>
+		<Term text="ебало" strict="true"/>
+		<Term text="ебня | ебне | ебню | ебней" morph="none"/>
+		<Term text="ебота"/>
+		<Term text="еботня" strict="true"/>
+		<Term text="ебатня" strict="true"/>
+		<Term text="ебун"/>
+		<Term text="ебунок | ебунка | ебунку | ебунке | ебунком | ебунки | ебунков | ебункам | ебунками | ебунках" strict="true" morph="none"/>
+		<Term text="ебучесть" strict="true"/>
+		<Term text="долбоебучесть" strict="true"/>
+		<Term text="жопоеб" strict="true"/>
+		<Term text="жопаеб" strict="true"/>
+		<Term text="заебина" strict="true"/>
+		<Term text="колдоебина" strict="true"/>
+		<Term text="мозгоеб" strict="true"/>
+		<Term text="мозгаеб" strict="true"/>
+		<Term text="мазгаеб"/>
+		<Term text="мозгаебатель" strict="true"/>
+		<Term text="мудоеб" strict="true"/>
+		<Term text="мудаеб" strict="true"/>
+		<Term text="наебаловка | наебаловки | наебаловку | наебаловке | наебаловкой | наебаловок | наебаловкам | наебаловками | наебаловках" strict="true" morph="none"/>
+		<Term text="наебка | наебки | наебку | наебке | наебкой | наебкою | наебок | наебкам | наебками | наебках" strict="true" morph="none"/>
+		<Term text="объебка | объебки | объебку | объебке | объебкой | объебкою | объебок | объебкам | объебками | объебках" strict="true" morph="none"/>
+		<Term text="обьебка | обьебки | обьебку | обьебке | обьебкой | обьебкою | обьебок | обьебкам | обьебками | обьебках" strict="true" morph="none"/>
+		<Term text="поебка | поебки | поебку | поебке | поебкой | поебкою | поебок | поебкам | поебками | поебках" strict="true" morph="none"/>
+		<Term text="подъебка | подъебки | подъебку | подъебке | подъебкой | подъебкою | подъебок | подъебкам | подъебками | подъебках" strict="true" morph="none"/>
+		<Term text="подьебка | подьебки | подьебку | подьебке | подьебкой | подьебкою | подьебок | подьебкам | подьебками | подьебках" strict="true" morph="none"/>
+		<Term text="поебень" strict="true"/>
+		<Term text="поебон" strict="true"/>
+		<Term text="разьеба" strict="true"/>
+		<Term text="уебок | уебка | уебку | уебке | уебком | уебки | уебков | уебкам | уебками | уебках" strict="true" morph="none"/>
+		<Term text="ебла | еблы | еблу | ебле | еблой | еблою | ебел | ебл | еблам | еблами | еблах |ебло | еблом" strict="true" morph="none"/>
+		<Term text="ебенный" strict="true"/>
+		<Term text="ебеный | ебеного | ебеному | ебеным | ебеном | ебеная | ебеной | ебеную | ебеною | ебеное | ебеные | ебеных | ебеными | ебена | ебены" strict="true" morph="none"/>
+		<Term text="въебанный" strict="true"/>
+		<Term text="вьебанный" strict="true"/>
+		<Term text="въебаный" strict="true"/>
+		<Term text="вьебаный" strict="true"/>
+		<Term text="въебавший" strict="true"/>
+		<Term text="взъебанный" strict="true"/>
+		<Term text="взъебаный" strict="true"/>
+		<Term text="взьебаный" strict="true"/>
+		<Term text="взьебанный" strict="true"/>
+		<Term text="заебанный | заебаный" strict="true"/>
+		<Term text="заебательский" strict="true"/>
+		<Term text="наебательский" strict="true"/>
+		<Term text="заебистый" strict="true"/>
+		<Term text="наебанный | наебаный" strict="true"/>
+		<Term text="недоебанный | недоебаный" strict="true"/>
+		<Term text="разъебанный | разьебанный | разъебаный | разьебаный" strict="true"/>
+		<Term text="ебануть | ебану | ебанешь| ебанеш | ебанет | ебанем | ебанете | ебанут | ебанул | ебанула | ебануло | ебанули | ебани | ебаните | ебанув | ебанувши" strict="true" morph="none"/>
+		<Term text="ебануться | ебанусь | ебануся | ебанешься | ебанешся | ебанется | ебанемся | ебанетесь | ебанутся |ебанулся | ебанулась | ебанулось | ебанулись | ебанись | ебанитесь | ебанувшись" strict="true" morph="none"/>
+		<Term text="ебнуться | ебнусь | ебнешьсь | ебнетсь | ебнемся | ебнетесь | ебнутся | ебнись | ебнитесь | ебнулся | ебнулась | ебнулось | ебнулись | ебнувшись" strict="true" morph="none"/>
+		<Term text="взъебнуть | взъебну | взъебнешь | взъебнеш | взъебнет | взъебнем | взъебнете | взъебнут | взъебнул | взъебнула | взъебнуло | взъебнули | взъебни | взъебните | взъебнув | взъебнувши" strict="true" morph="none"/>
+		<Term text="взъебнуться | взъебнусь | взъебнуся | взъебнешься | взъебнешся | взъебнется | взъебнемся | взъебнетесь | взъебнутся | взъебнулся | взъебнулась | взъебнулось | взъебнулись | взъебнись | взъебнитесь | взъебнувшись" strict="true" morph="none"/>
+		<Term text="въебать | въебу | въебешь | въебеш | въебет | въебем | въебете | въебут | въеби | въебите | въебал | въеб | въебала | въебла | въебало | въебло | въебали | въебли | въебя | въебав | въебавши" strict="true" morph="none"/>
+		<Term text="въебаться | въебатся | въебусь | въебешься | въебешся | въебется | въебемся | въебетесь | въебутся | въебись | въебитесь | въебался | въебся | въебалась | въебалось | въебались | въеблись | въебясь | въебавшись" strict="true" morph="none"/>
+		<Term text="въебывать | въебываю | въебываешь | въебываеш | въебывает | въебываем | въебываете | въебывают | въебывай | въебывайте | въебывал | въебывала | въебывало | въебывали | въебывая | въебывав | въебывавши" strict="true" morph="none"/>
+		<Term text="выебывать | выебываю | выебываешь | выебываеш | выебывает | выебываем | выебываете | выебывают | выебывал | выебывала | выебывало | выебывали | выебывай | выебывайте | выебывав | выебывавши" strict="true" morph="none"/>
+		<Term text="доебать | доебу | доебешь | доебеш | доебет | доебем | доебете | доебут | доебал | доебала | доебало | доебали | доеби | доебите | доебя | доебавши" strict="true" morph="none"/>
+		<Term text="доебывать | доебываю | доебываешь | доебываеш | доебывает | доебываем | доебываете | доебывают | доебывал | доебывала | доебывало | доебывали | доебывай | доебывайте | доебывая | доебывав | доебывавши" strict="true" morph="none"/>
+		<Term text="заебаться | заебусь | заебешься | заебешся | заебется | заебемся | заебетесь | заебутся | заебись | заебитесь | заебался | заебся | заебалась | заебалось | заебались | заебясь | заебавшись" strict="true" morph="none"/>
+		<Term text="заебенить | заебеню | заебенишь | заебениш | заебенит | заебеним | заебените | заебенят | заебенил | заебенила | заебенило | заебенили | заебень | заебеньте | заебеня | заебенив | заебенивши" strict="true" morph="none"/>
+		<Term text="заебениться | заебенюсь | заебенишься | заебенишся | заебенится | заебенимся | заебенитесь | заебенятся | заебенился | заебенилась | заебенилось | заебенились | заебенься | заебеньтесь | заебенясь | заебенившись" strict="true" morph="none"/>
+		<Term text="заебывать | заебываю | заебываешь | заебываеш | заебывает | заебываем | заебываете | заебывают | заебывал | заебывала | заебывало | заебывали | заебывай | заебывайте | заебывая | заебывав | заебывавши" strict="true" morph="none"/>
+		<Term text="закосоебить | закосоеблю | закосоебишь | закосоебиш | закосоебит | закосоебим | закосоебите | закосоебят | закосоебил | закосоебила | закосоебило | закосоебили | закосоебь | закосоебьте | закосоебте | закосоебив | закосоебивши" strict="true" morph="none"/>
+		<Term text="закосоебиться | закосоеблюсь | закосоебишься | закосоебишся | закосоебится | закосоебимся | закосоебитесь | закосоебятся | закосоебился | закосоебилась | закосоебилось | закосоебились | закосоебься | закосоебьтесь |закосоебившись" strict="true" morph="none"/>
+		<Term text="наебывать | наебываю | наебываешь | наебываеш | наебывает | наебываем | наебываете | наебывают | наебывал | наебывала | наебывало | наебывали | наебывай | наебывайте | наебывая | наебывав | наебывавши" strict="true" morph="none"/>
+		<Term text="наебнуть | наебну | наебнешь | наебнеш | наебнет | наебнем | наебнете | наебнут | наебнул | наебнула | наебнуло | наебнули | наебни | наебните | наебнув | наебнувши" strict="true" morph="none"/>
+		<Term text="наебнуться | наебнусь | наебнешься | наебнешся | наебнется | наебнемся | наебнетесь | наебнутся | наебнулся | наебнулась | наебнулось | наебнулись | наебнись | наебнитесь | наебнувшись" strict="true" morph="none"/>
+		<Term text="настоебать | настоебу | настоебешь | настоебеш | настоебет | настоебем | настоебете | настоебут | настоеби | настоебите | настоебал | настоебала | настоебало | настоебали | настоебя | настоебав | настоебавши" strict="true" morph="none"/>
+		<Term text="объебать | объебу | объебешь | объебеш | объебет | объебем | объебете | объебут | объеби | объебите | объебал | объебала | объебало | объебали | объебя | объебав | объебавши" strict="true" morph="none"/>
+		<Term text="остоебать| остоебу | остоебешь | остоебеш | остоебет | остоебем | остоебете | остоебут | остоеби | остоебите | остоебал | остоебала | остоебало | остоебали | остоебя | остоебав | остоебавши" strict="true" morph="none"/>
+		<Term text="остоебенить | остоебеню | остоебениш | остоебенишь | остоебенит | остоебеним | остоебените | остоебенят | остоебень | остоебеньте | остоебенил | остоебенила | остоебенило | остоебенили | остоебенив | остоебенивши" strict="true" morph="none"/>
+		<Term text="отъебать | отъебу | отъебешь | отъебеш | отъебет | отъебем | отъебете | отъебут | отъеби | отъебите | отъебал | отъебала | отъебало | отъебали | отъебя | отъебав | отъебавши" strict="true" morph="none"/>
+		<Term text="отъебаться | отъебусь | отъебешься | отъебешся | отъебется | отъебемся | отъебетесь | отъебутся | отъебись | отъебитесь | отъебался | отъебалась | отъебалось | отъебались | отъебясь | отъебавшись" strict="true" morph="none"/>
+		<Term text="переебать | переебу | переебешь | переебеш | переебет | переебем | переебете | переебут | перееби | переебите | переебал | переебала | переебало | переебали | переебя | переебав | переебавши" strict="true" morph="none"/>
+		<Term text="переебаться | переебусь | переебешься | переебешся | переебется | переебемся | переебетесь | переебутся | переебись | переебитесь | переебался | переебалась | переебалось | переебались | переебясь | переебавшись" strict="true" morph="none"/>
+		<Term text="поебывать | поебываю | поебываешь | поебывает | поебываем | поебываете | поебывают | поебывай | поебывайте | поебывал | поебывала | поебывало | поебывали | поебывая | поебывав" strict="true" morph="none"/>
+		<Term text="приебать | приебу | приебешь | приебеш | приебет | приебем | приебете | приебут | приеби | приебите | приебал | приебала | приебало | приебали | приебя | приебав | приебавши" strict="true" morph="none"/>
+		<Term text="приебаться | приебусь | приебешься | приебешся | приебется | приебемся | приебетесь | приебутся | приебись | приебитесь | приебался | приебалась | приебалось | приебались | приебясь | приебавшись" strict="true" morph="none"/>
+		<Term text="приебывать | приебываю | приебываешь | приебывает | приебываем | приебываете | приебывают | приебывай | приебывайте | приебывал | приебывала | приебывало | приебывали | приебывая | приебывав" strict="true" morph="none"/>
+		<Term text="проебывать | проебываю | проебываешь | проебывает | проебываем | проебываете | проебывают | проебывай | проебывайте | проебывал | проебывала | проебывало | проебывали | проебывая | проебывав" strict="true" morph="none"/>
+		<Term text="разъебать | разъебу | разъебешь | разъебеш | разъебет | разъебем | разъебете | разъебут | разъеби | разъебите | разъебал | разъебала | разъебало | разъебали | разъебя | разъебав | разъебавши" strict="true" morph="none"/>
+		<Term text="разъебаться | разъебусь | разъебешься | разъебешся | разъебется | разъебемся | разъебетесь | разъебутся | разъебись | разъебитесь | разъебался | разъебалась | разъебалось | разъебались | разъебясь | разъебавшись" strict="true" morph="none"/>
+		<Term text="скосоебить | скосоеблю | скосоебишь | скосоебиш | скосоебит | скосоебим | скосоебите | скосоебят | скосоебь | скосоебьте | скосоебил | скосоебила | скосоебило | скосоебили | скосоебя | скосоебив | скосоебивши" strict="true" morph="none"/>
+		<Term text="скосоебиться | скосоеблюсь | скосоебишься | скосоебишся | скосоебится | скосоебимся | скосоебитесь | скосоебятся | скосоебься | скосоебьтесь | скосоебился | скосоебилась | скосоебилось | скосоебились | скосоебясь | скосоебившись" strict="true" morph="none"/>
+		<Term text="ебенть" strict="true" morph="none"/>
+		<Term text="ебистос" strict="true" morph="none"/>
+		<Term text="еблысь" strict="true" morph="none"/>
+		<Term text="остоебениться | остоебенюсь | остоебенишся | остоебенишься | остоебенится | остоебенимся | остоебенитесь | остоебенятся | остоебенься | остоебеньтесь | остоебенился | остоебенилась | остоебенилось | остоебенились | остоебенившись" strict="true" morph="none"/>
+		<Term text="впиздячить | впиздячу | впиздячишь | впиздячит | впиздячим | впиздячите | впиздячат | впиздячь | впиздячьте | впиздячил | впиздячила | впиздячило | впиздячили | впиздяча | впиздячив | впиздячивши" strict="true" morph="none"/>
+		<Term text="допиздеться | допиздюсь | допизжусь | допиздишься | допиздится | допиздимся | допиздитесь | допиздятся | допизделся | допиздись | допизделась | допизделось | допизделись | допиздевшись" strict="true" morph="none"/>
+		<Term text="допиздить | допиздю | допизжу | допиздишь | допиздит | допиздим | допиздите | допиздят | допизди | допиздя | допиздил | допиздила | допиздило | допиздили | допиздив" strict="true" morph="none"/>
+		<Term text="запиздеть | запиздел | запиздела | запиздело | запиздели | запиздев" strict="true" morph="none"/>
+		<Term text="запиздить | запиздю | запизжу | запиздишь | запиздит | запиздим | запиздите | запиздят | запизди | запиздя | запиздил | запиздила | запиздило | запиздили | запиздив" strict="true" morph="none"/>
+		<Term text="запиздячить | запиздячу | запиздячишь | запиздячит | запиздячим | запиздячите | запиздячат | запиздячь | запиздячьте | запиздячил | запиздячила | запиздячило | запиздячили | запиздяча | запиздячив | запиздячивши" strict="true" morph="none"/>
+		<Term text="испиздить| испиздю | испизжу | испиздишь | испиздит | испиздим | испиздите | испиздят | испизди | испиздя | испиздил | испиздила | испиздило | испиздили | испиздив" strict="true" morph="none"/>
+		<Term text="напиздить | напиздю | напизжу | напиздишь | напиздит | напиздим | напиздите | напиздят | напизди | напиздя | напиздил | напиздила | напиздило | напиздили | напиздив" strict="true" morph="none"/>
+		<Term text="напиздоболить | напиздоболю | напиздоболишь | напиздоболит | напиздоболим | напиздоболите | напиздоболят | напиздоболь | напиздобольте | напиздоболил | напиздоболила | напиздоболило | напиздоболили | напиздоболив | напиздоболивши" strict="true" morph="none"/>
+		<Term text="опизденевший" strict="true"/>
+		<Term text="опизденелый" strict="true"/>
+		<Term text="опизденительный" strict="true"/>
+		<Term text="остопиздеть | остопиздю | остопизжу | остопиздишь | остопиздит | остопиздим | остопиздите | остопиздят | остопиздь | остопизди | остопиздьте | остопиздел | остопиздела | остопиздело | остопиздели | остопиздев" strict="true" morph="none"/>
+		<Term text="перепиздить | перепиздю | перепизжу | перепиздишь | перепиздит | перепиздим | перепиздите | перепиздят | перепизди | перепиздя | перепиздил | перепиздила | перепиздило | перепиздили | перепиздив" strict="true" morph="none"/>
+		<Term text="пиздануть | пиздану | пизданешь | пизданет | пизданем | пиздаенете | пизданут | пиздани | пизданите | пизданул | пизданула | пиздануло | пизданули | пизданув | пизданувши" strict="true" morph="none"/>
+		<Term text="пиздануться | пизданусь | пизданешься | пизданется | пизданемся | пиздаенетесь | пизданутся | пизданись | пизданитесь | пизданулся | пизданулась | пизданулось | пизданулись | пизданувшись" strict="true" morph="none"/>
+		<Term text="пизделка" strict="true"/>
+		<Term text="пизденка" strict="true"/>
+		<Term text="пизденыш" strict="true"/>
+		<Term text="пиздоболить | пиздоболю | пиздоболишь | пиздоболит | пиздоболим | пиздоболите | пиздоболят | пиздоболь | пиздобольте | пиздоболил | пиздоболила | пиздоболило | пиздоболили | пиздоболив | пиздоболивши" strict="true" morph="none"/>
+		<Term text="пиздоватый" strict="true"/>
+		<Term text="пиздовать | пиздую | пиздуешь | пиздует | пиздуем | пиздуете | пиздуют | пиздуй | пиздуйте | пиздовал | пиздоавала | пиздовало | пиздовали | пиздовав | пиздовавши" strict="true" morph="none"/>
+		<Term text="пиздолиз" strict="true"/>
+		<Term text="пиздосос" strict="true"/>
+		<Term text="мудохаться | мудохаюсь | мудохаешься | мудохается | мудохаемся | мудохаетесь | мудохаются | мудохайся | мудохайтесь | мудохался | мудохалась | мудохалось | мудохались | мудохаясь | мудохавшись" strict="true" morph="none"/>
+		<Term text="пиздохать | пиздохаю | пиздохаешь | пиздохает | пиздохаем | пиздохаете | пиздохают | пиздохай | пиздохайте | пиздохал | пиздохала | пиздохало | пиздохали | пиздохая | пиздохав | пиздохавши" strict="true" morph="none"/>
+		<Term text="пиздочка" strict="true"/>
+		<Term text="пиздун" strict="true"/>
+		<Term text="пиздык" strict="true" morph="none"/>
+		<Term text="пиздюрить | пиздюрю | пиздюришь | пиздюрит | пиздюрим | пиздюрите | пиздюрят | пиздюрь | пиздюрьте | пиздюрил | пиздюрила | пиздюрило | пиздюрили | пиздюря | пиздюрив | пиздюривши" strict="true" morph="none"/>
+		<Term text="пиздячить | пиздячу | пиздячишь | пиздячит | пиздячим | пиздячите | пиздячат | пиздячь | пиздячьте | пиздячил | пиздячила | пиздячило | пиздячили | пиздяча | пиздячив | пиздячивши" strict="true" morph="none"/>
+		<Term text="попиздеть| попиздел | попиздела | попиздело | попиздели | попиздев" strict="true" morph="none"/>
+		<Term text="припиздить | припиздю | припизжу | припиздишь | припиздит | припиздим | припиздите | припиздят | припизди | припиздя | припиздил | припиздила | припиздило | припиздили | припиздив" strict="true" morph="none"/>
+		<Term text="припизднутый" strict="true"/>
+		<Term text="пропиздеть | пропиздел | пропиздела | пропиздело | пропиздели | пропиздев" strict="true" morph="none"/>
+		<Term text="пропиздить | пропиздю | пропизжу | пропиздишь | пропиздит | пропиздим | пропиздите | пропиздят | пропизди | пропиздя | пропиздил | пропиздила | пропиздило | пропиздили | пропиздив" strict="true" morph="none"/>
+		<Term text="пропиздон" strict="true"/>
+		<Term text="распиздеть | распиздю | распизжу | распиздишь | распиздит | распиздим | распиздите | распиздят | распизди | распиздел | распиздела | распиздело | распиздели | распиздев" strict="true" morph="none"/>
+		<Term text="распиздеться | распиздюсь | распизжусь | распиздишься | распиздится | распиздимся | распиздитесь | распиздятся | распиздись | распизделся | распизделась | распизделось | распизделись | распиздевшись" strict="true" morph="none"/>
+		<Term text="распиздон" strict="true"/>
+		<Term text="спиздануть | спиздану | спизданешь | спизданет | спизданем | спизданете | спизданут | спиздани | спизданите | спизданул | спизданула | спиздануло | спизданули | спизданув | спизданувши" strict="true" morph="none"/>
+		<Term text="спиздеть | спиздел | спиздела | спиздело | спиздели | спиздев" strict="true" morph="none"/>
+		<Term text="спиздоболить | спиздоболю | спиздоболишь | спиздоболит | спиздоболим | спиздоболите | спиздоболят | спиздоболь | спиздобольте | спиздоболил | спиздоболила | спиздоболило | спиздоболили | спиздоболив | спиздоболивши" strict="true" morph="none"/>
+		<Term text="пезда" strict="true"/>
+		<Term text="нехуй" morph="none"/>
+		<Term text="хуярить | хуярю | хуяришь | хуярит | хуярим | хуярите | хуярят | хуярь | хуярьте | хуярил | хуярила | хуярило | хуярили | хуярив | хуяря" strict="true" morph="none"/>
+		<Term text="вхуярить | вхуярю | вхуяришь | вхуярит | вхуярим | вхуярите | вхуярят | вхуярь | вхуярьте | вхуярил | вхуярила | вхуярило | вхуярили | вхуярив" strict="true" morph="none"/>
+		<Term text="вхуячивать | вхуячиваю | вхуячиваешь | вхуячивает | вхуячиваем | вхуячиваете | вхуячивают | вхуячивай | вхуячивайте | вхуячивал | вхуячивала | вхуячивало | вхуячивали | вхуячивав | вхуячивавши" strict="true" morph="none"/>
+		<Term text="вхуячить | вхуячу | вхуячишь | вхуячит | вхуячим | вхуячите | вхуячат | вхуячь | вхуячьте | вхуячил | вхуячила | вхуячило | вхуячили | вхуячив | вхуячивши" strict="true" morph="none"/>
+		<Term text="захуярить | захуярю | захуяришь | захуярит | захуярим | захуярите | захуярят | захуярь | захуярьте | захуярил | захуярила | захуярило | захуярили | захуярив" strict="true" morph="none"/>
+		<Term text="захуячить| захуячу | захуячишь | захуячит | захуячим | захуячите | захуячат | захуячь | захуячьте | захуячил | захуячила | захуячило | захуячили | захуячив | захуячивши" strict="true" morph="none"/>
+		<Term text="исхуячить| исхуячу | исхуячишь | исхуячит | исхуячим | исхуячите | исхуячат | исхуячь | исхуячьте | исхуячил | исхуячила | исхуячило | исхуячили | исхуячив | исхуячивши" strict="true" morph="none"/>
+		<Term text="нахуярить | нахуярю | нахуяришь | нахуярит | нахуярим | нахуярите | нахуярят | нахуярь | нахуярьте | нахуярил | нахуярила | нахуярило | нахуярили | нахуярив" strict="true" morph="none"/>
+		<Term text="нахуяриться | нахуярюсь | нахуяришься | нахуярится | нахуяримся | нахуяритесь | нахуярятся | нахуярься | нахуярьтесь | нахуярился | нахуярилась | нахуярилось | нахуярились | нахуярившись" strict="true" morph="none"/>
+		<Term text="нихуя" morph="none"/>
+		<Term text="отхуярить | отхуярю | отхуяришь | отхуярит | отхуярим | отхуярите | отхуярят | отхуярь | отхуярьте | отхуярил | отхуярила | отхуярило | отхуярили | отхуярив" strict="true" morph="none"/>
+		<Term text="отхуячить| отхуячу | отхуячишь | отхуячит | отхуячим | отхуячите | отхуячат | отхуячь | отхуячьте | отхуячил | отхуячила | отхуячило | отхуячили | отхуячив | отхуячивши" strict="true" morph="none"/>
+		<Term text="охуевающий" strict="true"/>
+		<Term text="похую" strict="true" morph="none"/>
+		<Term text="похуист" strict="true"/>
+		<Term text="похуярить | похуярю | похуяришь | похуярит | похуярим | похуярите | похуярят | похуярь | похуярьте | похуярил | похуярила | похуярило | похуярили | похуярив" strict="true" morph="none"/>
+		<Term text="расхуярить | расхуярю | расхуяришь | расхуярит | расхуярим | расхуярите | расхуярят | расхуярь | расхуярьте | расхуярил | расхуярила | расхуярило | расхуярили | расхуярив" strict="true" morph="none"/>
+		<Term text="расхуячить| расхуячу | расхуячишь | расхуячит | расхуячим | расхуячите | расхуячат | расхуячь | расхуячьте | расхуячил | расхуячила | расхуячило | расхуячили | расхуячив | расхуячивши" strict="true" morph="none"/>
+		<Term text="схуярить | схуярю | схуяришь | схуярит | схуярим | схуярите | схуярят | схуярь | схуярьте | схуярил | схуярила | схуярило | схуярили | схуярив" strict="true" morph="none"/>
+		<Term text="хуевничать | хуевничаю | хуевничаешь | хуевничает | хуевничаем | хуевничаете | хуевничают | хуевничай | хуевничайте | хуевничал | хуевничала | хуевничало | хуевничали | хуевничая | хуевничав | хуевничавши" strict="true" morph="none"/>
+		<Term text="хуемудрие" strict="true"/>
+		<Term text="хуйло | хуйла | хуйлу | хуйлом | хуйле" strict="true" morph="none"/>
+		<Term text="хуец | хуйца | хуйцу | хуйцом | хуйцем | хуйце | хуйцы | хуйцов | хуйцам | хуйцами | хуйцах" strict="true" morph="none"/>
+		<Term text="хуила | хуилы | хуиле | хуилу | хуилой | хуилою | хуил | хуилам | хуилами | хуилах" strict="true" morph="none"/>
+		<Term text="хуйнуть | хуйну | хуйнешь | хуйнет | хуйнем | хуйнете | хуйнут | хуйни | хуйните | хуйнул | хуйнула | хуйнуло | хуйнули | хуйнув | хуйнувши" strict="true" morph="none"/>
+		<Term text="хуесос" strict="true"/>
+		<Term text="хуячий" strict="true"/>
+		<Term text="хуячить | хуячу | хуячишь | хуячит | хуячим | хуячите | хуячат | хуячь | хуячьте | хуячил | хуячила | хуячило | хуячили | хуячив | хуячивши | хуяча" strict="true" morph="none"/>
+		<Term text="трехомудие" strict="true"/>
+		<Term text="&amp;бля | &amp;бли | &amp;блю | &amp;бле | &amp;блей | &amp;блям | &amp;блями | &amp;блях" morph="none"/>
+		<Term text="3,14здун | 3,14здуна | 3,14здуну | 3,14здуном | 3,14здуне | 3,14здуны | 3,14здунов | 3,14здунам | 3,14здунами | 3,14здунах" strict="true" morph="none"/>
+		<Term text="вые*ать | вые*у | вые*ешь | вые*еш | вые*ет | вые*ем | вые*ете | вые*ут | вые*и | вые*ите | вые*ал | вые*ала | вые*ало | вые*али | вые*я | вые*авши" morph="none"/>
+		<Term text="е*аться | е*усь | е*ешься | е*ешся | е*ется | е*емся | е*етесь | е*утся | е*ись | е*итесь | е*ался | е*алась | е*алось | е*ались | е*ясь | е*авшись" morph="none"/>
+		<Term text="выебистый" strict="true"/>
+		<Term text="них%я" morph="none"/>
+		<Term text="нех%й" morph="none"/>
+		<Term text="нах%й" strict="true" morph="none"/>
+		<Term text="дох%я" morph="none"/>
+		<Term text="му%ак | му%ака | му%аку | му%аком | му%аке | му%аки | му%аков | му%акам | му%аками | му%аках" morph="none"/>
+		<Term text="%издец" strict="true" morph="none"/>
+		<Term text="%изда | %изды | %изде | %изду | %издой" strict="true" morph="none"/>
+		<Term text="Ху@ли" morph="none"/>
+		<Term text="съебаться | съебусь | съебешься | съебется | съебемся | съебетесь | съебутся | съебался | съебалась | съебалось | съебались | съебись | съебитесь | съебавшись" strict="true" morph="none"/>
+		<Term text="пи#дец" strict="true" morph="none"/>
+		<Term text="пи#да | пи#ды | пи#де | пи#ду | пи#дой | пи#дою | пи#д | пи#дам | пи#дами | пи#дах" morph="none"/>
+		<Term text="Ох*енный" strict="true"/>
+		<Term text="на#уй" morph="none"/>
+		<Term text="х#йня | х#йни | х#йне | х#йню | х#йней | х#йнею" morph="none"/>
+		<Term text="до#уя" morph="none"/>
+		<Term text="пиздетс" strict="true" morph="none"/>
+		<Term text="е%аться | е%усь | е%ешься | е%ешся | е%ется | е%емся | е%етесь | е%утся | е%ись | е%итесь | е%ался | е%алась | е%алось | е%ались | е%ясь | е%авшись"/>
+		<Term text="ебырь" strict="true"/>
+		<Term text="ояебу " strict="true" morph="none"/>
+		<Term text="хуесосание" strict="true"/>
+		<Term text="хуи " morph="none"/>
+		<Term text="хуе " morph="none"/>
+		<Term text="пиздилка" strict="true"/>
+		<Term text="объебывать | объебываю | объебываешь | объебываеш | объебывает | объебываем | объебываете | объебывают | объебывал | объебывала | объебывало | объебывали | объебывай | объебывайте | объебывая | объебывав | объебывавши" strict="true" morph="none"/>
+		<Term text="еблище" strict="true"/>
+		<Term text="абырь" weight="5"/>
+		<Term text="апездал"/>
+		<Term text="ахуеный"/>
+		<Term text="неебет" strict="true" morph="none"/>
+		<Term text="пиздаттый" strict="true"/>
+		<Term text="взъебок" strict="true" morph="none"/>
+		<Term text="взьебок" strict="true" morph="none"/>
+		<Term text="ебалок" strict="true" morph="none"/>
+		<Term text="ебальников" strict="true" morph="none"/>
+		<Term text="выебонов" strict="true" morph="none"/>
+		<Term text="ебунов" morph="none"/>
+		<Term text="мудаков" strict="true" morph="none"/>
+		<Term text="пидаров" morph="none"/>
+		<Term text="пиздаболов" strict="true" morph="none"/>
+		<Term text="дох-я" morph="none"/>
+		<Term text="дох#я" morph="none"/>
+		<Term text="нех-й" morph="none"/>
+		<Term text="нех#й" morph="none"/>
+		<Term text="них-я" morph="none"/>
+		<Term text="них#я" morph="none"/>
+		<Term text="пизделок" strict="true" morph="none"/>
+		<Term text="пизденок" strict="true" morph="none"/>
+		<Term text="пиздоболов" strict="true" morph="none"/>
+		<Term text="пиздолизов" strict="true" morph="none"/>
+		<Term text="пиздососов" strict="true" morph="none"/>
+		<Term text="пиздочек" strict="true" morph="none"/>
+		<Term text="пиздунов" strict="true" morph="none"/>
+		<Term text="пиздюков" strict="true" morph="none"/>
+		<Term text="пиздюлек" strict="true" morph="none"/>
+		<Term text="пиздюшек" strict="true" morph="none"/>
+		<Term text="поебонов" strict="true" morph="none"/>
+		<Term text="похуистов" strict="true" morph="none"/>
+		<Term text="пох-ю" strict="true" morph="none"/>
+		<Term text="пох#ю" strict="true" morph="none"/>
+		<Term text="пропиздонов" strict="true" morph="none"/>
+		<Term text="распиздяек" strict="true" morph="none"/>
+		<Term text="распиздонов" strict="true" morph="none"/>
+		<Term text="хуеплетов" strict="true" morph="none"/>
+		<Term text="хуесосов" strict="true" morph="none"/>
+		<Term text="хуюшек" strict="true" morph="none"/>
+		<Term text="хуяторов" strict="true" morph="none"/>
+		<Term text="мудоебов" strict="true" morph="none"/>
+		<Term text="охуительно" strict="true"/>
+		<Term text="охуенно" strict="true"/>
+		<Term text="пиздато" strict="true"/>
+		<Term text="опиздохуительно" strict="true" morph="any"/>
+		<Term text="Взъёбка" strict="true"/>
+		<Term text="Ебалка" strict="true"/>
+		<Term text="Ёбанный" strict="true"/>
+		<Term text="Ебанутый" strict="true"/>
+		<Term text="Ёбарь" strict="true"/>
+		<Term text="Ебистика" strict="true"/>
+		<Term text="Ёбкая" strict="true"/>
+		<Term text="Ебливая" strict="true"/>
+		<Term text="Ёбнутый" strict="true"/>
+		<Term text="Ебучий" strict="true"/>
+		<Term text="Злоебучая" strict="true"/>
+		<Term text="Мозгоебатель" strict="true"/>
+		<Term text="Наебалово" strict="true"/>
+		<Term text="Пиздодуй" strict="true"/>
+		<Term text="Пиздохуй" strict="true"/>
+		<Term text="Пиздюлина" strict="true"/>
+		<Term text="Пиздюлька" strict="true"/>
+		<Term text="Пиздятина" strict="true"/>
+		<Term text="Разъёба" strict="true"/>
+		<Term text="Распиздяй" strict="true"/>
+		<Term text="Распиздяйка" strict="true"/>
+		<Term text="Распиздяйство" strict="true"/>
+		<Term text="Уёбище" strict="true"/>
+		<Term text="Худоёбина" strict="true"/>
+		<Term text="Хуев" strict="true"/>
+		<Term text="Хуеватенький" strict="true"/>
+		<Term text="Хуевато" strict="true"/>
+		<Term text="Хуёвина" strict="true"/>
+		<Term text="Хуеплёт" strict="true"/>
+		<Term text="Хуета" strict="true"/>
+		<Term text="Хуетень" strict="true"/>
+		<Term text="Хуйня" strict="true"/>
+		<Term text="ПИЗДЕНЬ" strict="true"/>
+		<Term text="ПИЗДЮШКА" strict="true"/>
+		<Term text="ОПИЗДЕННЫЙ" strict="true"/>
+		<Term text="ПИЗДАНУТЫЙ" strict="true"/>
+		<Term text="ХУЮШКИ" strict="true"/>
+		<Term text="ХУЯСТЫЙ" strict="true"/>
+		<Term text="ОХУЕВШИЙ" strict="true"/>
+		</Terms>
+		</Category>
+	</Category>
+	<Category ID="R00001151" title="Obscene&gt;EnglishStrict" hidden="false" rellimit="40">
+	<Terms strict="true" lang="ru" morph="none" caps="any" weight="10" where="all">
+	<Term text="ready to fuck"/>
+	<Term text="fuck sessions" weight="16"/>
+	<Term text="Teenage Girls Fucking"/>
+	<Term text="FORCED FUCKING" weight="16"/>
+	<Term text="cyberfucking"/>
+	<Term text="Girls fucked by monsters"/>
+	<Term text="Snake Fuck"/>
+	<Term text="fucking boobs"/>
+	<Term text="YOU CAN FUCK TOO"/>
+	<Term text="live fucking" weight="16"/>
+	<Term text="Hard mature fuck"/>
+	<Term text="Granny fucking hard"/>
+	<Term text="FUCK MY BIG TITS"/>
+	<Term text="Fucekd " morph="none" weight="16"/>
+	<Term text="Teen Get Fucked"/>
+	<Term text="Cocks Splitting Tiny PUSSIES" weight="16"/>
+	<Term text="New Roommates Fucked" weight="16"/>
+	<Term text="pure fucking"/>
+	<Term text="fuck like crazy"/>
+	<Term text="fucked hard" weight="2"/>
+	<Term text="Fucking Teenies"/>
+	<Term text="every hole fucked"/>
+	<Term text="CRUELLY FUCKED" where="body"/>
+	<Term text="CRUELLY FUCKED" weight="16" where="subject"/>
+	<Term text="cheerleaders are fucking"/>
+	<Term text="CUM FIESTA" where="body"/>
+	<Term text="CUM FIESTA" weight="16" where="subject"/>
+	<Term text="LIKES TO BE FUCKED" where="body"/>
+	<Term text="LIKES TO BE FUCKED" weight="16" where="subject"/>
+	<Term text="Fuck For Free | Fuk For Free" strict="true" where="subject"/>
+	<Term text="Fuck For Free | Fuk For Free" where="body"/>
+	<Term text="BABES GETTING FUCKED"/>
+	<Term text="SLUTS GETTING FUCKED"/>
+	<Term text="F*U*C*K" weight="16"/>
+	<Term text="BABES GET BANGED"/>
+	<Term text="getting fucked" weight="5" where="body"/>
+	<Term text="Tittyfuck" weight="16" where="subject"/>
+	<Term text="Tittyfuck"/>
+	<Term text="ready to fuck" weight="16" where="subject"/>
+	<Term text="Dirty Girl Fucked" weight="16"/>
+	<Term text="fucks strangers" where="subject"/>
+	<Term text="girls get fucked" weight="16" where="subject"/>
+	<Term text="fucked so hard" weight="16" where="subject"/>
+	<Term text="Slut Fucked" weight="16" where="subject"/>
+	<Term text="Fucked hard" weight="16" where="subject"/>
+	<Term text="Tits Gets Fucked" weight="16"/>
+	<Term text="Gets Fucked In" weight="5"/>
+	<Term text="Females fucked by" weight="16"/>
+	<Term text="girls fukin&apos;"/>
+	<Term text="Slut fucked by" weight="16"/>
+	<Term text="Fucking Mives" weight="16"/>
+	<Term text="Woman Fucking" where="subject"/>
+	<Term text="getting fucket"/>
+	<Term text="fucked in every hole" weight="16"/>
+	<Term text="fucked brunette"/>
+	<Term text="Fucking In Office" weight="16"/>
+	<Term text="Chicks finger banging" weight="16"/>
+	<Term text="women fucking young"/>
+	<Term text="girls fucking" morph="none" weight="16"/>
+	<Term text="girls get fucked"/>
+	<Term text="girls getting fucked"/>
+	<Term text="hardfucked" morph="none" weight="16"/>
+	<Term text="hard fuc" weight="16"/>
+	<Term text="hard fucking"/>
+	<Term text="fucked by adults"/>
+	<Term text="Chick fucks"/>
+	<Term text="ma1d fucked" weight="16"/>
+	<Term text="maid fucked" morph="none" weight="16"/>
+	<Term text="Teen fucked by" weight="16" where="subject"/>
+	<Term text="Teen fucked by" where="body"/>
+	<Term text="getting fucked" weight="16" where="subject"/>
+	<Term text="fucked poolside" morph="none"/>
+	<Term text="pussy fucke"/>
+	<Term text="cock banged"/>
+	<Term text="fuck tight"/>
+	<Term text="fucked at the pool"/>
+	<Term text="Deep fucking"/>
+	<Term text="14 y.o. fucking" weight="16"/>
+	<Term text="14 yo fucking"/>
+	<Term text="13 y.o. fucking" weight="16"/>
+	<Term text="13 yo fucking"/>
+	<Term text="12 y.o. fucking" weight="16"/>
+	<Term text="12 yo fucking"/>
+	<Term text="16 y.o. fucking" weight="16"/>
+	<Term text="16 yo fucking" weight="16"/>
+	<Term text="18 y.o. fucking" weight="16"/>
+	<Term text="18 yo fucking" weight="16"/>
+	<Term text="fucking with men" weight="5"/>
+	<Term text="With Tattoo Gets Fucked" weight="16" where="subject"/>
+	<Term text="With Tattoo Gets Fucked" weight="5" where="body"/>
+	<Term text="With Tattoo Getting Fucked" weight="5"/>
+	<Term text="Banging In Bathroom" morph="none"/>
+	<Term text="pussy nailed"/>
+	<Term text="fucking a stranger" where="subject"/>
+	<Term text="fucking a stranger" weight="5" where="body"/>
+	<Term text="hard fucking. As in your dream" weight="16"/>
+	<Term text="fuckingg Young" weight="16"/>
+	<Term text="fuckinng Young" weight="16"/>
+	<Term text="fuckiing Young" weight="16"/>
+	<Term text="fuckking Young" weight="16"/>
+	<Term text="fuccking Young" weight="16"/>
+	<Term text="fuucking Young" weight="16"/>
+	<Term text="ffucking Young" weight="16"/>
+	<Term text="gets her pussy fucked"/>
+	<Term text="BONE MY WIFE" weight="5"/>
+	<Term text="fucking these guys wives, WHILE They watch"/>
+	<Term text="Horny couple fucking"/>
+	<Term text="Teen Fucked" morph="none" weight="16"/>
+	<Term text="Pussy Banged" weight="16"/>
+	<Term text="fucking Young" weight="16" where="subject"/>
+	<Term text="fucking Young" where="body"/>
+	<Term text="Mom gets fuck" weight="16"/>
+	<Term text="mom getting fuck" weight="16"/>
+	<Term text="fucking with her young"/>
+	<Term text="fucked by local"/>
+	<Term text="japanese fucking"/>
+	<Term text="fucks in her" morph="none"/>
+	<Term text="fucking her wet" weight="5"/>
+	<Term text="cock and fucking" weight="5"/>
+	<Term text="teens fucking" weight="5"/>
+	<Term text="Blonde gets drilled" weight="5"/>
+	<Term text="Blonde Getting Drilled" weight="5"/>
+	<Term text="nymphet gets fucked" where="subject"/>
+	<Term text="Coed Fucking"/>
+	<Term text="F**ck | F**cking | F**cked | F**cks" morph="none"/>
+	</Terms>
+	</Category>
+	<Category ID="R00001159" title="Obscene&gt;German" hidden="false" rellimit="40">
+	<Terms lang="de" morph="none" caps="any" weight="10" where="all">
+	<Term text="pissing" weight="5"/>
+	<Term text="Kehlenfick"/>
+	<Term text="Fikkluder"/>
+	<Term text="luder" weight="5"/>
+	<Term text="Analficken"/>
+	<Term text="ficken"/>
+	<Term text="Nutte"/>
+	<Term text="anspritzen" weight="5"/>
+	<Term text="Arsch"/>
+	<Term text="Arschfick"/>
+	<Term text="Titte" weight="5"/>
+	<Term text="vögeln"/>
+	<Term text="Hure" weight="5"/>
+	<Term text="gefickt"/>
+	<Term text="bumsen"/>
+	<Term text="Doppelfick"/>
+	<Term text="Fickschlampe"/>
+	<Term text="Dreckschlampe"/>
+	<Term text="abspritzen" weight="5"/>
+	<Term text="Fick" weight="5"/>
+	<Term text="fickmaschine"/>
+	<Term text="Fickluder"/>
+	<Term text="Fickorgie"/>
+	<Term text="Fickspiele"/>
+	<Term text="Fotze" weight="16"/>
+	<Term text="Zicke"/>
+	<Term text="Muschi"/>
+	<Term text="Jungfotze" weight="16"/>
+	<Term text="Bumskontakt"/>
+	<Term text="gebumst"/>
+	<Term text="gefikkt"/>
+	<Term text="Pimmel"/>
+	<Term text="Mundfick"/>
+	<Term text="rammeln"/>
+	<Term text="notgeil"/>
+	<Term text="vergewaltigen"/>
+	<Term text="vergewaltigt"/>
+	<Term text="Möse"/>
+	<Term text="Popo" weight="2"/>
+	<Term text="Loch" weight="2"/>
+	<Term text="Lümmel" weight="5"/>
+	<Term text="Schlampe" weight="5"/>
+	<Term text="Spalte"/>
+	<Term text="Schwanzgeile"/>
+	<Term text="Schwanzschluckerin"/>
+	<Term text="schwul"/>
+	<Term text="durchgefikkt"/>
+	<Term text="poppen"/>
+	<Term text="gepoppt"/>
+	<Term text="dreckig" weight="5"/>
+	<Term text="voegeln"/>
+	<Term text="Prachtarsch"/>
+	<Term text="Votze"/>
+	<Term text="Arschsex"/>
+	<Term text="Tittengelecke"/>
+	<Term text="verdammt" weight="5"/>
+	<Term text="höllisch" weight="5"/>
+	<Term text="durchgevoegelt"/>
+	<Term text="durchgefickt"/>
+	<Term text="durchgevögelt"/>
+	<Term text="absaugen" weight="5"/>
+	<Term text="durchgebumst"/>
+	<Term text="entjungfern"/>
+	<Term text="gevoegelt"/>
+	<Term text="durchficken"/>
+	<Term text="Knackarsch" weight="16"/>
+	<Term text="wichsen" weight="5"/>
+	<Term text="Fickstufe"/>
+	<Term text="Arschloch" weight="16"/>
+	<Term text="Ficktreffen"/>
+	<Term text="durchgenagelt"/>
+	<Term text="genagelt"/>
+	<Term text="geblasen" weight="2"/>
+	<Term text="blasen" weight="2"/>
+	<Term text="Hintern"/>
+	<Term text="fickend"/>
+	<Term text="lecken" weight="2"/>
+	<Term text="schlecken" weight="2"/>
+	<Term text="Fikkdate"/>
+	<Term text="Schleckluder"/>
+	<Term text="Schlucksau"/>
+	<Term text="durchnageln"/>
+	<Term text="Gebumse"/>
+	<Term text="pissen" weight="5"/>
+	<Term text="Möpse" weight="5"/>
+	<Term text="nageln" weight="5"/>
+	<Term text="durchbumsen" weight="16"/>
+	<Term text="Dreck" weight="5"/>
+	<Term text="Popofick" weight="16"/>
+	<Term text="Knackpopo"/>
+	<Term text="nuttig"/>
+	<Term text="anpissen"/>
+	<Term text="vollspritzen"/>
+	<Term text="pimpern"/>
+	<Term text="Ärsche"/>
+	<Term text="Arschlöcher" weight="16"/>
+	<Term text="Drecks"/>
+	<Term text="Dreckschlampen"/>
+	<Term text="Fickorgien"/>
+	<Term text="Fickschlampen"/>
+	<Term text="Fickspielen"/>
+	<Term text="Fickstufen"/>
+	<Term text="Fikkdaten"/>
+	<Term text="voegelt"/>
+	<Term text="schwulen"/>
+	<Term text="rammelt"/>
+	<Term text="poppt"/>
+	<Term text="leckt"/>
+	<Term text="nagelt"/>
+	<Term text="Fotzen" weight="16"/>
+	<Term text="Huren" weight="5"/>
+	<Term text="Jungfotzen" weight="16"/>
+	<Term text="Lümmels" weight="5"/>
+	<Term text="Knackärsche" weight="16"/>
+	<Term text="Löcher"/>
+	<Term text="Mösen"/>
+	<Term text="Nutten"/>
+	<Term text="fickmaschinen"/>
+	<Term text="Prachtärsche"/>
+	<Term text="Schlampen" weight="5"/>
+	<Term text="Spalten"/>
+	<Term text="Zicken"/>
+	<Term text="Votzen"/>
+	<Term text="Schlucksauen"/>
+	<Term text="Schlucksäue"/>
+	<Term text="Titten" weight="5"/>
+	<Term text="fickt"/>
+	<Term text="fickst"/>
+	<Term text="Schwänze"/>
+	<Term text="Schwaenze"/>
+	</Terms>
+	</Category>
+	<Category ID="R00001163" title="Obscene&gt;French" hidden="false" rellimit="40">
+	<Terms lang="fr" morph="none" caps="any" weight="10" where="all">
+	<Term text="pissing" weight="5"/>
+	<Term text="bite" weight="2"/>
+	<Term text="verge" weight="5"/>
+	<Term text="zob"/>
+	<Term text="zobi"/>
+	<Term text="pine"/>
+	<Term text="con" weight="2"/>
+	<Term text="pute" weight="2"/>
+	<Term text="putain"/>
+	<Term text="fils de pute" weight="16"/>
+	<Term text="fils de putain" weight="16"/>
+	<Term text="fils de garce" weight="16"/>
+	<Term text="garce"/>
+	<Term text="enculé"/>
+	<Term text="encule"/>
+	<Term text="suce ma bite" weight="16"/>
+	<Term text="nique ta mère" weight="16"/>
+	<Term text="nique ta mere" weight="16"/>
+	<Term text="bordel de merde"/>
+	<Term text="bordel à cul"/>
+	<Term text="bordel de cul"/>
+	<Term text="bordel" weight="5"/>
+	<Term text="cul" weight="5"/>
+	<Term text="merde"/>
+	<Term text="enfant de pute" weight="16"/>
+	<Term text="enfant de garce" weight="16"/>
+	<Term text="sguègue" strict="true"/>
+	<Term text="sguegue" strict="true"/>
+	<Term text="couille"/>
+	<Term text="nœud" weight="2"/>
+	<Term text="tête de nœud" weight="16"/>
+	<Term text="tete de nœud" weight="16"/>
+	<Term text="enfant de putain" weight="16"/>
+	<Term text="couillu"/>
+	<Term text="merder"/>
+	<Term text="merdeux"/>
+	<Term text="enculage"/>
+	<Term text="enculer"/>
+	<Term text="enculeur"/>
+	<Term text="piner"/>
+	<Term text="pisser" weight="5"/>
+	<Term text="chatte" weight="2"/>
+	<Term text="déculer"/>
+	<Term text="deculer"/>
+	<Term text="trou du cul" weight="16"/>
+	<Term text="trou de balle" weight="16"/>
+	</Terms>
+	</Category>
+</Category>
+</CFDoc>

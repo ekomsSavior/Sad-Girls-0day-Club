@@ -1,0 +1,49 @@
+; НЕ ЗАЛИВАЙТЕ многострочные значения ключей локализации. Это ломает скрипты локализации. Подробности у Doc&Loc.
+; DON'T UPLOAD multiline values. These are not compatible with localization scripts. Contact Doc&Loc for details.
+
+LuaScriptTemplate_default_title = '默认 Lua 脚本'
+LuaScriptTemplate_default_description = '默认 Lua 脚本模板'
+LuaScriptTemplate_default_script = '-- 这是来自默认模板的 Lua 脚本\n' + $used_tags + '\n-- 在这里写入您的触发器代码。\n-- 要注册事件，请通过调用 _AddEventParam\n-- 填写\n-- 参数，并指定 true 作为返回值。\n-- 如果不需要注册任何事件，\n-- 指定 false 作为返回值。\nreturn false'
+
+LuaScriptTemplate_default_global_title = '默认全局 Lua 脚本'
+LuaScriptTemplate_default_global_description = '包含允许内容描述的全局 Lua 脚本模板'
+LuaScriptTemplate_default_global_script = '-- 这是来自默认模板\n-- 的全局 Lua 脚本\n\n-- 在这里您初始化函数和变量\n-- 以便它们可以在触发器的代码中使用。\n-- 要访问全局脚本的对象，\n-- 您需要在 Lua 脚本\n-- 中使用前缀"global"来指明它们。`.\n-- 您不能在\n-- 全局 Lua 脚本中指定标签链接。'
+
+LuaRules_ts_modifier_descr = '自 1970.01.01 以来最新标记值更新的 UTC 时间（以微秒为单位）。'
+LuaRules_type_modifier_descr = '字段类型名称'
+LuaRules_str_modifier_descr = '字符串值'
+LuaRules_loc_modifier_descr = '本地化的字段值'
+
+LuaRules_GetCurrentTimestamp_descr = '获取自 1970.01.01 以来的当前 UTC 时间（以微秒为单位）。'
+
+LuaRules_WriteDebugLog_descr = '将调试级别的 logString 消息写入日志。'
+LuaRules_WriteDebugLog_logString_descr = '消息文本'
+
+LuaRules_WriteInfoLog_descr = '将信息级别的 logString 消息写入日志。'
+LuaRules_WriteInfoLog_logString_descr = '消息文本'
+
+LuaRules_WriteWarningLog_descr = '将警告级别的 logString 消息写入日志。'
+LuaRules_WriteWarningLog_logString_descr = '消息文本'
+
+LuaRules_WriteErrorLog_descr = '将错误级别的 logString 消息写入日志。'
+LuaRules_WriteErrorLog_logString_descr = '消息文本'
+
+LuaRules_AddEventParam_descr = '将参数添加到事件（在 Lua 脚本函数返回 true 时使用）。'
+LuaRules_AddEventParam_paramName_descr = '事件中的参数名称（前缀"extra."到参数名称以使用参数）'
+LuaRules_AddEventParam_paramValue_descr = '事件中的参数值'
+
+LuaRules_print_descr = '将调试级 varg 参数写入日志（用制表符分隔）。'
+LuaRules_print_varg_descr = '要写入日志的参数列表（用逗号分隔）'
+
+; deprecated
+
+LuaRules_WriteCriticalLog_descr = '[弃用函数：重复 _WriteErrorLog。]\n将错误级别的 logString 消息写入日志。'
+LuaRules_WriteCriticalLog_logString_descr = '消息文本'
+
+LuaRules_AddAlertParam_descr = '[弃用函数：重复 _AddEventParam。]\n添加参数到事件（在 Lua 脚本函数返回 true 时使用）。'
+LuaRules_AddAlertParam_paramName_descr = '事件中的参数名称（前缀"extra."到参数名称以使用参数）'
+LuaRules_AddAlertParam_paramValue_descr = '事件中的参数值'
+
+LuaRules_AddAlertParamDeprecated_descr = '[弃用函数：重复 _AddEventParam。]\n添加参数到事件（在 Lua 脚本函数返回 true 时使用）。'
+LuaRules_AddAlertParamDeprecated_paramName_descr = '事件中的参数名称（前缀"extra."到参数名称以使用参数）'
+LuaRules_AddAlertParamDeprecated_paramValue_descr = '事件中的参数值'

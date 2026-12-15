@@ -1,0 +1,4 @@
+addr_lab_mac             = 'MAC-адрес'
+addr_descr_mac           = 'MAC-адрес контроллера'
+
+col_dev_address          = $mac

@@ -1,0 +1,44 @@
+<root unique_id="28781853">
+
+	<items>
+		<!-- NOT statistics, filtering records for File Reputation service -->	
+	<item_0000 unique_id="4116561639" id="UdsSync"	  name=""				     probability="100" amount="0"	  time="0" checkKsn="1" service="F"/>
+	<item_0001 unique_id="4116561639" id="UdsAsync"	  name=""				     probability="100" amount="0"	  time="0" checkKsn="1" service="F"/>
+	<item_0002 unique_id="4116561639" id="FMT_PE"     name=""      			 probability="100" amount="0"	  time="0" checkKsn="1" service="F"/>
+	<item_0003 unique_id="4116561639" id="FMT_PDF"    name=""      			 probability="100" amount="0"	  time="0" checkKsn="1" service="F"/>
+	<item_0004 unique_id="4116561639" id="FMT_MACHO"  name=""      			 probability="100" amount="0"	  time="0" checkKsn="1" service="F"/>
+	<item_0005 unique_id="4116561639" id="FMT_SCRIPT" name=""     			 probability="100" amount="0"	  time="0" checkKsn="1" service="F"/>
+	<item_0006 unique_id="4116561639" id="FMT_ELF"    name=""     			 probability="100" amount="0"	  time="0" checkKsn="1" service="F"/>
+	<item_0007 unique_id="4116561639" id="FMT_XAR"    name=""     			 probability="100" amount="0"	  time="0" checkKsn="1" service="F"/>
+	<item_0008 unique_id="4116561639" id="FMT_JAR"    name=""     			 probability="100" amount="0"	  time="0" checkKsn="1" service="F"/>
+	<item_0009 unique_id="4116561639" id="FMT_DMG"    name=""     			 probability="100" amount="0"	  time="0" checkKsn="1" service="F"/>
+	
+		<!-- Statistics about detects -->	
+	<item_0010 unique_id="4116561639" id="0xa774e39a" name="OAS"			   probability="100" amount="500" time="1" checkKsn="1" service="S"/>
+	<item_0011 unique_id="4116561639" id="0x3fd7948a" name="ODS"			   probability="100" amount="500" time="1" checkKsn="1" service="S"/>
+	<item_0012 unique_id="4116561639" id="0x9062ce1a"	name="IDS" 			   probability="100" amount="200"	time="1" checkKsn="1" service="S" productInfo="1"/>
+	
+		<!-- Other statistics used by AMR -->	
+	<item_0020 unique_id="4116561639" id="0x90dbe9b1" name="KSNFA"			 probability="100" amount="500"	time="1" checkKsn="1" service="S"/>
+	<item_0021 unique_id="4116561639" id="0x45807187" name="RawData" 		 probability="100" amount="200" time="1" checkKsn="1" service="S" params="10 20 2"/>
+	
+		<!-- AGR statistics -->
+	<item_0030 unique_id="4116561639" id="0x1413ab69"	name="AGR"			   probability="100" amount="7"  	time="24" checkKsn="1" service="S"/>
+	<item_0040 unique_id="4116561639" id="0x06028397" name="WSEE_GEN"    probability="100" amount="0"   time="0" checkKsn="1" service="S"/>
+ 
+ <!-- New statistics in KSWS 11-->
+	<item_0050 unique_id="4116561639" id="0x704879e1" name="LinExtComponents"			probability="100" amount="0"	time="0" checkKsn="0" service="S" osInfo="1" productInfo="1"/>
+
+	</items>
+	
+	<streamItems>
+	<!-- Persistent statistics, listed in alphabetical order -->
+	<!-- Raw -->
+	<item_0000 unique_id="684473791" id="0x45807187" sizeLimit="100"	overflowPolicy="0" service="S" checkKsn="1"/>
+	<!-- AGR -->
+		<item_0002 unique_id="684473791" id="0x1413ab69" sizeLimit="128"	overflowPolicy="0" service="S" checkKsn="1"/>
+	<!-- LIN-KES -->
+	<item_0003 unique_id="684473791" id="0x704879e1" sizeLimit="10"	 overflowPolicy="0" service="S" checkKsn="0"/>
+	</streamItems>
+	
+</root>

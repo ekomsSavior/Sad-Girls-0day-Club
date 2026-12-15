@@ -1,0 +1,9 @@
+isna.ir#?#.main-content .container:has(aside.sidebar .box.ads) [class^=col]:has(#item):style(min-width: 75% !important; max-width: 100% !important;)
+khabaronline.ir#?##mainbody:has(#ads-container) .main-content:style(max-width: 100% !important; flex-grow: 1 !important;)
+mehrnews.com#?#.mainbody:has(#ads-container) .main-content:style(max-width: 100% !important; flex-grow: 1 !important;)
+/^(?:http(s)?:\/\/)?[\w.-]*dariconline\.ir(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*irpopup\.ir\/go\.php\?.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*kimexa\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*r\.hitplus\.ir(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*rajanews\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*t3l\.ir(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VulnGroups>
+	<VulnGroup>
+		<NameS>UNK</NameS>
+		<DescriptionS>UNK</DescriptionS>
+		<UrlMaskS>UNK;</UrlMaskS>
+		<ID>1</ID>
+	</VulnGroup>
+	<VulnGroup>
+		<NameS>SA</NameS>
+		<DescriptionS>Secunia Advisory</DescriptionS>
+		<UrlMaskS></UrlMaskS>
+		<ID>2</ID>
+	</VulnGroup>
+	<VulnGroup>
+		<NameS>CVE</NameS>
+		<DescriptionS>http://cve.mitre.org/</DescriptionS>
+		<UrlMaskS>unknown</UrlMaskS>
+		<ID>3</ID>
+	</VulnGroup>
+	<VulnGroup>
+		<NameS>KL</NameS>
+		<DescriptionS>KL Advisory</DescriptionS>
+		<UrlMaskS></UrlMaskS>
+		<ID>4</ID>
+	</VulnGroup>
+	<VulnGroup>
+		<NameS>MS</NameS>
+		<DescriptionS>MS MS</DescriptionS>
+		<UrlMaskS></UrlMaskS>
+		<ID>5</ID>
+	</VulnGroup>
+	<VulnGroup>
+		<NameS>KB</NameS>
+		<DescriptionS>MS KB</DescriptionS>
+		<UrlMaskS></UrlMaskS>
+		<ID>6</ID>
+	</VulnGroup>
+	<VulnGroup>
+		<NameS>APSA</NameS>
+		<DescriptionS>Adobe</DescriptionS>
+		<UrlMaskS></UrlMaskS>
+		<ID>7</ID>
+	</VulnGroup>
+	<VulnGroup>
+		<NameS>APSB</NameS>
+		<DescriptionS>Adobe</DescriptionS>
+		<UrlMaskS></UrlMaskS>
+		<ID>8</ID>
+	</VulnGroup>
+	<VulnGroup>
+		<NameS>MFSA</NameS>
+		<DescriptionS></DescriptionS>
+		<UrlMaskS></UrlMaskS>
+		<ID>9</ID>
+	</VulnGroup>
+</VulnGroups>

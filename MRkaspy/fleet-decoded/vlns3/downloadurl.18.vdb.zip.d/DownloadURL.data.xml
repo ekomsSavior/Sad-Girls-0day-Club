@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadURLs>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>18592</DownloadLinkID>
+		<Flag>2</Flag>
+		<UrlS>https://download.ccleaner.com/rcsetup153.exe</UrlS>
+		<SHA256>b3df198d64ba6f401611f56743bd344c1b02915f9e5d571d271ef8557feaf56c</SHA256>
+		<ID>18537</ID>
+		<Size>12997472</Size>
+	</DownloadURL>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>18649</DownloadLinkID>
+		<Flag>2</Flag>
+		<UrlS>NULL</UrlS>
+		<SHA256>bdf4847711b597baa38085bff688a3d60e4144e2ce566d441a4e41255ad38e79</SHA256>
+		<ID>18594</ID>
+		<Size>18401536</Size>
+	</DownloadURL>
+</DownloadURLs>

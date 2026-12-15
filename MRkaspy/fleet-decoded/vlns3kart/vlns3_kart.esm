@@ -1,0 +1,26 @@
+<root>
+    <component
+          name="vulnerability_assessment.VulnerabilityEngineImpl" 
+          clsid="0x7498618f" 
+          construct_iface_id="0xd6956f51" 
+          settings_type_id="0x560CEF9B" 
+          service_key="0x7498618f" 
+          module="vlns3_kart" 
+          module_category="VLNS3KART"
+          bases_category="VLNS3KART" 
+          category="VLNS3KART" 
+          host="0x00000001" 
+          flags="0x80000008">
+        <interface iid="0xfadfdb59" name="vapm_engine.IEngineInfoProvider" />
+        <interface iid="0x0fb2fe60" name="vapm_engine.ISupportedProductsInfoProvider" />
+        <interface iid="0x37c7aa25" name="vapm_engine.IInstalledProductsInfoProvider" />
+        <interface iid="0xa1cc02f2" name="vapm_engine.IVulnerabilitiesSearcher" />
+        <interface iid="0x64ecd414" name="vapm_engine.IDistributiveSearcher" />
+        <interface iid="0xfa689b03" name="vapm_engine.IVulnerabilityDescriptorFactory" />
+        <interface iid="0x1afd2d64" name="vapm_engine.IInstalledProductDescriptorFactory" />
+        <interface iid="0xe5240785" name="vapm_engine.IInstalledProductManagement" />
+		<interface iid="0xc416b027" name="vapm_engine.ISupportedProductManager" />
+    </component>
+</root>
+
+<!--2024-01-25 16:09:24-->

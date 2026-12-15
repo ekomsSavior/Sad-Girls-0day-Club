@@ -1,0 +1,68 @@
+st_ValueType_Int16 = 'int16'
+st_ValueType_Uint16 = 'unsigned int16'
+st_ValueType_Int32 = 'int32'
+st_ValueType_Uint32 = 'unsigned int32'
+st_ValueType_Float = 'float'
+st_ValueType_String = 'string'
+
+st_ValueType_Double = 'double'
+st_ValueType_Int16S = 'int16 with status'
+st_ValueType_Uint16S = 'unsigned int16 with status'
+st_ValueType_Int32S = 'int32 with status'
+st_ValueType_Uint32S = 'unsigned int32 with status'
+st_ValueType_FloatS = 'float with status'
+st_ValueType_DoubleS = 'double with status'
+st_ValueType_Alarm = 'alarm'
+
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = $status
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+
+tag_lab_datatype = 'Тип данных'
+tag_descr_datatype = 'Тип данных значения тега'
+tag_lab_address = 'Адрес'
+tag_descr_address = 'Адрес тега'
+tag_lab_identifier = 'Идентификатор Vnet/IP'
+tag_descr_identifier = 'Идентификатор тега Vnet/IP'
+
+tag_val_datatype_Int16 = 'int16'
+tag_val_datatype_Uint16 = 'unsigned int16'
+tag_val_datatype_Int32 = 'int32'
+tag_val_datatype_Uint32 = 'unsigned int32'
+tag_val_datatype_Float = 'float'
+tag_val_datatype_String = 'string'
+
+tag_val_datatype_Double = 'double'
+tag_val_datatype_Int16S = 'int16 with status'
+tag_val_datatype_Uint16S = 'unsigned int16 with status'
+tag_val_datatype_Int32S = 'int32 with status'
+tag_val_datatype_Uint32S = 'unsigned int32 with status'
+tag_val_datatype_FloatS = 'float with status'
+tag_val_datatype_DoubleS = 'double with status'
+tag_val_datatype_Alarm = 'alarm'
+
+dev_lab_port = 'UDP-порт сетевого сервиса'
+
+addr_lab_ip = 'IP-адрес'
+addr_descr_ip = 'IP-адрес контроллера'
+addr_lab_port = 'UDP-порт'
+addr_descr_port = 'UDP-порт сетевого сервиса'
+
+col_dev_address = $ip + ':' + $port
+col_tag_type = $type
+col_tag_value = $value
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+col_tag_address = $identifier
+
+col_tag_values_status = ', SV pushback: ' + $status__svPushBack + ', Slave initialize: ' + $status__slaveInitialize + ', Master initialize: ' + $status__masterInitialize + ', P/IO long power failure: ' + $status__pIOLongPowerFailure + ', P/IO power failure: ' + $status__pIOPowerFailure + ', P/IO not ready: ' + $status__pIONotReady + ', Input open: ' + $status__inputOpen + ', Input open low: ' + $status__inputOpenLow + ', Input open high: ' + $status__inputOpenHigh + ', Maintenance: ' + $status__maintenance + ', Out of service: ' + $status__outOfService + ', Not effective: ' + $status__notEffective + ', Calibration: ' + $status__calibration + ', Conditional: ' + $status__conditional + ', Clamp low: ' + $status__clampLow + ', Clamp high: ' + $status__clampHigh + ', Path to process failed: ' + $status__pathToProcessFailed + ', Not from process: ' + $status__notFromProcess + ', No communication: ' + $status__noCommunication + ', Questionable value: ' + $status__questionableValue + ', Bad value: ' + $status__badValue
+
+col_tag_values_Int16S = col_tag_values + col_tag_values_status
+col_tag_values_Uint16S = col_tag_values + col_tag_values_status
+col_tag_values_Int32S = col_tag_values + col_tag_values_status
+col_tag_values_Uint32S = col_tag_values + col_tag_values_status
+col_tag_values_FloatS = col_tag_values + col_tag_values_status
+col_tag_values_DoubleS = col_tag_values + col_tag_values_status
+
+col_tag_values_Alarm = col_tag_values + ', AOFS: ' + $aofsState + ', AFLS: ' + $aflsState + ', Alarm flashing: ' + $alarmStatus__afls + ', Alarm inhibition: ' + $alarmStatus__aof + ', Alarm detection: ' + $alarmStatus__af + ', Normal operation: ' + $alarmStatus__nr

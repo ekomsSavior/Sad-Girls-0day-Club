@@ -1,0 +1,32 @@
+{
+ "decoded/aptsb": {
+  "files": 4789,
+  "parsed": 4788,
+  "with_manr": 0,
+  "families": {}
+ },
+ "decoded/vmd": {
+  "files": 553,
+  "parsed": 552,
+  "with_manr": 0,
+  "families": {}
+ },
+ "decoded/ictrl": {
+  "files": 3,
+  "parsed": 1,
+  "with_manr": 0,
+  "families": {}
+ },
+ "decoded/sids": {
+  "files": 1,
+  "parsed": 1,
+  "with_manr": 0,
+  "families": {}
+ },
+ "decoded/hips": {
+  "files": 25,
+  "parsed": 1,
+  "with_manr": 0,
+  "families": {}
+ }
+}

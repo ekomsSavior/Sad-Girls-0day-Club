@@ -1,0 +1,4917 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DetectFiles>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Rr]eader\\[Aa]cro[Rr]d32\.exe).)*$|(.*[Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|\\[Ww]indows\\Installer.*)</ExcludePathS>
+		<VendorS>Adobe Systems Incorporated</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>AcroRd32.exe</NameS>
+		<ProductS>Adobe Acrobat Reader DC</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73348</ProductVersionID>
+		<ID>43868</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Rr]eader\\[Aa]cro[Rr]d32\.exe).)*$|(.*[Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|\\[Ww]indows\\Installer.*)</ExcludePathS>
+		<VendorS>Adobe Systems Incorporated</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>AcroRd32.exe</NameS>
+		<ProductS>Adobe Acrobat Reader DC</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73319</ProductVersionID>
+		<ID>43870</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Aa]crobat DC\\[Aa]crobat\.exe).)*$|(.*[Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|\\[Ww]indows\\Installer.*)</ExcludePathS>
+		<VendorS>Adobe Systems Incorporated</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>Copyright 1984-2024 Adobe Systems Incorporated and its licensors. All rights reserved.</CopyrightS>
+		<NameS>Acrobat.exe</NameS>
+		<ProductS>Adobe Acrobat</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73123</ProductVersionID>
+		<ID>43752</ID>
+		<DescriptionS>Adobe Acrobat</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Aa]crobat DC\\[Aa]crobat\.exe).)*$|(.*[Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|\\[Ww]indows\\Installer.*)</ExcludePathS>
+		<VendorS>Adobe Systems Incorporated</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>Copyright 1984-2024 Adobe Systems Incorporated and its licensors. All rights reserved.</CopyrightS>
+		<NameS>Acrobat.exe</NameS>
+		<ProductS>Adobe Acrobat</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73110</ProductVersionID>
+		<ID>43751</ID>
+		<DescriptionS>Adobe Acrobat</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Adobe Systems Incorporated</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>AcroRd32.exe</NameS>
+		<ProductS>Adobe Acrobat Reader 2020</ProductS>
+		<SHA256>0000000000000000000000000000000000000000000000000000000000000000</SHA256>
+		<ProductVersionID>71958</ProductVersionID>
+		<ID>40371</ID>
+		<DescriptionS>Adobe Acrobat Reader 2020</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73352</ProductVersionID>
+		<ID>43917</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73359</ProductVersionID>
+		<ID>43910</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73361</ProductVersionID>
+		<ID>43903</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73341</ProductVersionID>
+		<ID>43914</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73325</ProductVersionID>
+		<ID>43904</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73327</ProductVersionID>
+		<ID>43902</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73335</ProductVersionID>
+		<ID>43907</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>74441</ProductVersionID>
+		<ID>43935</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73377</ProductVersionID>
+		<ID>43909</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73401</ProductVersionID>
+		<ID>43919</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73404</ProductVersionID>
+		<ID>43913</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73414</ProductVersionID>
+		<ID>43916</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73416</ProductVersionID>
+		<ID>43918</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73383</ProductVersionID>
+		<ID>43908</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73386</ProductVersionID>
+		<ID>43911</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73393</ProductVersionID>
+		<ID>43890</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73396</ProductVersionID>
+		<ID>43912</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73281</ProductVersionID>
+		<ID>43905</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73261</ProductVersionID>
+		<ID>43915</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73264</ProductVersionID>
+		<ID>43906</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Code.exe</NameS>
+		<ProductS>Visual Studio Code</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73301</ProductVersionID>
+		<ID>43920</ID>
+		<DescriptionS>Visual Studio Code</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>SMSvcHost.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18876</ProductVersionID>
+		<ID>32891</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Microsoft Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>aspnet_wp.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18192</ProductVersionID>
+		<ID>32752</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>32</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18741</ProductVersionID>
+		<ID>32253</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>The Ethereal developer community, http://www.ethereal.com/</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Ethereal.exe</NameS>
+		<ProductS>Ethereal</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18146</ProductVersionID>
+		<ID>31684</ID>
+		<DescriptionS>Ethereal</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18146</ProductVersionID>
+		<ID>32080</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>2080</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19041</ProductVersionID>
+		<ID>32535</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264226</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19041</ProductVersionID>
+		<ID>39963</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>The Ethereal developer community, http://www.ethereal.com/</VendorS>
+		<Flag>2048</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Ethereal.exe</NameS>
+		<ProductS>Ethereal</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>52809</ProductVersionID>
+		<ID>34571</ID>
+		<DescriptionS>Ethereal</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>2048</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>52809</ProductVersionID>
+		<ID>34572</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>52809</ProductVersionID>
+		<ID>39962</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70465</ProductVersionID>
+		<ID>39171</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>2048</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70466</ProductVersionID>
+		<ID>39397</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70466</ProductVersionID>
+		<ID>39996</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71042</ProductVersionID>
+		<ID>39438</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>2048</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71043</ProductVersionID>
+		<ID>39439</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71043</ProductVersionID>
+		<ID>40035</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71044</ProductVersionID>
+		<ID>39440</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>2048</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71045</ProductVersionID>
+		<ID>39441</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71045</ProductVersionID>
+		<ID>40036</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73236</ProductVersionID>
+		<ID>43826</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72991</ProductVersionID>
+		<ID>42916</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72835</ProductVersionID>
+		<ID>42818</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72497</ProductVersionID>
+		<ID>41688</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72274</ProductVersionID>
+		<ID>41540</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72275</ProductVersionID>
+		<ID>41542</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71960</ProductVersionID>
+		<ID>40396</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71961</ProductVersionID>
+		<ID>40372</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71755</ProductVersionID>
+		<ID>40226</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71756</ProductVersionID>
+		<ID>40227</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71604</ProductVersionID>
+		<ID>40164</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71605</ProductVersionID>
+		<ID>40165</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71605</ProductVersionID>
+		<ID>40163</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71116</ProductVersionID>
+		<ID>39502</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>2048</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71117</ProductVersionID>
+		<ID>39503</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Wireshark.exe</NameS>
+		<ProductS>Wireshark</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71117</ProductVersionID>
+		<ID>40041</ID>
+		<DescriptionS>Wireshark</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73364</ProductVersionID>
+		<ID>43872</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73365</ProductVersionID>
+		<ID>43874</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73339</ProductVersionID>
+		<ID>43861</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73340</ProductVersionID>
+		<ID>43859</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73381</ProductVersionID>
+		<ID>43884</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73382</ProductVersionID>
+		<ID>43882</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73399</ProductVersionID>
+		<ID>43892</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73400</ProductVersionID>
+		<ID>43894</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>74424</ProductVersionID>
+		<ID>43930</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>74426</ProductVersionID>
+		<ID>43929</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>75446</ProductVersionID>
+		<ID>43943</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>75447</ProductVersionID>
+		<ID>43940</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72165</ProductVersionID>
+		<ID>41501</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72212</ProductVersionID>
+		<ID>41536</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72427</ProductVersionID>
+		<ID>41621</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72428</ProductVersionID>
+		<ID>41624</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71674</ProductVersionID>
+		<ID>40199</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71888</ProductVersionID>
+		<ID>40343</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71176</ProductVersionID>
+		<ID>40104</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73014</ProductVersionID>
+		<ID>42908</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73015</ProductVersionID>
+		<ID>42910</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72689</ProductVersionID>
+		<ID>42755</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72690</ProductVersionID>
+		<ID>42756</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73037</ProductVersionID>
+		<ID>42934</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73038</ProductVersionID>
+		<ID>42975</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73028</ProductVersionID>
+		<ID>42920</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73029</ProductVersionID>
+		<ID>42921</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73060</ProductVersionID>
+		<ID>42949</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73061</ProductVersionID>
+		<ID>42976</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73072</ProductVersionID>
+		<ID>42950</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73073</ProductVersionID>
+		<ID>42977</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73091</ProductVersionID>
+		<ID>42955</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73092</ProductVersionID>
+		<ID>42979</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73104</ProductVersionID>
+		<ID>42981</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73105</ProductVersionID>
+		<ID>42985</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73134</ProductVersionID>
+		<ID>43732</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73135</ProductVersionID>
+		<ID>43736</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73147</ProductVersionID>
+		<ID>43748</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73148</ProductVersionID>
+		<ID>43750</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73164</ProductVersionID>
+		<ID>43762</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73165</ProductVersionID>
+		<ID>43764</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73192</ProductVersionID>
+		<ID>43782</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73193</ProductVersionID>
+		<ID>43784</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73222</ProductVersionID>
+		<ID>43794</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73223</ProductVersionID>
+		<ID>43796</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73176</ProductVersionID>
+		<ID>43766</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73177</ProductVersionID>
+		<ID>43768</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73240</ProductVersionID>
+		<ID>43806</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73241</ProductVersionID>
+		<ID>43808</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73255</ProductVersionID>
+		<ID>43817</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73256</ProductVersionID>
+		<ID>43819</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73272</ProductVersionID>
+		<ID>43830</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73274</ProductVersionID>
+		<ID>43829</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73284</ProductVersionID>
+		<ID>43841</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73285</ProductVersionID>
+		<ID>43842</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73317</ProductVersionID>
+		<ID>43851</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73318</ProductVersionID>
+		<ID>43853</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>67583</ProductVersionID>
+		<ID>38052</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Tt]hunderbird\\thunderbird\.exe).)*$</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>51151</ProductVersionID>
+		<ID>34440</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Mm]ozilla [Tt]hunderbird\\thunderbird\.exe).)*$</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>51064</ProductVersionID>
+		<ID>34386</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>50837</ProductVersionID>
+		<ID>34383</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>50678</ProductVersionID>
+		<ID>34338</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Messaging</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>50543</ProductVersionID>
+		<ID>34316</ID>
+		<DescriptionS>Thunderbird</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>69281</ProductVersionID>
+		<ID>38418</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70275</ProductVersionID>
+		<ID>39111</ID>
+		<DescriptionS>Thunderbird</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70589</ProductVersionID>
+		<ID>39296</ID>
+		<DescriptionS>Thunderbird</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70855</ProductVersionID>
+		<ID>39352</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Messaging</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19030</ProductVersionID>
+		<ID>32927</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Messaging</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19101</ProductVersionID>
+		<ID>32880</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Messaging</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19102</ProductVersionID>
+		<ID>32925</ID>
+		<DescriptionS>Thunderbird</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Messaging</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19103</ProductVersionID>
+		<ID>32916</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Messaging</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19104</ProductVersionID>
+		<ID>32930</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Messaging</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19106</ProductVersionID>
+		<ID>32921</ID>
+		<DescriptionS>Thunderbird</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Messaging</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18972</ProductVersionID>
+		<ID>32502</ID>
+		<DescriptionS>Thunderbird</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>33285</ProductVersionID>
+		<ID>33364</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Messaging</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18895</ProductVersionID>
+		<ID>32411</ID>
+		<DescriptionS>Thunderbird</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Messaging</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18853</ProductVersionID>
+		<ID>32373</ID>
+		<DescriptionS>Thunderbird</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Messaging</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>49852</ProductVersionID>
+		<ID>34259</ID>
+		<DescriptionS>Thunderbird</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>mozilla.org</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>seamonkey.exe</NameS>
+		<ProductS>SeaMonkey</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18835</ProductVersionID>
+		<ID>32353</ID>
+		<DescriptionS>SeaMonkey</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>74428</ProductVersionID>
+		<ID>43941</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>74430</ProductVersionID>
+		<ID>43938</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72972</ProductVersionID>
+		<ID>42884</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72973</ProductVersionID>
+		<ID>42888</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>0000000000000000000000000000000000000000000000000000000000000000</SHA256>
+		<ProductVersionID>73198</ProductVersionID>
+		<ID>43786</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>0000000000000000000000000000000000000000000000000000000000000000</SHA256>
+		<ProductVersionID>73199</ProductVersionID>
+		<ID>43788</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73200</ProductVersionID>
+		<ID>43787</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Mozilla Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>thunderbird.exe</NameS>
+		<ProductS>Thunderbird</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73201</ProductVersionID>
+		<ID>43789</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>32</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>java.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18601</ProductVersionID>
+		<ID>32116</ID>
+		<DescriptionS>Java(TM) Platform SE binary</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>2048</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>java.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>51189</ProductVersionID>
+		<ID>34417</ID>
+		<DescriptionS>Java(TM) Platform SE binary</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>(Yoics)</ExcludePathS>
+		<VendorS>RealVNC Ltd.</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>vncviewer.exe</NameS>
+		<ProductS></ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18160</ProductVersionID>
+		<ID>31694</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>RealVNC Ltd</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>vncserver.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>50593</ProductVersionID>
+		<ID>38148</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Apple Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>mDNSResponder.exe</NameS>
+		<ProductS>Bonjour</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19168</ProductVersionID>
+		<ID>32922</ID>
+		<DescriptionS>Bonjour Service</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Apple Inc.</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>iTunes.exe</NameS>
+		<ProductS>iTunes</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18906</ProductVersionID>
+		<ID>32422</ID>
+		<DescriptionS>iTunes</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Apple Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>iTunes.exe</NameS>
+		<ProductS>iTunes</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>51187</ProductVersionID>
+		<ID>34577</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Apple Inc.</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>iTunes.exe</NameS>
+		<ProductS>iTunes</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>68358</ProductVersionID>
+		<ID>39971</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Apple Inc.</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>iTunes.exe</NameS>
+		<ProductS>iTunes</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>69736</ProductVersionID>
+		<ID>39989</ID>
+		<DescriptionS>iTunes</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Apple Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>iTunes.exe</NameS>
+		<ProductS>iTunes</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>69737</ProductVersionID>
+		<ID>39112</ID>
+		<DescriptionS>iTunes</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Apple Inc.</VendorS>
+		<Flag>264258</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>iTunes.exe</NameS>
+		<ProductS>iTunes</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70095</ProductVersionID>
+		<ID>39964</ID>
+		<DescriptionS>iTunes</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Apple Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>SoftwareUpdate.exe</NameS>
+		<ProductS>Apple Software Update</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70296</ProductVersionID>
+		<ID>39220</ID>
+		<DescriptionS>Apple Software Update</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>tomcat6.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18877</ProductVersionID>
+		<ID>34210</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Apache Software Foundation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Uninstall.exe</NameS>
+		<ProductS>Apache Tomcat</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>49729</ProductVersionID>
+		<ID>34396</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Apache Software Foundation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>prunsrv.exe</NameS>
+		<ProductS>Commons Daemon Service Runner</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>49729</ProductVersionID>
+		<ID>39392</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Apache Software Foundation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Uninstall.exe</NameS>
+		<ProductS>Apache Tomcat</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>69764</ProductVersionID>
+		<ID>39463</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Apache Software Foundation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Uninstall.exe</NameS>
+		<ProductS>Apache Tomcat</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71002</ProductVersionID>
+		<ID>39464</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Apache Software Foundation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Uninstall.exe</NameS>
+		<ProductS>Apache Tomcat</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70712</ProductVersionID>
+		<ID>40169</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Apache Software Foundation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Uninstall.exe</NameS>
+		<ProductS>Apache Tomcat</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72062</ProductVersionID>
+		<ID>40407</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>(?i)(7pL|Symphony|symphony|LibreOffice)</ExcludePathS>
+		<VendorS>OpenOffice.org</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>SOFFICE.EXE</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>0000000000000000000000000000000000000000000000000000000000000000</SHA256>
+		<ProductVersionID>18765</ProductVersionID>
+		<ID>32282</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>(?i)(7pL|Symphony|symphony|LibreOffice|LOdev)</ExcludePathS>
+		<VendorS>Apache Software Foundation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>SOFFICE.EXE</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>0000000000000000000000000000000000000000000000000000000000000000</SHA256>
+		<ProductVersionID>69278</ProductVersionID>
+		<ID>39147</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Ww]in[Rr][Aa][Rr]\.[eE][xX][eE]).)*$</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>WinRAR.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19128</ProductVersionID>
+		<ID>32745</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Ww]in[Rr][Aa][Rr]\.[eE][xX][eE]).)*$</ExcludePathS>
+		<VendorS>Alexander Roshal</VendorS>
+		<Flag>264258</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>WinRAR.exe</NameS>
+		<ProductS>WinRAR</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19050</ProductVersionID>
+		<ID>39961</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Ww]in[Rr][Aa][Rr]\.[eE][xX][eE]).)*$</ExcludePathS>
+		<VendorS>Alexander Roshal</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>WinRAR.exe</NameS>
+		<ProductS>WinRAR</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18183</ProductVersionID>
+		<ID>31712</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Ww]in[Rr][Aa][Rr]\.[eE][xX][eE]).)*$</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>264258</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>WinRAR.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>68932</ProductVersionID>
+		<ID>39968</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Ww]in[Rr][Aa][Rr]\.[eE][xX][eE]).)*$</ExcludePathS>
+		<VendorS>Alexander Roshal</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>WinRAR.exe</NameS>
+		<ProductS>WinRAR</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>68907</ProductVersionID>
+		<ID>39976</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Ww]in[Rr][Aa][Rr]\.[eE][xX][eE]).)*$</ExcludePathS>
+		<VendorS>Alexander Roshal</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>WinRAR.exe</NameS>
+		<ProductS>WinRAR</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>67533</ProductVersionID>
+		<ID>38233</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Ww]in[Rr][Aa][Rr]\.[eE][xX][eE]).)*$</ExcludePathS>
+		<VendorS>Alexander Roshal</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>WinRAR.exe</NameS>
+		<ProductS>WinRAR</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72905</ProductVersionID>
+		<ID>42989</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Ww]in[Rr][Aa][Rr]\.[eE][xX][eE]).)*$</ExcludePathS>
+		<VendorS>Alexander Roshal</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>WinRAR.exe</NameS>
+		<ProductS>WinRAR</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72906</ProductVersionID>
+		<ID>42988</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Ww]in[Rr][Aa][Rr]\.[eE][xX][eE]).)*$</ExcludePathS>
+		<VendorS>Alexander Roshal</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>WinRAR.exe</NameS>
+		<ProductS>WinRAR</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71996</ProductVersionID>
+		<ID>42763</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Ww]in[Rr][Aa][Rr]\.[eE][xX][eE]).)*$</ExcludePathS>
+		<VendorS>Alexander Roshal</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>WinRAR.exe</NameS>
+		<ProductS>WinRAR</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71997</ProductVersionID>
+		<ID>42764</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?!Picasa.?\.[Ee][Xx][Ee]).)*$</ExcludePathS>
+		<VendorS>Google Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Picasa.exe</NameS>
+		<ProductS>Picasa</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18771</ProductVersionID>
+		<ID>32289</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Skype Technologies S.A.</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Skype.exe</NameS>
+		<ProductS>Skype</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18782</ProductVersionID>
+		<ID>32301</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Skype Technologies S.A.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Skype.exe</NameS>
+		<ProductS>Skype</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>51098</ProductVersionID>
+		<ID>34547</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Skype Technologies S.A.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Skype.exe</NameS>
+		<ProductS>Skype</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>69898</ProductVersionID>
+		<ID>40124</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Martin Prikryl</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>winscp.exe</NameS>
+		<ProductS>WinSCP</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>69792</ProductVersionID>
+		<ID>38523</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Martin Prikryl</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>winscp.exe</NameS>
+		<ProductS>WinSCP</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72865</ProductVersionID>
+		<ID>42905</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18291</ProductVersionID>
+		<ID>31788</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19136</ProductVersionID>
+		<ID>32786</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70422</ProductVersionID>
+		<ID>39244</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70583</ProductVersionID>
+		<ID>40005</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70611</ProductVersionID>
+		<ID>39363</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70612</ProductVersionID>
+		<ID>40022</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71114</ProductVersionID>
+		<ID>39501</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71040</ProductVersionID>
+		<ID>39437</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71041</ProductVersionID>
+		<ID>40034</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Copyright (c) 1999-2024 Igor Pavlov</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72858</ProductVersionID>
+		<ID>42927</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>Copyright (c) 1999-2024 Igor Pavlov</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72859</ProductVersionID>
+		<ID>42929</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72655</ProductVersionID>
+		<ID>42778</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72407</ProductVersionID>
+		<ID>41610</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72657</ProductVersionID>
+		<ID>42776</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>Copyright (c) 1999-2024 Igor Pavlov</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73309</ProductVersionID>
+		<ID>43925</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Copyright (c) 1999-2024 Igor Pavlov</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73311</ProductVersionID>
+		<ID>43922</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>Copyright (c) 1999-2024 Igor Pavlov</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73170</ProductVersionID>
+		<ID>43777</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Copyright (c) 1999-2024 Igor Pavlov</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73168</ProductVersionID>
+		<ID>43775</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71572</ProductVersionID>
+		<ID>41587</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7zFM.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71573</ProductVersionID>
+		<ID>41582</ID>
+		<DescriptionS>7-Zip FM</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71573</ProductVersionID>
+		<ID>41579</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72405</ProductVersionID>
+		<ID>41613</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72254</ProductVersionID>
+		<ID>41580</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7zFM.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72254</ProductVersionID>
+		<ID>41581</ID>
+		<DescriptionS>7-Zip FM</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72252</ProductVersionID>
+		<ID>41588</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70634</ProductVersionID>
+		<ID>40075</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>262146</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70635</ProductVersionID>
+		<ID>39919</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>262146</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70636</ProductVersionID>
+		<ID>39918</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>262210</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70637</ProductVersionID>
+		<ID>39917</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>262146</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71038</ProductVersionID>
+		<ID>39920</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71039</ProductVersionID>
+		<ID>40076</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70423</ProductVersionID>
+		<ID>40074</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264258</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>33053</ProductVersionID>
+		<ID>40073</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>262146</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7zFM.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71595</ProductVersionID>
+		<ID>41586</ID>
+		<DescriptionS>7-Zip FM</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>262146</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71595</ProductVersionID>
+		<ID>41583</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71596</ProductVersionID>
+		<ID>41589</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>262146</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72251</ProductVersionID>
+		<ID>41584</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>262146</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7zFM.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72251</ProductVersionID>
+		<ID>41585</ID>
+		<DescriptionS>7-Zip FM</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72253</ProductVersionID>
+		<ID>41590</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72406</ProductVersionID>
+		<ID>41614</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>262146</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72404</ProductVersionID>
+		<ID>41611</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>262146</Flag>
+		<CopyrightS>Copyright (c) 1999-2024 Igor Pavlov</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72860</ProductVersionID>
+		<ID>42928</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>Copyright (c) 1999-2024 Igor Pavlov</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72857</ProductVersionID>
+		<ID>42930</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72656</ProductVersionID>
+		<ID>42779</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>262146</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72654</ProductVersionID>
+		<ID>42777</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>262146</Flag>
+		<CopyrightS>Copyright (c) 1999-2024 Igor Pavlov</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73169</ProductVersionID>
+		<ID>43776</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>Copyright (c) 1999-2024 Igor Pavlov</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73310</ProductVersionID>
+		<ID>43926</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73310</ProductVersionID>
+		<ID>43924</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73308</ProductVersionID>
+		<ID>43921</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>262146</Flag>
+		<CopyrightS>Copyright (c) 1999-2024 Igor Pavlov</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73308</ProductVersionID>
+		<ID>43923</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>Igor Pavlov</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>Copyright (c) 1999-2024 Igor Pavlov</CopyrightS>
+		<NameS>7z.exe</NameS>
+		<ProductS>7-Zip</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73171</ProductVersionID>
+		<ID>43778</ID>
+		<DescriptionS>7-Zip Console</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Cerulean Studios, LLC</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>© Cerulean Studios, LLC.  All rights reserved.</CopyrightS>
+		<NameS>trillian.exe</NameS>
+		<ProductS>Trillian</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19031</ProductVersionID>
+		<ID>34289</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Dominik Reichl</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>KeePass.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18358</ProductVersionID>
+		<ID>31851</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Dominik Reichl</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>KeePass.exe</NameS>
+		<ProductS></ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>68719</ProductVersionID>
+		<ID>40121</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Oracle Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>VirtualBox.exe</NameS>
+		<ProductS>Oracle VM VirtualBox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70299</ProductVersionID>
+		<ID>39182</ID>
+		<DescriptionS>VirtualBox Manager</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Oracle Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>VirtualBox.exe</NameS>
+		<ProductS>Oracle VM VirtualBox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70740</ProductVersionID>
+		<ID>39328</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Oracle Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>VirtualBox.exe</NameS>
+		<ProductS>Oracle VM VirtualBox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71022</ProductVersionID>
+		<ID>39432</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Oracle Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>VirtualBox.exe</NameS>
+		<ProductS>Oracle VM VirtualBox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18924</ProductVersionID>
+		<ID>32443</ID>
+		<DescriptionS>Oracle VM VirtualBox Manager</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Oracle Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>VirtualBox.exe</NameS>
+		<ProductS>Oracle VM VirtualBox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71565</ProductVersionID>
+		<ID>40132</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Oracle Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>VirtualBox.exe</NameS>
+		<ProductS>Oracle VM VirtualBox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71754</ProductVersionID>
+		<ID>40301</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Oracle Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>VirtualBox.exe</NameS>
+		<ProductS>Oracle VM VirtualBox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73189</ProductVersionID>
+		<ID>43809</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Oracle Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>VirtualBox.exe</NameS>
+		<ProductS>Oracle VM VirtualBox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72504</ProductVersionID>
+		<ID>41689</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Oracle Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>VirtualBox.exe</NameS>
+		<ProductS>Oracle VM VirtualBox</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72999</ProductVersionID>
+		<ID>42918</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?!\\[Bb]in\\[Jj]ava\.exe).)*$</ExcludePathS>
+		<VendorS>Oracle Corporation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>java.exe</NameS>
+		<ProductS></ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18993</ProductVersionID>
+		<ID>32527</ID>
+		<DescriptionS>Java(TM) Platform SE binary</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?!\\[Bb]in\\[Jj]ava\.exe).)*$</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>2048</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>java.exe</NameS>
+		<ProductS></ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>51188</ProductVersionID>
+		<ID>34419</ID>
+		<DescriptionS>Java(TM) Platform SE binary</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?!\\[Bb]in\\[Jj]ava\.exe).)*$</ExcludePathS>
+		<VendorS>Oracle Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>java.exe</NameS>
+		<ProductS></ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>51188</ProductVersionID>
+		<ID>39966</ID>
+		<DescriptionS>Java(TM) Platform SE binary</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Oracle Corporation</VendorS>
+		<Flag>2048</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>javac.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>49747</ProductVersionID>
+		<ID>34421</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Oracle Corporation</VendorS>
+		<Flag>264258</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>javac.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>49747</ProductVersionID>
+		<ID>39967</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Oracle Corporation</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>javac.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18994</ProductVersionID>
+		<ID>32528</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?!\\[Bb]in\\[Jj]ava\.exe).)*$</ExcludePathS>
+		<VendorS>Oracle Corporation</VendorS>
+		<Flag>262146</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>java.exe</NameS>
+		<ProductS>Java(TM) Platform SE 8</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>68826</ProductVersionID>
+		<ID>38248</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?!\\[Bb]in\\[Jj]ava\.exe).)*$</ExcludePathS>
+		<VendorS>Oracle Corporation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>java.exe</NameS>
+		<ProductS>Java(TM) Platform SE 8</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>68933</ProductVersionID>
+		<ID>38252</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>vlc.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18430</ProductVersionID>
+		<ID>31920</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>the VideoLAN Team</VendorS>
+		<Flag>66</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>vlc.exe</NameS>
+		<ProductS>VLC media player</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18817</ProductVersionID>
+		<ID>32337</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>VideoLAN</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>vlc.exe</NameS>
+		<ProductS>VLC media player</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19126</ProductVersionID>
+		<ID>32928</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>VideoLAN</VendorS>
+		<Flag>264258</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>vlc.exe</NameS>
+		<ProductS>VLC media player</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70326</ProductVersionID>
+		<ID>39969</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>VideoLAN</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>vlc.exe</NameS>
+		<ProductS>VLC media player</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71047</ProductVersionID>
+		<ID>39443</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>VideoLAN</VendorS>
+		<Flag>264258</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>vlc.exe</NameS>
+		<ProductS>VLC media player</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71048</ProductVersionID>
+		<ID>40037</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Simon Tatham</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>putty.exe</NameS>
+		<ProductS>PuTTY suite</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70898</ProductVersionID>
+		<ID>42848</ID>
+		<DescriptionS>SSH, Telnet and Rlogin client</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>TortoiseProc.exe</NameS>
+		<ProductS>TortoiseSVN</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18459</ProductVersionID>
+		<ID>31947</ID>
+		<DescriptionS>TortoiseSVN client</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>The Pidgin developer community</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>pidgin.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18500</ProductVersionID>
+		<ID>31997</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>The Pidgin developer community</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>PidginPortable.exe</NameS>
+		<ProductS>Pidgin</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18500</ProductVersionID>
+		<ID>32415</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Tt]eam[Vv]iewer.exe).)*$</ExcludePathS>
+		<VendorS>TeamViewer GmbH</VendorS>
+		<Flag>128</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>TeamViewer.exe</NameS>
+		<ProductS>TeamViewer</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18920</ProductVersionID>
+		<ID>32438</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Tt]eam[Vv]iewer.exe).)*$</ExcludePathS>
+		<VendorS>TeamViewer GmbH</VendorS>
+		<Flag>128</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>TeamViewer.exe</NameS>
+		<ProductS>TeamViewer</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19123</ProductVersionID>
+		<ID>32906</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Tt]eam[Vv]iewer.exe).)*$</ExcludePathS>
+		<VendorS>TeamViewer GmbH</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>TeamViewer.exe</NameS>
+		<ProductS>TeamViewer</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71000</ProductVersionID>
+		<ID>40120</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Tt]eam[Vv]iewer.exe).)*$</ExcludePathS>
+		<VendorS>TeamViewer GmbH</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>TeamViewer.exe</NameS>
+		<ProductS>TeamViewer</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70764</ProductVersionID>
+		<ID>42943</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Tt]eam[Vv]iewer.exe).)*$</ExcludePathS>
+		<VendorS>TeamViewer GmbH</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>TeamViewer.exe</NameS>
+		<ProductS>TeamViewer</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70436</ProductVersionID>
+		<ID>42944</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Tt]eam[Vv]iewer.exe).)*$</ExcludePathS>
+		<VendorS>TeamViewer GmbH</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>TeamViewer.exe</NameS>
+		<ProductS>TeamViewer</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71470</ProductVersionID>
+		<ID>42945</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>TeamViewer GmbH</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>TeamViewer Germany GmbH</CopyrightS>
+		<NameS>TeamViewer.exe</NameS>
+		<ProductS>TeamViewer</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71723</ProductVersionID>
+		<ID>42913</ID>
+		<DescriptionS>TeamViewer</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>TeamViewer GmbH</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>TeamViewer Germany GmbH</CopyrightS>
+		<NameS>TeamViewer.exe</NameS>
+		<ProductS>TeamViewer</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72941</ProductVersionID>
+		<ID>42915</ID>
+		<DescriptionS>TeamViewer</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>TeamViewer GmbH</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>TeamViewer Germany GmbH</CopyrightS>
+		<NameS>TeamViewer.exe</NameS>
+		<ProductS>TeamViewer</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72942</ProductVersionID>
+		<ID>42914</ID>
+		<DescriptionS>TeamViewer</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information\\.*\\).*</ExcludePathS>
+		<VendorS>TeamViewer GmbH</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>TeamViewer Germany GmbH</CopyrightS>
+		<NameS>TeamViewer.exe</NameS>
+		<ProductS>TeamViewer</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71724</ProductVersionID>
+		<ID>42912</ID>
+		<DescriptionS>TeamViewer</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Don HO don.h@free.fr</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>Copyleft 1998-2006 by Don HO</CopyrightS>
+		<NameS>notepad++.exe</NameS>
+		<ProductS>Notepad++</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19080</ProductVersionID>
+		<ID>34277</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Notepad++.exe</NameS>
+		<ProductS>Notepad++</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>19037</ProductVersionID>
+		<ID>32845</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Don HO don.h@free.fr</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Copyleft 1998-2006 by Don HO</CopyrightS>
+		<NameS>notepad++.exe</NameS>
+		<ProductS>Notepad++</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70730</ProductVersionID>
+		<ID>42781</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Don HO don.h@free.fr</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Copyleft 1998-2006 by Don HO</CopyrightS>
+		<NameS>notepad++.exe</NameS>
+		<ProductS>Notepad++</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72118</ProductVersionID>
+		<ID>42780</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Foxit Software Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Foxit Reader.exe</NameS>
+		<ProductS>Foxit Reader</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73371</ProductVersionID>
+		<ID>43899</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>64</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Foxit Reader.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18956</ProductVersionID>
+		<ID>32484</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Foxit Software Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Foxit Reader.exe</NameS>
+		<ProductS>Foxit Reader</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70660</ProductVersionID>
+		<ID>39267</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Foxit Software Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Foxit Reader.exe</NameS>
+		<ProductS>Foxit Reader</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70984</ProductVersionID>
+		<ID>39407</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Foxit Software Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Foxit Reader.exe</NameS>
+		<ProductS>Foxit Reader</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>69607</ProductVersionID>
+		<ID>38677</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>Foxit Reader.exe</NameS>
+		<ProductS>NULL</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>52788</ProductVersionID>
+		<ID>38183</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Foxit Software Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Foxit Reader.exe</NameS>
+		<ProductS>Foxit Reader</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72095</ProductVersionID>
+		<ID>41493</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Foxit Software Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Foxit Reader.exe</NameS>
+		<ProductS>Foxit Reader</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72425</ProductVersionID>
+		<ID>41692</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Foxit Software Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Foxit Reader.exe</NameS>
+		<ProductS>Foxit Reader</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71842</ProductVersionID>
+		<ID>40345</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Foxit Software Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Foxit Reader.exe</NameS>
+		<ProductS>Foxit Reader</ProductS>
+		<SHA256>0000000000000000000000000000000000000000000000000000000000000000</SHA256>
+		<ProductVersionID>72881</ProductVersionID>
+		<ID>42831</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Foxit Software Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Foxit Reader.exe</NameS>
+		<ProductS>Foxit Reader</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72733</ProductVersionID>
+		<ID>42767</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Foxit Software Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>Foxit Reader.exe</NameS>
+		<ProductS>Foxit Reader</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73125</ProductVersionID>
+		<ID>43780</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>EZB Systems, Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>ultraiso.exe</NameS>
+		<ProductS>UltraISO Premium</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18736</ProductVersionID>
+		<ID>32249</ID>
+		<DescriptionS>UltraISO Premium</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>The Document Foundation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Copyright © 2000-2017 by LibreOffice contributors. All rights reserved.</CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70701</ProductVersionID>
+		<ID>39361</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>The Document Foundation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70508</ProductVersionID>
+		<ID>39256</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70918</ProductVersionID>
+		<ID>40137</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71076</ProductVersionID>
+		<ID>40135</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>The Document Foundation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70314</ProductVersionID>
+		<ID>39149</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>The Document Foundation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70101</ProductVersionID>
+		<ID>38602</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>The Document Foundation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70102</ProductVersionID>
+		<ID>38605</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>The Document Foundation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70103</ProductVersionID>
+		<ID>38611</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>The Document Foundation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>70104</ProductVersionID>
+		<ID>38608</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>The Document Foundation</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>53549</ProductVersionID>
+		<ID>38232</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72082</ProductVersionID>
+		<ID>40415</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72083</ProductVersionID>
+		<ID>40423</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72083</ProductVersionID>
+		<ID>40419</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72189</ProductVersionID>
+		<ID>41557</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72190</ProductVersionID>
+		<ID>41515</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72190</ProductVersionID>
+		<ID>41516</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72458</ProductVersionID>
+		<ID>41655</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72459</ProductVersionID>
+		<ID>41656</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72459</ProductVersionID>
+		<ID>41654</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72309</ProductVersionID>
+		<ID>41558</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72310</ProductVersionID>
+		<ID>41559</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71858</ProductVersionID>
+		<ID>40313</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71859</ProductVersionID>
+		<ID>40307</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71859</ProductVersionID>
+		<ID>40308</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71859</ProductVersionID>
+		<ID>40309</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71905</ProductVersionID>
+		<ID>40411</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71906</ProductVersionID>
+		<ID>40412</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71906</ProductVersionID>
+		<ID>40418</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71906</ProductVersionID>
+		<ID>40422</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71575</ProductVersionID>
+		<ID>40174</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71576</ProductVersionID>
+		<ID>40150</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71671</ProductVersionID>
+		<ID>40193</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71672</ProductVersionID>
+		<ID>40190</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71672</ProductVersionID>
+		<ID>40191</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71152</ProductVersionID>
+		<ID>40136</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71152</ProductVersionID>
+		<ID>40145</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71153</ProductVersionID>
+		<ID>40133</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71153</ProductVersionID>
+		<ID>40144</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>The Document Foundation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71154</ProductVersionID>
+		<ID>40083</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>The Document Foundation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71155</ProductVersionID>
+		<ID>40084</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>The Document Foundation</VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>Copyright © 2000-2017 by LibreOffice contributors. All rights reserved.</CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71156</ProductVersionID>
+		<ID>40085</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71429</ProductVersionID>
+		<ID>40134</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71430</ProductVersionID>
+		<ID>40143</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72987</ProductVersionID>
+		<ID>42901</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72989</ProductVersionID>
+		<ID>42897</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72855</ProductVersionID>
+		<ID>42864</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72856</ProductVersionID>
+		<ID>42860</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72600</ProductVersionID>
+		<ID>42737</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72602</ProductVersionID>
+		<ID>42738</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72820</ProductVersionID>
+		<ID>42809</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72821</ProductVersionID>
+		<ID>42810</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72821</ProductVersionID>
+		<ID>42811</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73074</ProductVersionID>
+		<ID>42978</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>soffice.exe</NameS>
+		<ProductS>LibreOffice</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73075</ProductVersionID>
+		<ID>42953</ID>
+		<DescriptionS>LibreOffice</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS></ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>2</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>test11.exe</NameS>
+		<ProductS>Klassniy Produkt</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18977</ProductVersionID>
+		<ID>32508</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![tT]est[fF]older\\test11_3\.exe).)*$</ExcludePathS>
+		<VendorS>Roga and Kopita corp.</VendorS>
+		<Flag>2</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>test11_3.exe</NameS>
+		<ProductS>Klassniy Produkt</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18977</ProductVersionID>
+		<ID>38406</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS></ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>2</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>test12.exe</NameS>
+		<ProductS>Klassniy Produkt</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18978</ProductVersionID>
+		<ID>32509</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>NULL</ExcludePathS>
+		<VendorS>NULL</VendorS>
+		<Flag>2050</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>test12.exe</NameS>
+		<ProductS>Klassniy Produkt</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18978</ProductVersionID>
+		<ID>40103</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>NULL</ExcludePathS>
+		<VendorS>Roga and Kopita corp.</VendorS>
+		<Flag>2</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>test12_original.exe</NameS>
+		<ProductS>Klassniy Produkt</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>18978</ProductVersionID>
+		<ID>39377</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>LogMeIn, Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Copyright © 2003-2012 LogMeIn, Inc. Patented and patents pending.</CopyrightS>
+		<NameS>LogMeInToolkit.exe</NameS>
+		<ProductS>LogMeIn</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>49716</ProductVersionID>
+		<ID>34298</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Piriform Ltd</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Copyright 2006-2011 Piriform Ltd</CopyrightS>
+		<NameS>Recuva.exe</NameS>
+		<ProductS>Recuva.exe</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>36270</ProductVersionID>
+		<ID>34271</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Piriform Ltd</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Copyright 2006-2012 Piriform Ltd</CopyrightS>
+		<NameS>Speccy.exe</NameS>
+		<ProductS>Speccy</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>40241</ProductVersionID>
+		<ID>34281</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Piriform Ltd</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>CCleaner.exe</NameS>
+		<ProductS>CCleaner</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>41111</ProductVersionID>
+		<ID>34267</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Piriform Ltd</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>CCleaner.exe</NameS>
+		<ProductS>CCleaner</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>52655</ProductVersionID>
+		<ID>40158</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Piriform Ltd</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>ccleaner.exe</NameS>
+		<ProductS>CCleaner</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>69796</ProductVersionID>
+		<ID>39386</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Dropbox, Inc.</CopyrightS>
+		<NameS>Dropbox.exe</NameS>
+		<ProductS>Dropbox.exe</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>39830</ProductVersionID>
+		<ID>34288</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Dropbox, Inc.</CopyrightS>
+		<NameS>Dropbox.exe</NameS>
+		<ProductS>Dropbox.exe</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71750</ProductVersionID>
+		<ID>40394</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Dropbox, Inc.</CopyrightS>
+		<NameS>Dropbox.exe</NameS>
+		<ProductS>Dropbox.exe</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71730</ProductVersionID>
+		<ID>40395</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Dropbox, Inc.</CopyrightS>
+		<NameS>Dropbox.exe</NameS>
+		<ProductS>Dropbox.exe</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71744</ProductVersionID>
+		<ID>40392</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Dropbox, Inc.</CopyrightS>
+		<NameS>Dropbox.exe</NameS>
+		<ProductS>Dropbox.exe</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71722</ProductVersionID>
+		<ID>40393</ID>
+		<DescriptionS></DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>GlavSoft LLC.</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Copyright (C) 2011, 2012 GlavSoft LLC.</CopyrightS>
+		<NameS>tvnviewer.exe</NameS>
+		<ProductS>TightVNC Viewer for Windows</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>49889</ProductVersionID>
+		<ID>34276</ID>
+		<DescriptionS>NULL</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>.*([Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|:\\[Ww]indows\\Installer).*</ExcludePathS>
+		<VendorS>Spencer Kimball, Peter Mattis and the GIMP Development Team</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>NULL</CopyrightS>
+		<NameS>gimp-2.8.exe</NameS>
+		<ProductS>GNU Image Manipulation Program</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>53109</ProductVersionID>
+		<ID>39272</ID>
+		<DescriptionS>GNU Image Manipulation Program</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Qq]bittorrent\.exe).)*$|^(?:.*([Tt]emp|[Aa]pp[Dd]ata).*(?![Qq]bittorrent.exe).)*$</ExcludePathS>
+		<VendorS>The qBittorrent Project</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Copyright ©2006-2024 The qBittorrent Project</CopyrightS>
+		<NameS>qbittorrent.exe</NameS>
+		<ProductS>qBittorrent</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73009</ProductVersionID>
+		<ID>42922</ID>
+		<DescriptionS>qBittorrent - A Bittorrent Client</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?![Qq]bittorrent\.exe).)*$|^(?:.*([Tt]emp|[Aa]pp[Dd]ata).*(?![Qq]bittorrent.exe).)*$</ExcludePathS>
+		<VendorS>The qBittorrent Project</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Copyright ©2006-2024 The qBittorrent Project</CopyrightS>
+		<NameS>qbittorrent.exe</NameS>
+		<ProductS>qBittorrent</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72336</ProductVersionID>
+		<ID>42923</ID>
+		<DescriptionS>qBittorrent - A Bittorrent Client</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS></ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Copyright (C) 2018</CopyrightS>
+		<NameS>mpmtp.exe</NameS>
+		<ProductS>MPM Product</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72065</ProductVersionID>
+		<ID>40409</ID>
+		<DescriptionS>Test product for MPM engine</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS></ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS>Copyright (C) 2018</CopyrightS>
+		<NameS>mpmtp.exe</NameS>
+		<ProductS>MPM Product</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71441</ProductVersionID>
+		<ID>40405</ID>
+		<DescriptionS>Test product for MPM engine</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS></ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Copyright (C) 2018</CopyrightS>
+		<NameS>mpmtp.exe</NameS>
+		<ProductS>MPM Product</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71444</ProductVersionID>
+		<ID>40312</ID>
+		<DescriptionS>Test product for MPM engine</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?!git-cmd\.exe).)*$|^(?:.*([Tt]emp|[Aa]pp[Dd]ata).*(?!git-cmd.exe).)*$</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>264194</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>git-cmd.exe</NameS>
+		<ProductS>Git</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71488</ProductVersionID>
+		<ID>41694</ID>
+		<DescriptionS>Git for Windows</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?!git-lfs\.exe).)*$|^(?:.*([Tt]emp|[Aa]pp[Dd]ata).*(?!git-lfs.exe).)*$</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>GitHub, Inc. and Git LFS contributors</CopyrightS>
+		<NameS>git-lfs.exe</NameS>
+		<ProductS>Git Large File Storage (LFS)</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71498</ProductVersionID>
+		<ID>42946</ID>
+		<DescriptionS>Git LFS</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?!git-lfs\.exe).)*$|^(?:.*([Tt]emp|[Aa]pp[Dd]ata).*(?!git-lfs.exe).)*$</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>GitHub, Inc. and Git LFS contributors</CopyrightS>
+		<NameS>git-lfs.exe</NameS>
+		<ProductS>Git Large File Storage (LFS)</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72361</ProductVersionID>
+		<ID>42947</ID>
+		<DescriptionS>Git LFS</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?!adoba\.exe).)*$|(.*[Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|\\[Ww]indows\\Installer.*)</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>2048</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>ARVAT_main27-2-1.exe</NameS>
+		<ProductS>ARVAT_main27-2-1</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73228</ProductVersionID>
+		<ID>43820</ID>
+		<DescriptionS>PePe</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS>^(?:(?!adoba\.exe).)*$|(.*[Ww]in[Ss]x[Ss]|[Tt]emp|\$[Pp]atch[Cc]ache\$|InstallShield Installation Information|\\[Ww]indows\\Installer.*)</ExcludePathS>
+		<VendorS></VendorS>
+		<Flag>2048</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>ARVAT_main27-2-2.exe</NameS>
+		<ProductS>ARVAT_main27-2-2</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>73228</ProductVersionID>
+		<ID>43821</ID>
+		<DescriptionS>PePe</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS></ExcludePathS>
+		<VendorS>VATG</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>VAVATG</CopyrightS>
+		<NameS>vastrings.exe</NameS>
+		<ProductS>VATG Strings</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71980</ProductVersionID>
+		<ID>40406</ID>
+		<DescriptionS>Search for ANSI and Unicode strings in binary images.</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS></ExcludePathS>
+		<VendorS>VATG SAMPLE</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS></CopyrightS>
+		<NameS>npplang.exe</NameS>
+		<ProductS>VATG NPP</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>72053</ProductVersionID>
+		<ID>40404</ID>
+		<DescriptionS>VATG LNG NPP</DescriptionS>
+	</DetectFile>
+	<DetectFile>
+		<PathS>NULL</PathS>
+		<ExcludePathS></ExcludePathS>
+		<VendorS>VATG sample important update</VendorS>
+		<Flag>0</Flag>
+		<CopyrightS>Copycopy</CopyrightS>
+		<NameS>Notepad++.exe</NameS>
+		<ProductS>VATG NPP</ProductS>
+		<SHA256>NULL</SHA256>
+		<ProductVersionID>71874</ProductVersionID>
+		<ID>40338</ID>
+		<DescriptionS>VATG NPP</DescriptionS>
+	</DetectFile>
+</DetectFiles>

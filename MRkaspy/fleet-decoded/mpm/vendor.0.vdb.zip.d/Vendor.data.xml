@@ -1,0 +1,444 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Vendors>
+	<Vendor>
+		<NameS>Adobe Systems</NameS>
+		<Flag>2</Flag>
+		<IANA>2003</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>5</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Microsoft</NameS>
+		<Flag>2</Flag>
+		<IANA>311</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>6</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Wireshark Foundation</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>7</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Mozilla Foundation</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>9</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Sun Microsystems</NameS>
+		<Flag>2</Flag>
+		<IANA>42</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>12</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>RealVNC</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>14</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Apple</NameS>
+		<Flag>2</Flag>
+		<IANA>63</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>19</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Apache Software Foundation</NameS>
+		<Flag>2</Flag>
+		<IANA>18060</IANA>
+		<UrlS>https://www.apache.org</UrlS>
+		<ID>20</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>OpenOffice.org</NameS>
+		<Flag>2</Flag>
+		<IANA>9770</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>23</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>WinRAR Developers</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>26</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Google</NameS>
+		<Flag>2</Flag>
+		<IANA>11129</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>30</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Skype Technologies</NameS>
+		<Flag>2</Flag>
+		<IANA>26869</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>32</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Martin Prikryl</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>38</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>7-Zip Developers</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS></UrlS>
+		<ID>59</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Cerulean Studios</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>66</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Dominik Reichl</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>89</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Oracle Corporation</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>97</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Cisco</NameS>
+		<Flag>2</Flag>
+		<IANA>4857</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>103</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>VideoLAN</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>113</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Simon Tatham</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>114</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>TortoiseSVN Developers</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>121</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>The Pidgin developer community</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>136</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>TeamViewer GmbH</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>139</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Don HO don.h@free.fr</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>144</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Logitech</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>150</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Foxit Corporation</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>161</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>GNU Project</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>226</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>EZB Systems</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>244</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Stefan Haglund, Fredrik Haglund, Florian Schmitz</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>307</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>The Document Foundation</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>311</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Roga and Kopita corp.</NameS>
+		<Flag>34</Flag>
+		<IANA>0</IANA>
+		<UrlS>http://nourl.url</UrlS>
+		<ID>319</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>LogMeIn, Inc.</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>10725</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>EverNote</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>11572</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Piriform</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>11863</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Dropbox, Inc.</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>12792</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>GlavSoft LLC.</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>13447</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Splashtop Inc.</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>13448</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>IrfanView</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>13477</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Far Manager</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>13868</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>GIMP project</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>14393</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>DoubleGIS</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>15127</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Eric Lawrence</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>15729</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>CMI Limited</NameS>
+		<Flag>6</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>15788</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>The qBittorrent project</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>15802</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Ilium Software</NameS>
+		<Flag>6</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>15808</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Electrum Technologies GmbH</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://electrum.org</UrlS>
+		<ID>15828</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>FastStone Soft</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>http://www.faststone.org</UrlS>
+		<ID>15845</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>EaseUs</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://www.easeus.com</UrlS>
+		<ID>15887</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Sublime HQ Pty Ltd</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://www.sublimetext.com</UrlS>
+		<ID>15888</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>0 MR Igor Vapm Developer</NameS>
+		<Flag>34</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://newintranet.kaspersky.com/SitePages/user.aspx?userName=KL\Khoroshilov</UrlS>
+		<ID>15889</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>The Git Development Community</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>15891</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Telegram Messenger LLP</NameS>
+		<Flag>6</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>15892</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>DbVis Software AB</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>15893</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Inkscape Project</NameS>
+		<Flag>6</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://inkscape.org</UrlS>
+		<ID>15897</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Code Sector</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://www.codesector.com</UrlS>
+		<ID>15899</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>0 VATG Team</NameS>
+		<Flag>34</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://rd.kaspersky.com/sites/tr/AMR/AMT/Vulnerability/default.aspx</UrlS>
+		<ID>15902</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>iterate GmbH</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://iterate.ch</UrlS>
+		<ID>15908</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>PDF44</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://en.pdf24.org</UrlS>
+		<ID>15909</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>OpenVPN INC</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://openvpn.net</UrlS>
+		<ID>15911</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Sober Lemur S.a.s</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://pdfsam.org</UrlS>
+		<ID>15914</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>AnyDesk</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://anydesk.com</UrlS>
+		<ID>15937</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>flameshot-org</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://flameshot.org/</UrlS>
+		<ID>15942</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>1C-Bitrix</NameS>
+		<Flag>0</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://www.1c-bitrix.ru/</UrlS>
+		<ID>15943</ID>
+	</Vendor>
+</Vendors>

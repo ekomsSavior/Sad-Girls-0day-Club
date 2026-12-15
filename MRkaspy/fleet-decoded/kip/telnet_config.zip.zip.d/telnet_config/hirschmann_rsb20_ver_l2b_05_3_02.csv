@@ -1,0 +1,15 @@
+clear config;cle con
+clear config factory;cle con f
+clear eventlog;cle e
+clear hiper-ring;cle h
+clear igmpsnooping;cle i
+clear pass;cle p
+clear signal-contact;cle s
+clear traplog;cle t
+copy;cop
+ip http server;ip h s
+reboot;reb
+reload;rel
+shutdown;shu
+shutdown all;shu a
+users passwd;u p

@@ -1,0 +1,26 @@
+addr_lab_ip = 'IP 地址'
+addr_descr_ip = '控制器 IP 地址'
+addr_lab_port = 'TCP 端口'
+addr_descr_port = '网络服务 TCP 端口'
+
+col_dev_address = $ip + ':' + $port
+
+dev_lab_configType                  = 'Telnet 命令列表源'
+dev_descr_configType                = 'Telnet 协议命令拒绝列表源'
+
+dev_lab_config                      = '包含命令拒绝列表的文件'
+dev_descr_config                    = '包含 Telnet 协议命令拒绝列表的文件'
+
+dev_val_configType_FromFile         = '文件'
+dev_descr_configType_FromFile       = '用于加载 Telnet 协议命令拒绝列表的指定文件'
+
+dev_val_configType_FromEdit         = 'Telnet 命令'
+dev_descr_configType_FromEdit       = '由用户手动逐行定义的 Telnet 协议的禁止命令列表格式为 <命令全称>;<缩写>（命令的分割字符和缩写可能被省略）'
+
+dev_lab_configCustom                = '自定义命令拒绝列表'
+dev_descr_configCustom              = '由用户手动定义的 Telnet 协议的禁止命令列表'
+
+telnetLoader_BadCommandsList        = '无效的 Telnet 命令描述'
+telnetLoader_BadCommandDescription  = '命令拒绝列表上的无效描述：Telnet 命令 ' + $shortForm + ' 不是命令 ' + $fullForm + ' 的缩写'
+telnetLoader_TooManyColumns         = '命令拒绝列表上的无效描述：命令 ' + $command + ' 有太多分隔符'
+telnetLoader_SymbolProhibited       = '命令拒绝列表包含无效字符 ' + $symbol + '，在字符串 ' + $line + ' 中，位置为 ' + $position

@@ -1,0 +1,86 @@
+/^.*\?popup:msp_.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*ad\.de\.doubleclick\.net(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*adperform\.de(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*adshot\.de(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*arminius\.io(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*cgames\.de(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*delmovip\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*gamigoads\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*jinkads\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*trafficfabrik\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*websc\.org(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*wixnm\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*xtreff69\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*1und1\.de\/\?__reuse=.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*adfarm1\.adition\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=web.de
+/^(?:http(s)?:\/\/)?[\w.-]*allround-pc\.com(?:[^\w._%-][\w%=:./?&#!-]*)?.*\.php\?.*=.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*amateurseite\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*bigpoint\.com(?:[^\w._%-][\w%=:./?&#!-]*)?.*\?aid=.*\&aig=.*\&aip=.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*boerse\.today(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*china-gadgets\.de(?:[^\w._%-][\w%=:./?&#!-]*)?.*\&utm_medium=popdown\&.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*ddownload\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=ddl-warez.cc
+/^(?:http(s)?:\/\/)?[\w.-]*dealdoktor\.de(?:[^\w._%-][\w%=:./?&#!-]*)?.*\&utm_medium=popdown\&.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*escaria\.com\/public\/static\/teaser\/\?.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*ext\.amateurcommunity\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*ext\.amateurcommunity\.de(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*gg-bet\.de(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*ggbetcasino\.de(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*ilove\.de(?:[^\w._%-][\w%=:./?&#!-]*)?.*\/landing_pages\/.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*ishelminger\.de\/ad\/.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*katfile\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=ddl-warez.cc
+/^(?:http(s)?:\/\/)?[\w.-]*landing\.sexkiste\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*lp\.amateurcommunity\.com\/index\.php\?cp=.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*lustagenten\.de\/\?w=.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*o2-freikarte\.de\/affiliate\/.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*pre\.xkontakt18\.com\/campaign\?.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*pre\.xlust24\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*probefahrt\.gratis(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*putenbrust\.net(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*sau-billig\.net\/\?log=.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*smsdate\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*start\.sexpartnercommunity\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*sunmaker\.com\/\?a_aid=.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*tagoria\.net\/\?ref=.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*taps\.io(?:[^\w._%-][\w%=:./?&#!-]*)?.*\/sms\?__ref=.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*teufelchens\.xxx\/trade_in\/.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*tracking\.s24\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*tuneclub\.de(?:[^\w._%-][\w%=:./?&#!-]*)?.*\/lp\.pl\?.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*vavoo\.tv\/promo\/.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*vidonna\.de\/pop\.php.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*vodafone\.de(?:[^\w._%-][\w%=:./?&#!-]*)?.*\&tsid=.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*vulkanbet\.pro(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*vulkanbetting\.biz(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*vulkanvegas-de\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*vulkanvegascasino\.at(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+$subdocument,domain=filmpalast.to,csp=script-src 'self' data: 'unsafe-inline' 'unsafe-hashes' 'unsafe-eval' static.veevcdn.co
+/^https?:\/\/.*\.(jpg|jpeg|gif|png|php|svg|ico|js|txt|css)/$popup,domain=serienstream.to|serien.cam|kinoger.to|kinoger.com|canna.to|canna-power.to|aniworld.to|190.115.18.20
+/^.*\/lp\/chip-.*$/$popup,domain=chip.de
+/^.*(?:[^\w._%-][\w%=:./?&#!-]*)?utm_medium=popunder(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=hilfreich.de
+/^(?:http(s)?:\/\/)?[\w.-]*count\.shopping\.t-online\.de\/re\?id=.*$/$popup,domain=t-online.de
+/^(?:http(s)?:\/\/)?[\w.-]*data-load\.me\/partner\/.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*ddownload\.com\/free.*$/$popup,domain=ibooks.to
+/^(?:http(s)?:\/\/)?[\w.-]*delamar\.de\/out\/.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*eishockey-online\.news(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=eishockey-online.com
+/^(?:http(s)?:\/\/)?[\w.-]*linux-magazin\.de\/wp-content\/uploads\/.*#.*$/$popup,domain=linux-magazin.de
+/^(?:http(s)?:\/\/)?[\w.-]*sexei\.net\/go\.html.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*warez\.cx(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=ibooks.to
+chip.de#?#a:-abp-properties(min-height: 250px;)
+onvista.de#?#.col__content--no-padding-vertical:-abp-has(div:-abp-properties(content: "W*"))
+onvista.de#?#.cursor-pointer > div:-abp-properties(content: "W​e​r​b​u​n​g";)
+onvista.de#?#.ov-carousel__item:-abp-has(span:-abp-properties(content: "W*"))
+onvista.de#?#div[class="bg-neutral-2 p-0 border-neutral-4 rounded-none shadow-none border-0 divide-solid border-b-1 border-b-neutral-4 last:border-b-0 mb-0"]:-abp-has(span:-abp-properties(content: "W*"))
+onvista.de#?#div[class="bg-neutral-2 p-0 shadow-md rounded-2xl border-1 border-neutral-4 mb-4"]:-abp-has(span:-abp-properties(content: "W*"))
+onvista.de#?#div[class="md:col-span-3 lg:col-span-4"]:-abp-has(span:-abp-properties(content: "W*"))
+@@/^(?:http(s)?:\/\/)?[\w.-]*g\.doubleclick\.net\/pcs\/.*$/$popup,domain=motorradonline.de
+@@/^(?:http(s)?:\/\/)?[\w.-]*adspirit\.de\/adclick\.php.*$/$popup,domain=sueddeutsche.de|jetzt.de
+@@/^(?:http(s)?:\/\/)?[\w.-]*board\.canna\.tf(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=canna.to|canna-power.to
+@@/^(?:http(s)?:\/\/)?[\w.-]*canna-power\.to\/links\.php\?action=.*$/$popup,domain=canna-power.to
+@@/^(?:http(s)?:\/\/)?[\w.-]*canna\.to\/links\.php\?action=.*$/$popup,domain=canna.to
+@@/^(?:http(s)?:\/\/)?[\w.-]*doubleclick\.net\/ddm\/.*$/$popup,domain=11freunde.de
+@@/^(?:http(s)?:\/\/)?[\w.-]*g\.doubleclick\.net\/pcs\/.*$/$popup,domain=auto-motor-und-sport.de
+@@/^(?:http(s)?:\/\/)?[\w.-]*g\.doubleclick\.net(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=11freunde.de
+@@/^(?:http(s)?:\/\/)?[\w.-]*t\.adcell\.com\/click\.php\?.*$/$popup,domain=comicschau.de
+@@/^(?:http(s)?:\/\/)?[\w.-]*t\.adcell\.com\/p\/click\?.*$/$popup,domain=jerseypoint.de
+pornoente.tv,hd-pornos.info#?#.polaroid:-abp-has(> .img_box > .special_preview:-abp-contains(Anzeige))
+/^(?:http(s)?:\/\/)?[\w.-]*deutsche-amateure\.tv(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+gadgetchecks.de#?#.a-single:-abp-contains(Anzeige)

@@ -1,0 +1,37 @@
+{
+	"items": [
+		{
+			"domainMasks": ["www.google.ru"],
+			"urlMasks": ["^search"],
+			"searchLinkSelector": "div > div > div.r > a:not(.fl)",
+			"searchLinkTextSelector": "h3",
+			"peopleAlsoAskSelector": "#brs > g-section-with-header > div.card-section a",
+			"promotedLinkSelector": ".ad_cclk > .V0MxL",
+			"promotedLinkTextSelector": "h3",
+			"searchRequestSelector": "div.a4bIc input",
+			"searchResultRegex":"https{0,1}://.*google\\.[^/]*/.*?.*url=([^&]*).*",
+			"promotedLinkRegex":"https{0,1}://.*google\\.[^/]*/.*?.*url=([^&]*).*"
+		},
+		{
+			"domainMasks": [
+				"yandex.ru",
+				"www.yandex.ru"
+			],
+			"urlMasks": ["^search\/"],
+			"searchLinkSelector": "ul > li > div > h2 > a.link_cropped_no",
+			"peopleAlsoAskSelector": "div.related > div > div > a",
+			"promotedLinkSelector": "ul > li > div > h2 > a.organic__url_type_multiline",
+			"searchRequestSelector": ".input__control"
+		},
+		{
+			"domainMasks": ["go.mail.ru"],
+			"urlMasks": ["^search"],
+			"searchLinkSelector": "#js-result > li > div.js-snippet-container > h3 > a",
+			"peopleAlsoAskSelector": ".alqs-col > li > a",
+			"promotedLinkSelector": "div > section > h3 > a.DirectContainer-titleLink",
+			"searchRequestSelector": ".pm-toolbar__search__input",
+			"searchResultRegex":".*?.*redir=([^&]*).*",
+			"promotedLinkRegex":".*?.*redir=([^&]*).*"
+		}
+	]
+}

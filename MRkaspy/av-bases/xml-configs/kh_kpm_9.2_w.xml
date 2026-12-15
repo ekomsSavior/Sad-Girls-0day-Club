@@ -1,0 +1,87 @@
+<root unique_id="28781853">
+
+	<items>
+
+	  <!-- For PUB need to set GUI usersPercent to 1000 and specify prob 10 and amount 10 time 24 for SUPD and SUPDR!!! -->
+	  <!-- GUI statistics -->	
+	<item_0000 unique_id="4116561639" id="0x4bd546c1"  name="ClickEvent"              probability="100"  amount="0"   time="0"  service="S"  usersPercent="1000"  streamId="GUI"/>
+	<item_0001 unique_id="4116561639" id="0x5ee8d257"  name="Notification"            probability="100"  amount="0"   time="0"  service="S"  usersPercent="1000"  streamId="GUI"/>
+	<item_0002 unique_id="4116561639" id="0x6fa09683"  name="PageView"                probability="100"  amount="0"   time="0"  service="S"  usersPercent="1000"  streamId="GUI"/>
+	<item_0003 unique_id="4116561639" id="0x162e2299"  name="SettingsChanged"         probability="100"  amount="0"   time="0"  service="S"  usersPercent="1000"  streamId="GUI"/>
+	
+	  <!-- Statistics about updates -->
+	<item_0010 unique_id="4116561639" id="0x4c2be98f"  name="SUPD"                    probability="10"   amount="10"  time="24" service="S"/>
+	<item_0011 unique_id="4116561639" id="0xa7778f0b"  name="SUPDR"                   probability="10"   amount="10"  time="24" service="S"/>
+	
+	  <!-- KPM-specific product install statistics -->
+	<item_0020 unique_id="4116561639" id="0xe97c1462"  name="KpmInstallEvent"         probability="100"  amount="0"   time="0"  service="S"/>
+
+	  <!-- Disable P2P requests -->
+	<item_0030 unique_id="4116561639" id="P2PData"     name="P2PData"                 probability="0"    amount="0"   time="0"  service="P2P"/>
+
+	  <!-- New stat in 8.0.5 -->
+	<item_0040 unique_id="4116561639" id="0xe666e97d"  name="WfdStatistics"           probability="100"  amount="0"   time="0"  service="S"/>
+
+	  <!-- New stat in 8.0.6 -->
+	<item_0050 unique_id="4116561639" id="0x55f966b0"  name="IPM"                     probability="100"  amount="300" time="1"  service="S"  params=""/>
+
+	  <!-- New for version 9 -->
+	  <!-- New statistics for KPM 9.2, CR 3509116 -->
+	<item_0060 unique_id="4116561639" id="0x125d732a"  name="ProductState"            probability="100"  amount="0"   time="0"  service="S"  osInfo="1"/>
+
+	  <!-- CR 2364696 -->
+	<item_0070 unique_id="4116561639" id="0x88318e16"  name="SafeMoneyFeedBack"       probability="100"  amount="10"  time="24" service="S"  osInfo="1"/>
+
+	  <!-- CR 3799557 -->
+	<item_0071 unique_id="4116561639" id="0x139ed45f"  name="LIN"                     probability="100"  amount="0"   time="0"  service="S"  osInfo="1" productInfo="1" additionalInfo="0xee96bdd1; 0x224ba655; 0x1413ab69"/>
+
+	  <!-- AGR statistics -->
+	<item_0100 unique_id="4116561639" id="0x1413ab69"  name="AGR"                     probability="100"  amount="0"   time="0"  service="S"/>
+
+	  <!-- In PUB need to set usersPercent="33000" KSNQ_2 statistics!!! (CR 2984594) -->
+	<item_0110 unique_id="4116561639" id="0x16445daf"  name="KSNQ_2"                  probability="100"  amount="0"   time="0"  service="S"  usersPercent="33000"/>
+
+	<item_0111 unique_id="4116561639" id="0xc7c5dbd5"  name="ErrorWatch"              probability="100"  amount="0"   time="0"  service="S"  streamId="ErrWatch"  serId="0x3f4bc120"/>
+		
+	  <!-- 4201842 -->
+	<item_0112 unique_id="4116561639" id="0x4449545b"  name="FeatureUsageStatistics"  probability="100"  amount="0"   time="0"  service="S"  osInfo="1" additionalInfo="0xee96bdd1; 0x224ba655"/>
+
+		<!-- 5108637 -->
+	<item_0113 unique_id="4116561639" id="0x701e6b9a" name="ProductUpdateEvent" probability="100" amount="0" time="0" service="S"/>
+
+	  <!-- NOT statistics, records for KSN SERVICES (for GDPR); service="S" parameter is ignored here -->
+	<item_0201 unique_id="4116561639" id="S"           name="S"				          probability="100"  amount="0"   time="0"  service="S"/>
+	<item_0202 unique_id="4116561639" id="U"           name="U"				          probability="100"  amount="0"   time="0"  service="S"/>
+	<item_0203 unique_id="4116561639" id="IPM"         name="IPM"				      probability="100"  amount="0"   time="0"  service="S"/>
+	
+	</items>
+	
+
+	<streamItems>
+
+	<!-- Persistent statistics -->
+	<!-- ErrWatch -->
+		<item_0000 unique_id="684473791" id="ErrWatch"    sizeLimit="500"    overflowPolicy="0"  service="S"/>
+	<!-- GUI -->
+		<item_0001 unique_id="684473791" id="GUI"         sizeLimit="10000"  overflowPolicy="1"  service="S"/>
+	<!-- IPM -->
+		<item_0002 unique_id="684473791" id="0x55f966b0"  sizeLimit="180"    overflowPolicy="0"  service="S"/>
+	<!-- KpmInstallEvent -->
+		<item_0003 unique_id="684473791" id="0xe97c1462"  sizeLimit="100"    overflowPolicy="0"  service="S"/>
+	<!-- Safe Money Feedback -->
+		<item_0004 unique_id="684473791" id="0x88318e16"  sizeLimit="1500"   overflowPolicy="0"  service="S"/>
+	<!-- AGR -->
+		<item_0005 unique_id="684473791" id="0x1413ab69"  sizeLimit="128"    overflowPolicy="0"  service="S"/>
+	<!-- KSNQ_2 -->
+		<item_0006 unique_id="684473791" id="0x16445daf"  sizeLimit="10"     overflowPolicy="0"  service="S"/>
+	<!-- Product State -->
+		<item_0007 unique_id="684473791" id="0x125d732a"  sizeLimit="1024"    overflowPolicy="0"  service="S"/>
+	<!-- LIN -->
+		<item_0008 unique_id="684473791" id="0x139ed45f"  sizeLimit="10"     overflowPolicy="0"  service="S"/>
+	<!-- FeatureUsageStatistics -->
+		<item_0009 unique_id="684473791" id="0x4449545b"  sizeLimit="10"     overflowPolicy="0"  service="S"/>
+	<!-- Product Update Event -->
+		<item_0010 unique_id="684473791" id="0x701e6b9a"  sizeLimit="50"     overflowPolicy="0" service="S"/>
+	</streamItems>
+
+</root>

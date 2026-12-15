@@ -1,0 +1,15 @@
+RiskType_5000030000 = 'Insufficient priority for GOOSE messages'
+RiskName_5000030000 = 'Insufficient priority for GOOSE messages'
+RiskDesc_5000030000 = 'Detected IEC 61850: GOOSE protocol network packets that are missing data ensuring an elevated priority for GOOSE messages (a special VLAN ID is not specified, or the Priority=0 label is used with the specified VLAN ID).\n\n_Impact_:\n- Slower delivery of data over this protocol.\n- Reduced data delivery speed can lead to false positives or failure to trigger intelligent electronic devices.\n- Increased load on the industrial network due to multicast transmission.\n- Easier to intercept up-to-date industrial data from the device.\n\n_Threat elimination measures_:\n- Correctly configure tagging of Ethernet frames for GOOSE messages.'
+
+RiskType_5000030001 = 'Insecure tagging parameters for GOOSE messages'
+RiskName_5000030001 = 'Insecure tagging parameters for GOOSE messages'
+RiskDesc_5000030001 = 'Detected IEC 61850: GOOSE protocol network packets in which the tag for an Ethernet frame contains insecure values of labels with VLAN ID and priority (VID=0, Priority=4).\n\n_Impact_:\n- Broadcast storm related to network segmentation issues.\n- Increased load on the industrial network due to multicast transmission.\n- Easier to intercept up-to-date industrial data from the device.\n\n_Threat elimination measures_:\n- Correctly configure tagging of Ethernet frames for GOOSE messages.'
+
+RiskType_5000030002 = 'Simulated signal in GOOSE message'
+RiskName_5000030002 = 'Simulated signal in GOOSE message'
+RiskDesc_5000030002 = 'Detected IEC 61850: GOOSE protocol network packets that contain a simulated signal.\n\n_Impact_:\n- Devices simulating signals for testing purposes may negatively impact the delivery time for actual data of the industrial process.\n- Increased load on the industrial network due to multicast transmission.\n\n_Threat elimination measures_:\n- Scan the industrial network devices, identify the sources of the simulated signals in the GOOSE message, and remove these devices from the industrial network.'
+
+RiskType_5000030003 = 'Identical goIDs in GOOSE messages'
+RiskName_5000030003 = 'Identical goIDs in GOOSE messages'
+RiskDesc_5000030003 = 'Detected IEC 61850: GOOSE protocol network packets that indicate the same unique goID for an object.\n\n_Impact_:\n- Invalid data is received by subscriber devices.\n- False positives or failure to trigger intelligent electronic devices.\n- Misinformed operator of the industrial process.\n- Denial of service of the device receiving data with an invalid object ID.\n\n_Threat elimination measures_:\n- Configure transmission of GOOSE messages with the correct goIDs.'

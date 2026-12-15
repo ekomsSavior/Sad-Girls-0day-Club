@@ -1,0 +1,41 @@
+addr_lab_ip = 'IP-адрес'
+addr_descr_ip = 'IP-адрес контроллера'
+addr_lab_port = 'UDP-порт приема'
+addr_descr_port = 'UDP-порт сетевого сервиса приема данных'
+addr_lab_port2 = 'UDP-порт передачи'
+addr_descr_port2 = 'UDP-порт сетевого сервиса передачи данных'
+col_dev_address = $ip + ':' + $port
+
+tag_lab_datatype = 'Тип данных'
+tag_descr_datatype = 'Тип данных'
+tag_lab_identifier = 'Идентификатор YARD'
+tag_descr_identifier = 'Идентификатор тега YARD'
+tag_lab_type = 'Тип сообщения'
+tag_descr_type = 'Тип сообщения'
+tag_lab_offset = 'Смещение (бит)'
+tag_descr_offset = 'Битовое смещение'
+tag_lab_size = 'Размер (бит)'
+tag_descr_size = 'Размер в битах'
+tag_lab_address = 'Адрес'
+tag_descr_address = 'Адрес'
+
+tag_val_type_Order = 'Приказ'
+tag_val_type_Status = 'Статус'
+
+col_tag_type = $type
+col_tag_value = $value
+col_tag_address = $type + ': 0x' + $address + ':' + $offset + ':' + $size
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+
+tag_addr_fmt_address = '04X'
+
+tag_val_datatype_Uint8  = 'unsigned int8'
+
+col_descr_ts                    = ''
+col_descr_ts_status             = ''
+col_descr_data_status           = ''
+col_descr_initiator             = ''
+col_descr_cause_of_transmission = ''
+
+st_ValueType_Uint8 = 'unsigned int8'
+

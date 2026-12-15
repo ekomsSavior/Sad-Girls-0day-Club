@@ -1,0 +1,16 @@
+# Rules for Knx, stack type 68
+
+device_type_detects:
+    - device_type_detect:
+        id: Knx_RemoteBasicConfiguration_SenderIsScada
+        device_type: 17
+        system_command: KnxSysCommand_KnxRemoteBasicConfiguration
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Knx_RemoteReset_SenderIsScada
+        device_type: 17
+        system_command: KnxSysCommand_KnxRemoteReset
+        target: sender
+        confidence: 100

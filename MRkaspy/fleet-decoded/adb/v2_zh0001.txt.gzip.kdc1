@@ -1,0 +1,261 @@
+/^.*$/$popup,third-party,domain=xmflv.com|soyunpan.com|rmdown.com|mnks.jxedt.com|mimima.com|jandown.com|imedown.info|downhhh.com|downdvs.com|downdv.com|avsdown.com|76fengyun.com
+/^.*\.189\.gd(?:[^\w._%-][\w%=:./?&#!-]*)?.*\.html\?p=.*$/$popup,third-party
+/^.*\.com\/\?aff=.*$/$popup,third-party
+/^.*\.com\/\?intr=.*$/$popup,third-party
+/^.*\/badwebremindpage\.aspx\?param=.*$/$popup,third-party
+/^.*\/hndxweb\/push.*$/$popup,third-party
+/^.*\/htmm\/20.*\.php.*$/$popup
+/^.*\/indexpc\.html\?agent=.*$/$popup,third-party
+/^.*\/portalwlanad\/pages\/.*$/$popup
+/^.*\/pushportal\/pushportalserver.*$/$popup,third-party
+/^.*\/pushstart\.aspx\?.*$/$popup,third-party
+/^.*\/pushstart\.html\?.*$/$popup,third-party
+/^.*\/tanchuan\.htm.*$/$popup,third-party
+/^.*:701\/gd_xueersi\/.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*380\.tw(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*52av\.be(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*1024mzs\.pw(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*1024wanzhai\..*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*189\.cn\/actpush\/.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*5lu8\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*76fengyun\.com\/vip\.php.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*88p2p\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*aiwanma99\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*b477\.life(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*baidu\.com\/adrc\..*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*baidu\.com\/baidu\.php\?url=.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*c\.admaster\.com\.cn(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*click\.taobao\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=steamcn.com
+/^(?:http(s)?:\/\/)?[\w.-]*csaimall\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*ctfile\.com\/popjump\.php\?.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*downmn\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*downmz\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*duoyi\.com\/welcome\/.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*elsbfby\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*flash\.cn\/success\/.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*gd\.189\.cn.*\/push\/.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*gd\.189\.cn\/ad\/.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*gd\.189\.cn\/gz\/promotion\/.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*gd\.189\.cn(?:[^\w._%-][\w%=:./?&#!-]*)?.*\.htm\?sp=.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*gd\.ct10000\.com(?:[^\w._%-][\w%=:./?&#!-]*)?.*\/push\/.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*greenet\.cn(?:[^\w._%-][\w%=:./?&#!-]*)?.*_popu_.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*hinet\.net\/product\/promotion\/.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*huancaicp\.com\/\?pid=.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*img999\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=tt1069.com
+/^(?:http(s)?:\/\/)?[\w.-]*iqiyi\.com\/track.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*jjwxc\.net\/jjad.*\.html.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*kfc\.com\.cn(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=iqiyi.com
+/^(?:http(s)?:\/\/)?[\w.-]*kuheju\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*mm786\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*puma\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=hupu.com
+/^(?:http(s)?:\/\/)?[\w.-]*sohu\.com\/i\/\?pvid=.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*taobao\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=iqiyi.com|friok.com|ck180.net|btee.net|52movieba.com
+/^(?:http(s)?:\/\/)?[\w.-]*tmall\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=iqiyi.com|eyusky.net
+/^(?:http(s)?:\/\/)?[\w.-]*todayapp\.tv(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*u26u\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*vnet\.cn(?:[^\w._%-][\w%=:./?&#!-]*)?.*\.html\?.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*wy213\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*xiyouence\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*yy18\.info(?:[^\w._%-][\w%=:./?&#!-]*)?.*thanks.*$/$popup
+||chinanewsx.com^$subdocument,csp=script-src 'self' * 'unsafe-eval'
+||hugo3c.tw^$subdocument,csp=script-src 'self' * 'unsafe-inline'
+||zoukankan.com^$subdocument,csp=script-src 'self' * 'unsafe-eval'
+cngold.org#?#.w310:-abp-has(>.swiper-company)
+hanime1.me#?#div[style*="text-align:"]:-abp-has(>div[style*="color: white"])
+weibo.com#?#.vue-recycle-scroller__item-view:-abp-has(img[src="https://d.sinaimg.cn/prd/1005/891/2025/03/21/icon_auth_white.png"])
+douyu.com#?#div[class^="body__"] > div[class^="card__"] > span > span[class^="card__"]:-abp-has(span[class^="cardTypeLabel"]:-abp-contains(广告))
+h-ciyuan.com#?#.gridview-grid-post:-abp-has(a[title*="Ad』"])
+hkcards.com#?#div[style*="min-height"]:-abp-has(.my-1)
+baozimh.org#?#.relative:-abp-has(>.bg-red-500)
+iqiyi.com#?#div[class^="list_list_"]>div:-abp-has(div[class^="videolist_closeAd"])
+423down.com#?#li:-abp-has(>.info>.cat>a[rel="category tag"]:-abp-contains(推广))
+423down.com#?#li:-abp-has(>.item-thumb>.item-category:-abp-contains(推广))
+zzbaike.com#?#.ceo-margin-bottom:-abp-has(img[width="340"])
+oibdgtxw.com#?#.xqbj-list-rows:-abp-has(img[z-image-loader-url*=".gif"])
+appinn.com#?#.featured-section > .test:-abp-has(>.post-img>a[href^="http"]:not([href*="appinn."]))
+douyin.com#?##videoSideBar:-abp-has(div:-abp-contains(/商品|商家|退款|店铺/))
+114la.com#?#.sortItem:-abp-has(> dIV[class] > .FeedADClose)
+141jj.com#?#li:-abp-contains(/贊助|推廣/)
+159i.com#?#.style15:-abp-has(> img[src="//159i.com/images/arrow3.gif"])
+159i.com#?#:-abp-has(> img[src*="gif"])
+159i.com#?#div:-abp-has(> img+a)
+1point3acres.com#?#div[id^="portal_block"]:-abp-has(a[href*="fiverr.com"])
+2345.com#?#.pic:-abp-has(a[href^="http://g.wan."])
+3dmgame.com#?#.downl_list:-abp-has(style)
+www.baidu.com,m5.baidu.com,m.baidu.com,3g.baidu.com#?#div:-abp-has(>.openBox-container)
+www.baidu.com,m5.baidu.com,m.baidu.com,3g.baidu.com#?#div:-abp-has(>div[id$="_1"]+div[id$="_5"])
+423down.com#?#.post-related > ul > li:-abp-has(> a[href^="http"]:not([href*="423down."]))
+423down.com#?#li:-abp-has(> .pic[href^="http"]:not([href*="423down."]))
+ablesci.com#?#.fly-panel:-abp-has(img[src*="-hongbao."])
+amazon.cn#?#.s-result-item:-abp-has(> .s-item-container > h5 .s-sponsored-info-icon)
+baidu.com#?#.c-gap-bottom-small:-abp-has(>a>div>div[class^="jr-stock-open-account-"])
+baidu.com#?#.container:-abp-has(>.bottom-section>.item_voice_room[data-yysid])
+baidu.com#?#.container_frs:-abp-has(>.voice_room_card_frs[data-url*="yylive"])
+tieba.com,bdimg.com,baidu.com#?#.l_post:-abp-has(div[class*=" fc-"])
+tieba.com,bdimg.com,baidu.com#?#.thread_item_box:-abp-has(div[class*=" fc-"])
+tieba.com,tieba.baidu.com,bdimg.com#?#.tl_shadow:-abp-has(> .ti_item > .ti_infos > .label_text_tag:-abp-contains(广告))
+benyixiwang.com#?#p:-abp-has(a[href="http://www.sm9166.com"])
+bilibili.com#?#.eva-extension-body > .bili-video-card:-abp-has(.bili-video-card__info--ad)
+bilibili.com#?#.video-card-common:-abp-has(>.card-pic>a[href*="cm.bilibili.com"][data-target-url])
+bilibili.com#?#.video-page-special-card-small:-abp-has(>.card-box>.info>a[href^="http"]:not([href*=".bilibili.com/"]))
+btmulu.com#?#.item:-abp-has(> a[target="_blank"])
+cartoon18.com#?#.row:-abp-has(.badge:-abp-contains(ad))
+chbeyond.cn#?#a:-abp-has(> .xcybk-adfg)
+cnyes.com#?#.content-main > div:-abp-has(>div[id^="div-gpt-ad"])
+cnyes.com#?#article > div:-abp-has(>div[id^="div-gpt-ad"])
+copyfuture.com#?#.tabbable > div:-abp-contains(宝红)
+czzy77.com,czzy.top#?#.swiper-slide:-abp-has(a[href^="http"]:not([href*="czzy"]))
+6parknews.com#?##d_list > ul > li:-abp-has(a[href^="http"]:not([href*="6parknews"]))
+douban.com#?#.rec_topics:-abp-has(>.rec_topics_name[href^="https://erebor.douban."])
+doubiuser.github.io,doubibackup.com#?#.custom-html-widget:-abp-has(div[style^="position"])
+douyin.com#?#.discover-video-card-item:-abp-has(>div>div>span:-abp-contains(广告))
+douyin.com#?#.xgplayer>div[class]:-abp-has(svg[height="16"][width="30"])
+douyu.com#?#.SharePanel:-abp-has(> .SharePanel-content > .SharePanel-contentTitle:-abp-contains(福利))
+douyu.com#?#.bc-wrapper:-abp-has(>.wm-view>div>.isLink[href*=".qualtrics.com/"])
+douyu.com#?#.wm-general:-abp-has(.link[href*=".tmall.com"])
+engadget.com#?#.Py\(40px\):-abp-has(> article > .D\(f\) > .Pos\(r\)[data-ylk*=":AD;"])
+fishpi.cn#?#.module:-abp-has(>.ad)
+guilinlife.com#?#li:-abp-has(> div > .content-other > .content-type:-abp-contains(广告))
+hao.360.com#?#.cube-mod:-abp-has(.dh-cpcad-container)
+hdhive.online#?#.mt-4:-abp-has(>.text-lg)
+huya.com#?#.item-pic:-abp-has(>.img-tips)
+ifeng.com#?#.box_list:-abp-has(.tuig)
+ifeng.com#?#div[class^="titleImg-"]:-abp-has(span[class^="source-"]:-abp-contains(推广))
+image.baidu.com#?#.newfcImgli:-abp-has(.fc-ad-tip)
+image.so.com#?#.cell:-abp-has(.txt:-abp-contains(广告))
+image.so.com#?#.imgcell:-abp-has(.txt:-abp-contains(广告))
+iqshv.com#?#.post-list-item:-abp-has(.thumb-link[href^="http"]:not([href*=".iqshv."]))
+itdog.cn#?#.card:-abp-has(.partner>a[href*=".jimcloud.net"])
+ithome.com#?#.placeholder:-abp-has(> a > .plc-con > .plc-footer > .tip-gray)
+ithome.com#?#li:-abp-has(>.block a[href*="/lapin."])
+jianshu.com#?#div[id]:-abp-has(> .ad-badge)
+kostool.cn#?#div:-abp-has(> h1:-abp-contains(推广))
+masuit.com,ldqk.xyz#?#.panel:-abp-has(>.panel-body>a>img)
+lenovo.com.cn#?#.imgNewText:-abp-has(>footer>.info>.source:-abp-contains(/广告/))
+lenovo.com.cn#?#a:-abp-has(>div>p:-abp-contains(广告))
+libaclub.com#?#.ui-list-item:-abp-has(>.ui-list-item-title>a[onclick^="SendAd"])
+lihkg.com#?#div[class^="_"]:-abp-has(>div>div>.adsbygoogle)
+linkedin.com#?#.core-rail > div > div[id^="ember"]:-abp-has(.feed-shared-actor__description span:-abp-contains(/促銷內容|广告/))
+linkedin.com#?#.core-rail > div > div[id^="ember"]:-abp-has(.feed-shared-actor__sub-description span:-abp-contains(/促銷內容|广告/))
+manhuadb.com#?#.comicbook-index:-abp-has(>a[href^="http"])
+moegirl.org.cn#?#.capsule-card:-abp-has(.n-tag)
+mongoing.com#?#.widget_custom_html:-abp-has(> .custom-html-widget > a[href^="http"]:not([href*="mongoing.com"]))
+mrmad.com.tw#?#div[id^="mrmad-"]:-abp-has(>.adsbygoogle)
+muchong.com#?#.forum_Post_index:-abp-has(nobr:-abp-contains(18))
+mydowndown.com#?#.bs-component:-abp-has(>a[href*="97jez.com"])
+news.baidu.com#?#.index-list-item:-abp-has(.tip-time:-abp-contains(广告))
+www.sohu.com,news.sohu.com#?#.list16 > ul > li:-abp-contains(广告)
+nfmovies.com#?#div[id]:-abp-has(>img[onclick="openurl()"])
+nfstar.net#?#.myui-panel-bg:-abp-has(strong:-abp-contains(广告))
+novipnoad.com#?#.video-item:-abp-has(img[src*="/bd/"])
+isiyuan.net#?##page-list > ul > .layui-row:-abp-has(.ad)
+pcbeta.com#?#div[class]:-abp-properties(/height: (169|171)px;/)
+zn524.cc#?##portal_block_69_content > li:-abp-has(a[href^="http"])
+ruanyifeng.com#?#.asset-content > p:-abp-contains(/二维|助教|0 元|报名费|原价/) + p + p > img
+ruanyifeng.com#?#.asset-content > p:-abp-contains(/二维|助教|0 元|报名费|原价/) + p > img
+runoob.com#?#.sidebar-box:-abp-has(.re-600160)
+samsung.com#?#.template-item:-abp-has(> .wrap-sub-title > div > .ad)
+sogou.com#?#div[class^="right-feedback"]:-abp-has(>.list-step-title:-abp-contains(网游))
+toutiao.com#?#.has_action:-abp-has(> .icon_ad)
+v2ex.com#?#.box:-abp-has(>.inner>div>span[style]:-abp-contains(Sponsored))
+wealth.com.tw#?#div[class]:-abp-has(>div[class]>div[class*="-ad-manager-"])
+weibo.com#?#.card-content > ul > li:-abp-has(> p > .icon-txt-recommend)
+weibo.com#?#.card-content > ul > li:-abp-has(>a[action-type="realtimehot_ad"])
+weibo.com#?#.card-wrap:-abp-has(> .card-film > .card-head > .title:-abp-contains(广告))
+weibo.com#?#.card-wrap:-abp-has(>.card-top>.s-fr:-abp-contains(广告))
+weibo.com#?#.card-wrap:-abp-has(>.card>i[style*="%E5%B9%"])
+weibo.com#?#.vue-recycle-scroller__item-view:-abp-has(.wbpro-ad-tag:-abp-contains(广告))
+weibo.com#?#.vue-recycle-scroller__item-view:-abp-has(div[class*="head-info_"]>div:-abp-contains(热推))
+weibo.com#?#.vue-recycle-scroller__item-view:-abp-has(div[class*="head-info_"]>img[src^="data"])
+weibo.com#?#.vue-recycle-scroller__item-view:-abp-has(img[class^="head-info_authicon_"][src^="data"])
+weibo.com#?#.vue-recycle-scroller__item-view:-abp-has(span[class^="wbpro-icon-search"]:-abp-contains(/商|上新|好物/))
+weibo.com#?#.wbpro-side-panel:-abp-has(span[class^="wbpro-icon-search"]:-abp-contains(商))
+weibo.com#?#tr:-abp-has(> .td-03 > .icon-txt-recommend)
+wenxuecity.com#?#div:-abp-has(>label[class^="adlab"])
+wezhicms.com#?#.card-main:-abp-has(.waimai-item-img)
+pcbeta.com#?##wp > div[class][id]:-abp-properties(width: 980px;)
+x6d.com#?#li:-abp-has(>.myad)
+yahoo.com#?#.js-stream-content:-abp-has(a[href*=".promotions."])
+yahoo.com#?#.js-stream-content:-abp-has(div:-abp-contains(雅虎搜尋))
+yahoo.com#?#.stream-item:-abp-has(>div>div>div>span:-abp-contains(即日熱搜))
+yahoo.com#?#.wafer-beacon:-abp-has(a[data-ylk*=":ad;"])
+ying35.com#?#table:-abp-has(a[href*="/fei-ad"])
+ypojie.com#?#.excerpt:-abp-has(>.focus[href^="http"]:not([href*="ypojie"]))
+yyets.click#?#.MuiBadge-root:-abp-has(>a[href*="/maomao.cloud/"])
+zhihu.com#?#.TopstoryItem:-abp-has(.Popover > .TopstoryItem-advertButton)
+@@/^(?:http(s)?:\/\/)?[\w.-]*doubleclick\.net\/ddm\/trackclk\/.*$/$popup,domain=hongkongcard.com
+@@/^(?:http(s)?:\/\/)?[\w.-]*jd\.com\/adclick\?.*$/$popup,~third-party
+@@/^(?:http(s)?:\/\/)?[\w.-]*serving-sys\.com\/serving\/adserver\.bs\?.*$/$popup,domain=hongkongcard.com
+jm18c-oec.club,18comic.vip,18comic.org,18comic.ink#?#:-abp-has(>ins+div)
+jm18c-oec.club,18comic.vip,18comic.org,18comic.ink#?#:-abp-has(>ins+script)
+jm18c-oec.club,18comic.vip,18comic.org,18comic.ink#?#:-abp-has(>ins+style)
+jm18c-oec.club,18comic.vip,18comic.org,18comic.ink#?#:-abp-has(>script+ins)
+jm18c-oec.club,18comic.vip,18comic.org,18comic.ink#?#:not(body):-abp-has(>script[src*=".realsrv.com"])
+jm18c-oec.club,18comic.vip,18comic.org,18comic.ink#?#div[data-group]:-abp-has(>.group-notice)
+58.com#?#.ac_item:-abp-has(.jingpin)
+58.com#?#.business_main:-abp-has(> .business_desc > .left > .ding_icon)
+58.com#?#.zzinfo:-abp-has(.zhiding_icon)
+58.com#?#LI[sortid]:-abp-has(.icon-jingxuan)
+58.com#?#LI[sortid]:-abp-has(.icon-zhiding)
+58.com#?#LI[sortid]:-abp-has(.jinico)
+58.com#?#TR[logr]:-abp-has(> .t > .mt-p-tit > .jingpin)
+58.com#?#tr[sortid]:-abp-has(> .t > .ico.accurate)
+91porny.org,91porny.com,91porn.fans#?##main > div[class][id]:-abp-has(.video-elem>a[rel="noopener nofollow"])
+91porny.org,91porny.com,91porn.fans#?#.colVideoList:-abp-has(>.video-elem>.display[href^="http"])
+91porny.org,91porny.com,91porn.fans#?##main > div[class][id]:-abp-has(>div>style)
+/^(?:http(s)?:\/\/)?[\w.-]*27gh\.cc(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+xueshu.baidu.com,www1.baidu.com,www.baidu.com,ipv6.baidu.com#?##content_left > [class]:-abp-has(span[data-tuiguang])
+xueshu.baidu.com,www1.baidu.com,www.baidu.com,ipv6.baidu.com#?##content_left > div:-abp-has(.ec-tuiguang)
+xueshu.baidu.com,www1.baidu.com,www.baidu.com,ipv6.baidu.com#?##content_right > [class]:-abp-has(span[data-tuiguang])
+xueshu.baidu.com,www1.baidu.com,www.baidu.com,ipv6.baidu.com#?##content_right > div:-abp-has(.ec-tuiguang)
+xueshu.baidu.com,www1.baidu.com,www.baidu.com,ipv6.baidu.com#?#.c-container:-abp-has(.t > a[data-landurl])
+/^.*\/cpro\..*$/$popup,third-party
+boyloves.fun,boylove.cc,boylov.xyz#?#:-abp-has(>.adsbyexoclick)
+$subdocument,domain=smsonline.cloud,csp=script-src 'self' * 'unsafe-inline'
+||anixwallpaper.com^$subdocument,csp=script-src 'self' * 'unsafe-inline'
+ddooo.com#?#span:-abp-has(>p:-abp-contains(高速))
+ddooo.com#?#ul:-abp-has(>dd:-abp-contains(高速))
+@@/^(?:http(s)?:\/\/)?[\w.-]*dlkoo\.cc\/down\/.*\/.*\.htm.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*dlkoo\.cc\/down\/.*\.htm.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*haoxianggou\.xyz\/\?from=.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*taobao\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=dlkoo.cc
+/^(?:http(s)?:\/\/)?[\w.-]*taobao\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=dlkoo.com
+/^.*\?key=.*$/$popup,domain=verystream.com
+||57577.live^$subdocument,csp=script-src
+.html?android=hx*&_$subdocument,csp=script-src
+.xyz/?channelcode=$subdocument,csp=script-src
+/dayu2.html?channelcode=$subdocument,csp=script-src
+://*:*/chunyu.html?k=$subdocument,csp=script-src
+://*:*/yeyue.html?k=$subdocument,csp=script-src
+$subdocument,domain=zyywenxue.com|zuizhong.net|zlobin.net|zk01.net|yushuwu.cloud|yswxs.com|yourbiquge.com|ykxs.cc|ygshu.com|yemancomic.com|xiexinde.net|xianguke.net|xiakezw.com|xddxsw.net|xbiqige.cc|x33yq.org|wodexiaoshuoh.com|vipbiquge.com|tvyun07.com|tetservices.net|taobiquge.com|sthuojia.net|softtechsolution.org|snxsw.com|shumi.la|shukuge.com|shuhaige.net|quanbiqu.com|product44.com|pinshu.org|piaotianxiaoshuo.com|oldtimeswx.org|novelser.com|minaeast.net|maxshuku.com|m.niupizhi.net|m.6666xsw.com|ltbook.net|kunnu.com|kbook8.com|kaixindu.net|jvbiquge.com|jpbqg7.com|jmshuwu.net|japonfilmleri.com|iqmxs.cc|i3book.com|hshfm.com|haitangsoshu.org|haijiaobooksw.top|girlsoncam.net|genbiquge.com|gaofuwu.org|fxxs3.com|feiguaks.com|erciyan.com|efuxs.com|diyibanzhu44444.com|dingdian911.com|dbrxs.org|bqug8.com|bqgh.com|bisowu.net|biquwx.cc|biquluo.info|biqul.com|biqugequ.org|biqugen.com|biqugeks.org|biquge345.com|biquge2345.com|biqudd.com|bbiquge.cc|aidu123.com|8181zw.vip|69shumi.com|666biquge.com|5book.cc|59xs.com|56xiaoshuo.net|4hrz.net|1qxs.com|1ingatlan.net|156xsbb.com|13xsw.com,csp=script-src 'self' * 'unsafe-inline'
+$subdocument,domain=zduxs.com|yebiquge.com|wuwxs.com|sswwxs.com|qimiaoxs.cc|qimiaoxiaoshuo.com|biqugezw.us|biquge678.com|akexs.com|90shuyuan.com,csp=script-src 'self' *
+$subdocument,domain=zuye8.com|zuxiku.com|zahubook.com|zaaizw.com|yiyezao.com|yawoxs.com|xueyisw.com|xingksw.com|wuwusk.com|wamuku.cc|tuqisw.com|shuying6.com|shanhuxs.com|scmmxs.com|ruyisw.com|riquzw.com|ququsk.cc|quhesw.com|qubosw.com|puyewk.com|puquz.com|pucixs.com|nipubook.com|mzbook.cc|mudanxs.com|modaoshu.com|meisibook.com|mafusw.com|luenbook.cc|kaaiwk.com|jiutusw.com|jiufuzw.com|jinmusb.com|jinduxs.com|hunshuge.com|heciwk.com|haxu8.com|hanziwen.com|haduzw.com|haduks.com|hadu520.com|guwoxs.com|guashuge.com|erzuwk.com|enbusw.com|cule9.com|cuaizw.cc|cipubook.com|chahuax.com|caimozw.com|buhesw.com|boxue8.cc|bowoxs.com|bogeks.com|bijiyd.com|beianxs.com|7zhens.com,csp=script-src 'self' * 'unsafe-inline'
+t66y.com,rvlev.com#?#.tpc_content:-abp-has(>b:nth-child(n+40)>span>a[onmouseover="this.style.background='#DEF5CD';"]:-abp-contains(91TV)) > :nth-child(-n+45)
+t66y.com,rvlev.com#?#.tpc_content:-abp-has(>b:nth-child(n+50)>span>a[onmouseover="this.style.background='#DEF5CD';"]:-abp-contains(91TV)) > :nth-child(-n+55)
+t66y.com,rvlev.com#?#[class]:-abp-has(>a[onmouseover="this.style.background='#DEF5CD';"]:nth-child(n+150):-abp-contains(/赌|娱|澳/)) > :nth-child(-n+155)
+t66y.com,rvlev.com#?#[class]:-abp-has(>a[onmouseover="this.style.background='#DEF5CD';"]:nth-child(n+160):-abp-contains(/赌|娱|澳/)) > :nth-child(-n+170)
+t66y.com,rvlev.com#?#[class]:-abp-has(>a[onmouseover="this.style.background='#DEF5CD';"]:nth-child(n+180):-abp-contains(/赌|娱|澳/)) > :nth-child(-n+188)
+t66y.com,rvlev.com#?#[class]:-abp-has(>a[onmouseover="this.style.background='#DEF5CD';"]:nth-child(n+190):-abp-contains(/赌|娱|澳/)) > :nth-child(-n+195)
+/^(?:http(s)?:\/\/)?[\w.-]*22588888\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*2481e\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*693836\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*a1714\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*baidu-jxf\.co(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*e5yx\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*h6295\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*lady177\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*magnetdog\.net(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*pv4b\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*sa669\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*xdh0808\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*yunsennet\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+weav.xyz,theporn.cc,thep178.com,theav.xyz,cable2055.cc,av411.xyz,8mav.cc,69xx487.xyz,69xx.one#?#[class]:-abp-has(>a>.q-responsive)
+||terrynow.com^$subdocument,csp=script-src 'self' * 'unsafe-eval'
+zhangxinxu.com#?#:-abp-properties(display: block;*width: 336px;)
+poedb.tw#?#div[id]:-abp-contains(ad blocker)
+neets.cc#?#div[class]:-abp-has(> div > .home_p)
+news.163.com#?#div[ne-module="/modules/slide/slide.js"]:-abp-has(.ad_hover_pic)
+m.qu.la#?#ul:-abp-has(> li > a[href*=".bcebos."])
+m.qu.la#?#:-abp-has(> a[href*=".bcebos."])
+view.inews.qq.com#?#div[class^="_"]:-abp-has(>div[data-action-id]>div>.react-swipeable-view-container)
+baidu.com#?#.rec-item:-abp-has(> .vbox > div > .appad-relate-rectpl)

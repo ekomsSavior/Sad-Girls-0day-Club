@@ -1,0 +1,34 @@
+addr_lab_ip     = 'IP address'
+addr_descr_ip   = 'Controller IP address'
+addr_lab_port   = 'UDP port'
+addr_descr_port = 'Network service UDP port'
+
+col_dev_address = $ip + ':' + $port
+
+st_ValueType_AData              = 'float'
+st_ValueType_BData              = 'bool'
+st_ValueType_IData              = 'int32'
+
+tag_val_datatype_AData          = 'float'
+tag_val_datatype_BData          = 'bool'
+tag_val_datatype_IData          = 'int32'
+
+col_descr_ts                    = $timestamp
+col_descr_ts_status             = ''
+col_descr_data_status           = $quality___
+col_descr_initiator             = ''
+col_descr_cause_of_transmission = ''
+
+col_tag_address                 = $index
+col_tag_type                    = $type
+col_tag_value                   = $value
+col_tag_values_quality          = ', device failure: ' + $quality__deviceFailure + ', transfer channel failure: ' + $quality__channelFailure + ', not initialized: ' + $quality__notInitialized + ', time not reliable: ' + $quality__timeFailure + ', request data: ' + $quality__requestData + ', cyclic data: ' + $quality__cyclicData + ', change filter: ' + $quality__changeFilter + ', recovered data: ' + $quality__recoveredData + ', imitation: ' + $quality__imitation + ', out of range: ' + $quality__outOfRange + ', data transmission subsystem channel failure: ' + $quality__channelFailurePdd + ', data transmission subsystem cyclic data: ' + $quality__cyclicDataPdd
+col_tag_values                  = 'value: ' + $value + col_tag_values_quality  + ', type: ' + $type
+col_tag_values_AData            = 'value: ' + $value + col_tag_values_quality  + ', type: ' + $type
+col_tag_values_BData            = 'value: ' + $value + col_tag_values_quality  + ', type: ' + $type
+col_tag_values_IData            = 'value: ' + $value + col_tag_values_quality  + ', type: ' + $type
+
+tag_lab_datatype                = 'Data type'
+tag_descr_datatype              = 'Tag value data type'
+tag_lab_index                   = 'Index'
+tag_descr_index                 = 'Value index: ID of the signal in the top-level system database'

@@ -1,0 +1,1 @@
+@@/^(?:http(s)?:\/\/)?[\w.-]*track\.adform\.net(?:[^\w._%-][\w%=:./?&#!-]*)?.*https:\/\/kauppa\.dna\.fi\/tuote\/.*$/$popup,domain=hintaseuranta.fi

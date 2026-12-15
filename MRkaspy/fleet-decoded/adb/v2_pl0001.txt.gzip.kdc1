@@ -1,0 +1,18 @@
+/^(?:http(s)?:\/\/)?[\w.-]*popups\.afftrack001\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^http:.*$/$popup,third-party,domain=devil-torrents.pl|cda-hd.cc|animezone.pl
+allegro.pl#?#[data-variants-visible]:-abp-contains(Sponsorowane)
+gramwzielone.pl#?#.a:-abp-has(.a__title)
+nowosci.com.pl#?#A[rel="nofollow"]:-abp-has(  .oznaczenie)
+wirtualnemedia.pl#?#div:-abp-has(> a[href^="https://adinfo.wp.pl/"][target="_blank"] > img)
+wp.pl#?#.grid-item:-abp-has(span:-abp-contains(REKLAMA))
+wp.pl#?#IMG:-abp-properties(position: relative;)
+filmy69.pl#?#li.videoblock:-abp-has(iframe[id][src*="/www/delivery/"])
+filmy69.pl#?#li.videoblock:-abp-has(script[src^="https://a.realsrv.com/"])
+@@/^.*:\/\/adv\..*$/$popup,domain=wp.pl|pudelek.pl|parenting.pl|open.fm|o2.pl|nerwica.com|money.pl|medycyna24.pl|komorkomania.pl|kafeteria.pl|gadzetomania.pl|fotoblogia.pl|echirurgia.pl|autokult.pl|abczdrowie.pl
+@@/^(?:http(s)?:\/\/)?[\w.-]*allegro\.pl(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=animezone.pl
+/^(?:http(s)?:\/\/)?[\w.-]*ankieta-online\.pl(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*eurogrand\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*gem\.pl(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*polska-iphone\.com--win\.net(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*surveymonkey\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party,domain=gazeta.pl
+/^(?:http(s)?:\/\/)?[\w.-]*wygrywasz\.pl(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup

@@ -1,0 +1,67 @@
+addr_lab_ip      = 'IP 地址'
+addr_descr_ip    = '控制器 IP 地址'
+addr_lab_port    = 'PCS UDP 端口'
+addr_descr_port  = 'PCS 网络服务 UDP 端口'
+addr_lab_port2   = 'FBCL UDP 端口'
+addr_descr_port2 = 'FBCL 网络服务 UDP 端口'
+
+dev_lab_config   = 'Valmet DNA 配置文件'
+dev_descr_config = '使用 Valmet DNA 设备配置存档'
+
+st_ValueType_Float  = 'float'
+st_ValueType_Double = 'double'
+st_ValueType_Bin    = 'bin'
+st_ValueType_Bo     = 'bo'
+st_ValueType_Fails  = 'fails'
+st_ValueType_Ints   = 'ints'
+st_ValueType_Intl   = 'intl'
+st_ValueType_Ana    = 'ana'
+st_ValueType_Binev  = 'binev'
+st_ValueType_Intsev = 'intsev'
+st_ValueType_Intlev = 'intlev'
+st_ValueType_Anaev  = 'anaev'
+
+col_descr_ts                    = ''
+col_descr_ts_status             = ''
+col_descr_data_status           = ''
+col_descr_initiator             = ''
+col_descr_cause_of_transmission = ''
+col_dev_address                 = $ip + ':' + $port + ',' + $port2
+col_tag_address                 = $identifier
+col_tag_type                    = $type
+col_tag_value                   = $value
+col_tag_values                  = 'value: ' + $value + ', type: ' + $type
+
+col_tag_values_Bo     = 'value: ' + $value + ', pw: ' + $pw + ', type: ' + $type
+col_tag_values_Ints   = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+col_tag_values_Intl   = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+col_tag_values_Ana    = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+col_tag_values_Intsev = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+col_tag_values_Intlev = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+col_tag_values_Anaev  = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+
+tag_lab_datatype      = '数据类型'
+tag_descr_datatype    = '标记值数据类型'
+tag_lab_identifier    = '地址'
+tag_descr_identifier  = '标记地址'
+
+tag_val_datatype_Float  = 'float'
+tag_val_datatype_Double = 'double'
+tag_val_datatype_Bin    = 'bin'
+tag_val_datatype_Bo     = 'bo'
+tag_val_datatype_Fails  = 'fails'
+tag_val_datatype_Ints   = 'ints'
+tag_val_datatype_Intl   = 'intl'
+tag_val_datatype_Ana    = 'ana'
+tag_val_datatype_Binev  = 'binev'
+tag_val_datatype_Intsev = 'intsev'
+tag_val_datatype_Intlev = 'intlev'
+tag_val_datatype_Anaev  = 'anaev'
+
+valmetLoader_FailedToGenerateServiceMap  = '未能生成网络服务地图'
+valmetLoader_FailedToParseLog            = '解析网络服务初始化日志时出错'
+valmetLoader_FailedToParseProcesses      = '解析网络服务地址文件时出错'
+valmetLoader_FailedToReadArchive         = '读取存档失败'
+valmetLoader_FailedToReadArchiveContents = '提取存档内容时出错'
+valmetLoader_LogMissed                   = '网络服务初始化日志缺失'
+valmetLoader_UnknownVersion              = '未知硬件版本。需要网络服务地址文件'

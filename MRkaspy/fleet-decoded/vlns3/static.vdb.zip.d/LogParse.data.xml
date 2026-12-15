@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LogParses>
+	<LogParse>
+		<ExitCodeTypeID>9</ExitCodeTypeID>
+		<RegExpS>\[[E|F]\](.*)\n=X.*\n*$</RegExpS>
+		<Flag>0</Flag>
+		<CmdID>18</CmdID>
+		<Num>1</Num>
+		<DescrS>NULL</DescrS>
+		<ID>20</ID>
+	</LogParse>
+	<LogParse>
+		<ExitCodeTypeID>9</ExitCodeTypeID>
+		<RegExpS>\]:(.*)\n=+.*\n*$</RegExpS>
+		<Flag>0</Flag>
+		<CmdID>82</CmdID>
+		<Num>1</Num>
+		<DescrS>NULL</DescrS>
+		<ID>23</ID>
+	</LogParse>
+	<LogParse>
+		<ExitCodeTypeID>9</ExitCodeTypeID>
+		<RegExpS>\]:(.*)\n=+.*\n*$</RegExpS>
+		<Flag>0</Flag>
+		<CmdID>96</CmdID>
+		<Num>1</Num>
+		<DescrS>NULL</DescrS>
+		<ID>26</ID>
+	</LogParse>
+	<LogParse>
+		<ExitCodeTypeID>9</ExitCodeTypeID>
+		<RegExpS>=== .* ===\n([^=].+)</RegExpS>
+		<Flag>2</Flag>
+		<CmdID>123</CmdID>
+		<Num>1</Num>
+		<DescrS>NULL</DescrS>
+		<ID>33</ID>
+	</LogParse>
+	<LogParse>
+		<ExitCodeTypeID>9</ExitCodeTypeID>
+		<RegExpS>\d{4}.*\n(\s+.*\n)</RegExpS>
+		<Flag>2</Flag>
+		<CmdID>124</CmdID>
+		<Num>1</Num>
+		<DescrS>NULL</DescrS>
+		<ID>34</ID>
+	</LogParse>
+	<LogParse>
+		<ExitCodeTypeID>1</ExitCodeTypeID>
+		<RegExpS>Exit code: 1</RegExpS>
+		<Flag>2</Flag>
+		<CmdID>158</CmdID>
+		<Num>1</Num>
+		<DescrS>NULL</DescrS>
+		<ID>35</ID>
+	</LogParse>
+	<LogParse>
+		<ExitCodeTypeID>9</ExitCodeTypeID>
+		<RegExpS>Exit code: 0</RegExpS>
+		<Flag>2</Flag>
+		<CmdID>158</CmdID>
+		<Num>1</Num>
+		<DescrS>NULL</DescrS>
+		<ID>36</ID>
+	</LogParse>
+	<LogParse>
+		<ExitCodeTypeID>9</ExitCodeTypeID>
+		<RegExpS>.* Message: [\'\&quot;](.*)[\'\&quot;]$</RegExpS>
+		<Flag>2</Flag>
+		<CmdID>151</CmdID>
+		<Num>1</Num>
+		<DescrS>Error message for Microsoft Office</DescrS>
+		<ID>37</ID>
+	</LogParse>
+	<LogParse>
+		<ExitCodeTypeID>9</ExitCodeTypeID>
+		<RegExpS>.*error status: 0.*</RegExpS>
+		<Flag>2</Flag>
+		<CmdID>164</CmdID>
+		<Num>1</Num>
+		<DescrS>Just for test: 0 is fail</DescrS>
+		<ID>42</ID>
+	</LogParse>
+	<LogParse>
+		<ExitCodeTypeID>1</ExitCodeTypeID>
+		<RegExpS>.*error status:\s+[1-9].*</RegExpS>
+		<Flag>2</Flag>
+		<CmdID>164</CmdID>
+		<Num>2</Num>
+		<DescrS>Just for test: not 0 is success</DescrS>
+		<ID>43</ID>
+	</LogParse>
+	<LogParse>
+		<ExitCodeTypeID>1</ExitCodeTypeID>
+		<RegExpS>.*error status: 0.*</RegExpS>
+		<Flag>2</Flag>
+		<CmdID>165</CmdID>
+		<Num>1</Num>
+		<DescrS>Installation success</DescrS>
+		<ID>44</ID>
+	</LogParse>
+	<LogParse>
+		<ExitCodeTypeID>9</ExitCodeTypeID>
+		<RegExpS>.*error status:\s+[1-9].*</RegExpS>
+		<Flag>2</Flag>
+		<CmdID>165</CmdID>
+		<Num>2</Num>
+		<DescrS>Installation fail</DescrS>
+		<ID>45</ID>
+	</LogParse>
+</LogParses>

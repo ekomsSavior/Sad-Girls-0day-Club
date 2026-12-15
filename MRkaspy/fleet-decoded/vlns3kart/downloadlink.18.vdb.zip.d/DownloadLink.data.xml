@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadLinks>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Piriform Ltd</VendorS>
+		<PatchID>4510</PatchID>
+		<SigVendorID>11863</SigVendorID>
+		<ProductS>Recuva</ProductS>
+		<DownloadNameS>rcsetup153.exe</DownloadNameS>
+		<FileNameS>rcsetup153.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright © 2006-2016 Piriform Ltd</CopyrightS>
+		<DescriptionS>Recuva Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.0.0.0</ProductVersionS>
+		<Revision>2</Revision>
+		<DescrS>Recuva 1.x</DescrS>
+		<ID>18592</ID>
+		<FileVersionS>1.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>RealVNC Ltd</VendorS>
+		<PatchID>4563</PatchID>
+		<SigVendorID>14</SigVendorID>
+		<ProductS>VNC Server</ProductS>
+		<DownloadNameS>VNC-5.3.2-Windows.exe</DownloadNameS>
+		<FileNameS>VNC-5.3.2-Windows.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>2</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright В© 2002-2016 RealVNC Ltd.</CopyrightS>
+		<DescriptionS>VNCВ® Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>2</Revision>
+		<DescrS>RealVNC 5.x</DescrS>
+		<ID>18649</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+</DownloadLinks>

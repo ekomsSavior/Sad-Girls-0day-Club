@@ -1,0 +1,4 @@
+/^(?:http(s)?:\/\/)?[\w.-]*runabildes\.lv\/\?acx_onclick.*$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*olybet\.lv(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*openx\.diena\.lv(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*optibet\.lv(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup

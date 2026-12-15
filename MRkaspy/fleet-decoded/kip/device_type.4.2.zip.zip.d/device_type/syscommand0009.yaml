@@ -1,0 +1,695 @@
+# Rules for IEC61850_MMS, stack type 9
+
+device_type_detects:
+    - device_type_detect:
+        id: IEC61850_MMS_OperateCommandOffSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_OperateCommandOffSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_OperateOffFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_OperateOffFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_OperateCommandOnSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_OperateCommandOnSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_OperateOnFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_OperateOnFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_OperateWithoutAllChecks_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_OperateWithoutAllChecks
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_OperateWithoutSynchroCheck_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_OperateWithoutSynchroCheck
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_OperateWithoutInterlockCheck_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_OperateWithoutInterlockCheck
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_OperateCommandAnalogueSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_OperateCommandAnalogueSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_OperateAnalogueFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_OperateAnalogueFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_OperateIncorrectSequence_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_OperateIncorrectSequence
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SelectCommand_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SelectCommand
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SelectCommandOffSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SelectCommandOffSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SelectOffFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SelectOffFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SelectCommandOnSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SelectCommandOnSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SelectOnFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SelectOnFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SelectIncorrectSequence_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SelectIncorrectSequence
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SelectWithoutAllChecks_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SelectWithoutAllChecks
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SelectWithoutSynchroCheck_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SelectWithoutSynchroCheck
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SelectWithoutInterlockCheck_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SelectWithoutInterlockCheck
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SelectCommandAnalogueSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SelectCommandAnalogueSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SelectAnalogueFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SelectAnalogueFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_CancelCommandOffSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_CancelCommandOffSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_CancelOffFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_CancelOffFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_CancelCommandOnSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_CancelCommandOnSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_CancelOnFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_CancelOnFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_CancelCommandAnalogueSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_CancelCommandAnalogueSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_CancelAnalogueFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_CancelAnalogueFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_CancelIncorrectSequence_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_CancelIncorrectSequence
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SubstitutionEnabledSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SubstitutionEnabledSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SubstitutionEnabledFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SubstitutionEnabledFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SubstitutionCommandSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SubstitutionCommandSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SubstitutionCommandFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SubstitutionCommandFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SubstitutionDisabledSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SubstitutionDisabledSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SubstitutionDisabledFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SubstitutionDisabledFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_ConnectSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_ConnectSuccess
+        target: receiver
+        confidence: 50
+
+    - device_type_detect:
+        id: IEC61850_MMS_ConnectFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_ConnectFailed
+        target: receiver
+        confidence: 50
+
+    - device_type_detect:
+        id: IEC61850_MMS_DisconnectCommand_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_DisconnectCommand
+        target: sender
+        confidence: 50
+
+    - device_type_detect:
+        id: IEC61850_MMS_WriteOneReportParameterSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_WriteOneReportParameterSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_WriteOneReportParameterFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_WriteOneReportParameterFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_WriteGooseControlBlockParameterSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_WriteGooseControlBlockParameterSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_WriteGooseControlBlockParameterFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_WriteGooseControlBlockParameterFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_GetDirectorySuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_GetDirectorySuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_GetDirectoryFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_GetDirectoryFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileDirectorySuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileDirectorySuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileDirectoryFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileDirectoryFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileOpenSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileOpenSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileOpenFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileOpenFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileReadSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileReadSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileReadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileReadFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileCloseSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileCloseSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileCloseFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileCloseFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileDeleteSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileDeleteSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileDeleteFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileDeleteFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileRenameSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileRenameSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileRenameFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileRenameFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_ObtainFileSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_ObtainFileSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_ObtainFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_ObtainFileFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_CreateDatasetSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_CreateDatasetSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_CreateDatasetFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_CreateDatasetFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_DeleteDatasetSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_DeleteDatasetSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_DeleteDatasetFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_DeleteDatasetFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SelectActiveSettingsGroupSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SelectActiveSettingsGroupSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SelectActiveSettingsGroupFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SelectActiveSettingsGroupFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_CommandTermination_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_CommandTermination
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SetDataSetValuesSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SetDataSetValuesSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SetDataSetValuesFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SetDataSetValuesFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_TimeActivatedCommand_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_TimeActivatedCommand
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FailureReadResponse_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_FailureReadResponse
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FailureWriteResponse_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_FailureWriteResponse
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_LastApplError_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_LastApplError
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_ReportIncorrectSequence_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_ReportIncorrectSequence
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_OperateOffRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_OperateOffRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_OperateOnRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_OperateOnRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SelectOffRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SelectOffRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SelectOnRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SelectOnRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_CancelOffRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_CancelOffRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_CancelOnRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_CancelOnRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_GetDirectoryRequest_ReceiverIsIed
+        device_type: 18
+        system_command: MmsSysCommand_GetDirectoryRequest
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_CreateDatasetRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_CreateDatasetRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_DeleteDatasetRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_DeleteDatasetRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_ConnectRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_ConnectRequest
+        target: sender
+        confidence: 50
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileDirectoryRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileDirectoryRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileOpenRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileOpenRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileReadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileReadRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileCloseRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileCloseRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileDeleteRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileDeleteRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_FileRenameRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_FileRenameRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_ObtainFileRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_ObtainFileRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_WriteOneReportParameterRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_WriteOneReportParameterRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SelectActiveSettingsGroupRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SelectActiveSettingsGroupRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_OperateAnalogueRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_OperateAnalogueRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SelectAnalogueRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SelectAnalogueRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_CancelAnalogueRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_CancelAnalogueRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SubstitutionRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SubstitutionRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SubstitutionEnableRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SubstitutionEnableRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_SubstitutionDisableRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_SubstitutionDisableRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_WriteGooseControlBlockParameterRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_WriteGooseControlBlockParameterRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_WriteGooseControlBlockParameterRequest_ReceiverIsIed
+        device_type: 18
+        system_command: MmsSysCommand_DirectRead
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: IEC61850_MMS_WriteGooseControlBlockParameterRequest_ReceiverIsIed
+        device_type: 18
+        system_command: MmsSysCommand_DirectWrite
+        target: receiver
+        confidence: 60

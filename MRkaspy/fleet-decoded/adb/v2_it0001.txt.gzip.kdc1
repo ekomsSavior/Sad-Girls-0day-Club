@@ -1,0 +1,28 @@
+/^(?:http(s)?:\/\/)?[\w.-]*heyos\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*betway\.it\/bwp\/.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*campaigns\.williamhill\.it(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*goldbetpartners\.it\/redirect\.aspx\?.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*informatoriads\.snai\.it(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*premiogiusto\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*record\.betpartners\.it(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*record\.starcasino\.it(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*tracking\.donnemagazine\.it(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*tracking\.foodblog\.it(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*tracking\.motorimagazine\.it(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*tracking\.notizie\.it(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*tracking\.offerteshopping\.it(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*tracking\.style24\.it(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*tracking\.tuobenessere\.it(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*tracking\.viaggiamo\.it(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*vincitu\.it\/c\.ashx\?.*$/$popup,third-party
+/^(?:http(s)?:\/\/)?[\w.-]*plx\.pornototale\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^https?:\/\/.*\.(jpg|gif|png|php|html|svg|ico|js|txt)/$popup,domain=animeunity.tv
+/^.*$/$popup,third-party,domain=serieturche.eu
+@@/^(?:http(s)?:\/\/)?[\w.-]*ad\.doubleclick\.net\/ddm\/trackclk\/.*$/$popup,domain=autoxy.it
+@@/^(?:http(s)?:\/\/)?[\w.-]*zenaps\.com\/rclick\.php\?.*$/$popup,domain=idealo.it
+ticketmaster.it#?#.dBdAnu:-abp-contains(Annuncio pubblicitario)
+petsblog.it#?#div:-abp-has( > .banner-content)
+infosec.news#?#.g:-abp-has([target="_blank"])
+punto-informatico.it#?#div.col-md.col-3.col:-abp-has([title^="Godeal24"])
+immobilio.it#?#div[style$="text-align:center;"]:-abp-has(> script[src^="//ads."])
+lonelyplanetitalia.it#?#div.flex-col:-abp-has(> .text-micro:-abp-contains(Pubblicità))

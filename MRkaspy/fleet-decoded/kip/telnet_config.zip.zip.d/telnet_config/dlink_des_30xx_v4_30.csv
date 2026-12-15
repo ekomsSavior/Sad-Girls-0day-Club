@@ -1,0 +1,109 @@
+﻿clear arptable;cl a
+clear log;cl l
+clear port_security_entry port;cl p p
+config 802.1x auth_mode;co 802.1x auth_m
+config 802.1x init;co 802.1x i
+config account;co ac
+config address_binding ip_mac ipaddress;co ad i i
+config address_binding ip_mac ports;co ad i p
+config arp_aging time;co ar t
+config command_history;co com
+config ipif;co ip
+config mirror port;co mi p
+config port_security ports;co port_ p
+config ports;co ports
+config radius;co r
+config radius add;co r a
+config radius delete;co r d
+config scheduling;co scheduling
+config snmp system_name;co snm system_n
+config sntp;co snt
+config stp;co st
+config stp ports;co st p
+config time;co time
+config time_zone;co time_
+config vlan;co v
+create 802.1x user;cr 8 u
+create account;cr ac
+create iproute;cr i
+create snmp community;cr sn c
+create snmp host;cr sn h
+create snmp user;cr sn u
+create syslog host;cr sy h
+create trusted_host;cr t
+create vlan;cr v
+delete 802.1x user;de 8 u
+delete iproute;de i
+delete port_security_entry vlan_name;de p v
+delete snmp host;de sn h
+delete snmp user;de sn u
+delete syslog host;de sy h
+delete trusted_host;de t
+delete vlan;de v
+disable 802.1x;dis 8
+disable autoconfig;dis a
+disable clipaging;dis cl
+disable cpu_interface_filtering;dis cp
+disable igmp snooping;dis i s
+disable mac_notification;dis ma
+disable mirror;dis mi
+disable port_security trap_log;dis p t
+disable rmon;dis r
+disable sim;dis si
+disable snmp authenticate traps;dis snm a t
+disable snmp traps;dis snm t
+disable sntp;dis snt
+disable stp;dis st
+disable syslog;dis sy
+disable telnet;dis t
+disable web;dis w
+download;do
+download sim_ms;do s
+enable 802.1x;e 8
+enable autoconfig;e a
+enable clipaging;e cl
+enable cpu_interface_filtering;e cp
+enable mac_notification;e ma
+enable mirror;e mi
+enable port_security trap_log;e p t
+enable rmon;e r
+enable sim;e si
+enable snmp authenticate traps;e snm a t
+enable snmp traps;e snm t
+enable sntp;e snt
+enable stp;e st
+enable syslog;e sy
+enable telnet;e t
+enable web;e w
+login;logi
+logout;logo
+reboot;reb
+reset;res
+save;sa
+show 802.1x auth_configuration;sh 802.1x auth_c
+show 802.1x auth_state;sh 802.1x auth_s
+show 802.1x user;sh 802.1x u
+show account;sh acco
+show acct_client;sh acct
+show auth_client;sh auth_c
+show auth_diagnostics;sh auth_d
+show config;sh con
+show ipif;sh ipi
+show iproute;sh ipr
+show log;sh log
+show mirror;sh mi
+show port_security;sh port_
+show ports;sh ports
+show radius;sh ra
+show router_ports;sh ro
+show scheduling;sh scheduling
+show snmp community;sh snm c
+show snmp host;sh snm h
+show snmp user;sh snm u
+show switch;sh sw
+show syslog;sh sy
+show syslog host;sh sy h
+show trusted_host;sh tru
+show vlan;sh v
+upload;u
+upload sim_ms configuration;u s c

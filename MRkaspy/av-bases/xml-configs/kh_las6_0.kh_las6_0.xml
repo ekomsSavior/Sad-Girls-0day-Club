@@ -1,0 +1,39 @@
+<root unique_id="28781853">
+
+	<items>
+		<!-- Misc statistics, listed in alphabetical order -->
+		 
+		<!-- In PUB need to set usersPercent="33" for KSNQ and KSNQ_2 statistics!!! -->
+		<item_0001 unique_id="4116561639" id="0x16445daf" name="KSNQ_2"		probability="100" amount="0"	time="0" service="S" usersPercent="33"/>
+		<item_0002 unique_id="4116561639" id="0x139ed45f" name="LIN"  		probability="100"	amount="0"   	time="0" service="S" osInfo="1"/>
+	 
+		<!-- Statistics about updates -->
+		<item_0020 unique_id="4116561639" id="0x4c2be98f" name="SUPD"		probability="10"	amount="10"  	time="24" service="S"/>
+		<item_0021 unique_id="4116561639" id="0xa7778f0b" name="SUPDR"		probability="50"	amount="1"   	time="24" service="S"/>
+ 
+ 		<!-- CR 4829564 -->	
+		<item_0030 unique_id="4116561639" id="0xb0c8d469"	name="SVMInfo"		probability="100"	amount="0" 	time="0" service="S" osInfo="1"/>
+		
+		<!-- NOT statistics, record for enabling or disabling SHA256 mode  -->
+		<item_0150 unique_id="4116561639" id="SHA256-MODE-CONTROL"	name="SHA256-MODE-CONTROL"		probability="100"	amount="0"		time="0" service="F" params="0" usersPercent="100000"/>
+
+		<!-- NOT statistics, records for KSN SERVICES --> 
+		<item_0201 unique_id="4116561639" id="S"			name="S"			probability="100" amount="0"	time="0" service="S"/>
+		<item_0202 unique_id="4116561639" id="V"			name="V"			probability="100" amount="0"	time="0" service="S"/>
+		<item_0203 unique_id="4116561639" id="U"			name="U"			probability="100" amount="0"	time="0" service="S"/>
+		<item_0204 unique_id="4116561639" id="P2P"			name="P2P"			probability="20" amount="0"	time="0" service="S"/>
+		<item_0205 unique_id="4116561639" id="I"			name="I"			probability="100" amount="0"	time="0" service="S"/>
+
+	</items>
+	
+	<streamItems>
+	<!-- Persistent statistics, listed in alphabetical order -->
+		<!-- LIN-->
+		<item_0000 unique_id="684473791" id="0x139ed45f" sizeLimit="10"	 overflowPolicy="0" service="S" /> 
+		<!-- KSNQ_2 -->
+		<item_0001 unique_id="684473791" id="0x16445daf" sizeLimit="100"		overflowPolicy="0" service="S"/>
+		<!-- SVMInfo -->
+		<item_0002 unique_id="684473791" id="0xb0c8d469" sizeLimit="10"	 overflowPolicy="0" service="S" />		
+	</streamItems>
+	
+</root>

@@ -1,0 +1,42 @@
+st_ValueType_AnalogInput = 'float'
+st_ValueType_AnalogOutput = 'float'
+st_ValueType_AnalogValue = 'float'
+st_ValueType_BinaryInput = 'bool'
+st_ValueType_BinaryOutput = 'bool'
+st_ValueType_BinaryValue = 'bool'
+st_ValueType_MultiStateInput = 'unsigned int'
+st_ValueType_MultiStateOutput = 'unsigned int'
+st_ValueType_MultiStateValue = 'unsigned int'
+st_ValueType_Accumulator = 'unsigned int'
+
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+col_dev_address = $ip + ':' + $port
+col_tag_address = $datatype + ', ' + $instancenumber
+col_tag_type = $type
+col_tag_value = $value
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+
+addr_lab_ip = 'IP 地址'
+addr_descr_ip = '控制器 IP 地址'
+addr_lab_port = 'UDP 端口'
+addr_descr_port = '网络服务 UDP 端口'
+
+tag_lab_datatype = '对象类型'
+tag_descr_datatype = '对象类型'
+tag_lab_instancenumber = '对象编号'
+tag_descr_instancenumber = '对象编号'
+
+tag_val_datatype_AnalogInput = 'analog input'
+tag_val_datatype_AnalogOutput = 'analog output'
+tag_val_datatype_AnalogValue = 'analog value'
+tag_val_datatype_BinaryInput = 'binary input'
+tag_val_datatype_BinaryOutput = 'binary output'
+tag_val_datatype_BinaryValue = 'binary value'
+tag_val_datatype_MultiStateInput = 'multi-state input'
+tag_val_datatype_MultiStateOutput = 'multi-state output'
+tag_val_datatype_MultiStateValue = 'multi-state value'
+tag_val_datatype_Accumulator = 'accumulator'

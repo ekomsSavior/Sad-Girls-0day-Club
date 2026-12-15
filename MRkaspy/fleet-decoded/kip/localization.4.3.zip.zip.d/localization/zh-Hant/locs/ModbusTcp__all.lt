@@ -1,0 +1,57 @@
+st_ValueType_Bool = 'bool'
+st_ValueType_Uint8 = 'unsigned int8'
+st_ValueType_Int16 = 'int16'
+st_ValueType_Uint16 = 'unsigned int16'
+st_ValueType_Int32 = 'int32'
+st_ValueType_Uint32 = 'unsigned int32'
+st_ValueType_Int64 = 'int64'
+st_ValueType_Uint64 = 'unsigned int64'
+st_ValueType_Float = 'float'
+st_ValueType_Double = 'double'
+st_ValueType_String = 'string'
+
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+col_dev_address = $ip + ':' + $port
+col_tag_address = $area + ':' + $address
+col_tag_type = $type
+col_tag_value = $value
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+
+addr_lab_ip = 'IP 地址'
+addr_descr_ip = '控制器 IP 地址'
+addr_lab_port = 'TCP 端口'
+addr_descr_port = '网络服务 TCP 端口'
+
+dev_lab_swapwords = '翻转 Registers 的顺序'
+dev_descr_swapwords = '支持 32 位值 Registers 的翻转顺序'
+
+tag_lab_datatype = '数据类型'
+tag_descr_datatype = '标记值数据类型'
+tag_lab_area = '内存区域'
+tag_descr_area = '标记内存区域'
+tag_lab_address = '地址'
+tag_descr_address = '标记地址'
+tag_lab_strlen = '字符串数据类型长度'
+tag_descr_strlen = '标记数据字符串长度'
+
+tag_val_datatype_Bool = 'bool'
+tag_val_datatype_Uint8 = 'unsigned int8'
+tag_val_datatype_Int16 = 'int16'
+tag_val_datatype_Uint16 = 'unsigned int16'
+tag_val_datatype_Int32 = 'int32'
+tag_val_datatype_Uint32 = 'unsigned int32'
+tag_val_datatype_Int64 = 'int64'
+tag_val_datatype_Uint64 = 'unsigned int64'
+tag_val_datatype_Float = 'float'
+tag_val_datatype_Double = 'double'
+tag_val_datatype_String = 'string'
+
+tag_val_area_Coils = 'Coils'
+tag_val_area_DiscreteInputs = 'Discrete Inputs'
+tag_val_area_HoldingRegisters = 'Holding Registers'
+tag_val_area_InputRegisters = 'Input Registers'
+tag_val_area_InternalMemory = 'Internal Memory'

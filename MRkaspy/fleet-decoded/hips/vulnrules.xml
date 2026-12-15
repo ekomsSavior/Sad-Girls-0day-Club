@@ -1,0 +1,951 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Package>
+  <Categories>
+    <Category Name="MS10-073" Id="00000000-0000-0000-0000-000000000001">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\win32k.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6001.18000"/>
+              <Less Field="File.Version" Value="6.0.6001.18523"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6001.22000"/>
+              <Less Field="File.Version" Value="6.0.6001.22754"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS11-046" Id="00000000-0000-0000-0000-000000000002">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\afd.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6001.18000"/>
+              <Less Field="File.Version" Value="6.0.6001.18639"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6001.22000"/>
+              <Less Field="File.Version" Value="6.0.6001.22905"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS11-046" Id="00000000-0000-0000-0000-000000000003">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\afd.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.18000"/>
+              <Less Field="File.Version" Value="6.0.6002.18457"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.22000"/>
+              <Less Field="File.Version" Value="6.0.6002.22629"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS11-046" Id="00000000-0000-0000-0000-000000000004">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\afd.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7600.16000"/>
+              <Less Field="File.Version" Value="6.1.7600.16802"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7600.20000"/>
+              <Less Field="File.Version" Value="6.1.7600.20951"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS11-077" Id="00000000-0000-0000-0000-000000000005">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\win32k.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="5.1.2600.4000"/>
+              <Less Field="File.Version" Value="5.1.2600.6149"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="5.2.3790.4100"/>
+              <Less Field="File.Version" Value="5.2.3790.4905"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS11-077" Id="00000000-0000-0000-0000-000000000006">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\win32k.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.18000"/>
+              <Less Field="File.Version" Value="6.0.6002.18512"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.22000"/>
+              <Less Field="File.Version" Value="6.0.6002.22711"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS11-080" Id="00000000-0000-0000-0000-000000000007">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\afd.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="5.1.2600.4000"/>
+              <Less Field="File.Version" Value="5.1.2600.6142"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="5.2.3790.4100"/>
+              <Less Field="File.Version" Value="5.2.3790.4898"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS12-032" Id="00000000-0000-0000-0000-000000000008">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\Tcpip.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.18000"/>
+              <Less Field="File.Version" Value="6.0.6002.18604"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.22000"/>
+              <Less Field="File.Version" Value="6.0.6002.22828"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS12-032" Id="00000000-0000-0000-0000-000000000009">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\Tcpip.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7600.16000"/>
+              <Less Field="File.Version" Value="6.1.7600.16986"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7600.20000"/>
+              <Less Field="File.Version" Value="6.1.7600.21178"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS12-033" Id="00000000-0000-0000-0000-00000000000a">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\Partmgr.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.18000"/>
+              <Less Field="File.Version" Value="6.0.6002.18600"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.22000"/>
+              <Less Field="File.Version" Value="6.0.6002.22821"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS12-033" Id="00000000-0000-0000-0000-00000000000b">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\Partmgr.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7600.16000"/>
+              <Less Field="File.Version" Value="6.1.7600.16979"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7600.20000"/>
+              <Less Field="File.Version" Value="6.1.7600.21172"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS12-034" Id="00000000-0000-0000-0000-00000000000c">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\win32k.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="5.1.2600.4000"/>
+              <Less Field="File.Version" Value="5.1.2600.6206"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="5.2.3790.4100"/>
+              <Less Field="File.Version" Value="5.2.3790.4980"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS12-034" Id="00000000-0000-0000-0000-00000000000d">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\win32k.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.18000"/>
+              <Less Field="File.Version" Value="6.0.6002.18607"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.22000"/>
+              <Less Field="File.Version" Value="6.0.6002.22831"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS12-042" Id="00000000-0000-0000-0000-00000000000e">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\Ntoskrnl.exe"/>
+          <Or>
+            <And>
+              <And>
+                <GreaterOrEqual Field="File.Version" Value="6.1.7600.16000"/>
+                <Less Field="File.Version" Value="6.1.7600.17017"/>
+              </And>
+              <Contains Field="OS.Version" Value="x64"/>
+            </And>
+            <And>
+              <And>
+                <GreaterOrEqual Field="File.Version" Value="6.1.7600.20000"/>
+                <Less Field="File.Version" Value="6.1.7600.21207"/>
+              </And>
+              <Contains Field="OS.Version" Value="x64"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS12-042" Id="00000000-0000-0000-0000-00000000000f">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\Ntoskrnl.exe"/>
+          <Or>
+            <And>
+              <And>
+                <GreaterOrEqual Field="File.Version" Value="5.1.2600.4000"/>
+                <Less Field="File.Version" Value="5.1.2600.6223"/>
+              </And>
+              <Contains Field="OS.Version" Value="x86"/>
+            </And>
+            <And>
+              <And>
+                <GreaterOrEqual Field="File.Version" Value="5.2.3790.4100"/>
+                <Less Field="File.Version" Value="5.2.3790.4998"/>
+              </And>
+              <Contains Field="OS.Version" Value="x86"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS12-075" Id="00000000-0000-0000-0000-000000000010">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\win32k.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.18000"/>
+              <Less Field="File.Version" Value="6.0.6002.18709"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.22000"/>
+              <Less Field="File.Version" Value="6.0.6002.22949"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-005" Id="00000000-0000-0000-0000-000000000011">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\win32k.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.18000"/>
+              <Less Field="File.Version" Value="6.0.6002.18739"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.22000"/>
+              <Less Field="File.Version" Value="6.0.6002.22984"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-005" Id="00000000-0000-0000-0000-000000000012">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\win32k.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7600.16000"/>
+              <Less Field="File.Version" Value="6.1.7600.17175"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7600.20000"/>
+              <Less Field="File.Version" Value="6.1.7600.21380"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-005" Id="00000000-0000-0000-0000-000000000013">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\win32k.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.17000"/>
+              <Less Field="File.Version" Value="6.1.7601.18010"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.21000"/>
+              <Less Field="File.Version" Value="6.1.7601.22172"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-016" Id="00000000-0000-0000-0000-000000000014">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\win32k.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7600.17000"/>
+              <Less Field="File.Version" Value="6.1.7600.17206"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7600.21000"/>
+              <Less Field="File.Version" Value="6.1.7600.21416"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-046" Id="00000000-0000-0000-0000-000000000015">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\dxgkrnl.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.18000"/>
+              <Less Field="File.Version" Value="6.1.7601.18126"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.22000"/>
+              <Less Field="File.Version" Value="6.1.7601.22296"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-046" Id="00000000-0000-0000-0000-000000000016">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\dxgkrnl.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.2.9200.16000"/>
+              <Less Field="File.Version" Value="6.2.9200.16583"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.2.9200.20000"/>
+              <Less Field="File.Version" Value="6.2.9200.20687"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-046" Id="00000000-0000-0000-0000-000000000017">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\dxgkrnl.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="7.0.6002.18000"/>
+              <Less Field="File.Version" Value="7.0.6002.18823"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="7.0.6002.23000"/>
+              <Less Field="File.Version" Value="7.0.6002.23095"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-046" Id="00000000-0000-0000-0000-000000000018">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\ntoskrnl.exe"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.2.9200.16000"/>
+              <Less Field="File.Version" Value="6.2.9200.16581"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.2.9200.20000"/>
+              <Less Field="File.Version" Value="6.2.9200.20685"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-081" Id="00000000-0000-0000-0000-000000000019">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\dxgkrnl.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="7.0.6002.18000"/>
+              <Less Field="File.Version" Value="7.0.6002.18908"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="7.0.6002.23000"/>
+              <Less Field="File.Version" Value="7.0.6002.23181"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-081" Id="00000000-0000-0000-0000-00000000001a">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\dxgkrnl.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.18000"/>
+              <Less Field="File.Version" Value="6.1.7601.18228"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.22000"/>
+              <Less Field="File.Version" Value="6.1.7601.22410"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-081" Id="00000000-0000-0000-0000-00000000001b">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\Dwrite.dll"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="7.0.6002.18000"/>
+              <Less Field="File.Version" Value="7.0.6002.18923"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="7.0.6002.23000"/>
+              <Less Field="File.Version" Value="7.0.6002.23200"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-081" Id="00000000-0000-0000-0000-00000000001c">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\Dwrite.dll"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.18000"/>
+              <Less Field="File.Version" Value="6.1.7601.18245"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.22000"/>
+              <Less Field="File.Version" Value="6.1.7601.22434"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-081" Id="00000000-0000-0000-0000-00000000001d">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="SystemRoot%\System32\Dciman32.dll"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.18000"/>
+              <Less Field="File.Version" Value="6.0.6002.18051"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.23000"/>
+              <Less Field="File.Version" Value="6.0.6002.23132"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-081" Id="00000000-0000-0000-0000-00000000001e">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="SystemRoot%\System32\Dciman32.dll"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.18000"/>
+              <Less Field="File.Version" Value="6.1.7601.18177"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.22000"/>
+              <Less Field="File.Version" Value="6.1.7601.22350"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-081" Id="00000000-0000-0000-0000-00000000001f">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="SystemRoot%\System32\Dciman32.dll"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.2.9200.16000"/>
+              <Less Field="File.Version" Value="6.2.9200.16453"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.2.9200.16000"/>
+              <Less Field="File.Version" Value="6.2.9200.16384"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-081" Id="00000000-0000-0000-0000-000000000020">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\Irbus.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="5.1.2600.4000"/>
+              <Less Field="File.Version" Value="5.1.2600.6425"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="5.2.3790.5000"/>
+              <Less Field="File.Version" Value="5.2.3790.5198"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-081" Id="00000000-0000-0000-0000-000000000021">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\usbcir.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.18000"/>
+              <Less Field="File.Version" Value="6.0.6002.18887"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.23000"/>
+              <Less Field="File.Version" Value="6.0.6002.23160"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-081" Id="00000000-0000-0000-0000-000000000022">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\usbcir.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.18000"/>
+              <Less Field="File.Version" Value="6.1.7601.18208"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.22000"/>
+              <Less Field="File.Version" Value="6.1.7601.22382"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-081" Id="00000000-0000-0000-0000-000000000023">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\usbcir.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.2.9200.20000"/>
+              <Less Field="File.Version" Value="6.2.9200.20772"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.2.9200.16000"/>
+              <Less Field="File.Version" Value="6.2.9200.16658"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-081" Id="00000000-0000-0000-0000-000000000024">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\Usbccgp.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="5.1.2600.4000"/>
+              <Less Field="File.Version" Value="5.1.2600.6437"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="5.2.3790.5000"/>
+              <Less Field="File.Version" Value="5.2.3790.5203"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-081" Id="00000000-0000-0000-0000-000000000025">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\Usbccgp.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.18000"/>
+              <Less Field="File.Version" Value="6.0.6002.18875"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.23000"/>
+              <Less Field="File.Version" Value="6.0.6002.23147"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-081" Id="00000000-0000-0000-0000-000000000026">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\Usbccgp.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.18000"/>
+              <Less Field="File.Version" Value="6.1.7601.18251"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.22000"/>
+              <Less Field="File.Version" Value="6.1.7601.22441"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS13-081" Id="00000000-0000-0000-0000-000000000027">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\drivers\Usbccgp.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.2.9200.16000"/>
+              <Less Field="File.Version" Value="6.2.9200.16654"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.2.9200.20000"/>
+              <Less Field="File.Version" Value="6.2.9200.20761"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS14-015" Id="00000000-0000-0000-0000-000000000028">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\win32k.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="5.1.2600.4000"/>
+              <Less Field="File.Version" Value="5.1.2600.6514"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="5.2.3790.5000"/>
+              <Less Field="File.Version" Value="5.2.3790.5296"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS15-031" Id="00000000-0000-0000-0000-000000000029">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\Schannel.dll"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="5.2.3790.5000"/>
+              <Less Field="File.Version" Value="5.2.3790.5564"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.18000"/>
+              <Less Field="File.Version" Value="6.0.6002.19332"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS15-031" Id="00000000-0000-0000-0000-00000000002a">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\Schannel.dll"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.23000"/>
+              <Less Field="File.Version" Value="6.0.6002.23640"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.18000"/>
+              <Less Field="File.Version" Value="6.1.7601.18779"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS15-031" Id="00000000-0000-0000-0000-00000000002b">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\Schannel.dll"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.22000"/>
+              <Less Field="File.Version" Value="6.1.7601.22983"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.2.9200.16000"/>
+              <Less Field="File.Version" Value="6.2.9200.17293"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS15-031" Id="00000000-0000-0000-0000-00000000002c">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\Schannel.dll"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.2.9200.20000"/>
+              <Less Field="File.Version" Value="6.2.9200.21410"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.3.9600.16000"/>
+              <Less Field="File.Version" Value="6.3.9600.17702"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS15-073" Id="00000000-0000-0000-0000-00000000002d">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\win32k.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="5.2.3790.5000"/>
+              <Less Field="File.Version" Value="5.2.3790.5667"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.18000"/>
+              <Less Field="File.Version" Value="6.0.6002.19429"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS15-073" Id="00000000-0000-0000-0000-00000000002e">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\win32k.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.23000"/>
+              <Less Field="File.Version" Value="6.0.6002.23735"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.18000"/>
+              <Less Field="File.Version" Value="6.1.7601.18906"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS15-073" Id="00000000-0000-0000-0000-00000000002f">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\win32k.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.22000"/>
+              <Less Field="File.Version" Value="6.1.7601.23109"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.2.9200.16000"/>
+              <Less Field="File.Version" Value="6.2.9200.17419"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS15-073" Id="00000000-0000-0000-0000-000000000030">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\win32k.sys"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.2.9200.20000"/>
+              <Less Field="File.Version" Value="6.2.9200.21528"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.3.9600.16000"/>
+              <Less Field="File.Version" Value="6.3.9600.17915"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS15-078" Id="00000000-0000-0000-0000-000000000031">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\Fontsub.dll"/>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.18000"/>
+              <Less Field="File.Version" Value="6.0.6002.18124"/>
+            </And>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS15-078" Id="00000000-0000-0000-0000-000000000032">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\Fontsub.dll"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.23000"/>
+              <Less Field="File.Version" Value="6.0.6002.23749"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.18000"/>
+              <Less Field="File.Version" Value="6.1.7601.18923"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS15-078" Id="00000000-0000-0000-0000-000000000033">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\Fontsub.dll"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.22000"/>
+              <Less Field="File.Version" Value="6.1.7601.23126"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.2.9200.16000"/>
+              <Less Field="File.Version" Value="6.2.9200.16453"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS15-078" Id="00000000-0000-0000-0000-000000000034">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\Fontsub.dll"/>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.3.9600.16000"/>
+              <Less Field="File.Version" Value="6.3.9600.17415"/>
+            </And>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS15-090" Id="00000000-0000-0000-0000-000000000035">
+    <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\Ntdll.dll"/>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.18000"/>
+              <Less Field="File.Version" Value="6.0.6002.19453"/>
+            </And>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS15-090" Id="00000000-0000-0000-0000-000000000036">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\Ntdll.dll"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.0.6002.23000"/>
+              <Less Field="File.Version" Value="6.0.6002.23761"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.18000"/>
+              <Less Field="File.Version" Value="6.1.7601.18923"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS15-090" Id="00000000-0000-0000-0000-000000000037">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\Ntdll.dll"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.1.7601.22000"/>
+              <Less Field="File.Version" Value="6.1.7601.23126"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.2.9200.16000"/>
+              <Less Field="File.Version" Value="6.2.9200.17438"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+    <Category Name="MS15-090" Id="00000000-0000-0000-0000-000000000038">
+      <Criteria>
+        <And>
+          <Equal Field="File.Path" Value="%SystemRoot%\System32\Ntdll.dll"/>
+          <Or>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.2.9200.20000"/>
+              <Less Field="File.Version" Value="6.2.9200.21548"/>
+            </And>
+            <And>
+              <GreaterOrEqual Field="File.Version" Value="6.3.9600.16000"/>
+              <Less Field="File.Version" Value="6.3.9600.17933"/>
+            </And>
+          </Or>
+        </And>
+      </Criteria>
+    </Category>
+  </Categories>
+</Package>

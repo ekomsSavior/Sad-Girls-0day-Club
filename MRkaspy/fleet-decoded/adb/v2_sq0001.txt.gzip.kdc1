@@ -1,0 +1,5 @@
+bankofalbania.org#?#.modal-open:style(overflow: visible)
+cineplexx.al#?#.location-choose.open > wrapper:style(visibility:hidden;)
+360grade.al#?#.widget:-abp-has(.lazyloaded)
+tej.al#?#.a-listing > li:-abp-has(.adsbygoogle)
+joqalbania.com,joq-albania.com#?#.boost-list-container > [style] > [class]:-abp-has(> a[href^="https://aa.boostapi.net"])

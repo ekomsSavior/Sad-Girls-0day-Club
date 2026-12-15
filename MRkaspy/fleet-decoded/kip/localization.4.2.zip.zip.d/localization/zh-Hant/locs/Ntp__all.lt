@@ -1,0 +1,9 @@
+addr_lab_ip = 'zh: IP-адрес'
+addr_descr_ip = 'zh: IP-адрес контроллера'
+addr_lab_port = 'zh: UDP-порт'
+addr_descr_port = 'zh: UDP-порт сетевого сервиса'
+
+col_dev_address = $ip + ':' + $port
+
+dev_lab_maxCorrection = 'Допустимая коррекция времени, сек'
+dev_descr_maxCorrection = 'Допустимое значение разовой коррекции времени, сек'

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<KeyTypes>
+	<KeyType>
+		<ID>1</ID>
+		<NameS>Path</NameS>
+	</KeyType>
+	<KeyType>
+		<ID>2</ID>
+		<NameS>FilePath</NameS>
+	</KeyType>
+	<KeyType>
+		<ID>3</ID>
+		<NameS>String</NameS>
+	</KeyType>
+	<KeyType>
+		<ID>4</ID>
+		<NameS>Numeric</NameS>
+	</KeyType>
+	<KeyType>
+		<ID>5</ID>
+		<NameS>Bool</NameS>
+	</KeyType>
+</KeyTypes>

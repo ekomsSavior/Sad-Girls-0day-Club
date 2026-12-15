@@ -1,0 +1,31 @@
+[https://products.s.kaspersky-labs.com/endpoints/keagent/3.11.0.216/english-20210728_115711/3437373733327c44454c7c31/kea_3.11.0.216_en-us.zip]
+LCID=1033
+extract_unsupported=3
+internal_version=4.0.0.0
+kscmode=6
+lang=en
+platform=2
+product=SOYUZ
+product_name=Kaspersky Endpoint Agent 3.11 (English)
+readme=https://support.kaspersky.com/help/KEA/3.11/en-US/199051.htm
+sha256=95d207ece955f3d95ecece78fc6c850b8a1f74728901ce74330b2467d77b4286
+timestamp=2021-07-29 17:40:03
+type=1
+uid=0078005d-ce35-4bba-9b11-1322d65da562
+version=3.11.0.216
+
+[https://products.s.kaspersky-labs.com/endpoints/keagent/3.11.0.216/russian-20210728_115711/3437373733377c44454c7c31/kea_3.11.0.216_ru-ru.zip]
+LCID=1049
+extract_unsupported=3
+internal_version=4.0.0.0
+kscmode=6
+lang=ru
+platform=2
+product=SOYUZ
+product_name=Kaspersky Endpoint Agent 3.11 (Русский)
+readme=https://support.kaspersky.com/help/KEA/3.11/ru-RU/199051.htm
+sha256=a7fc33c0960ed40a88fe35983667461e6d7266614203672e8dd744cdd8666458
+timestamp=2021-07-29 17:40:03
+type=1
+uid=e68e53fa-708f-4568-9cbb-65730f141b19
+version=3.11.0.216

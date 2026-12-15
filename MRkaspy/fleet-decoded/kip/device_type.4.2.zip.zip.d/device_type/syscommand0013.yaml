@@ -1,0 +1,163 @@
+# Rules for GE_SRTP, stack type 13
+
+device_type_detects:
+    - device_type_detect:
+        id: GE_SRTP_PlcClearAllMemory_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcClearAllMemory
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcClearFaultTable_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcClearFaultTable
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcClearForcedValues_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcClearForcedValues
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcClearHardwareConfiguration_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcClearHardwareConfiguration
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcClearInitialValues_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcClearInitialValues
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcClearIOFaultTable_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcClearIOFaultTable
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcClearProgramLogic_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcClearProgramLogic
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcClearSupplementalFiles_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcClearSupplementalFiles
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcCopyFile_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcCopyFile
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcReadContent_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcReadContent
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcReadFile_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcReadFile
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcShowStatus_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcShowStatus
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcWriteFile_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcWriteFile
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_SetMonitoringMode_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_SetMonitoringMode
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_SetProgrammingMode_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_SetProgrammingMode
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcWriteParametersValues_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcWriteParametersValues
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcSyncTime_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcSyncTime
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcDiagnosticBlockStart_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcDiagnosticBlockStart
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcDiagnosticBlockStop_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcDiagnosticBlockStop
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcSetPassword_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcSetPassword
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcTryLogin_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcTryLogin
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcSetOEMkey_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcSetOEMkey
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: GE_SRTP_PlcIncorrectPassword_SenderIsEngineering
+        device_type: 22
+        system_command: SrtpSysCommand_PlcIncorrectPassword
+        target: sender
+        confidence: 100

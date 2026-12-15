@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadLinks>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>6400</PatchID>
+		<SigVendorID>10433</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>Radmin_Server_3.5.2.1_RU.msi</DownloadNameS>
+		<FileNameS>Radmin_Server_3.5.2.1_RU.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Remote Administrator (Radmin) 3.x</DescrS>
+		<ID>28325</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>6401</PatchID>
+		<SigVendorID>10433</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>Radmin_Viewer_3.5.2.1_RU.msi</DownloadNameS>
+		<FileNameS>Radmin_Viewer_3.5.2.1_RU.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Radmin Viewer 3.x</DescrS>
+		<ID>28326</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+</DownloadLinks>

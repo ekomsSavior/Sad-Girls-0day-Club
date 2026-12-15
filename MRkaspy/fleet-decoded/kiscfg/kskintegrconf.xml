@@ -1,0 +1,619 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root unique_id="3097060144">
+    <customizationSupport>
+        <item>xforum</item>
+        <item>xnotgdpr</item>
+    </customizationSupport>
+    <localizationSupports>
+        <item unique_id="2932558906">
+            <localization>ar-ae</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>cs-cz</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>da-dk</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>de-de</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>el-gr</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>en</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>en-ae</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>en-au</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>en-ee</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>en-gb</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>en-hk</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>en-hr</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>en-id</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>en-il</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>en-in</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>en-lt</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>en-lv</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>en-my</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>en-th</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>en-tw</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>en-us</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>en-za</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>es-es</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>es-mx</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>es-us</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>fi-fi</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>fr-be</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>fr-ca</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>fr-fr</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>fr-ir</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>fr-za</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>hu-hu</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>it-it</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>nb-no</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>nl-nl</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>pl-pl</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>pt-br</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>pt-pt</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>pt-za</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>ro-ro</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>ru-by</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>ru-ee</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>ru-lt</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>ru-lv</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>ru-ru</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>ru-ua</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>sr-latn-rs</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>sv-se</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>th-th</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>tr-tr</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>vi-vn</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>1</localizationSupported>
+                <integrationSupported>1</integrationSupported>
+                <installSupported>1</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>zh-hans-cn</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>0</localizationSupported>
+                <integrationSupported>0</integrationSupported>
+                <installSupported>0</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>zh-hans</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>0</localizationSupported>
+                <integrationSupported>0</integrationSupported>
+                <installSupported>0</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>zh</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>0</localizationSupported>
+                <integrationSupported>0</integrationSupported>
+                <installSupported>0</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>zh-hant-tw</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>0</localizationSupported>
+                <integrationSupported>0</integrationSupported>
+                <installSupported>0</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>zh-hant</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>0</localizationSupported>
+                <integrationSupported>0</integrationSupported>
+                <installSupported>0</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>ja-jp</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>0</localizationSupported>
+                <integrationSupported>0</integrationSupported>
+                <installSupported>0</installSupported>
+            </flags>
+        </item>
+        <item unique_id="2932558906">
+            <localization>ja</localization>
+            <flags unique_id="1059373459">
+                <localizationSupported>0</localizationSupported>
+                <integrationSupported>0</integrationSupported>
+                <installSupported>0</installSupported>
+            </flags>
+        </item>
+    </localizationSupports>
+    <sutableLocalizations>
+        <item unique_id="113114151">
+            <localization>cs-CZ</localization>
+            <sutableLocalization>cs</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>da-DK</localization>
+            <sutableLocalization>da</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>el-GR</localization>
+            <sutableLocalization>el</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>en-AE</localization>
+            <sutableLocalization>en</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>en-AU</localization>
+            <sutableLocalization>en</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>en-EE</localization>
+            <sutableLocalization>en</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>en-GB</localization>
+            <sutableLocalization>en</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>en-HK</localization>
+            <sutableLocalization>en</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>en-HR</localization>
+            <sutableLocalization>en</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>en-ID</localization>
+            <sutableLocalization>en</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>en-IL</localization>
+            <sutableLocalization>en</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>en-IN</localization>
+            <sutableLocalization>en</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>en-LT</localization>
+            <sutableLocalization>en</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>en-LV</localization>
+            <sutableLocalization>en</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>en-MY</localization>
+            <sutableLocalization>en</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>en-TH</localization>
+            <sutableLocalization>en</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>en-TW</localization>
+            <sutableLocalization>en</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>en-US</localization>
+            <sutableLocalization>en</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>en-ZA</localization>
+            <sutableLocalization>en</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>es-US</localization>
+            <sutableLocalization>es-MX</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>fr-BE</localization>
+            <sutableLocalization>fr-FR</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>fr-CA</localization>
+            <sutableLocalization>fr-FR</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>fr-IR</localization>
+            <sutableLocalization>fr-FR</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>fr-ZA</localization>
+            <sutableLocalization>fr-FR</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>nb-NO</localization>
+            <sutableLocalization>nb</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>pt-ZA</localization>
+            <sutableLocalization>pt-PT</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>ru-BY</localization>
+            <sutableLocalization>ru-RU</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>ru-EE</localization>
+            <sutableLocalization>ru-RU</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>ru-LT</localization>
+            <sutableLocalization>ru-RU</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>ru-LV</localization>
+            <sutableLocalization>ru-RU</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>ru-UA</localization>
+            <sutableLocalization>ru-RU</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>sr-Latn-RS</localization>
+            <sutableLocalization>sr-Latn</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>sr-Cyrl-RS</localization>
+            <sutableLocalization>sr-Latn</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>sv-SE</localization>
+            <sutableLocalization>sv</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>th-TH</localization>
+            <sutableLocalization>th</sutableLocalization>
+        </item>
+        <item unique_id="113114151">
+            <localization>vi-VN</localization>
+            <sutableLocalization>vi</sutableLocalization>
+        </item>
+    </sutableLocalizations>
+</root>

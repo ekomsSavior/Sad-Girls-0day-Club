@@ -1,0 +1,219 @@
+# Rules for Ekra243Modbus, stack type 19
+
+device_type_detects:
+    - device_type_detect:
+        id: Ekra243Modbus_GetFileInfo_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_GetFileInfo
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_SetFileInfo_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_SetFileInfo
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_GetDirectoryInfo_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_GetDirectoryInfo
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_ReadSystemMemory_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_ReadSystemMemory
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_WriteSystemMemory_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_WriteSystemMemory
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_IndicationTestModeOn_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_IndicationTestModeOn
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_StartUsersManagement_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_StartUsersManagement
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_ApplyChanges_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_ApplyChanges
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_DropChanges_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_DropChanges
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_GetCountOfPermissions_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_GetCountOfPermissions
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_GetPermissionByIndex_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_GetPermissionByIndex
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_GetCountOfGroups_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_GetCountOfGroups
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_GetGroupByIndex_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_GetGroupByIndex
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_CreateGroup_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_CreateGroup
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_DeleteGroup_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_DeleteGroup
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_RenameGroup_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_RenameGroup
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_AddPermissionToGroup_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_AddPermissionToGroup
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_RemovePermissionFromGroup_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_RemovePermissionFromGroup
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_GetCountOfUsers_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_GetCountOfUsers
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_ReadUser_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_ReadUser
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_CreateUser_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_CreateUser
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_DeleteUser_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_DeleteUser
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_RenameUser_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_RenameUser
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_ChangePassword_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_ChangePassword
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_AddUserToGroup_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_AddUserToGroup
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_RemoveUserFromGroup_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_RemoveUserFromGroup
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_GetCountOfPermissionsOfGroup_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_GetCountOfPermissionsOfGroup
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_GetPermissionOfGroupByIndex_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_GetPermissionOfGroupByIndex
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_GetCountOfUsersOfGroup_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_GetCountOfUsersOfGroup
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_GetUserOfGroupByIndex_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_GetUserOfGroupByIndex
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Ekra243Modbus_ReadPassword_SenderIsEngineering
+        device_type: 22
+        system_command: Ekra243SysCommand_ReadPassword
+        target: sender
+        confidence: 100

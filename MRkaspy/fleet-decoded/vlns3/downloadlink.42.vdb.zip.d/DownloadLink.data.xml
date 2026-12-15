@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadLinks>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Sublime HQ Pty Ltd                                          </VendorS>
+		<PatchID>8732</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Sublime Text 3                                              </ProductS>
+		<DownloadNameS>Sublime%20Text%20Build%203207%20Setup.exe</DownloadNameS>
+		<FileNameS>Sublime%20Text%20Build%203207%20Setup.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS>Sublime Text 3 Setup                                        </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Sublime Text 3.x</DescrS>
+		<ID>42306</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Sublime HQ Pty Ltd                                          </VendorS>
+		<PatchID>8733</PatchID>
+		<SigVendorID>15888</SigVendorID>
+		<ProductS>Sublime Text 3                                              </ProductS>
+		<DownloadNameS>Sublime%20Text%20Build%203207%20x64%20Setup.exe</DownloadNameS>
+		<FileNameS>Sublime%20Text%20Build%203207%20x64%20Setup.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS>Sublime Text 3 Setup                                        </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Sublime Text 3.x x64</DescrS>
+		<ID>42307</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+</DownloadLinks>

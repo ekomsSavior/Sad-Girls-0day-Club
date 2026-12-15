@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Vendors>
+	<Vendor>
+		<NameS>GlavSoft LLC.</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>13447</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Splashtop Inc.</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>13448</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>IrfanView</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>13477</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Far Manager</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>13868</ID>
+	</Vendor>
+</Vendors>

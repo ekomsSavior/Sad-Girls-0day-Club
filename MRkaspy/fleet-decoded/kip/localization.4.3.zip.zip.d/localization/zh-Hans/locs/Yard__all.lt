@@ -1,0 +1,41 @@
+addr_lab_ip = 'IP 地址'
+addr_descr_ip = '控制器 IP 地址'
+addr_lab_port = '接收方 UDP 端口'
+addr_descr_port = '数据接收方网络服务 UDP 端口'
+addr_lab_port2 = '传输 UDP 端口'
+addr_descr_port2 = '数据传输网络服务 UDP 端口'
+col_dev_address = $ip + ':' + $port
+
+tag_lab_datatype = '数据类型'
+tag_descr_datatype = '数据类型'
+tag_lab_identifier = 'YARD ID'
+tag_descr_identifier = 'YARD 标记 ID'
+tag_lab_type = '消息类型'
+tag_descr_type = '消息类型'
+tag_lab_offset = '偏移量（位）'
+tag_descr_offset = '位偏移量'
+tag_lab_size = '大小（位）'
+tag_descr_size = '大小（以位为单位）'
+tag_lab_address = '地址'
+tag_descr_address = '地址'
+
+tag_val_type_Order = '顺序'
+tag_val_type_Status = '状态'
+
+col_tag_type = $type
+col_tag_value = $value
+col_tag_address = $type + ': 0x' + $address + ':' + $offset + ':' + $size
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+
+tag_addr_fmt_address = '04X'
+
+tag_val_datatype_Uint8  = 'unsigned int8'
+
+col_descr_ts                    = ''
+col_descr_ts_status             = ''
+col_descr_data_status           = ''
+col_descr_initiator             = ''
+col_descr_cause_of_transmission = ''
+
+st_ValueType_Uint8 = 'unsigned int8'
+

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Vendors>
+	<Vendor>
+		<NameS>Famatech</NameS>
+		<Flag>10</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>10433</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>LogMeIn, Inc.</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>10725</ID>
+	</Vendor>
+</Vendors>

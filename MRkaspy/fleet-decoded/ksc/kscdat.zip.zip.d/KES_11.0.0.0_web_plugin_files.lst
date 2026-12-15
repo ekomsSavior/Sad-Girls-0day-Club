@@ -1,0 +1,929 @@
+[https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.1.0.6225/multilanguage-INT-6.0.0.6225/59c14768fed3e256d2685728e9bef145/keswin_plugin_14.1.0.6225.zip]
+LCID=2052,1028,1033,1036,1031,1040,1041,1087,1042,1045,1046,1049,1034,2058,1055
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=zh-hans,zh-hant,en,fr,de,it,ja,kk,ko,pl,pt-br,ru,es,es-mx,tr
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows 14.1.0
+product_name_1028=Kaspersky Endpoint Security for Windows 14.1.0
+product_name_1031=Kaspersky Endpoint Security für Windows 14.1.0
+product_name_1033=Kaspersky Endpoint Security for Windows 14.1.0
+product_name_1034=Kaspersky Endpoint Security para Windows 14.1.0
+product_name_1036=Kaspersky Endpoint Security for Windows 14.1.0
+product_name_1040=Kaspersky Endpoint Security for Windows 14.1.0
+product_name_1041=Kaspersky Endpoint Security for Windows 14.1.0
+product_name_1042=Kaspersky Endpoint Security for Windows 14.1.0
+product_name_1045=Kaspersky Endpoint Security for Windows 14.1.0
+product_name_1046=Kaspersky Endpoint Security for Windows 14.1.0
+product_name_1049=Kaspersky Endpoint Security для Windows 14.1.0
+product_name_1055=Kaspersky Endpoint Security for Windows 14.1.0
+product_name_1087=Kaspersky Endpoint Security for Windows 14.1.0
+product_name_2052=Kaspersky Endpoint Security for Windows 14.1.0
+product_name_2058=Kaspersky Endpoint Security para Windows 14.1.0
+readme=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.1.0.6225/multilanguage-INT-6.0.0.6225/english-INT/7aa633f9976d840b8a8ff728b9cb6b65/Release_notes_kes_en.txt
+readme_1028=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.1.0.6225/multilanguage-INT-6.0.0.6225/chinese_traditional-INT/5ec29bad390e2fea2e835c38dd05b7b5/Release_notes_kes_zh-Hant.txt
+readme_1031=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.1.0.6225/multilanguage-INT-6.0.0.6225/german-INT/08404b166579666f3ae98a464d812f75/Release_notes_kes_de.txt
+readme_1033=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.1.0.6225/multilanguage-INT-6.0.0.6225/english-INT/7aa633f9976d840b8a8ff728b9cb6b65/Release_notes_kes_en.txt
+readme_1034=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.1.0.6225/multilanguage-INT-6.0.0.6225/spanish-INT/08c4c669bec0adac9a3468af984edf77/Release_notes_kes_es.txt
+readme_1036=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.1.0.6225/multilanguage-INT-6.0.0.6225/french-INT/33b66a6aa3b0c1f01752478c0d5e1505/Release_notes_kes_fr.txt
+readme_1040=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.1.0.6225/multilanguage-INT-6.0.0.6225/italian-INT/84e2bd5b21d94711e4bfe8ab35d5e315/Release_notes_kes_it.txt
+readme_1041=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.1.0.6225/multilanguage-INT-6.0.0.6225/japanese-INT/df497e38352d838d642628d2e7078fd5/Release_notes_kes_ja.txt
+readme_1042=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.1.0.6225/multilanguage-INT-6.0.0.6225/korean-INT/f213420969bc49703c783206f41ac1a5/Release_notes_kes_ko.txt
+readme_1045=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.1.0.6225/multilanguage-INT-6.0.0.6225/polish-INT/454b2240e210c8ba104c7409fd7241c5/Release_notes_kes_pl.txt
+readme_1046=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.1.0.6225/multilanguage-INT-6.0.0.6225/portuguese-BR/394ec7e181d5c5b6ff4fa91c2d98d505/Release_notes_kes_pt-BR.txt
+readme_1049=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.1.0.6225/multilanguage-INT-6.0.0.6225/russian-INT/501dc282330e8b01fdd92dcc880e52f5/Release_notes_kes_ru.txt
+readme_1055=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.1.0.6225/multilanguage-INT-6.0.0.6225/turkish-INT/34d5b8e8f0a53585a99d16d6b494f3e5/Release_notes_kes_tr.txt
+readme_1087=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.1.0.6225/multilanguage-INT-6.0.0.6225/kazakh-INT/7023041b040913953f480b732df29765/Release_notes_kes_kk.txt
+readme_2052=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.1.0.6225/multilanguage-INT-6.0.0.6225/chinese_simplified-INT/536fa94e1c63867a3b32f40820947b57/Release_notes_kes_zh-Hans.txt
+readme_2058=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.1.0.6225/multilanguage-INT-6.0.0.6225/spanish-MX/fdee967e0ed6031ba097f09024573157/Release_notes_kes_es-MX.txt
+sha256=83ffdb23db5fc2676e385d216ca1abff86b379cb67a651c5879c56f02ce7c7e5
+timestamp=2026-07-31 15:10:03
+type=16
+uid=59c14768-fed3-e256-d268-5728e9bef145
+version=14.1.0.6225
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/arabic-21.22.7.466.0.177.0/313030333935307c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1025
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=ar-sa
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/arabic-21.22.7.466.0.177.0/313030333935357c44454c7c4e554c4c/Release_notes_kes_ar.txt
+sha256=2a2147ccd78bb9f00638c0fc9b662c10fb404bd4e250004530fc5a1cddf146d3
+timestamp=2025-07-22 12:48:16
+type=16
+uid=243de133-b9f2-8011-b16b-13590eb2bc4b
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/chinese_simplified-21.22.7.466.0.203.0/313030343834327c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=2052
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=zh-hans
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/chinese_simplified-21.22.7.466.0.203.0/313030343834377c44454c7c4e554c4c/Release_notes_kes_zh-Hans.txt
+sha256=df522c45afce54aedd97eeca46d059f0d35441b8012230d6f107dc07e8e8cb7d
+timestamp=2025-07-22 12:48:16
+type=16
+uid=d412d1ca-dc1a-8cc7-fed4-8bb12782f0f5
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/chinese_traditional-21.22.7.466.0.209.0/313030333134327c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1028
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=zh-hant
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/chinese_traditional-21.22.7.466.0.209.0/313030333134377c44454c7c4e554c4c/Release_notes_kes_zh-Hant.txt
+sha256=370e36fe847072ce3c4b8183b8255c5d0d20b5f59d8952c3e1212213a1f64ba0
+timestamp=2025-07-22 12:48:16
+type=16
+uid=e5d53982-1608-ecb3-e9bf-f1a992909938
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/czech-21.22.7.466.0.178.0/313030333531327c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1029
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=cs
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security pro systém Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/czech-21.22.7.466.0.178.0/313030333531377c44454c7c4e554c4c/Release_notes_kes_cs.txt
+sha256=5c3b1b9f158edb85e34cb29b9df37f4d936afa998338c9436b0c4dce80e2d699
+timestamp=2025-07-22 12:48:16
+type=16
+uid=9585f1a4-7b8d-afdc-ba4b-10f093059067
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/dutch-21.22.7.466.0.195.0/313030313932357c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1043
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=nl
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security voor Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/dutch-21.22.7.466.0.195.0/313030313933307c44454c7c4e554c4c/Release_notes_kes_nl.txt
+sha256=8aa241fa0156050f7169661914b020c33b69f283dfdea872811a831ef6711ebb
+timestamp=2025-07-22 12:48:16
+type=16
+uid=960f13f1-af95-37fa-b870-cecd3ca66192
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/english-21.22.7.466.0.182.0/313030313634357c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1033
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=en
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/english-21.22.7.466.0.182.0/313030313635317c44454c7c4e554c4c/Release_notes_kes_en.txt
+sha256=adc6d3c5a370281df464dc114867667a500ad806590a80d331285a57423ef629
+timestamp=2025-07-22 12:48:16
+type=16
+uid=76484daa-90bf-78c2-76d4-b76be05ff2c4
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/french-21.22.7.466.0.187.0/313030343137327c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1036
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=fr
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/french-21.22.7.466.0.187.0/313030343137377c44454c7c4e554c4c/Release_notes_kes_fr.txt
+sha256=d5f19df0f7a66849f882afdc57d7d8c39ccc1f64fb0e631f3ca539cc44f8b567
+timestamp=2025-07-22 12:48:16
+type=16
+uid=108dd762-cd14-cf2e-c9bd-9126806d5f91
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/german-21.22.7.466.0.180.0/313030323138397c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1031
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=de
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security für Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/german-21.22.7.466.0.180.0/313030323139347c44454c7c4e554c4c/Release_notes_kes_de.txt
+sha256=d02137eaf39b154e7759a594c4948de6e73bfb154b0dfffa1003e1e64449ee4e
+timestamp=2025-07-22 12:48:16
+type=16
+uid=40babe19-8344-12da-ace0-34b52478842c
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/hungarian-21.22.7.466.0.188.0/313030313734377c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1038
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=hu
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/hungarian-21.22.7.466.0.188.0/313030313735327c44454c7c4e554c4c/Release_notes_kes_hu.txt
+sha256=cf8e0fc2e0e919d8eb2f2816e0fb407b5712f8783140ddba21e1a9a31844b7dc
+timestamp=2025-07-22 12:48:16
+type=16
+uid=ae17e93f-a46c-577d-ac68-a1a1cdc0b33b
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/italian-21.22.7.466.0.190.0/313030353134337c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1040
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=it
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/italian-21.22.7.466.0.190.0/313030353134387c44454c7c4e554c4c/Release_notes_kes_it.txt
+sha256=baa6c0c505e853adaeaae1f886b37a44c1feeace537f6010ad2a7713d92382fa
+timestamp=2025-07-22 12:48:16
+type=16
+uid=f3258505-2bb1-a131-5ce5-6b73bdbe4556
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/japanese-21.22.7.466.0.192.0/313030373038307c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1041
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=ja
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/japanese-21.22.7.466.0.192.0/313030373038357c44454c7c4e554c4c/Release_notes_kes_ja.txt
+sha256=b08d6d8d71e77560b3e877590247e7d81bc14088545df2ec45ef4162dfeaf8b1
+timestamp=2025-07-22 12:48:16
+type=16
+uid=1d726f84-1362-2a45-e458-c5a96af3fce0
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/kazakh-21.22.7.466.0.193.0/313030353939377c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1087
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=kk
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/kazakh-21.22.7.466.0.193.0/313030363030327c44454c7c4e554c4c/Release_notes_kes_kk.txt
+sha256=2785b48fad4ace1fe18df40aa1cf164b4fa28eceac5541baecb65d15137d1bb4
+timestamp=2025-07-22 12:48:16
+type=16
+uid=2d7c1317-6812-6a80-f58d-c17961f98825
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/korean-21.22.7.466.0.194.0/313030333730337c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1042
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=ko
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/korean-21.22.7.466.0.194.0/313030333730387c44454c7c4e554c4c/Release_notes_kes_ko.txt
+sha256=1b5b6841d0e2292fbcd0ed48578abad5156881d922c71449e392e00dd88f5501
+timestamp=2025-07-22 12:48:16
+type=16
+uid=5a434789-ab5f-45a2-7726-4c48aaba2701
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/polish-21.22.7.466.0.196.0/313030323733307c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1045
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=pl
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/polish-21.22.7.466.0.196.0/313030323733357c44454c7c4e554c4c/Release_notes_kes_pl.txt
+sha256=c4710aafae8ee467846839cc7c0eec6f938dddf4324a6dae050b3b8e2a3c95b4
+timestamp=2025-07-22 12:48:16
+type=16
+uid=6cdc4b65-408c-fdeb-8064-c79ce0accd2d
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/portuguese-21.22.7.466.0.197.0/313030323934307c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=2070
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=pt
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/portuguese-21.22.7.466.0.197.0/313030323934357c44454c7c4e554c4c/Release_notes_kes_pt.txt
+sha256=6fe5489624273b1eb5eedebb5b5d09b18405e64c6ee882b6ec51959a0d1628c3
+timestamp=2025-07-22 12:48:16
+type=16
+uid=7922f10d-3e66-18fe-5237-9438b9bdd272
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/portuguese-21.22.7.466.0.199.0/313030363234387c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1046
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=pt-br
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/portuguese-21.22.7.466.0.199.0/313030363235337c44454c7c4e554c4c/Release_notes_kes_pt-BR.txt
+sha256=0b138e42bf5d45d0c44bef5f5adc4efc17104c65d5f69da7fade523a200db726
+timestamp=2025-07-22 12:48:16
+type=16
+uid=37b42197-9a5c-d010-02d1-9ecb8fd10c24
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/romanian-21.22.7.466.0.200.0/313030353435387c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1048
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=ro
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/romanian-21.22.7.466.0.200.0/313030353436337c44454c7c4e554c4c/Release_notes_kes_ro.txt
+sha256=f5eb28cbfbaa0e1effc25b068304219f5f1b04598ac86837990437459dd3b6de
+timestamp=2025-07-22 12:48:16
+type=16
+uid=3b9b5442-f3bf-c7da-c382-45ea89e261fd
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/russian-21.22.7.466.0.6.0/313030313030367c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1049
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=ru
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security для Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/russian-21.22.7.466.0.6.0/313030313031327c44454c7c4e554c4c/Release_notes_kes_ru.txt
+sha256=81dab65c71f76e357a8fc95f04ad0617855be0144365363788c7685cdaa55c09
+timestamp=2025-07-22 12:48:16
+type=16
+uid=de7497a4-6d3c-2e01-2f4b-1a8b92ee04d6
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/spanish-21.22.7.466.0.183.0/313030353730397c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1034
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=es
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security para Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/spanish-21.22.7.466.0.183.0/313030353731347c44454c7c4e554c4c/Release_notes_kes_es.txt
+sha256=4ecfe2550fb92fc925c394afbece3154d9ab9cf1dbf4067386e28a718327fca7
+timestamp=2025-07-22 12:48:16
+type=16
+uid=368cc837-2542-6187-bc61-db18cc49020a
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/spanish-MX-21.22.7.466.0.542.0/dd4d3c5c61c30b0da1a244b949b8c93e/keswin_web_plugin_12.10.0.466.zip]
+LCID=2058
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=es-mx
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security para Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/spanish-MX-21.22.7.466.0.542.0/c973808af476e8af37b968cf98236fba/Release_notes_kes_es-MX.txt
+sha256=c88269ef38145ca800e240513917ab3fc4f8169fef153f6389092a6089a16f80
+timestamp=2025-09-01 15:54:09
+type=16
+uid=dd4d3c5c-61c3-0b0d-a1a2-44b949b8c93e
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/turkish-21.22.7.466.0.201.0/313030363733327c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1055
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=tr
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/turkish-21.22.7.466.0.201.0/313030363733377c44454c7c4e554c4c/Release_notes_kes_tr.txt
+sha256=12fde6e248bb27d63072b5223c3612af6594cf45d85b6f2386ffa194d79129a0
+timestamp=2025-07-22 12:48:16
+type=16
+uid=dac77dce-be44-4569-1bea-25e75b915650
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/vietnamese-21.22.7.466.0.202.0/313030343532337c44454c7c4e554c4c/keswin_web_plugin_12.10.0.466.zip]
+LCID=1066
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=vi
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security cho Windows (12.10.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.10.0.466/vietnamese-21.22.7.466.0.202.0/313030343532387c44454c7c4e554c4c/Release_notes_kes_vi.txt
+sha256=84a65b5b205831b8dc76b4240f6e377387de19e1798f791f464ea355acc0fede
+timestamp=2025-07-22 12:48:16
+type=16
+uid=ca35cd25-f123-f0fa-beed-6ae24d213415
+version=12.10.0.466
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.2004/multilanguage-INT-3.0.1.2004/36e267c072fc14bffb2fcbe9a61e521f/keswin_web_plugin_12.11.0.2004.zip]
+LCID=2052,1028,1033,1036,1031,1040,1041,1087,1042,1045,1046,1049,1034,2058,1055
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=zh-hans,zh-hant,en,fr,de,it,ja,kk,ko,pl,pt-br,ru,es,es-mx,tr
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1028=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1031=Kaspersky Endpoint Security für Windows 12.11.0
+product_name_1033=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1034=Kaspersky Endpoint Security para Windows 12.11.0
+product_name_1036=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1040=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1041=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1042=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1045=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1046=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1049=Kaspersky Endpoint Security для Windows 12.11.0
+product_name_1055=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1087=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_2052=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_2058=Kaspersky Endpoint Security para Windows 12.11.0
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.2004/multilanguage-INT-3.0.1.2004/english-INT/64cf6bf86cab428ab3e0fe8bd96d21db/Release_notes_kes_en.txt
+readme_1028=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.2004/multilanguage-INT-3.0.1.2004/chinese_traditional-INT/98f9f9222f654ddc903a7ca3ab89c147/Release_notes_kes_zh-Hant.txt
+readme_1031=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.2004/multilanguage-INT-3.0.1.2004/german-INT/b32f5be8c35a4398a871acbe8d66b64e/Release_notes_kes_de.txt
+readme_1033=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.2004/multilanguage-INT-3.0.1.2004/english-INT/64cf6bf86cab428ab3e0fe8bd96d21db/Release_notes_kes_en.txt
+readme_1034=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.2004/multilanguage-INT-3.0.1.2004/spanish-INT/2b9da95c152a4197bab89456f7c98d70/Release_notes_kes_es.txt
+readme_1036=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.2004/multilanguage-INT-3.0.1.2004/french-INT/1ad4a94142fa4090a41b57e10d4e5804/Release_notes_kes_fr.txt
+readme_1040=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.2004/multilanguage-INT-3.0.1.2004/italian-INT/ddaa90068038485abb0dfaa6c4e9d5f5/Release_notes_kes_it.txt
+readme_1041=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.2004/multilanguage-INT-3.0.1.2004/japanese-INT/303b973434b141b0ac6ba53efe9b614f/Release_notes_kes_ja.txt
+readme_1042=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.2004/multilanguage-INT-3.0.1.2004/korean-INT/aab7f062fb7e4f4888faf5d052e95157/Release_notes_kes_ko.txt
+readme_1045=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.2004/multilanguage-INT-3.0.1.2004/polish-INT/d3c11857f6784a47b7774dfe5e219e28/Release_notes_kes_pl.txt
+readme_1046=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.2004/multilanguage-INT-3.0.1.2004/portuguese-BR/157d002dd1a44690849acd5aff3af57d/Release_notes_kes_pt-BR.txt
+readme_1049=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.2004/multilanguage-INT-3.0.1.2004/russian-INT/845139d418914b68a0ad17c04d44737d/Release_notes_kes_ru.txt
+readme_1055=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.2004/multilanguage-INT-3.0.1.2004/turkish-INT/b903b2321f2047ebbec053bc3aa2541d/Release_notes_kes_tr.txt
+readme_1087=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.2004/multilanguage-INT-3.0.1.2004/kazakh-INT/fa2043da806d49d7a86152c2a3ca5923/Release_notes_kes_kk.txt
+readme_2052=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.2004/multilanguage-INT-3.0.1.2004/chinese_simplified-INT/867fb79b9ddb4a699c4abb935b86d005/Release_notes_kes_zh-Hans.txt
+readme_2058=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.2004/multilanguage-INT-3.0.1.2004/spanish-MX/199ffbecc0ad496692c80ab1c176f902/Release_notes_kes_es-MX.txt
+sha256=87a966135cdcc7e8b284a6a7ff956f57ffc1deca68263b3e8c1995de01518321
+timestamp=2025-11-11 11:54:06
+type=16
+uid=36e267c0-72fc-14bf-fb2f-cbe9a61e521f
+version=12.11.0.2004
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.7001/multilanguage-INT-3.0.6.7001/71fdf1ba53ee8f3b350e062715fe4e64/keswin_web_plugin_12.11.0.7001.zip]
+LCID=2052,1028,1033,1036,1031,1040,1041,1087,1042,1045,1046,1049,1034,2058,1055
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=zh-hans,zh-hant,en,fr,de,it,ja,kk,ko,pl,pt-br,ru,es,es-mx,tr
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1028=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1031=Kaspersky Endpoint Security für Windows 12.11.0
+product_name_1033=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1034=Kaspersky Endpoint Security para Windows 12.11.0
+product_name_1036=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1040=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1041=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1042=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1045=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1046=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1049=Kaspersky Endpoint Security для Windows 12.11.0
+product_name_1055=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_1087=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_2052=Kaspersky Endpoint Security for Windows 12.11.0
+product_name_2058=Kaspersky Endpoint Security para Windows 12.11.0
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.7001/multilanguage-INT-3.0.6.7001/english-INT/890bb27f9893bf124ee1aeae4a1f6222/Release_notes_kes_en.txt
+readme_1028=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.7001/multilanguage-INT-3.0.6.7001/chinese_traditional-INT/ac397cdc8c56a7f1efa2e598a8573b20/Release_notes_kes_zh-Hant.txt
+readme_1031=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.7001/multilanguage-INT-3.0.6.7001/german-INT/2eced4ce8f742fb71bdd3c62054a4eff/Release_notes_kes_de.txt
+readme_1033=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.7001/multilanguage-INT-3.0.6.7001/english-INT/890bb27f9893bf124ee1aeae4a1f6222/Release_notes_kes_en.txt
+readme_1034=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.7001/multilanguage-INT-3.0.6.7001/spanish-INT/e2f4f7f63d15e62c7926a93965127bb2/Release_notes_kes_es.txt
+readme_1036=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.7001/multilanguage-INT-3.0.6.7001/french-INT/928855bdaa37d79eddd52e38d078dec7/Release_notes_kes_fr.txt
+readme_1040=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.7001/multilanguage-INT-3.0.6.7001/italian-INT/f7f1545b646b107fda8ae682acb78dce/Release_notes_kes_it.txt
+readme_1041=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.7001/multilanguage-INT-3.0.6.7001/japanese-INT/15bc29f6c02e77259eb66873343c7a79/Release_notes_kes_ja.txt
+readme_1042=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.7001/multilanguage-INT-3.0.6.7001/korean-INT/87c914088433aca80c402b5411fc23f6/Release_notes_kes_ko.txt
+readme_1045=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.7001/multilanguage-INT-3.0.6.7001/polish-INT/71c3d24a6828cbbc05dc036fff9f36da/Release_notes_kes_pl.txt
+readme_1046=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.7001/multilanguage-INT-3.0.6.7001/portuguese-BR/db643f42973f54e083f5588daa7dac7c/Release_notes_kes_pt-BR.txt
+readme_1049=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.7001/multilanguage-INT-3.0.6.7001/russian-INT/9b07d9553cc655f0398fe902af33d0ca/Release_notes_kes_ru.txt
+readme_1055=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.7001/multilanguage-INT-3.0.6.7001/turkish-INT/0a26035925ef283d139bb53c6e46f2fc/Release_notes_kes_tr.txt
+readme_1087=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.7001/multilanguage-INT-3.0.6.7001/kazakh-INT/b1b27652f16b3cf7475f2d12ffabb885/Release_notes_kes_kk.txt
+readme_2052=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.7001/multilanguage-INT-3.0.6.7001/chinese_simplified-INT/34338601764a6aff6378c9be2fcf9572/Release_notes_kes_zh-Hans.txt
+readme_2058=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.11.0.7001/multilanguage-INT-3.0.6.7001/spanish-MX/2d1b0f1fff62f183dfcb299f4b15bdca/Release_notes_kes_es-MX.txt
+sha256=e031f26b265c3d65f676bf1d4378311e87019d39a1610d23cfc0fb7a62f60d5a
+timestamp=2026-01-21 14:37:10
+type=16
+uid=71fdf1ba-53ee-8f3b-350e-062715fe4e64
+version=12.11.0.7001
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2141/multilanguage-INT-4.0.0.2141/a4f53b1c0b34232719c8dc5cf239a980/keswin_web_plugin_12.12.0.2141.zip]
+LCID=2052,1028,1033,1036,1031,1040,1041,1087,1042,1045,1046,1049,1034,2058,1055
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=zh-hans,zh-hant,en,fr,de,it,ja,kk,ko,pl,pt-br,ru,es,es-mx,tr
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1028=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1031=Kaspersky Endpoint Security für Windows 12.12.0
+product_name_1033=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1034=Kaspersky Endpoint Security para Windows 12.12.0
+product_name_1036=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1040=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1041=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1042=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1045=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1046=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1049=Kaspersky Endpoint Security для Windows 12.12.0
+product_name_1055=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1087=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_2052=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_2058=Kaspersky Endpoint Security para Windows 12.12.0
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2141/multilanguage-INT-4.0.0.2141/english-INT/b4ca09b38ab0ee469e2098854772ae12/Release_notes_kes_en.txt
+readme_1028=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2141/multilanguage-INT-4.0.0.2141/chinese_traditional-INT/f01710c7d520ec31b3e200f2020948aa/Release_notes_kes_zh-Hant.txt
+readme_1031=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2141/multilanguage-INT-4.0.0.2141/german-INT/99358f95c98640efbed77245e1341cfd/Release_notes_kes_de.txt
+readme_1033=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2141/multilanguage-INT-4.0.0.2141/english-INT/b4ca09b38ab0ee469e2098854772ae12/Release_notes_kes_en.txt
+readme_1034=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2141/multilanguage-INT-4.0.0.2141/spanish-INT/321e1bcb84b3e7d7c6483c97896823e4/Release_notes_kes_es.txt
+readme_1036=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2141/multilanguage-INT-4.0.0.2141/french-INT/2a0d504e93a4b53413769dd07f334c72/Release_notes_kes_fr.txt
+readme_1040=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2141/multilanguage-INT-4.0.0.2141/italian-INT/5c8f1ba58cdff56d6f3ec8512dca411f/Release_notes_kes_it.txt
+readme_1041=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2141/multilanguage-INT-4.0.0.2141/japanese-INT/1883c4758afbf8248a1d0ed15ac0abf5/Release_notes_kes_ja.txt
+readme_1042=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2141/multilanguage-INT-4.0.0.2141/korean-INT/760e9e69190cf5cc06afe2c0cf3b5bea/Release_notes_kes_ko.txt
+readme_1045=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2141/multilanguage-INT-4.0.0.2141/polish-INT/ee7ebc3fe65f42bc3dc21464cd1980fb/Release_notes_kes_pl.txt
+readme_1046=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2141/multilanguage-INT-4.0.0.2141/portuguese-BR/29923272f0cf91935eb827d9e47407a7/Release_notes_kes_pt-BR.txt
+readme_1049=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2141/multilanguage-INT-4.0.0.2141/russian-INT/8802aa4aacaea569ea2bf1c014ef1367/Release_notes_kes_ru.txt
+readme_1055=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2141/multilanguage-INT-4.0.0.2141/turkish-INT/8905a84421f1aac4216e1f5c3060c037/Release_notes_kes_tr.txt
+readme_1087=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2141/multilanguage-INT-4.0.0.2141/kazakh-INT/38547a2c66187630030e9e6c1d17c3fb/Release_notes_kes_kk.txt
+readme_2052=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2141/multilanguage-INT-4.0.0.2141/chinese_simplified-INT/40def773b82e71a0c44397b3b3e75834/Release_notes_kes_zh-Hans.txt
+readme_2058=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2141/multilanguage-INT-4.0.0.2141/spanish-MX/85d7efffa1ff8b6df1461ef168686f03/Release_notes_kes_es-MX.txt
+sha256=f1f5d0736b7abaac61810cd634d89478d2ed8ce645b37c7dbb953caa849e778c
+timestamp=2026-01-28 15:14:18
+type=16
+uid=a4f53b1c-0b34-2327-19c8-dc5cf239a980
+version=12.12.0.2141
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2161/multilanguage-INT-4.0.0.2161.2/87b871b37cfa0daf685ffdc8cbcafdc9/keswin_web_plugin_12.12.0.2161.zip]
+LCID=2052,1028,1033,1036,1031,1040,1041,1087,1042,1045,1046,1049,1034,2058,1055
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=zh-hans,zh-hant,en,fr,de,it,ja,kk,ko,pl,pt-br,ru,es,es-mx,tr
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1028=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1031=Kaspersky Endpoint Security für Windows 12.12.0
+product_name_1033=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1034=Kaspersky Endpoint Security para Windows 12.12.0
+product_name_1036=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1040=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1041=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1042=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1045=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1046=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1049=Kaspersky Endpoint Security для Windows 12.12.0
+product_name_1055=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_1087=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_2052=Kaspersky Endpoint Security for Windows 12.12.0
+product_name_2058=Kaspersky Endpoint Security para Windows 12.12.0
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2161/multilanguage-INT-4.0.0.2161.2/english-INT/987cb7b7ae18814fc487fdc8cbcafdc9/Release_notes_kes_en.txt
+readme_1028=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2161/multilanguage-INT-4.0.0.2161.2/chinese_traditional-INT/1091e1a25a43a975fb44fdc8cbcafdc9/Release_notes_kes_zh-Hant.txt
+readme_1031=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2161/multilanguage-INT-4.0.0.2161.2/german-INT/ac4c548127d1489815bafdc8cbcafdc9/Release_notes_kes_de.txt
+readme_1033=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2161/multilanguage-INT-4.0.0.2161.2/english-INT/987cb7b7ae18814fc487fdc8cbcafdc9/Release_notes_kes_en.txt
+readme_1034=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2161/multilanguage-INT-4.0.0.2161.2/spanish-INT/3792219f0e1ea174cf60fdc8cbcafdc9/Release_notes_kes_es.txt
+readme_1036=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2161/multilanguage-INT-4.0.0.2161.2/french-INT/c5bae9d363798332f9befdc8cbcafdc9/Release_notes_kes_fr.txt
+readme_1040=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2161/multilanguage-INT-4.0.0.2161.2/italian-INT/cfa191005e1eccb288e9fdc8cbcafdc9/Release_notes_kes_it.txt
+readme_1041=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2161/multilanguage-INT-4.0.0.2161.2/japanese-INT/c6521fc60fb1f628df9bfdc8cbcafdc9/Release_notes_kes_ja.txt
+readme_1042=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2161/multilanguage-INT-4.0.0.2161.2/korean-INT/63f3431b948146aa1019fdc8cbcafdc9/Release_notes_kes_ko.txt
+readme_1045=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2161/multilanguage-INT-4.0.0.2161.2/polish-INT/4e67f45c22b9737469f9fdc8cbcafdc9/Release_notes_kes_pl.txt
+readme_1046=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2161/multilanguage-INT-4.0.0.2161.2/portuguese-BR/d03c28bad929b3027fbcfdc8cbcafdc9/Release_notes_kes_pt-BR.txt
+readme_1049=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2161/multilanguage-INT-4.0.0.2161.2/russian-INT/8db0046223f3f27687d0fdc8cbcafdc9/Release_notes_kes_ru.txt
+readme_1055=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2161/multilanguage-INT-4.0.0.2161.2/turkish-INT/0e5db188f85e7026143efdc8cbcafdc9/Release_notes_kes_tr.txt
+readme_1087=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2161/multilanguage-INT-4.0.0.2161.2/kazakh-INT/37be4accb068a35b20a0fdc8cbcafdc9/Release_notes_kes_kk.txt
+readme_2052=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2161/multilanguage-INT-4.0.0.2161.2/chinese_simplified-INT/f10b4df0269ba967323ffdc8cbcafdc9/Release_notes_kes_zh-Hans.txt
+readme_2058=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.12.0.2161/multilanguage-INT-4.0.0.2161.2/spanish-MX/9a398713de68a5bf7161fdc8cbcafdc9/Release_notes_kes_es-MX.txt
+sha256=1305e32c5548b12859de833fb0ded1a4b0c1ccbd9a75024336747dd4ad6d0af6
+timestamp=2026-03-03 13:20:52
+type=16
+uid=87b871b3-7cfa-0daf-685f-fdc8cbcafdc9
+version=12.12.0.2161
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/arabic-21.21.7.384.0.144.0/3938373735377c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1025
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=ar-sa
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/arabic-21.21.7.384.0.144.0/3938373736327c44454c7c4e554c4c/Release_notes_kes_ar.txt
+sha256=3d09326450d2d78f6d6e3bcc33481bc585f2daf0d7edd80c0e002717087d4956
+timestamp=2025-04-22 23:56:59
+type=16
+uid=7f912ccd-12bd-c0cf-9ef3-426635a82363
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/chinese_simplified-21.21.7.384.0.176.0/3938383238347c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=2052
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=zh-hans
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/chinese_simplified-21.21.7.384.0.176.0/3938383238397c44454c7c4e554c4c/Release_notes_kes_zh-Hans.txt
+sha256=f89723b0927bde109fa58823c6e5d250b36fc08a2a5df2566d8330931efaf86b
+timestamp=2025-04-22 23:56:59
+type=16
+uid=db9cd96f-64b2-90ef-d3c8-203efc45c3aa
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/chinese_traditional-21.21.7.384.0.180.0/3938373830377c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1028
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=zh-hant
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/chinese_traditional-21.21.7.384.0.180.0/3938373831327c44454c7c4e554c4c/Release_notes_kes_zh-Hant.txt
+sha256=2c205c9c4365e22411817d8a04948bdf8e5a66d6882cd7ea4337ff79bb14c052
+timestamp=2025-04-22 23:56:59
+type=16
+uid=a0434df2-200f-6976-3373-79263b3a6d60
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/czech-21.21.7.384.0.145.0/3938383138307c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1029
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=cs
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security pro systém Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/czech-21.21.7.384.0.145.0/3938383138357c44454c7c4e554c4c/Release_notes_kes_cs.txt
+sha256=e4d237a1ab948e3a88f73c564e0eb99afd1fcad43313a198b2b7c320a6382d46
+timestamp=2025-04-22 23:56:59
+type=16
+uid=499613b4-efa4-be8a-aabb-80bc27de751a
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/dutch-21.21.7.384.0.162.0/3938383130307c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1043
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=nl
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security voor Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/dutch-21.21.7.384.0.162.0/3938383130357c44454c7c4e554c4c/Release_notes_kes_nl.txt
+sha256=819b97e5008f546e9877c58d45e3c380646243d4d739a24a406407b69a75ed6b
+timestamp=2025-04-22 23:56:59
+type=16
+uid=6231aa2e-a90d-01ea-f64d-4f51b369be01
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/english-21.21.7.384.0.150.0/3938373838347c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1033
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=en
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/english-21.21.7.384.0.150.0/3938373839307c44454c7c4e554c4c/Release_notes_kes_en.txt
+sha256=fabfcdb44f5f8daa2888cef28798c17a53a52c7f0af27749625569f062b8ab8a
+timestamp=2025-04-22 23:56:59
+type=16
+uid=cf12b80d-d054-c733-4d70-28114bb20e78
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/french-21.21.7.384.0.155.0/3938383233327c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1036
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=fr
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/french-21.21.7.384.0.155.0/3938383233377c44454c7c4e554c4c/Release_notes_kes_fr.txt
+sha256=088febc8537faae26090af3a929eb643ee33bffbf8bcee5216f191a39da3faaf
+timestamp=2025-04-22 23:56:59
+type=16
+uid=413c8610-53e5-b7d9-d1e5-9a96929c9e49
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/german-21.21.7.384.0.147.0/3938383132377c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1031
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=de
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security für Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/german-21.21.7.384.0.147.0/3938383133327c44454c7c4e554c4c/Release_notes_kes_de.txt
+sha256=6a640fa8e6feace57e6e62dbc5de9292ee84723130ac92d4ced863e276e39cbd
+timestamp=2025-04-22 23:56:59
+type=16
+uid=76cfca2f-6102-65a1-0247-28933da38ddd
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/hungarian-21.21.7.384.0.156.0/3938383031377c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1038
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=hu
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/hungarian-21.21.7.384.0.156.0/3938383032327c44454c7c4e554c4c/Release_notes_kes_hu.txt
+sha256=e1313fcf8fd289141725ee6f9edb0a9ec4631c3de77f47e475411a7c553d8cc3
+timestamp=2025-04-22 23:56:59
+type=16
+uid=052f3b8e-8604-d2f7-91db-e5c05cd099fb
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/italian-21.21.7.384.0.157.0/3938383135387c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1040
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=it
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/italian-21.21.7.384.0.157.0/3938383136337c44454c7c4e554c4c/Release_notes_kes_it.txt
+sha256=2ac11e6e985f79a8a86097c303c8ed15d7bf14b7c38f85ad8d2eda23b6b2f504
+timestamp=2025-04-22 23:56:59
+type=16
+uid=1eb9f4df-d34b-111d-ee4b-064e03b7b376
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/japanese-21.21.7.384.0.159.0/3938373939357c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1041
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=ja
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/japanese-21.21.7.384.0.159.0/3938383030307c44454c7c4e554c4c/Release_notes_kes_ja.txt
+sha256=bf0e749e694315914ad13ba3417f7f41863978cf1cb0d8ddbbd06db78b93234b
+timestamp=2025-04-22 23:56:59
+type=16
+uid=37da359a-e574-1827-b084-2f2a93a27878
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/kazakh-21.21.7.384.0.160.0/3938383037347c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1087
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=kk
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/kazakh-21.21.7.384.0.160.0/3938383037397c44454c7c4e554c4c/Release_notes_kes_kk.txt
+sha256=1b5a3ffb4b65b5e66511d7abfe1aa9a0620d521c82f23b109ee13c7891bf6b66
+timestamp=2025-04-22 23:56:59
+type=16
+uid=ff9cbde6-e3cb-2f3b-8538-51b22186d8b2
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/korean-21.21.7.384.0.161.0/3938373935327c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1042
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=ko
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/korean-21.21.7.384.0.161.0/3938373935377c44454c7c4e554c4c/Release_notes_kes_ko.txt
+sha256=91b14fcd008d4fa3c511131f8e712fd9b92af6db09c0b35bff54f637890a33fa
+timestamp=2025-04-22 23:56:59
+type=16
+uid=805694a8-daf6-ebc1-421c-90ab3fd63071
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/polish-21.21.7.384.0.163.0/3938383330327c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1045
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=pl
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/polish-21.21.7.384.0.163.0/3938383330377c44454c7c4e554c4c/Release_notes_kes_pl.txt
+sha256=323e6d463f36d66b1b3eef1816188e97fe742356155485d58697caa6bd739967
+timestamp=2025-04-22 23:56:59
+type=16
+uid=c6caa689-9425-df51-9117-fc85af7e7c3e
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/portuguese-21.21.7.384.0.164.0/3938373834367c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=2070
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=pt
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/portuguese-21.21.7.384.0.164.0/3938373835317c44454c7c4e554c4c/Release_notes_kes_pt.txt
+sha256=104b969e4df5b33d866b861664d884f9fd9f7c53b188ddbd337a04aede283162
+timestamp=2025-04-22 23:56:59
+type=16
+uid=fe55f4a5-836b-631f-cfd9-2ee5af15ca59
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/portuguese-21.21.7.384.0.166.0/3938383034337c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1046
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=pt-br
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/portuguese-21.21.7.384.0.166.0/3938383034387c44454c7c4e554c4c/Release_notes_kes_pt-BR.txt
+sha256=75cbd94f3555fb4612d7a88dfa6ab3193402ba7f60e76667e2ae4b5baeaa08ea
+timestamp=2025-04-22 23:56:59
+type=16
+uid=788d76fe-d31b-b90d-abe2-571c0c586524
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/romanian-21.21.7.384.0.167.0/3938383333337c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1048
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=ro
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/romanian-21.21.7.384.0.167.0/3938383333387c44454c7c4e554c4c/Release_notes_kes_ro.txt
+sha256=f95520218914a981d8aca5a0186d42f0b2b4d519afb6fd78c1e1e72930d29d9d
+timestamp=2025-04-22 23:56:59
+type=16
+uid=84d8e2b1-db92-bd64-8ccd-4e42c14a515c
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/russian-21.21.7.384.0.121.0/3937363231357c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1049
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=ru
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security для Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/russian-21.21.7.384.0.121.0/3937363232317c44454c7c4e554c4c/Release_notes_kes_ru.txt
+sha256=a42b939e1f14d77ef4aa8240180e3bd623fa8948929634b854a99258deb5d72d
+timestamp=2025-04-22 23:56:59
+type=16
+uid=ca43c4ec-4b98-8d10-d5ef-e2048168759c
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/spanish-21.21.7.384.0.151.0/3938383230367c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1034
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=es
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security para Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/spanish-21.21.7.384.0.151.0/3938383231317c44454c7c4e554c4c/Release_notes_kes_es.txt
+sha256=f58cfcc96f443bd6fe43acd82bfaddf5460d45ba316ad12bb27aa32f2fb3f484
+timestamp=2025-04-22 23:56:59
+type=16
+uid=748f7d43-59c2-216e-06d6-d4910647b4f8
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/spanish-21.21.7.384.0.153.0/3938383235387c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=2058
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=es-mx
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security para Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/spanish-21.21.7.384.0.153.0/3938383236337c44454c7c4e554c4c/Release_notes_kes_es-MX.txt
+sha256=76dd61907af137c702695b59d066f40ce8c2a7000330830ca3c8b0c9056a3278
+timestamp=2025-04-22 23:56:59
+type=16
+uid=4bcccdd4-9069-e412-f8b4-33efb497ecdb
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/turkish-21.21.7.384.0.168.0/3938373931397c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1055
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=tr
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/turkish-21.21.7.384.0.168.0/3938373932347c44454c7c4e554c4c/Release_notes_kes_tr.txt
+sha256=05eea4f99bfe07a0e1fe46a8a0badee922de124b2fa015cf628b9894fed3ec20
+timestamp=2025-04-22 23:56:59
+type=16
+uid=3ce9f185-42d7-752e-a5e9-bfe1b7ddcb5d
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/vietnamese-21.21.7.384.0.184.0/3938383335357c44454c7c4e554c4c/keswin_web_plugin_12.9.0.384.zip]
+LCID=1066
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=vi
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security cho Windows (12.9.0)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/12.9.0.384/vietnamese-21.21.7.384.0.184.0/3938383336307c44454c7c4e554c4c/Release_notes_kes_vi.txt
+sha256=c71e79e9dcaa9ba8ff07d981d8f3b75ef4be7e1dc6d4994319b635e5001142a1
+timestamp=2025-04-22 23:56:59
+type=16
+uid=5d2d8636-65bd-bca0-09c9-8e21faca3547
+version=12.9.0.384
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.5079/multilanguage-INT-5.0.0.5079/53dbba446e0ba1e007f757b53b636200/keswin_web_plugin_14.0.0.5079.zip]
+LCID=2052,1028,1033,1036,1031,1040,1041,1087,1042,1045,1046,1049,1034,2058,1055
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=zh-hans,zh-hant,en,fr,de,it,ja,kk,ko,pl,pt-br,ru,es,es-mx,tr
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows 14.0
+product_name_1028=Kaspersky Endpoint Security for Windows 14.0
+product_name_1031=Kaspersky Endpoint Security für Windows 14.0
+product_name_1033=Kaspersky Endpoint Security for Windows 14.0
+product_name_1034=Kaspersky Endpoint Security para Windows 14.0
+product_name_1036=Kaspersky Endpoint Security for Windows 14.0
+product_name_1040=Kaspersky Endpoint Security for Windows 14.0
+product_name_1041=Kaspersky Endpoint Security for Windows 14.0
+product_name_1042=Kaspersky Endpoint Security for Windows 14.0
+product_name_1045=Kaspersky Endpoint Security for Windows 14.0
+product_name_1046=Kaspersky Endpoint Security for Windows 14.0
+product_name_1049=Kaspersky Endpoint Security для Windows 14.0
+product_name_1055=Kaspersky Endpoint Security for Windows 14.0
+product_name_1087=Kaspersky Endpoint Security for Windows 14.0
+product_name_2052=Kaspersky Endpoint Security for Windows 14.0
+product_name_2058=Kaspersky Endpoint Security para Windows 14.0
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.5079/multilanguage-INT-5.0.0.5079/english-INT/66821ef4306df6d2d9300bca02519f6d/Release_notes_kes_en.txt
+readme_1028=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.5079/multilanguage-INT-5.0.0.5079/chinese_traditional-INT/3e89a917ddeae980dbeced31b07e5a07/Release_notes_kes_zh-Hant.txt
+readme_1031=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.5079/multilanguage-INT-5.0.0.5079/german-INT/a11b0a6df23563e8139a6976c62af43b/Release_notes_kes_de.txt
+readme_1033=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.5079/multilanguage-INT-5.0.0.5079/english-INT/66821ef4306df6d2d9300bca02519f6d/Release_notes_kes_en.txt
+readme_1034=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.5079/multilanguage-INT-5.0.0.5079/spanish-INT/81f379690ded29aca710c5d7bf19f58f/Release_notes_kes_es.txt
+readme_1036=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.5079/multilanguage-INT-5.0.0.5079/french-INT/628f4de8b5a3f01f2d8bbb48d6accc7b/Release_notes_kes_fr.txt
+readme_1040=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.5079/multilanguage-INT-5.0.0.5079/italian-INT/933d7e64a1f4134616ad4ca82637e791/Release_notes_kes_it.txt
+readme_1041=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.5079/multilanguage-INT-5.0.0.5079/japanese-INT/0e49b021f9f5977f9da48f8cd575ba8a/Release_notes_kes_ja.txt
+readme_1042=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.5079/multilanguage-INT-5.0.0.5079/korean-INT/a1862c91ad10002f1816b4ba62fc8ced/Release_notes_kes_ko.txt
+readme_1045=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.5079/multilanguage-INT-5.0.0.5079/polish-INT/0222fc35b9d08648232f36e9f3c8009a/Release_notes_kes_pl.txt
+readme_1046=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.5079/multilanguage-INT-5.0.0.5079/portuguese-BR/a431d9aeed2e36ac818858db7e173b96/Release_notes_kes_pt-BR.txt
+readme_1049=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.5079/multilanguage-INT-5.0.0.5079/russian-INT/aa33cdce40f3ce6246cac49024283c79/Release_notes_kes_ru.txt
+readme_1055=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.5079/multilanguage-INT-5.0.0.5079/turkish-INT/b5d0ca92c8a36fe60e2753ee3bc17adb/Release_notes_kes_tr.txt
+readme_1087=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.5079/multilanguage-INT-5.0.0.5079/kazakh-INT/69f0758c832e8584e752d629b0f5f52c/Release_notes_kes_kk.txt
+readme_2052=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.5079/multilanguage-INT-5.0.0.5079/chinese_simplified-INT/c9bc48b6d8b906dee50cc40268a87c2a/Release_notes_kes_zh-Hans.txt
+readme_2058=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.5079/multilanguage-INT-5.0.0.5079/spanish-MX/6cc5e6251262b10be82b21ae310c6ba4/Release_notes_kes_es-MX.txt
+sha256=c030b089369d08f128f2c426c3e991188a10a017792c14c5cda98eb8e323debb
+timestamp=2026-05-14 12:55:12
+type=16
+uid=53dbba44-6e0b-a1e0-07f7-57b53b636200
+version=14.0.0.5079

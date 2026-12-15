@@ -1,0 +1,7 @@
+/^http:.*$/$popup,third-party,domain=mya.godaddy.com|imagebam.com|filesonic.jp|filesonic.com|embed.videoweed.es
+/^(?:http(s)?:\/\/)?[\w.-]*bandoo\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*cvh\.jp(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*dailyvideorewards\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*mmaaxx\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*sundayomg\.blogspot\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*travian\.jp(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup

@@ -1,0 +1,297 @@
+# Rules for OPC DA, stack type 27
+
+device_type_detects:
+    - device_type_detect:
+        id: OpcDa_IOPCServer_AddGroup_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCServer_AddGroup
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCServer_RemoveGroup_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCServer_RemoveGroup
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCSyncIO_Read_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCSyncIO_Read
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCSyncIO_Write_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCSyncIO_Write
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCAsyncIO_Read_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCAsyncIO_Read
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCAsyncIO_Write_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCAsyncIO_Write
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCAsyncIO_Refresh_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCAsyncIO_Refresh
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCAsyncIO_Cancel_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCAsyncIO_Cancel
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCItemMgt_AddItems_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCItemMgt_AddItems
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCItemMgt_ValidateItems_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCItemMgt_ValidateItems
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCItemMgt_RemoveItems_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCItemMgt_RemoveItems
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCItemMgt_SetActiveState_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCItemMgt_SetActiveState
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCItemMgt_SetClientHandles_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCItemMgt_SetClientHandles
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCItemMgt_SetDatatypes_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCItemMgt_SetDatatypes
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCGroupStateMgt_GetState_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCGroupStateMgt_GetState
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCGroupStateMgt_SetState_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCGroupStateMgt_SetState
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCAsyncIO2_Read_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCAsyncIO2_Read
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCAsyncIO2_Write_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCAsyncIO2_Write
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCAsyncIO2_Refresh2_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCAsyncIO2_Refresh2
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCAsyncIO2_Cancel2_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCAsyncIO2_Cancel2
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCAsyncIO2_SetEnable_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCAsyncIO2_SetEnable
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCItemSamplingMgt_SetItemSamplingRate_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCItemSamplingMgt_SetItemSamplingRate
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCItemSamplingMgt_ClearItemSamplingRate_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCItemSamplingMgt_ClearItemSamplingRate
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCItemSamplingMgt_SetItemBufferEnable_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCItemSamplingMgt_SetItemBufferEnable
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCItemIO_Read_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCItemIO_Read
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCItemIO_WriteVQT_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCItemIO_WriteVQT
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCSyncIO2_Read_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCSyncIO2_Read
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCSyncIO2_Write_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCSyncIO2_Write
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCSyncIO2_WriteVQT_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCSyncIO2_WriteVQT
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCAsyncIO3_Read_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCAsyncIO3_Read
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCAsyncIO3_Write_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCAsyncIO3_Write
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCAsyncIO3_Refresh2_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCAsyncIO3_Refresh2
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCAsyncIO3_Cancel2_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCAsyncIO3_Cancel2
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCAsyncIO3_SetEnable_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCAsyncIO3_SetEnable
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCAsyncIO3_WriteVQT_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCAsyncIO3_WriteVQT
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCShutdown_ShutdownRequest_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCShutdown_ShutdownRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCServerList_EnumClassesOfCategories_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCServerList_EnumClassesOfCategories
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCServerList_GetClassDetails_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCServerList_GetClassDetails
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCServerList2_EnumClassesOfCategories_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCServerList2_EnumClassesOfCategories
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCServerList2_GetClassDetails_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCServerList2_GetClassDetails
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCBrowseServerAddressSpace_QueryOrganization_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCBrowseServerAddressSpace_QueryOrganization
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: OpcDa_IOPCBrowseServerAddressSpace_BrowseOPCItemIDs_SenderIsHmiScada
+        device_type: 17
+        system_command: OpcDaSysCommand_IOPCBrowseServerAddressSpace_BrowseOPCItemIDs
+        target: sender
+        confidence: 100
+

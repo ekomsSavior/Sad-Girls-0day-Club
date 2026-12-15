@@ -1,0 +1,212 @@
+# Rules for EmersonDeltaV, stack type 15
+
+device_type_detects:
+    - device_type_detect:
+        id: EmersonDeltaV_Download_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_Download
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_TagWrite_SenderIsScada
+        device_type: 17
+        system_command: DeltaVSysCommand_TagWrite
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_ModuleIdCyclicTransfer_SenderIsScada
+        device_type: 17
+        system_command: DeltaVSysCommand_ModuleIdCyclicTransfer
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_ModeSelect_SenderIsScada
+        device_type: 17
+        system_command: DeltaVSysCommand_ModeSelect
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_AlarmAck_SenderIsScada
+        device_type: 17
+        system_command: DeltaVSysCommand_AlarmAck
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_OpenModuleSession_SenderIsScada
+        device_type: 17
+        system_command: DeltaVSysCommand_OpenModuleSession
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_OpenDeviceSession_SenderIsScada
+        device_type: 17
+        system_command: DeltaVSysCommand_OpenDeviceSession
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_CreateSubscription_SenderIsScada
+        device_type: 17
+        system_command: DeltaVSysCommand_CreateSubscription
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_GetPhysCardInfo_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_GetPhysCardInfo
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_GetConfigCardInfo_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_GetConfigCardInfo
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_GetPhysCioInfo_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_GetPhysCioInfo
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_GetConfigCioInfo_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_GetConfigCioInfo
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_BeginDownloadTotal_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_BeginDownloadTotal
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_BeginDownloadPartial_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_BeginDownloadPartial
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_DownloadModule_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_DownloadModule
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_EndDownload_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_EndDownload
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_DownloadCompleteSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_DownloadCompleteSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_DownloadCompleteFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_DownloadCompleteFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_UploadParameters_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_UploadParameters
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_DebugStart_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_DebugStart
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_DebugStop_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_DebugStop
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_DebugStopModule_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_DebugStopModule
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_DebugStepAndEnter_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_DebugStepAndEnter
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_DebugContinue_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_DebugContinue
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_DebugContinueOneCycle_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_DebugContinueOneCycle
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_DebugContinueUntilBlock_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_DebugContinueUntilBlock
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_DebugForceModuleInput_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_DebugForceModuleInput
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_OnlineModeEnable_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_OnlineModeEnable
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_GetRunningModules_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_GetRunningModules
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EmersonDeltaV_GetModulesStatus_SenderIsEngineering
+        device_type: 22
+        system_command: DeltaVSysCommand_GetModulesStatus
+        target: sender
+        confidence: 100

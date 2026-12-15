@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patchs>
+	<Patch>
+		<ProductVersionID>72634</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>112.0.2</VersionAfterS>
+		<DescrS>Mozilla Firefox 112.0.2</DescrS>
+		<ID>19640</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72635</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>112.0.2</VersionAfterS>
+		<DescrS>Mozilla Firefox 112.0.2 x64</DescrS>
+		<ID>19641</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72641</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>173.4.6706</VersionAfterS>
+		<DescrS>Dropbox KSC 173.4.6706</DescrS>
+		<ID>19665</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>49889</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>10</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>2.8.81</VersionAfterS>
+		<DescrS>TightVNC 2.8.81</DescrS>
+		<ID>19705</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>49890</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>10</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>2.8.81</VersionAfterS>
+		<DescrS>TightVNC 2.8.81 x64</DescrS>
+		<ID>19706</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>69792</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>5.21.8</VersionAfterS>
+		<DescrS>WinSCP 5.21.8</DescrS>
+		<ID>19707</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71467</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>11.20.1</VersionAfterS>
+		<DescrS>PostgreSQL 11.20.1 x64</DescrS>
+		<ID>19720</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72642</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>816</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>113.0.5672.127</VersionAfterS>
+		<DescrS>Google Chrome 113.0.5672.127</DescrS>
+		<ID>19738</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72644</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>113.0.5672.127</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 113.0.5672.127</DescrS>
+		<ID>19740</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72645</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>800</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>113.0.5672.127</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 113.0.5672.127 x64</DescrS>
+		<ID>19741</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72649</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>800</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>113.0.5672.127</VersionAfterS>
+		<DescrS>Google Chrome 113.0.5672.127 x64</DescrS>
+		<ID>19745</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72661</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>174.4.5852</VersionAfterS>
+		<DescrS>Dropbox KSC 174.4.5852</DescrS>
+		<ID>19756</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72652</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>113.0.2</VersionAfterS>
+		<DescrS>Mozilla Firefox 113.0.2</DescrS>
+		<ID>19764</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72653</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>113.0.2</VersionAfterS>
+		<DescrS>Mozilla Firefox 113.0.2 x64</DescrS>
+		<ID>19765</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72665</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>175.4.5569</VersionAfterS>
+		<DescrS>Dropbox KSC 175.4.5569</DescrS>
+		<ID>19791</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72482</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>14.0.4</VersionAfterS>
+		<DescrS>DbVisualizer 14.0.4 x64</DescrS>
+		<ID>19851</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72680</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>176.4.5108</VersionAfterS>
+		<DescrS>Dropbox KSC 176.4.5108</DescrS>
+		<ID>19894</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72654</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>274</Flag>
+		<VersionAfterS>23.01</VersionAfterS>
+		<DescrS>7-Zip (MSI installer) 23.01</DescrS>
+		<ID>19902</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72655</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>1057</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>274</Flag>
+		<VersionAfterS>23.01</VersionAfterS>
+		<DescrS>7-Zip 23.01 x64</DescrS>
+		<ID>19903</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72656</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>274</Flag>
+		<VersionAfterS>23.01</VersionAfterS>
+		<DescrS>7-Zip (MSI installer) 23.01 x64</DescrS>
+		<ID>19904</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72657</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>274</Flag>
+		<VersionAfterS>23.01</VersionAfterS>
+		<DescrS>7-Zip 23.01</DescrS>
+		<ID>19905</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72676</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>114.0.2</VersionAfterS>
+		<DescrS>Mozilla Firefox 114.0.2</DescrS>
+		<ID>19907</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72677</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>114.0.2</VersionAfterS>
+		<DescrS>Mozilla Firefox 114.0.2 x64</DescrS>
+		<ID>19908</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72666</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>816</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>114.0.5735.199</VersionAfterS>
+		<DescrS>Google Chrome 114.0.5735.199</DescrS>
+		<ID>19924</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72668</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>114.0.5735.199</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 114.0.5735.199</DescrS>
+		<ID>19926</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72669</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>800</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>114.0.5735.199</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 114.0.5735.199 x64</DescrS>
+		<ID>19927</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72673</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>800</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>114.0.5735.199</VersionAfterS>
+		<DescrS>Google Chrome 114.0.5735.199 x64</DescrS>
+		<ID>19931</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72684</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>177.4.5399</VersionAfterS>
+		<DescrS>Dropbox KSC 177.4.5399</DescrS>
+		<ID>19935</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72692</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>178.4.4811</VersionAfterS>
+		<DescrS>Dropbox KSC 178.4.4811</DescrS>
+		<ID>19996</ID>
+	</Patch>
+</Patchs>

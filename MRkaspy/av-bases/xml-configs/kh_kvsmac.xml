@@ -1,0 +1,39 @@
+<root unique_id="28781853">
+
+  <items>
+	
+		<!-- GUI statistics -->	
+    <item_0000 unique_id="4116561639" id="0x4bd546c1" name="ClickEvent"      probability="100" amount="0"   time="0" checkKsn="1" service="S" usersPercent="1000" streamId="GUI"/>
+	<item_0001 unique_id="4116561639" id="0x6fa09683" name="PageView"        probability="100" amount="0"   time="0" checkKsn="1" service="S" usersPercent="1000" streamId="GUI"/>
+    <item_0002 unique_id="4116561639" id="0x162e2299" name="SettingsChanged" probability="100" amount="0"   time="0" checkKsn="1" service="S" usersPercent="1000" streamId="GUI"/>
+		
+		<!-- Statistics about updates -->
+    <item_0010 unique_id="4116561639" id="0x4c2be98f" name="SUPD"			 probability="10"  amount="10"  time="24" checkKsn="1" service="S"/>
+    <item_0011 unique_id="4116561639" id="0xa7778f0b" name="SUPDR"			 probability="10"  amount="10"  time="24" checkKsn="1" service="S"/>
+		
+		<!-- Statistics about detects -->	
+    <item_0020 unique_id="4116561639" id="0x3fd7948a" name="ODS"			 probability="100" amount="500" time="1" checkKsn="1" service="S"/>
+	
+		<!-- Other statistics used by AMR -->	
+    <item_0030 unique_id="4116561639" id="0x90dbe9b1" name="KSNFA"			 probability="100" amount="500"	time="1" checkKsn="1" service="S"/>
+    	
+		<!-- NOT statistics, filtering records for File Reputation service -->	
+	<item_0100 unique_id="4116561639" id="UdsSync"	  name=""				 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+    <item_0101 unique_id="4116561639" id="UdsAsync"	  name=""				 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+	<item_0102 unique_id="4116561639" id="FMT_PE"     name=""      			 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+    <item_0103 unique_id="4116561639" id="FMT_PDF"    name=""      			 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+    <item_0104 unique_id="4116561639" id="FMT_MACHO"  name=""      			 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+    <item_0105 unique_id="4116561639" id="FMT_SCRIPT" name=""     			 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+    <item_0106 unique_id="4116561639" id="FMT_ELF"    name=""     			 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+    <item_0107 unique_id="4116561639" id="FMT_XAR"    name=""     			 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+    <item_0108 unique_id="4116561639" id="FMT_JAR"    name=""     			 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+    <item_0109 unique_id="4116561639" id="FMT_DMG"    name=""     			 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+
+  </items>
+  
+  <streamItems>
+	<!-- Persistent statistics, listed in alphabetical order -->
+	<!-- GUI -->
+		<item_0000 unique_id="684473791" id="GUI"		 sizeLimit="10000"	overflowPolicy="1" service="S" checkKsn="1"/>
+  </streamItems>
+</root>

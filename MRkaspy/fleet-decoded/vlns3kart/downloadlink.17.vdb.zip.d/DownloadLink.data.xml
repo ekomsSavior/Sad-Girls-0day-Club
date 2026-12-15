@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadLinks>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Igor Pavlov</VendorS>
+		<PatchID>3979</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>7-Zip</ProductS>
+		<DownloadNameS>7z1514-x64.exe</DownloadNameS>
+		<FileNameS>7z1514-x64.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>2</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright (c) 1999-2015 Igor Pavlov</CopyrightS>
+		<DescriptionS>7-Zip Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>15.14</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>7-Zip 15.x x64</DescrS>
+		<ID>17299</ID>
+		<FileVersionS>15.14</FileVersionS>
+	</DownloadLink>
+</DownloadLinks>

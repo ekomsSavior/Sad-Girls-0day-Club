@@ -1,0 +1,14 @@
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+
+dev_lab_port = '网络服务 TCP 端口'
+
+addr_lab_ip = 'IP 地址'
+addr_descr_ip = '控制器 IP 地址'
+addr_lab_port = 'TCP 端口'
+addr_descr_port = '网络服务 TCP 端口'
+
+col_dev_address = $ip + ':' + $port

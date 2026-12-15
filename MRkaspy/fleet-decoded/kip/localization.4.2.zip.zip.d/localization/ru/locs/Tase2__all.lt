@@ -1,0 +1,157 @@
+st_ValueType_DataReal = 'DataReal'
+st_ValueType_DataState = 'DataState'
+st_ValueType_DataDiscrete = 'DataDiscrete'
+st_ValueType_DataSupplemental = 'DataSupplemental'
+st_ValueType_DataFlags = 'DataFlags'
+st_ValueType_DataTimeStamp = 'DataTimeStamp'
+st_ValueType_DataTimeStampExtended = 'DataTimeStampExtended'
+st_ValueType_CovCounter = 'CovCounter'
+st_ValueType_DataRealQ = 'DataRealQ'
+st_ValueType_DataStateQ = 'DataStateQ'
+st_ValueType_DataDiscreteQ = 'DataDiscreteQ'
+st_ValueType_DataStateSupplementalQ = 'DataStateSupplementalQ'
+st_ValueType_DataRealQTimeTag = 'DataRealQTimeTag'
+st_ValueType_DataStateQTimeTag = 'DataStateQTimeTag'
+st_ValueType_DataDiscreteQTimeTag = 'DataDiscreteQTimeTag'
+st_ValueType_DataStateSupplementalQTimeTag = 'DataStateSupplementalQTimeTag'
+st_ValueType_DataRealExtended = 'DataRealExtended'
+st_ValueType_DataStateExtended = 'DataStateExtended'
+st_ValueType_DataDiscreteExtended = 'DataDiscreteExtended'
+st_ValueType_DataStateSupplementalExtended = 'DataStateSupplementalExtended'
+st_ValueType_DataRealQTimeTagExtended = 'DataRealQTimeTagExtended'
+st_ValueType_DataStateQTimeTagExtended = 'DataStateQTimeTagExtended'
+st_ValueType_DataDiscreteQTimeTagExtended = 'DataDiscreteQTimeTagExtended'
+st_ValueType_DataStateSupplementalQTimeTagExtended = 'DataStateSupplementalQTimeTagExtended'
+st_ValueType_IndicationPointConfig = 'IndicationPointConfig'
+st_ValueType_ControlCommand = 'ControlCommand'
+st_ValueType_ControlSetpointReal = 'ControlSetpointReal'
+st_ValueType_ControlSetpointDiscrete = 'ControlSetpointDiscrete'
+st_ValueType_SboCheckBackName = 'SboCheckBackName'
+st_ValueType_SelectState = 'SelectState'
+st_ValueType_TagFlags  = 'TagFlags '
+st_ValueType_TextString = 'TextString'
+st_ValueType_Sbo = 'Sbo'
+st_ValueType_TagValue = 'TagValue'
+st_ValueType_ControlConfig = 'ControlConfig'
+
+col_descr_ts = 'fmt:(%duration)' + $timestamp
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+; Ниже идут уточнения для конкретных типов тегов (при необходимости)
+; col_descr_ts_status_DataRealQTimeTag = '... заполнить нужными параметрами ' + $timestamp + ' ' + $flags.normalValue
+; col_descr_data_status_DataRealQTimeTag = '... заполнить нужными параметрами'
+; col_descr_initiator_DataRealQTimeTag = '... заполнить нужными параметрами'
+; col_descr_cause_of_transmission_DataRealQTimeTag = '... заполнить нужными параметрами'
+; ...
+; для всех типов тегов, для которых нужна специализация этих столбцов
+
+col_dev_address = $ip + ':' + $port
+col_tag_address = $domainId + ':' + $itemName
+
+col_tag_type = $type
+col_tag_value = $value
+; Ниже идут уточнения для конкретных типов тегов (при необходимости)
+; Пример для тега 
+;      name: ControlConfig
+;      data:
+;        - {name: controlPointType, type: u8}
+;        - {name: setPointType, type: u8}
+;        - {name: deviceClass, type: u8}
+;        - {name: tagClass, type: u8}
+col_tag_value_ControlConfig = 'Control Point Type ' + $controlPointType + ' SetPoint Type ' + $setPointType + ' Device Class: ' + $deviceClass + ' Tag Class: ' + $tagClass
+col_tag_value_DataState = 'state: ' + $value___
+col_tag_value_DataSupplemental = 'state: ' + $value___
+col_tag_value_DataFlags = 'state: ' + $value___
+col_tag_value_DataStateQ = 'state: ' + $value___
+col_tag_value_DataStateSupplementalQ = 'state: ' + $value___ 
+col_tag_value_DataStateQTimeTag = 'state: ' + $flags___
+col_tag_value_DataStateSupplementalQTimeTag = 'state: ' + $value___
+col_tag_value_DataStateExtended = 'state: ' + $flags___
+col_tag_value_DataStateSupplementalExtended = 'state: ' + $value___
+col_tag_value_DataStateQTimeTagExtended = 'state: ' + $flags___
+col_tag_value_DataStateSupplementalQTimeTagExtended = 'state: ' + $value___
+; Типы, похоже, для TASE.2 специализировать не надо
+; ...
+; для всех типов тегов, для которых нужна специализация этих столбцов, например, для тех, кому недостаточно одного поля value
+; !!! ниже блок не подлежит переводу!!!
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+col_tag_values_DataState = 'state: ' + $value___ + ', type: ' + $type + ', value:stateHi: ' + $value__stateHi + ', value:stateLo: ' + $value__stateLo + ', value:validityHi: ' + $value__validityHi + ', value:validityLo: ' + $value__validityLo + ', value:currentSourceHi: ' + $value__currentSourceHi + ', value:currentSourceLo: ' + $value__currentSourceLo + ', value:normalValue: ' + $value__normalValue + ', value:timestampQuality: ' + $value__timestampQuality
+col_tag_values_common_supplementalfield = $value__type + ', value:stateHi: ' + $value__stateHi + ', value:stateLo: ' + $value__stateLo + ', value:validityHi: ' + $value__validityHi + ', value:validityLo: ' + $value__validityLo + ', value:currentSourceHi: ' + $value__currentSourceHi + ', value:currentSourceLo: ' + $value__currentSourceLo + ', value:normalValue: ' + $value__normalValue + ', value:timestampQuality: ' + $value__timestampQuality
+col_tag_values_DataSupplemental = 'state: ' + $value___ + ', type: ' + col_tag_values_common_supplementalfield
+col_tag_values_DataTimeStampExtended = 'value: ' + $value + ', type: ' + $type + ', value:gmtBasedS: ' + $value__gmtBasedS + ', value:milliseconds: ' + $value__milliseconds
+col_tag_values_common_flags = ', value:validityHi: ' + $value__validityHi + ', value:validityLo: ' + $value__validityLo + ', value:currentSourceHi: ' + $value__currentSourceHi + ', value:currentSourceLo: ' + $value__currentSourceLo + ', value:normalValue: ' + $value__normalValue + ', value:timestampQuality: ' + $value__timestampQuality
+col_tag_values_common_flagsfield = ', flags:validityHi: ' + $flags__validityHi + ', flags:validityLo: ' + $flags__validityLo + ', flags:currentSourceHi: ' + $flags__currentSourceHi + ', flags:currentSourceLo: ' + $flags__currentSourceLo + ', flags:normalValue: ' + $flags__normalValue + ', flags:timestampQuality: ' + $flags__timestampQuality
+col_tag_values_common_ts_ext = ', timestamp:gmtBasedS: ' + $gmtBasedS + ', timestamp:milliseconds: ' + $milliseconds
+col_tag_values_DataFlags = 'flags: ' + $value___ + ', type: ' + $type + col_tag_values_common_flags
+col_tag_values_DataRealQ = 'value: ' + $value + ', type: ' + $type + col_tag_values_common_flagsfield
+col_tag_values_DataStateQ = 'state: ' + $value___ + ', type: ' + $type + col_tag_values_common_flags + col_tag_values_common_flagsfield
+col_tag_values_DataDiscreteQ = 'value: ' + $value + ', type: ' + $type + col_tag_values_common_flagsfield
+col_tag_values_DataStateSupplementalQ = 'state: ' + $value___ + ', type: ' + $type + col_tag_values_common_supplementalfield + col_tag_values_common_flagsfield
+col_tag_values_DataDiscrete = 'value: ' + $value + ', type: ' + $type
+col_tag_values_DataRealQTimeTag = 'value: ' + $value + ', type: ' + $type + ', timestamp: ' + $timestamp + col_tag_values_common_flagsfield
+col_tag_values_DataStateQTimeTag = 'state: ' + $flags___ + ', type: ' + $type + ', timestamp: ' + $timestamp + col_tag_values_common_flagsfield
+col_tag_values_DataDiscreteQTimeTag = 'value: ' + $value + ', type: ' + $type + ', timestamp: ' + $timestamp + col_tag_values_common_flagsfield
+col_tag_values_DataStateSupplementalQTimeTag = 'state: ' + $value___ + ', type: ' + $type + col_tag_values_common_supplementalfield + ', timestamp: ' + $timestamp + col_tag_values_common_flagsfield
+col_tag_values_DataRealExtended = 'value: ' + $value + ', type: ' + $type + ', timestamp: ' + $timestamp + col_tag_values_common_flagsfield + ', cov: ' + $cov
+col_tag_values_DataStateExtended = 'state: ' + $flags___ + ', type: ' + $type + ', timestamp: ' + $timestamp + col_tag_values_common_flagsfield + ', cov: ' + $cov
+col_tag_values_DataDiscreteExtended = 'value: ' + $value + ', type: ' + $type + ', timestamp: ' + $timestamp + col_tag_values_common_flagsfield + ', cov: ' + $cov
+col_tag_values_DataStateSupplementalExtended = 'state: ' + $value___ + ', type: ' + $type + col_tag_values_common_supplementalfield + ', timestamp: ' + $timestamp + col_tag_values_common_flagsfield + ', cov: ' + $cov
+col_tag_values_DataRealQTimeTagExtended = 'value: ' + $value + ', type: ' + $type + col_tag_values_common_ts_ext + col_tag_values_common_flagsfield
+col_tag_values_DataStateQTimeTagExtended = 'state: ' + $flags___ + ', type: ' + $type + col_tag_values_common_ts_ext + col_tag_values_common_flagsfield
+col_tag_values_DataDiscreteQTimeTagExtended = 'value: ' + $value + ', type: ' + $type + col_tag_values_common_ts_ext + col_tag_values_common_flagsfield
+col_tag_values_DataStateSupplementalQTimeTagExtended = 'state: ' + $value___ + ', type: ' + $type + col_tag_values_common_supplementalfield + col_tag_values_common_ts_ext + col_tag_values_common_flagsfield
+col_tag_values_IndicationPointConfig = 'type: ' + $type + 'point type: ' + $pointType + 'quality class: ' + $qualityClass + 'normal source: ' + $normalSource + 'timestamp class: ' + $timestampClass + 'COV Class: ' + $covClass
+col_tag_values_TagFlags =  'type: ' + $type + ', value:tagHi: ' + $value__tagHi + ', value:tagLo: ' + $value__tagLo + ', value:tagState: ' + $value__tagState
+col_tag_values_Sbo = 'type: ' + $type + ', timeout: ' + $timeout + ', select: ' + $select
+col_tag_values_TagValue = 'type: ' + $type + ', flags:tagHi: ' + $flags__tagHi + ', flags:tagLo: ' + $flags__tagLo + ', flags:tagState: ' + $flags__tagState + ', reason: ' + $reason
+col_tag_values_ControlConfig = 'type: ' + $type + ', controlPointType: ' + $controlPointType + ', setPointType: ' + $setPointType + ', deviceClass: ' + $deviceClass + ', tagClass: ' + $tagClass
+
+addr_lab_ip = 'IP-адрес'
+addr_descr_ip = 'IP-адрес контроллера'
+addr_lab_port = 'TCP-порт'
+addr_descr_port = 'TCP-порт сетевого сервиса'
+
+tag_lab_datatype = 'Тип данных'
+tag_descr_datatype = 'Тип данных значения тега'
+tag_lab_domainId = 'Идентификатор домена'
+tag_descr_domainId = 'Идентификатор домена'
+tag_lab_itemName = 'Имя элемента'
+tag_descr_itemName = 'Имя элемента'
+
+tag_val_datatype_DataReal = 'DataReal'
+tag_val_datatype_DataState = 'DataState'
+tag_val_datatype_DataDiscrete = 'DataDiscrete'
+tag_val_datatype_DataSupplemental = 'DataSupplemental'
+tag_val_datatype_DataFlags = 'DataFlags'
+tag_val_datatype_DataTimeStamp = 'DataTimeStamp'
+tag_val_datatype_DataTimeStampExtended = 'DataTimeStampExtended'
+tag_val_datatype_CovCounter = 'CovCounter'
+tag_val_datatype_DataRealQ = 'DataRealQ'
+tag_val_datatype_DataStateQ = 'DataStateQ'
+tag_val_datatype_DataDiscreteQ = 'DataDiscreteQ'
+tag_val_datatype_DataStateSupplementalQ = 'DataStateSupplementalQ'
+tag_val_datatype_DataRealQTimeTag = 'DataRealQTimeTag'
+tag_val_datatype_DataStateQTimeTag = 'DataStateQTimeTag'
+tag_val_datatype_DataDiscreteQTimeTag = 'DataDiscreteQTimeTag'
+tag_val_datatype_DataStateSupplementalQTimeTag = 'DataStateSupplementalQTimeTag'
+tag_val_datatype_DataRealExtended = 'DataRealExtended'
+tag_val_datatype_DataStateExtended = 'DataStateExtended'
+tag_val_datatype_DataDiscreteExtended = 'DataDiscreteExtended'
+tag_val_datatype_DataStateSupplementalExtended = 'DataStateSupplementalExtended'
+tag_val_datatype_DataRealQTimeTagExtended = 'DataRealQTimeTagExtended'
+tag_val_datatype_DataStateQTimeTagExtended = 'DataStateQTimeTagExtended'
+tag_val_datatype_DataDiscreteQTimeTagExtended = 'DataDiscreteQTimeTagExtended'
+tag_val_datatype_DataStateSupplementalQTimeTagExtended = 'DataStateSupplementalQTimeTagExtended'
+tag_val_datatype_IndicationPointConfig = 'IndicationPointConfig'
+tag_val_datatype_ControlCommand = 'ControlCommand'
+tag_val_datatype_ControlSetpointReal = 'ControlSetpointReal'
+tag_val_datatype_ControlSetpointDiscrete = 'ControlSetpointDiscrete'
+tag_val_datatype_SboCheckBackName = 'SboCheckBackName'
+tag_val_datatype_SelectState = 'SelectState'
+tag_val_datatype_TagFlags  = 'TagFlags '
+tag_val_datatype_TextString = 'TextString'
+tag_val_datatype_Sbo = 'Sbo'
+tag_val_datatype_TagValue = 'TagValue'
+tag_val_datatype_ControlConfig = 'ControlConfig'

@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Vulns>
+	<Vuln>
+		<GlobalID>56487</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2013-06-18</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Unspecified vulnerability in Oracle Java Runtime Environment</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10000</UrlS>
+		<KLRating>1</KLRating>
+		<ID>56487</ID>
+		<NameS>KLA10000</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56488</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2014-04-30</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle Java Runtime Environment &amp; Java Development Kit</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10001</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56488</ID>
+		<NameS>KLA10001</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56489</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2014-06-10</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10002</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56489</ID>
+		<NameS>KLA10002</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56491</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2014-05-13</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple Adobe Acrobat &amp; Reader vulnerabilities</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10004</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56491</ID>
+		<NameS>KLA10004</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56492</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2014-06-27</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple Adobe Acrobat &amp; Reader vulnerabilities</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10005</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56492</ID>
+		<NameS>KLA10005</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56493</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-06-10</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10006</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56493</ID>
+		<NameS>KLA10006</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56494</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2014-05-20</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10007</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56494</ID>
+		<NameS>KLA10007</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56495</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2014-05-14</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Denial of Service in VideoLAN VLC Media Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10008</UrlS>
+		<KLRating>1</KLRating>
+		<ID>56495</ID>
+		<NameS>KLA10008</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56496</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-03-03</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Denial of Service in VideoLAN VLC Media Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10009</UrlS>
+		<KLRating>1</KLRating>
+		<ID>56496</ID>
+		<NameS>KLA10009</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56497</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2014-06-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities at Microsoft Internet Explorer</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10010</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56497</ID>
+		<NameS>KLA10010</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56498</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-07-03</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Graphics Component</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10011</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56498</ID>
+		<NameS>KLA10011</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56499</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-06-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Vulnerability in Microsoft Word 2007 &amp; Office Compatibility Pack</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10012</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56499</ID>
+		<NameS>KLA10012</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56500</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-06-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>OSI vulnerability in multiple Microsoft XML Core Services</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10013</UrlS>
+		<KLRating>1</KLRating>
+		<ID>56500</ID>
+		<NameS>KLA10013</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56501</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-05-06</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple SUI vulnerabilities in Opera</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10014</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56501</ID>
+		<NameS>KLA10014</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56502</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-01-31</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>SUI Opera vulnerability</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10015</UrlS>
+		<KLRating>1</KLRating>
+		<ID>56502</ID>
+		<NameS>KLA10015</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56503</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2014-02-25</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Apple QuickTime</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10016</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56503</ID>
+		<NameS>KLA10016</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56504</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2013-05-22</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Apple QuickTime</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10017</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56504</ID>
+		<NameS>KLA10017</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56505</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-03-23</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>SUI vulnerability in WinRAR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10018</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56505</ID>
+		<NameS>KLA10018</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56506</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2014-05-23</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Winamp</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10019</UrlS>
+		<KLRating>1</KLRating>
+		<ID>56506</ID>
+		<NameS>KLA10019</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56507</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2014-04-16</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Winamp</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10020</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56507</ID>
+		<NameS>KLA10020</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56508</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2012-09-07</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>LPE vulnerability in DAEMON Tools</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10021</UrlS>
+		<KLRating>2</KLRating>
+		<ID>56508</ID>
+		<NameS>KLA10021</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56509</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2011-11-03</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in DAEMON Tools</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10022</UrlS>
+		<KLRating>1</KLRating>
+		<ID>56509</ID>
+		<NameS>KLA10022</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56510</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2014-06-10</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in GOM Media Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10023</UrlS>
+		<KLRating>1</KLRating>
+		<ID>56510</ID>
+		<NameS>KLA10023</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56511</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2014-01-24</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in GOM Media Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10024</UrlS>
+		<KLRating>1</KLRating>
+		<ID>56511</ID>
+		<NameS>KLA10024</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56512</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2013-09-09</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in GOM Media Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10025</UrlS>
+		<KLRating>1</KLRating>
+		<ID>56512</ID>
+		<NameS>KLA10025</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56513</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-05-24</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>OAF vulnerability in Foxit</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10026</UrlS>
+		<KLRating>2</KLRating>
+		<ID>56513</ID>
+		<NameS>KLA10026</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56514</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-02-17</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Foxit Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10027</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56514</ID>
+		<NameS>KLA10027</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56515</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-05-13</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Adobe Illustrator</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10028</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56515</ID>
+		<NameS>KLA10028</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56516</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2012-08-30</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerabilities in Adobe Photoshop</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10029</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56516</ID>
+		<NameS>KLA10029</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>56517</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2012-05-08</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerabilities in Adobe Photoshop</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10030</UrlS>
+		<KLRating>3</KLRating>
+		<ID>56517</ID>
+		<NameS>KLA10030</NameS>
+	</Vuln>
+</Vulns>

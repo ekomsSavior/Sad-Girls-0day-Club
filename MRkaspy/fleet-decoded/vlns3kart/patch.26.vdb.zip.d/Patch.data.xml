@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patchs>
+	<Patch>
+		<ProductVersionID>73326</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>26.2.2</VersionAfterS>
+		<DescrS>DbVisualizer 26.2.2 patch</DescrS>
+		<ID>26920</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72508</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>24</Flag>
+		<VersionAfterS>15.19.1</VersionAfterS>
+		<DescrS>PostgreSQL 15.19.1 x64 patch</DescrS>
+		<ID>26921</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>73008</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>24</Flag>
+		<VersionAfterS>17.11.1</VersionAfterS>
+		<DescrS>PostgreSQL 17.11.1 x64 patch</DescrS>
+		<ID>26922</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72270</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>24</Flag>
+		<VersionAfterS>14.24.1</VersionAfterS>
+		<DescrS>PostgreSQL 14.24.1 x64 patch</DescrS>
+		<ID>26923</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72750</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>24</Flag>
+		<VersionAfterS>16.15.1</VersionAfterS>
+		<DescrS>PostgreSQL 16.15.1 x64 patch</DescrS>
+		<ID>26924</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>73229</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>24</Flag>
+		<VersionAfterS>18.6.1</VersionAfterS>
+		<DescrS>PostgreSQL 18.6.1 x64 patch</DescrS>
+		<ID>26925</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70899</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>50</Flag>
+		<VersionAfterS>0.85</VersionAfterS>
+		<DescrS>PuTTY 0.85 x64 patch</DescrS>
+		<ID>26928</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70898</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>50</Flag>
+		<VersionAfterS>0.85</VersionAfterS>
+		<DescrS>PuTTY 0.85 x32 patch</DescrS>
+		<ID>26929</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>75442</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>816</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>154.0</VersionAfterS>
+		<DescrS>Mozilla Firefox 154.0 patch</DescrS>
+		<ID>26930</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>75443</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>800</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>154.0</VersionAfterS>
+		<DescrS>Mozilla Firefox 154.0 x64 patch</DescrS>
+		<ID>26931</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>73161</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>800</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>140.14.0</VersionAfterS>
+		<DescrS>Mozilla Firefox ESR 140.14.0 x64 patch</DescrS>
+		<ID>26932</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72686</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>115.39.0</VersionAfterS>
+		<DescrS>Mozilla Firefox ESR 115.39.0 patch</DescrS>
+		<ID>26933</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72687</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>115.39.0</VersionAfterS>
+		<DescrS>Mozilla Firefox ESR 115.39.0 x64 patch</DescrS>
+		<ID>26934</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>73160</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>816</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>140.14.0</VersionAfterS>
+		<DescrS>Mozilla Firefox ESR 140.14.0 patch</DescrS>
+		<ID>26935</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71002</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>274</Flag>
+		<VersionAfterS>9.0.121</VersionAfterS>
+		<DescrS>Apache Tomcat 9.0.121 patch</DescrS>
+		<ID>26937</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>74434</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>816</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>280</Flag>
+		<VersionAfterS>151.0.7922.170</VersionAfterS>
+		<DescrS>Google Chrome 151.0.7922.170 patch</DescrS>
+		<ID>26940</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>75444</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>266.4.3911</VersionAfterS>
+		<DescrS>Dropbox KSC 266.4.3911 patch</DescrS>
+		<ID>26941</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>73189</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>7.2.16</VersionAfterS>
+		<DescrS>Oracle VirtualBox 7.2.16 patch</DescrS>
+		<ID>26942</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>68933</ProductVersionID>
+		<VersionBeforeS>8.0.5010.8</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>272</Flag>
+		<VersionAfterS>8.0.5030.1</VersionAfterS>
+		<DescrS>Oracle Java JRE 1.8.x 8.0.5030.1 x64 patch</DescrS>
+		<ID>26943</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>74435</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>800</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>24</Flag>
+		<VersionAfterS>151.0.7922.170</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 151.0.7922.170 x64 patch</DescrS>
+		<ID>26944</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>74430</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>816</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>153.1.0</VersionAfterS>
+		<DescrS>Mozilla Thunderbird ESR 153.1.0 patch</DescrS>
+		<ID>26946</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>73201</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>800</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>140.14.0</VersionAfterS>
+		<DescrS>Mozilla Thunderbird ESR 140.14.0 x64 patch</DescrS>
+		<ID>26947</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>73200</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>816</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>140.14.0</VersionAfterS>
+		<DescrS>Mozilla Thunderbird ESR 140.14.0 patch</DescrS>
+		<ID>26948</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>68826</ProductVersionID>
+		<VersionBeforeS>8.0.5010.8</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>272</Flag>
+		<VersionAfterS>8.0.5030.1</VersionAfterS>
+		<DescrS>Oracle Java JRE 1.8.x 8.0.5030.1 patch</DescrS>
+		<ID>26949</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>75446</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>800</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>154.0</VersionAfterS>
+		<DescrS>Mozilla Thunderbird 154.0 x64 patch</DescrS>
+		<ID>26950</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>75447</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>816</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>154.0</VersionAfterS>
+		<DescrS>Mozilla Thunderbird 154.0 patch</DescrS>
+		<ID>26951</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>74432</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>800</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>280</Flag>
+		<VersionAfterS>151.0.7922.170</VersionAfterS>
+		<DescrS>Google Chrome 151.0.7922.170 x64 patch</DescrS>
+		<ID>26952</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>74433</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>816</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>24</Flag>
+		<VersionAfterS>151.0.7922.170</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 151.0.7922.170 patch</DescrS>
+		<ID>26953</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>74428</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>800</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>153.1.0</VersionAfterS>
+		<DescrS>Mozilla Thunderbird ESR 153.1.0 x64 patch</DescrS>
+		<ID>26954</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>75448</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>816</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>153.1.0</VersionAfterS>
+		<DescrS>Mozilla Firefox ESR 153.1.0 patch</DescrS>
+		<ID>26955</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>75449</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>800</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>153.1.0</VersionAfterS>
+		<DescrS>Mozilla Firefox ESR 153.1.0 x64 patch</DescrS>
+		<ID>26956</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>75450</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>800</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>1.134.0</VersionAfterS>
+		<DescrS>Microsoft Visual Studio Code 1.134.0 x64 patch</DescrS>
+		<ID>26957</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>74433</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>816</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>24</Flag>
+		<VersionAfterS>151.0.7922.174</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 151.0.7922.174 patch</DescrS>
+		<ID>26960</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>74432</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>800</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>280</Flag>
+		<VersionAfterS>151.0.7922.174</VersionAfterS>
+		<DescrS>Google Chrome 151.0.7922.174 x64 patch</DescrS>
+		<ID>26961</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>74434</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>816</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>280</Flag>
+		<VersionAfterS>151.0.7922.174</VersionAfterS>
+		<DescrS>Google Chrome 151.0.7922.174 patch</DescrS>
+		<ID>26962</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>74435</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>800</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>24</Flag>
+		<VersionAfterS>151.0.7922.174</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 151.0.7922.174 x64 patch</DescrS>
+		<ID>26963</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70475</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>7.3.7.1327</VersionAfterS>
+		<DescrS>Google Earth Pro 7.3.7.1327 patch</DescrS>
+		<ID>26965</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71488</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>2.55.0.5</VersionAfterS>
+		<DescrS>Git for Windows 2.55.0.5 x64 patch</DescrS>
+		<ID>26966</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>75442</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>816</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>154.0.1</VersionAfterS>
+		<DescrS>Mozilla Firefox 154.0.1 patch</DescrS>
+		<ID>26973</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>75443</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>800</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>154.0.1</VersionAfterS>
+		<DescrS>Mozilla Firefox 154.0.1 x64 patch</DescrS>
+		<ID>26974</ID>
+	</Patch>
+</Patchs>

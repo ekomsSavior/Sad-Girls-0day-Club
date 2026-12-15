@@ -1,0 +1,1060 @@
+# Rules for MiCOM C264, stack type 46
+
+device_type_detects:
+    - device_type_detect:
+        id: MicomC264_GetDeviceInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetDeviceInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetDeviceInfoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetDeviceInfoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetDeviceInfoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetDeviceInfoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetVersionRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetVersionRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetVersionSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetVersionSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetVersionFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetVersionFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetBootStringRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetBootStringRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetBootStringSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetBootStringSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetBootStringFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetBootStringFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetBootStringRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetBootStringRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetBootStringSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetBootStringSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetBootStringFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetBootStringFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetPrinterRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetPrinterRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetPrinterSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetPrinterSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetPrinterFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetPrinterFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetPrinterRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetPrinterRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetPrinterSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetPrinterSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetPrinterFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetPrinterFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetFirstRunDateRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetFirstRunDateRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetFirstRunDateSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetFirstRunDateSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetFirstRunDateFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetFirstRunDateFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetStopDateRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetStopDateRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetStopDateSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetStopDateSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetStopDateFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetStopDateFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetErrorsIndexRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetErrorsIndexRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetErrorsIndexSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetErrorsIndexSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetErrorsIndexFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetErrorsIndexFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetErrorTextRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetErrorTextRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetErrorTextSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetErrorTextSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetErrorTextFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetErrorTextFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DownloadFileRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DownloadFileRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DownloadFileSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DownloadFileSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DownloadFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DownloadFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ListDirectoryRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ListDirectoryRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ListDirectorySuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ListDirectorySuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ListDirectoryFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ListDirectoryFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_UploadFileRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_UploadFileRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_UploadFileSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_UploadFileSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_UploadFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_UploadFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetTimeRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetTimeRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetTimeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetTimeSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetTimeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetTimeFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetTimeRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetTimeRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetTimeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetTimeSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetTimeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetTimeFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetYearRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetYearRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetYearSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetYearSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetYearFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetYearFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DeleteFileRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DeleteFileRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DeleteFileSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DeleteFileSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DeleteFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DeleteFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_EraseFlashRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_EraseFlashRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_EraseFlashSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_EraseFlashSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_EraseFlashFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_EraseFlashFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetArchiveFileRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetArchiveFileRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetArchiveFileSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetArchiveFileSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetArchiveFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetArchiveFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetArchiveInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetArchiveInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetArchiveInfoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetArchiveInfoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetArchiveInfoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetArchiveInfoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ClearArchiveFlagsRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ClearArchiveFlagsRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ClearArchiveFlagsSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ClearArchiveFlagsSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ClearArchiveFlagsFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ClearArchiveFlagsFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetArchiveFlagsRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetArchiveFlagsRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetArchiveFlagsSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetArchiveFlagsSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetArchiveFlagsFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetArchiveFlagsFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetTimeSyncInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetTimeSyncInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetTimeSyncInfoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetTimeSyncInfoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetTimeSyncInfoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetTimeSyncInfoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetSyncInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetSyncInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetSyncInfoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetSyncInfoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetSyncInfoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetSyncInfoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetCryptoKeyRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetCryptoKeyRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetCryptoKeySuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetCryptoKeySuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetCryptoKeyFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetCryptoKeyFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetCryptoKeyRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetCryptoKeyRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetCryptoKeySuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetCryptoKeySuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetCryptoKeyFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetCryptoKeyFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ClearDatabaseRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ClearDatabaseRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ClearDatabaseSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ClearDatabaseSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ClearDatabaseFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ClearDatabaseFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SwitchDatabaseRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SwitchDatabaseRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SwitchDatabaseSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SwitchDatabaseSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SwitchDatabaseFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SwitchDatabaseFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetDatabaseInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetDatabaseInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetDatabaseInfoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetDatabaseInfoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetDatabaseInfoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetDatabaseInfoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DownloadDatabaseRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DownloadDatabaseRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DownloadDatabaseSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DownloadDatabaseSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DownloadDatabaseFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DownloadDatabaseFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DebugPrintRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DebugPrintRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DebugPrintSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DebugPrintSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DebugPrintFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DebugPrintFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ArchiveSetupRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ArchiveSetupRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ArchiveSetupSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ArchiveSetupSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ArchiveSetupFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ArchiveSetupFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GooseStopRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GooseStopRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GooseStopSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GooseStopSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GooseStopFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GooseStopFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_BootRomFlashRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_BootRomFlashRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_BootRomFlashSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_BootRomFlashSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_BootRomFlashFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_BootRomFlashFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ResetTimezoneRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ResetTimezoneRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ResetTimezoneSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ResetTimezoneSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ResetTimezoneFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ResetTimezoneFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetTimezoneRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetTimezoneRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetTimezoneSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetTimezoneSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetTimezoneFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetTimezoneFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetTimezoneRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetTimezoneRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetTimezoneSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetTimezoneSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetTimezoneFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetTimezoneFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DeleteArchiveFileRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DeleteArchiveFileRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DeleteArchiveFileSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DeleteArchiveFileSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DeleteArchiveFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DeleteArchiveFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetRackDataRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetRackDataRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetRackDataSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetRackDataSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetRackDataFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetRackDataFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetRackStateRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetRackStateRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetRackStateSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetRackStateSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetRackStateFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetRackStateFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_UpdateStateFileRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_UpdateStateFileRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_UpdateStateFileSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_UpdateStateFileSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_UpdateStateFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_UpdateStateFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DeleteStateFileRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DeleteStateFileRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DeleteStateFileSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DeleteStateFileSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_DeleteStateFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_DeleteStateFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SimulationRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SimulationRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SimulationSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SimulationSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SimulationFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SimulationFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetSerialConfigRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetSerialConfigRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetSerialConfigSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetSerialConfigSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetSerialConfigFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetSerialConfigFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetSerialConfigRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetSerialConfigRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetSerialConfigSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetSerialConfigSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetSerialConfigFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetSerialConfigFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetAvrInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetAvrInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetAvrInfoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetAvrInfoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetAvrInfoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetAvrInfoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ResetAvrRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ResetAvrRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ResetAvrSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ResetAvrSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_ResetAvrFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_ResetAvrFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetIpAddressRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetIpAddressRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetIpAddressSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetIpAddressSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetIpAddressFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetIpAddressFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetIpAddressRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetIpAddressRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetIpAddressSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetIpAddressSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_SetIpAddressFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_SetIpAddressFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetOperatingHoursRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetOperatingHoursRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetOperatingHoursSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetOperatingHoursSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_GetOperatingHoursFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_GetOperatingHoursFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: MicomC264_RebootRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MicomC264SysCommand_RebootRequest
+        target: sender
+        confidence: 100
+

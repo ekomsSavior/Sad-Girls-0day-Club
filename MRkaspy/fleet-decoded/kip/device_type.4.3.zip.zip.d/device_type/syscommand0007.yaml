@@ -1,0 +1,79 @@
+# Rules for IEC_60870_5_104, stack type 7
+
+device_type_detects:
+    - device_type_detect:
+        id: IEC_60870_5_104_InitializationEnd_ReceiverIsGateway
+        device_type: 31
+        system_command: Iec10XSysCommand_InitializationEnd
+        target: receiver
+        confidence: 50
+
+    - device_type_detect:
+        id: IEC_60870_5_104_ProcessResetAct_SenderIsGateway
+        device_type: 31
+        system_command: Iec10XSysCommand_ProcessResetAct
+        target: sender
+        confidence: 50
+
+    - device_type_detect:
+        id: IEC_60870_5_104_ProcessResetActCon_ReceiverIsGateway
+        device_type: 31
+        system_command: Iec10XSysCommand_ProcessResetActCon
+        target: receiver
+        confidence: 50
+
+    - device_type_detect:
+        id: IEC_60870_5_104_Read_SenderIsGateway
+        device_type: 31
+        system_command: Iec10XSysCommand_Read
+        target: sender
+        confidence: 50
+
+    - device_type_detect:
+        id: IEC_60870_5_104_QualityOverflow_ReceiverIsGateway
+        device_type: 31
+        system_command: Iec10XSysCommand_QualityOverflow
+        target: receiver
+        confidence: 50
+
+    - device_type_detect:
+        id: IEC_60870_5_104_QualityBlocked_ReceiverIsGateway
+        device_type: 31
+        system_command: Iec10XSysCommand_QualityBlocked
+        target: receiver
+        confidence: 50
+
+    - device_type_detect:
+        id: IEC_60870_5_104_QualitySubstituted_ReceiverIsGateway
+        device_type: 31
+        system_command: Iec10XSysCommand_QualitySubstituted
+        target: receiver
+        confidence: 50
+
+    - device_type_detect:
+        id: IEC_60870_5_104_QualityNotTopical_ReceiverIsGateway
+        device_type: 31
+        system_command: Iec10XSysCommand_QualityNotTopical
+        target: receiver
+        confidence: 50
+
+    - device_type_detect:
+        id: IEC_60870_5_104_QualityInvalid_ReceiverIsGateway
+        device_type: 31
+        system_command: Iec10XSysCommand_QualityInvalid
+        target: receiver
+        confidence: 50
+
+    - device_type_detect:
+        id: IEC_60870_5_104_UnknownCommonAsdu_ReceiverIsGateway
+        device_type: 31
+        system_command: Iec10XSysCommand_UnknownCommonAsdu
+        target: receiver
+        confidence: 50
+
+    - device_type_detect:
+        id: IEC_60870_5_104_UnknownObjectAddress_ReceiverIsGateway
+        device_type: 31
+        system_command: Iec10XSysCommand_UnknownObjectAddress
+        target: receiver
+        confidence: 50

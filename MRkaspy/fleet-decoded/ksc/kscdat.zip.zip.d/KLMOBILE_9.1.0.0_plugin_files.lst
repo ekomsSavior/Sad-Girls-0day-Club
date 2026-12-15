@@ -1,0 +1,1424 @@
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.33.1.11/chinese_simplified-20220111_165212/3530393530317c44454c7c4e554c4c/klcfginst.exe]
+LCID=2052
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=zh-hans
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=4c164cc7ff07a788f964cba77022d812c9179fa34d68a9d726293a5b66e02d5c
+timestamp=2022-01-12 18:29:24
+type=2
+uid=32151350-01b8-5faf-aaee-2f682294c955
+version=10.33.2.12
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.33.1.11/chinese_traditional-20220111_165212/3530393530357c44454c7c4e554c4c/klcfginst.exe]
+LCID=1028
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=zh-hant
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=c3e2496c6837231092cf2541b7053a535fd3926bbdb4c4bf876fa5a9eee10923
+timestamp=2022-01-12 18:29:24
+type=2
+uid=3a402ec3-b273-e783-efcd-2f713dc09305
+version=10.33.2.12
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.33.1.11/english-20220111_165212/3530393436357c44454c7c4e554c4c/klcfginst.exe]
+LCID=1033
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=en
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=2a8eb52fc8f483e5ee1cd04f7d7182b6726820df5a7fe74b4b6b5ca5447d7b95
+timestamp=2022-01-12 18:29:24
+type=2
+uid=22754c48-537e-8d57-77b8-48db41e5d995
+version=10.33.2.12
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.33.1.11/french-20220111_165212/3530393438317c44454c7c4e554c4c/klcfginst.exe]
+LCID=1036
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=fr
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/fr/ks10mob
+sha256=8282502614a468a89fcc5a52935b717ee9b77abc6e5f04c76a16aa4e5fbb3bd4
+timestamp=2022-01-12 18:29:24
+type=2
+uid=ba9da906-b825-a8b2-7b03-32f2aca2ec7d
+version=10.33.2.12
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.33.1.11/german-20220111_165212/3530393437377c44454c7c4e554c4c/klcfginst.exe]
+LCID=1031
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=de
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security für Android
+readme=https://support.kaspersky.com/de/ks10mob
+sha256=e1605957926efd0beaf4f78f28cfcb627d8dfc0cfd2ff0c7db0b4f2fa34cae1d
+timestamp=2022-01-12 18:29:24
+type=2
+uid=021dc32b-e7f2-7cba-4b86-f47fa9962670
+version=10.33.2.12
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.33.1.11/italian-20220111_165212/3530393439337c44454c7c4e554c4c/klcfginst.exe]
+LCID=1040
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=it
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=7324139bfc7f8d92041ba4168741d64fa5cd48e7a7bd335ce2d9ddcd084b8619
+timestamp=2022-01-12 18:29:24
+type=2
+uid=7efcc60f-6af3-196f-e7fc-4c33be1d81a9
+version=10.33.2.12
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.33.1.11/japanese-20220111_165212/3530393530397c44454c7c4e554c4c/klcfginst.exe]
+LCID=1041
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=ja
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.co.jp/ks10mob
+sha256=5dda61bc301b4c691636504bcad6b70682a8ba8faad3d177bc5a7db936ce1791
+timestamp=2022-01-12 18:29:24
+type=2
+uid=b71213dd-a8c3-ae78-295e-ba318ec72a04
+version=10.33.2.12
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.33.1.11/polish-20220111_165212/3530393437337c44454c7c4e554c4c/klcfginst.exe]
+LCID=1045
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=pl
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/pl/ks10mob
+sha256=9c081fa3b67356d34171904ed6c9488eabca1ab3794d63476ece0c29b19943aa
+timestamp=2022-01-12 18:29:24
+type=2
+uid=80f42860-e64d-cd83-7363-d2889641297d
+version=10.33.2.12
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.33.1.11/portuguese-20220111_165212/3530393439377c44454c7c4e554c4c/klcfginst.exe]
+LCID=1046
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=pt-br
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=5199cb1fc5ab9ccb1d00e88d3d8b6775c2f87a515f04753a12dfe0b78ffdaef7
+timestamp=2022-01-12 18:29:24
+type=2
+uid=71d2a884-d6b7-cb6c-66fe-d3646987282a
+version=10.33.2.12
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.33.1.11/russian-20220111_165212/3530393436397c44454c7c4e554c4c/klcfginst.exe]
+LCID=1049
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=ru
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security для Android
+readme=https://support.kaspersky.ru/ks10mob
+sha256=2e53867542e40c0274efb28fd33b645c9c4a173420fddb9dba7084132a7174fc
+timestamp=2022-01-12 18:29:24
+type=2
+uid=e01cd507-361d-d0dc-3a70-5d057de4ce7b
+version=10.33.2.12
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.33.1.11/spanish-20220111_165212/3530393438357c44454c7c4e554c4c/klcfginst.exe]
+LCID=1034
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=es
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=de37e8876c7f05d6e66dc7608a6ecb53ea07ea6b01e87343661f17d0559d9dda
+timestamp=2022-01-12 18:29:24
+type=2
+uid=82d7f92d-35e2-b08d-b337-6431c4b67117
+version=10.33.2.12
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.33.1.11/spanish-20220111_165212/3530393438397c44454c7c4e554c4c/klcfginst.exe]
+LCID=2058
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=es-mx
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security para Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=16d3c586c641fc1e6f6425ac28c343084b2c59af5ef1e748e4b99138bfba0d45
+timestamp=2022-01-12 18:29:24
+type=2
+uid=283f0585-cd22-9255-5519-4aefbfad0ab0
+version=10.33.2.12
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.39.1.10/chinese_simplified-20220525_000005/3536323738387c44454c7c4e554c4c/klcfginst.exe]
+LCID=2052
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=zh-hans
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=48a9266b98796bb18b2a98db6a8903df910e1b5ee4d9921393a8f9965958d904
+timestamp=2022-07-06 20:38:16
+type=2
+uid=3181057d-7980-e9b6-37fa-0af69e3e30e2
+version=10.39.2.72
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.39.1.10/chinese_traditional-20220525_000005/3536323739327c44454c7c4e554c4c/klcfginst.exe]
+LCID=1028
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=zh-hant
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=60c9fcf5d3c9b5aa1ed1c54817a45743aa038f0770df525280e93ff7375c9cee
+timestamp=2022-07-06 20:38:16
+type=2
+uid=d64e6bab-59aa-284f-bb0b-40d0aa02a79a
+version=10.39.2.72
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.39.1.10/english-20220525_000005/3536323735327c44454c7c4e554c4c/klcfginst.exe]
+LCID=1033
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=en
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=985b0e840532d7170d0323ad84a15c4f6631c77666d6d8c1424cf7fb8dffe465
+timestamp=2022-07-06 20:38:16
+type=2
+uid=4b391ed6-fbef-030c-af28-7c23ed846a1d
+version=10.39.2.72
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.39.1.10/french-20220525_000005/3536323736387c44454c7c4e554c4c/klcfginst.exe]
+LCID=1036
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=fr
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/fr/ks10mob
+sha256=4f8c675fdf4058d8a25ca4ba06bf7b3a2b8523d1e8fc331d71297f95184341ca
+timestamp=2022-07-06 20:38:16
+type=2
+uid=381af528-1cfe-ebda-5cb3-04f25b9535af
+version=10.39.2.72
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.39.1.10/german-20220525_000005/3536323736347c44454c7c4e554c4c/klcfginst.exe]
+LCID=1031
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=de
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security für Android
+readme=https://support.kaspersky.com/de/ks10mob
+sha256=8b4e175139ce552e6a04e2fdd9e66942319c106b87e8479cc01b306dfaf49e47
+timestamp=2022-07-06 20:38:16
+type=2
+uid=3a5fd8cf-836d-ac10-dba8-befed997cc88
+version=10.39.2.72
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.39.1.10/italian-20220525_000005/3536323738307c44454c7c4e554c4c/klcfginst.exe]
+LCID=1040
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=it
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=60c845f3cc29003d230d5ce0efb75dcfe268657731e7abb9e3cc7a174c5888ed
+timestamp=2022-07-06 20:38:16
+type=2
+uid=47f48748-c609-0801-9803-53472128a4e7
+version=10.39.2.72
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.39.1.10/japanese-20220525_000005/3536323739367c44454c7c4e554c4c/klcfginst.exe]
+LCID=1041
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=ja
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.co.jp/ks10mob
+sha256=c3f0938e3b40edc0d596a2d8d15fe0687a94e8701661380a3fa5205808214273
+timestamp=2022-07-06 20:38:16
+type=2
+uid=80d6f4ef-5471-1dcc-aacf-65885e1ed89d
+version=10.39.2.72
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.39.1.10/polish-20220525_000005/3536323736307c44454c7c4e554c4c/klcfginst.exe]
+LCID=1045
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=pl
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/pl/ks10mob
+sha256=943eb275dead9d61c5b9d731d7da22f4f48c199f72910377db1efbe9fd19fe95
+timestamp=2022-07-06 20:38:16
+type=2
+uid=121a3b44-c6b4-3e5d-0d88-7672e1f01775
+version=10.39.2.72
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.39.1.10/portuguese-20220525_000005/3536323738347c44454c7c4e554c4c/klcfginst.exe]
+LCID=1046
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=pt-br
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=aa0d3af1f7af0cbfe930b73cff7fde1beeda205bbda1b197f15c2e6fb3181103
+timestamp=2022-07-06 20:38:16
+type=2
+uid=0e7b3591-4689-b7b8-9a9f-ee3131b518b1
+version=10.39.2.72
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.39.1.10/russian-20220525_000005/3536323735367c44454c7c4e554c4c/klcfginst.exe]
+LCID=1049
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=ru
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security для Android
+readme=https://support.kaspersky.ru/ks10mob
+sha256=25e88dad51d54662944610966a6c323bb58225046227e4b372edf4b7e11bddfc
+timestamp=2022-07-06 20:38:16
+type=2
+uid=daa19603-c070-b6f1-a8cd-a40f7477cf48
+version=10.39.2.72
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.39.1.10/spanish-20220525_000005/3536323737327c44454c7c4e554c4c/klcfginst.exe]
+LCID=1034
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=es
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=85c1aeb4059daed91f14f86867687321998ab7a535dc83a32ff4b0d6e09421ea
+timestamp=2022-07-06 20:38:16
+type=2
+uid=ec6b2a2c-cc49-c317-008b-4aef6f2c0718
+version=10.39.2.72
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.39.1.10/spanish-20220525_000005/3536323737367c44454c7c4e554c4c/klcfginst.exe]
+LCID=2058
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=es-mx
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security para Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=2555905981833a68ae82965bc8f932af02328556186e9b0ab122b73fb00c3d02
+timestamp=2022-07-06 20:38:16
+type=2
+uid=4ba1ffc8-232c-c04e-3a6d-c7026aec9833
+version=10.39.2.72
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.44.1.11/chinese_simplified-20220915_160543/3633313839327c44454c7c4e554c4c/klcfginst.exe]
+LCID=2052
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=zh-hans
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=7fbe8102a5266c97bff1b6e3e7c599329d1617f75a6a1c2b666d1c5f7a99cf5b
+timestamp=2022-09-20 11:23:41
+type=2
+uid=6f138725-7b02-a04a-3996-cca37c9a6322
+version=10.44.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.44.1.11/chinese_traditional-20220915_160543/3633313839357c44454c7c4e554c4c/klcfginst.exe]
+LCID=1028
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=zh-hant
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=5201e86e2ac4f7d6c46c26b50c6130ff289e683ee486ecb9dab94c0080735586
+timestamp=2022-09-20 11:23:41
+type=2
+uid=3f2b89b4-e77f-a22c-7443-9abbf49016b7
+version=10.44.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.44.1.11/english-20220915_160543/3633313835347c44454c7c4e554c4c/klcfginst.exe]
+LCID=1033
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=en
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=bd2f3d5d13a12bd2a17ac7d4243d60e7f6af28d8a75824afe19e7ffc4926e418
+timestamp=2022-09-20 11:23:41
+type=2
+uid=8d7c529d-71f6-327d-7b93-f1ec2c6a168d
+version=10.44.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.44.1.11/french-20220915_160543/3633313837327c44454c7c4e554c4c/klcfginst.exe]
+LCID=1036
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=fr
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/fr/ks10mob
+sha256=1351c57b6462cf1a946b3c5b5b4b5eb6f1ae9d48ef36662a9a901f7b665f9c2f
+timestamp=2022-09-20 11:23:41
+type=2
+uid=e8718daf-68b0-8403-ff2e-e1681dc8c93d
+version=10.44.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.44.1.11/german-20220915_160543/3633313836377c44454c7c4e554c4c/klcfginst.exe]
+LCID=1031
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=de
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security für Android
+readme=https://support.kaspersky.com/de/ks10mob
+sha256=96c4bc9d98889b034ec48559a39b63b5fa387b65e0bc5d00a224e14fdb98f7e4
+timestamp=2022-09-20 11:23:41
+type=2
+uid=437621bb-a49b-8e8b-0de4-be9548caeccc
+version=10.44.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.44.1.11/italian-20220915_160543/3633313838347c44454c7c4e554c4c/klcfginst.exe]
+LCID=1040
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=it
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=a3860635a8a022ed5cf960b4b5c21ff64b9ebcbe1e8f4b9771e97a112d8f4271
+timestamp=2022-09-20 11:23:41
+type=2
+uid=e42e8cf2-4c96-e449-6079-ce6cd1904883
+version=10.44.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.44.1.11/japanese-20220915_160543/3633313839387c44454c7c4e554c4c/klcfginst.exe]
+LCID=1041
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=ja
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.co.jp/ks10mob
+sha256=6a6e36988620d19f295e3a8497c9e560b8350b7e7fcf7d6c472b8d2ef45ec41a
+timestamp=2022-09-20 11:23:41
+type=2
+uid=cf0d2924-0726-d80a-8566-3cf0e359f994
+version=10.44.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.44.1.11/polish-20220915_160543/3633313836337c44454c7c4e554c4c/klcfginst.exe]
+LCID=1045
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=pl
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/pl/ks10mob
+sha256=1bd343deb3f046e42c523c2a06f4beb0bdaaf1d4bde4f640a13c369209446678
+timestamp=2022-09-20 11:23:41
+type=2
+uid=bde7ead5-7ba5-2aa5-528c-20bf08e26fc7
+version=10.44.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.44.1.11/portuguese-20220915_160543/3633313838387c44454c7c4e554c4c/klcfginst.exe]
+LCID=1046
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=pt-br
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=1b99eebdfe3dba7e33e544a41e475d6d6e928eb143ccab77e04076ba4a06e637
+timestamp=2022-09-20 11:23:41
+type=2
+uid=130800fb-c11c-3621-affb-4ff1f03df823
+version=10.44.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.44.1.11/russian-20220915_160543/3633313835397c44454c7c4e554c4c/klcfginst.exe]
+LCID=1049
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=ru
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security для Android
+readme=https://support.kaspersky.ru/ks10mob
+sha256=519c7a5dfcd18b4a1c7748ef7330f485f08bf8f56327e9455af85c31a4b6cee7
+timestamp=2022-09-20 11:23:41
+type=2
+uid=2dfeb44b-598e-eb8d-99eb-80ad5845ce35
+version=10.44.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.44.1.11/spanish-20220915_160543/3633313837367c44454c7c4e554c4c/klcfginst.exe]
+LCID=1034
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=es
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=d6e3564bc0ce697df706c2707de28206fc0461c047612dbb7554e18412b6be4b
+timestamp=2022-09-20 11:23:41
+type=2
+uid=35d6033c-e52e-ad69-16de-fe4e9c1f420c
+version=10.44.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.44.1.11/spanish-20220915_160543/3633313838307c44454c7c4e554c4c/klcfginst.exe]
+LCID=2058
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=es-mx
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security para Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=4181a14dae93176734c13facaabe46fd75e29ffc52c4c17fb8f08e06e7b8467d
+timestamp=2022-09-20 11:23:41
+type=2
+uid=4e72052c-e337-aa34-f31b-20a2c32e78c3
+version=10.44.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/chinese_simplified-20221222_145235/3636333030307c44454c7c4e554c4c/klcfginst.exe]
+LCID=2052
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=zh-hans
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=6cd965a620807ba663a8c039b7c35812435831b1223765613b584e5f3924f76a
+timestamp=2023-01-10 13:21:14
+type=2
+uid=5fcb7467-7f8c-78a3-60df-9fbd79bd5b88
+version=10.46.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/chinese_traditional-20221222_145235/3636333030347c44454c7c4e554c4c/klcfginst.exe]
+LCID=1028
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=zh-hant
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=7adefa13eb33d4fcf1fe702de4d11ea445a389096a6938b96820c174a643fb8d
+timestamp=2023-01-10 13:21:14
+type=2
+uid=d1d16d7b-c729-3e40-1c1a-14e4c289ca95
+version=10.46.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/english-20221222_145235/3636323935387c44454c7c4e554c4c/klcfginst.exe]
+LCID=1033
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=en
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=59052afe6096e0b4bbd26223095a3b2a63197b6a4c323785c0d46f4aaea428fb
+timestamp=2023-01-10 13:21:14
+type=2
+uid=b2061e48-9b29-5aff-333b-cd2f5cde83ef
+version=10.46.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/french-20221222_145235/3636323938307c44454c7c4e554c4c/klcfginst.exe]
+LCID=1036
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=fr
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/fr/ks10mob
+sha256=3788cb52d5efec84ba10681612a9c4b65767dc69da316753cd609647ff9e09cb
+timestamp=2023-01-10 13:21:14
+type=2
+uid=a5ed364a-a3ac-f747-c748-9237acef68e1
+version=10.46.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/german-20221222_145235/3636323937357c44454c7c4e554c4c/klcfginst.exe]
+LCID=1031
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=de
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security für Android
+readme=https://support.kaspersky.com/de/ks10mob
+sha256=855fcd3aacbd760b8a819bec37e14c85d141406208b4f5798b3697dd1f1f3af5
+timestamp=2023-01-10 13:21:14
+type=2
+uid=ef0191ab-6733-5960-24d5-3bab71fd2988
+version=10.46.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/italian-20221222_145235/3636323939327c44454c7c4e554c4c/klcfginst.exe]
+LCID=1040
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=it
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=4520f0681722319c83d6fe032691b7eafb5ba00075e7ee732ea4182b813c335d
+timestamp=2023-01-10 13:21:14
+type=2
+uid=aebe896e-a4ce-0c86-5523-31636eac1ec9
+version=10.46.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/japanese-20221222_145235/3636333030387c44454c7c4e554c4c/klcfginst.exe]
+LCID=1041
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=ja
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.co.jp/ks10mob
+sha256=f4dee22fdf2f119a37ffbb8a628ac66e35d362a15cbb1fa8f8796cfcbb19463e
+timestamp=2023-01-10 13:21:14
+type=2
+uid=94b1d1ff-a260-f1f5-5a68-2578fd1a1106
+version=10.46.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/polish-20221222_145235/3636323937307c44454c7c4e554c4c/klcfginst.exe]
+LCID=1045
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=pl
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/pl/ks10mob
+sha256=08a6541e8d4d3b55f93265b3c724cd139181e5c26a45641c2be7828d2a3bc697
+timestamp=2023-01-10 13:21:14
+type=2
+uid=9d24882c-f4ba-185b-dbaf-6dcb5e36c1be
+version=10.46.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/portuguese-20221222_145235/3636323939367c44454c7c4e554c4c/klcfginst.exe]
+LCID=1046
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=pt-br
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=40d0545aef77e7cb57ed4d832670e776cca055121fc7297fd2fdc3abc3dbb89c
+timestamp=2023-01-10 13:21:14
+type=2
+uid=989acb28-e99a-c4d9-ddb2-da2b98e19b44
+version=10.46.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/russian-20221222_145235/3636323936357c44454c7c4e554c4c/klcfginst.exe]
+LCID=1049
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=ru
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security для Android
+readme=https://support.kaspersky.ru/ks10mob
+sha256=9e4901ca3d82239f3658de8c5c7cbc28e7b365b356682c1cdd4a1f94a83aaf1d
+timestamp=2023-01-10 13:21:14
+type=2
+uid=6f31df3f-c750-8d18-389d-3a656da18853
+version=10.46.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/spanish-20221222_145235/3636323938347c44454c7c4e554c4c/klcfginst.exe]
+LCID=1034
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=es
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=ab2a59b92f160f5e5a0724ab8f9a5959f9c7f2e951a852d1d609c2d31e4bd99d
+timestamp=2023-01-10 13:21:14
+type=2
+uid=b1a7a854-b8ea-f91f-feca-011a67a628b8
+version=10.46.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/spanish-20221222_145235/3636323938387c44454c7c4e554c4c/klcfginst.exe]
+LCID=2058
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=es-mx
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security para Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=b616aca370c492ae3704e6930270428f45dbd6068a3b58c55ccda20fc86da85c
+timestamp=2023-01-10 13:21:14
+type=2
+uid=09e2fa7e-0431-ded1-ef35-d06bec53facc
+version=10.46.2.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.106/chinese_simplified-CN-20201216_100216/3431353538337c44454c7c4e554c4c/klcfginst.exe]
+LCID=2052
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=zh-hans
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=a706cf2fc5ed6564b753559252058631f1e114301dce4d690883f170c60790e5
+timestamp=2021-02-03 18:43:41
+type=2
+uid=099a1e5d-03bc-480b-8697-6e1cb546f1ea
+version=10.8.3.39
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.106/chinese_traditional-TW-20201216_100216/3431353538377c44454c7c4e554c4c/klcfginst.exe]
+LCID=1028
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=zh-hant
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=df46e87f66fd6417b70ae0055faf678d08938d19d73869bd375039c6a9154b5f
+timestamp=2021-02-03 18:43:41
+type=2
+uid=ec74d8a1-4bf0-4912-81ba-1b8cd142ff09
+version=10.8.3.39
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.106/english-US-20201216_100216/3431353534377c44454c7c4e554c4c/klcfginst.exe]
+LCID=1033
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=en
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=12e81d416bdae3a1cce8bb153be836fdaca6872c186e49fb43e14d896c944bb4
+timestamp=2021-02-03 18:43:41
+type=2
+uid=52fd123e-4fab-4120-a50a-c567e591d1d2
+version=10.8.3.39
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.106/french-FR-20201216_100216/3431353536337c44454c7c4e554c4c/klcfginst.exe]
+LCID=1036
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=fr
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/fr/ks10mob
+sha256=cee8af2d5d0fc063aa422e0f0006b12df4cfd3c1d182704852873c26efabcb57
+timestamp=2021-02-03 20:35:24
+type=2
+uid=5589b33e-9624-4a10-9aa1-8aa7e6c4a223
+version=10.8.3.39
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.106/german-DE-20201216_100216/3431353535397c44454c7c4e554c4c/klcfginst.exe]
+LCID=1031
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=de
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security für Android
+readme=https://support.kaspersky.com/de/ks10mob
+sha256=a0179a50e0d233f6281c4408b4a69d44cd856d1ff4de52061aa379a0908427fd
+timestamp=2021-02-03 18:43:41
+type=2
+uid=80fc29b2-92b5-4772-aec9-f148c059b7f9
+version=10.8.3.39
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.106/italian-IT-20201216_100216/3431353537357c44454c7c4e554c4c/klcfginst.exe]
+LCID=1040
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=it
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=ea3ca636e5c24ccb73caa1f1b5ad1f3443d4f3c9d3fd8c016e07ee98ba9fb027
+timestamp=2021-02-03 18:43:41
+type=2
+uid=e6f147bb-df4f-4f46-be4e-377689032fff
+version=10.8.3.39
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.106/polish-PL-20201216_100216/3431353535357c44454c7c4e554c4c/klcfginst.exe]
+LCID=1045
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=pl
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/pl/ks10mob
+sha256=fe3b84370f42f0c24425658fe31ab38837d61bf6e6a91d9c9ea79b396d3ed229
+timestamp=2021-02-03 18:43:41
+type=2
+uid=5f522dfb-09f1-4876-a699-32122f25f1f9
+version=10.8.3.39
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.106/portuguese-BR-20201216_100216/3431353537397c44454c7c4e554c4c/klcfginst.exe]
+LCID=1046
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=pt-br
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=1ab25c8fed21526dfe0ac176ad2badda735082c0eafca754f674d37e29c9d436
+timestamp=2021-02-03 18:43:41
+type=2
+uid=e8fa4041-9517-400a-9c0a-0698f5b28821
+version=10.8.3.39
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.106/russian-RU-20201216_100216/3431353535317c44454c7c4e554c4c/klcfginst.exe]
+LCID=1049
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=ru
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security для Android
+readme=https://support.kaspersky.ru/ks10mob
+sha256=2699eac4fab46bb4ba678e1e88c81a67dd549d159e580b3d8e15a4df81ff3208
+timestamp=2021-02-03 18:43:41
+type=2
+uid=b07391e6-592d-4ea2-a0c7-33cdab6957c0
+version=10.8.3.39
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.106/spanish-ES-20201216_100216/3431353536377c44454c7c4e554c4c/klcfginst.exe]
+LCID=1034
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=es
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=a3964f25cf56164d71f3c0e7734698f7d3c8aedfca7b2413b1ebfff672431fa6
+timestamp=2021-02-03 18:43:41
+type=2
+uid=7196267b-cd71-4466-b5f0-e4d69bc264c1
+version=10.8.3.39
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.106/spanish-MX-20201216_100216/3431353537317c44454c7c4e554c4c/klcfginst.exe]
+LCID=2058
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=es-mx
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security para Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=4020a3f8bcd3ac64335715374c41346178d80a6f076d9f42149fc64fe6e61888
+timestamp=2021-02-03 18:43:41
+type=2
+uid=e5a27a1b-7ed3-4f36-9080-e655f1e1cd3a
+version=10.8.3.39
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.122/chinese_simplified-20210921_150315/3437313631397c44454c7c4e554c4c/klcfginst.exe]
+LCID=2052
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=zh-hans
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=90bfbd7c5539b872a7f5b0fb1140fc8713fe7b579394c5d98b68cfa1351fbfcb
+timestamp=2021-10-12 18:20:33
+type=2
+uid=74c9dde4-35f3-b5b5-1b2c-1126a091b98d
+version=10.8.3.45
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.122/chinese_traditional-20210921_150315/3437313632337c44454c7c4e554c4c/klcfginst.exe]
+LCID=1028
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=zh-hant
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=1b5bea11d08e85fecdea3efe7305601b34c632feffd90ea05a99ed5afb255c48
+timestamp=2021-10-12 18:20:33
+type=2
+uid=1f89cc3c-a85c-ff36-73fa-45f8d01e3978
+version=10.8.3.45
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.122/english-20210921_150315/3437313538337c44454c7c4e554c4c/klcfginst.exe]
+LCID=1033
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=en
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=14cdb4a0c78879a24e43a41973623e87ef39cc0b7a0f1b89a9be44b34fad2a41
+timestamp=2021-10-12 18:20:33
+type=2
+uid=0b2fc87f-c97d-c7dd-e1b1-c081f5ed0ea8
+version=10.8.3.45
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.122/french-20210921_150315/3437313539397c44454c7c4e554c4c/klcfginst.exe]
+LCID=1036
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=fr
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/fr/ks10mob
+sha256=57b6a2c1d631720015388dfce0cfcb11d3b56853394ef0bc27c95b9af4c11389
+timestamp=2021-10-12 18:20:33
+type=2
+uid=8340bba0-0f70-4509-7cff-7ee230788bfe
+version=10.8.3.45
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.122/german-20210921_150315/3437313539357c44454c7c4e554c4c/klcfginst.exe]
+LCID=1031
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=de
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security für Android
+readme=https://support.kaspersky.com/de/ks10mob
+sha256=37d1d47f79afa6b51dd5a67912e6d76cfe34d582b7a3ffad6a06caef78f75215
+timestamp=2021-10-12 18:20:33
+type=2
+uid=d27ca07e-d1be-72ac-06f1-1749401b6b60
+version=10.8.3.45
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.122/italian-20210921_150315/3437313631317c44454c7c4e554c4c/klcfginst.exe]
+LCID=1040
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=it
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=cad9a30432b3b510981ad629b43ade6f1080d3bd2563be381ee0d5479cd747f9
+timestamp=2021-10-12 18:20:33
+type=2
+uid=29781eef-5ce3-c297-ac2c-9fbe1db0cf06
+version=10.8.3.45
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.122/japanese-20210921_150315/3437313632377c44454c7c4e554c4c/klcfginst.exe]
+LCID=1041
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=ja
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.co.jp/ks10mob
+sha256=dd2423ec34e3204b9fe622ff4f2c8ddc7ffe76d0538cf648ae6574442f9986d9
+timestamp=2021-10-12 18:20:33
+type=2
+uid=1bccd28f-92e9-0f9a-1e4d-d115fc0c72ea
+version=10.8.3.45
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.122/polish-20210921_150315/3437313539317c44454c7c4e554c4c/klcfginst.exe]
+LCID=1045
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=pl
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/pl/ks10mob
+sha256=0fb838d1048f08e32ca1b97d9d5780820b8eb8f988b2e52a2b7f2e57109075a2
+timestamp=2021-10-12 18:20:33
+type=2
+uid=64cc94f9-c5de-3b9b-058d-28c22772afde
+version=10.8.3.45
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.122/portuguese-20210921_150315/3437313631357c44454c7c4e554c4c/klcfginst.exe]
+LCID=1046
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=pt-br
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=077d6bcca4d6ee5f27016e2c2bd8996c3e6f6dd1faf329086b7b4226f80a73d2
+timestamp=2021-10-12 18:20:33
+type=2
+uid=ac0a1393-3873-7ca6-a691-2afb35f3cd18
+version=10.8.3.45
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.122/russian-20210921_150315/3437313538377c44454c7c4e554c4c/klcfginst.exe]
+LCID=1049
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=ru
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security для Android
+readme=https://support.kaspersky.ru/ks10mob
+sha256=4d54996c513fac9b1b1d84d2a012977ac331741c25629e8d3c1b8b6815c44be5
+timestamp=2021-10-12 18:20:33
+type=2
+uid=1949e0c3-44d0-78e5-f9ea-35c5061cbd55
+version=10.8.3.45
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.122/spanish-20210921_150315/3437313630337c44454c7c4e554c4c/klcfginst.exe]
+LCID=1034
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=es
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=e0b961b09320a4d158c410812b2bc85b418dfff85dca493c4e59ad73b0ad7738
+timestamp=2021-10-12 18:20:33
+type=2
+uid=69cd34ac-823b-06bc-5ea5-2f4d6adf5dcf
+version=10.8.3.45
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.122/spanish-20210921_150315/3437313630377c44454c7c4e554c4c/klcfginst.exe]
+LCID=2058
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=es-mx
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security para Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=53c32a8922cb3a86c3b108567984e7698fcbd8ec11a7aff8c3c5a1b25a9e7c91
+timestamp=2021-10-12 18:20:33
+type=2
+uid=9d0ddae3-3c5f-271d-4409-d0a18ccf8103
+version=10.8.3.45
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.142/chinese_simplified-20211019_172517/3439313833307c44454c7c4e554c4c/klcfginst.exe]
+LCID=2052
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=zh-hans
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=698cae5384094d79e9cbdf3750cdc4a7b2a6850ec79693e8760abc0a3a19a3dc
+timestamp=2021-10-28 04:02:47
+type=2
+uid=f1b55c88-14f4-f9c2-3a74-5f21edca7056
+version=10.8.3.47
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.142/chinese_traditional-20211019_172517/3439313833347c44454c7c4e554c4c/klcfginst.exe]
+LCID=1028
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=zh-hant
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=98665002737d34de98757526e01eecc11d8e35de32a03247ea913b70b3f2b43f
+timestamp=2021-10-28 04:02:47
+type=2
+uid=26861354-d798-458f-8e0f-a8882d8982c4
+version=10.8.3.47
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.142/english-20211019_172517/3439313739347c44454c7c4e554c4c/klcfginst.exe]
+LCID=1033
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=en
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=318a5ac991dccaf1b96959d2e3c5e9dccba78305fd30df4a77c6f276a57bc6f5
+timestamp=2021-10-28 04:02:47
+type=2
+uid=638a78d9-ee49-4332-cd22-3d6027bdb283
+version=10.8.3.47
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.142/french-20211019_172517/3439313831307c44454c7c4e554c4c/klcfginst.exe]
+LCID=1036
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=fr
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/fr/ks10mob
+sha256=03a8f5ff624d42968624a26930e1b4b3f02ffc092ecb90b9dccd88715b8510df
+timestamp=2021-10-28 04:02:47
+type=2
+uid=0a5a5016-8e69-ea86-3452-ff8082b546dc
+version=10.8.3.47
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.142/german-20211019_172517/3439313830367c44454c7c4e554c4c/klcfginst.exe]
+LCID=1031
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=de
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security für Android
+readme=https://support.kaspersky.com/de/ks10mob
+sha256=dd67257f787e585789bf93a34ebdaa9dba088d4abb563433716f6d8178823305
+timestamp=2021-10-28 04:02:47
+type=2
+uid=e90f3eda-0b50-9265-6758-32103454742b
+version=10.8.3.47
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.142/italian-20211019_172517/3439313832327c44454c7c4e554c4c/klcfginst.exe]
+LCID=1040
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=it
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=ecc1e2881775aba6ad1d3940aa7523d519350c25feeaa37c4a97e9b25f58677f
+timestamp=2021-10-28 04:02:47
+type=2
+uid=fdbb0762-efc2-fda3-fb85-b61f0c350ca0
+version=10.8.3.47
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.142/japanese-20211019_172517/3439313833387c44454c7c4e554c4c/klcfginst.exe]
+LCID=1041
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=ja
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.co.jp/ks10mob
+sha256=874155643574a8be914dc99ff4cef1926258a2050777880da679ba83ccab7037
+timestamp=2021-10-28 04:02:47
+type=2
+uid=c3c79354-b489-736b-6efd-e9a655e374cd
+version=10.8.3.47
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.142/polish-20211019_172517/3439313830327c44454c7c4e554c4c/klcfginst.exe]
+LCID=1045
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=pl
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/pl/ks10mob
+sha256=b54f80b2360936bb6b690eb89a547a5503320f0c2bfbc4067eea4da3ace4dab0
+timestamp=2021-10-28 04:02:47
+type=2
+uid=8bf72979-e2f0-4f5d-96e5-b1252d778da2
+version=10.8.3.47
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.142/portuguese-20211019_172517/3439313832367c44454c7c4e554c4c/klcfginst.exe]
+LCID=1046
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=pt-br
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=d928afa60cc9209fc75ffc39f359c5b81ee2d059c6ae8a62ab48b833c4987ab2
+timestamp=2021-10-28 04:02:47
+type=2
+uid=bfbac58d-73ea-3480-148b-9c5423deda12
+version=10.8.3.47
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.142/russian-20211019_172517/3439313739387c44454c7c4e554c4c/klcfginst.exe]
+LCID=1049
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=ru
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security для Android
+readme=https://support.kaspersky.ru/ks10mob
+sha256=678897ff3fedd1899f7e89427c6c9a058270fd756e596b5ec063c6be804cc1e4
+timestamp=2021-10-28 04:02:47
+type=2
+uid=206daf71-9f12-f575-e5c3-e8c79c1be329
+version=10.8.3.47
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.142/spanish-20211019_172517/3439313831347c44454c7c4e554c4c/klcfginst.exe]
+LCID=1034
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=es
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=ae0fcd2abbb9adcf8321f41a3e2561ce312bb0326a1e4cea285c7bcb3864000e
+timestamp=2021-10-28 04:02:47
+type=2
+uid=e6210578-3f5b-5b64-5414-822b431c93bc
+version=10.8.3.47
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.142/spanish-20211019_172517/3439313831387c44454c7c4e554c4c/klcfginst.exe]
+LCID=2058
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=es-mx
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security para Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=62a3d53b33e79c82e6d5cf42cf68eea3ebc6b8f0b6f72d3a94569650f1e57842
+timestamp=2021-10-28 04:02:47
+type=2
+uid=db3e3e78-f08a-db0c-ca4c-b5f2b74f403a
+version=10.8.3.47
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.174/chinese_simplified-20211122_150018/3439393636317c44454c7c4e554c4c/klcfginst.exe]
+LCID=2052
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=zh-hans
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=3706908d3f522caa6000a34732d53c42f3f52705c8c0256b6ec2bab3ac631772
+timestamp=2021-12-27 00:25:48
+type=2
+uid=8ed53937-c65b-f417-4f97-30db1419cbde
+version=10.8.3.306
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.174/chinese_traditional-20211122_150018/3439393636357c44454c7c4e554c4c/klcfginst.exe]
+LCID=1028
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=zh-hant
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=dc758dfacdbe35479894dc756f289619c2751d2a8f0e79e8faf0e357e3701cf1
+timestamp=2021-12-27 00:25:48
+type=2
+uid=6a3892fb-ee50-0b83-122d-6e38228521d9
+version=10.8.3.306
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.174/english-20211122_150018/3439393632357c44454c7c4e554c4c/klcfginst.exe]
+LCID=1033
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=en
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=1b3fa5f16801b793b6ec87ca5a46cd8ba0ee25dbc07d1dba31f0977eaee0115c
+timestamp=2021-12-27 00:25:48
+type=2
+uid=976eb2e4-4cee-5526-48af-5a6cfbfb46ba
+version=10.8.3.306
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.174/french-20211122_150018/3439393634317c44454c7c4e554c4c/klcfginst.exe]
+LCID=1036
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=fr
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/fr/ks10mob
+sha256=1504fefd7def4ac7f4423c9df95d787d4eb6ec2beaf3ffc26543b6a4608ebf8f
+timestamp=2021-12-27 00:25:48
+type=2
+uid=1624d3ff-8148-cc7c-f397-cd538dabea05
+version=10.8.3.306
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.174/german-20211122_150018/3439393633377c44454c7c4e554c4c/klcfginst.exe]
+LCID=1031
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=de
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security für Android
+readme=https://support.kaspersky.com/de/ks10mob
+sha256=a415f2b1a83fa38dfdc82ccb53c9ae28026b6161cae97f5fcf2c8e461871c18a
+timestamp=2021-12-27 00:25:48
+type=2
+uid=5db88ecc-47f9-36f0-52a7-bb405f9ebccf
+version=10.8.3.306
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.174/italian-20211122_150018/3439393635337c44454c7c4e554c4c/klcfginst.exe]
+LCID=1040
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=it
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=b3a54ecd8049dc10575a4118f7e3fed5d52052de3686b05b7d44a2a9289f77b3
+timestamp=2021-12-27 00:25:48
+type=2
+uid=7c32c1bf-cb69-8131-a063-f023fe400beb
+version=10.8.3.306
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.174/japanese-20211122_150018/3439393636397c44454c7c4e554c4c/klcfginst.exe]
+LCID=1041
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=ja
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.co.jp/ks10mob
+sha256=44b23ad50ebcf07fccd40d0600c6fc87ba9a598fed71b977a3382686384b03f0
+timestamp=2021-12-27 00:25:48
+type=2
+uid=8c476aa2-83c2-77c0-1257-e83b11e887c8
+version=10.8.3.306
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.174/polish-20211122_150018/3439393633337c44454c7c4e554c4c/klcfginst.exe]
+LCID=1045
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=pl
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/pl/ks10mob
+sha256=67ac0aae5d579ef46a1e1ae369a70cb29dd3a5fc107f8320964ee0789ec182d0
+timestamp=2021-12-27 00:25:48
+type=2
+uid=e608cfff-4c44-1088-00b2-2cb64b02769a
+version=10.8.3.306
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.174/portuguese-20211122_150018/3439393635377c44454c7c4e554c4c/klcfginst.exe]
+LCID=1046
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=pt-br
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=8ca9767cd10acb8668d1b39ad82807db54237b9887b093e0857fa054791d1295
+timestamp=2021-12-27 00:25:48
+type=2
+uid=02e4ad71-4f91-4211-37f3-334b9b519d7d
+version=10.8.3.306
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.174/russian-20211122_150018/3439393632397c44454c7c4e554c4c/klcfginst.exe]
+LCID=1049
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=ru
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security для Android
+readme=https://support.kaspersky.ru/ks10mob
+sha256=233dedaef7a3b1a44713c2c276755019325d6965022a1b21c6692922a62be69d
+timestamp=2021-12-27 00:25:48
+type=2
+uid=0057804c-d5af-b7f5-aea1-ec3e7fd7a3e3
+version=10.8.3.306
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.174/spanish-20211122_150018/3439393634357c44454c7c4e554c4c/klcfginst.exe]
+LCID=1034
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=es
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security for Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=1094d096cc09a781026df07bc81e8b99008bebae878e73ec8259f35fbbd51bca
+timestamp=2021-12-27 00:25:48
+type=2
+uid=45513734-2235-0447-58cd-7be4a29b2019
+version=10.8.3.306
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.174/spanish-20211122_150018/3439393634397c44454c7c4e554c4c/klcfginst.exe]
+LCID=2058
+extract_unsupported=2
+internal_version=9.1.0.0
+lang=es-mx
+platform=12
+product=KLMOBILE
+product_name=Kaspersky Endpoint Security para Android
+readme=https://support.kaspersky.com/ks10mob
+sha256=0cd6a256449360defad06b0406b008bc1ad67a4959590399dd4486264ea38561
+timestamp=2021-12-27 00:25:48
+type=2
+uid=c02c311f-d1ab-23f1-43f8-4aeaaae557b6
+version=10.8.3.306

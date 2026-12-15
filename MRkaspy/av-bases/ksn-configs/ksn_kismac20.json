@@ -1,0 +1,770 @@
+[
+  {
+    "segment": "global",
+    "segmentLink": "https://ds.kaspersky.com:443",
+    "notify": false,
+    "serviceBindings": [
+      {
+        "certificates": [
+          {
+            "data": "MIICUjCCAbSgAwIBAgIQFGnEabbVTpBNa4IBTv+SkTAKBggqhkjOPQQDAzA+MQswCQYDVQQGEwJSVTESMBAGA1UEChMJS2FzcGVyc2t5MRswGQYDVQQDExJLU04gR2xvYmFsIFJvb3QgQ0EwHhcNMjAwNjEyMDk1MjM2WhcNMzUwNjEyMTAwMjM1WjA+MQswCQYDVQQGEwJSVTESMBAGA1UEChMJS2FzcGVyc2t5MRswGQYDVQQDExJLU04gR2xvYmFsIFJvb3QgQ0EwgZswEAYHKoZIzj0CAQYFK4EEACMDgYYABACobUHA+DeovYTLxlLi0QckBTV3YFt+qsn+2gc4T7ewoF/Rp5acBePD3FBjumPZAA0KrkwMkKSedxHGi3/MuVHWRgEdItNnQegL7sfWqs26e5MCqZP9jG5+pgTXkit3n6vNDYPDLl6a1DqfchbzLKQkm2Zl2y0tBslFfxkBCGiup5hLn6NRME8wCwYDVR0PBAQDAgGGMA8GA1UdEwEB/wQFMAMBAf8wHQYDVR0OBBYEFEUxxSF7nMy7jf9zbROUM1EhPIvcMBAGCSsGAQQBgjcVAQQDAgEAMAoGCCqGSM49BAMDA4GLADCBhwJCAMIoQUBTAL0Clz6UQZmucONRAEwTPf3DWFq6VPhfgpwsocYFbGGfqUk6E4bbostl3Afx6rsAGHAp8kOl/chUc1PNAkF1QtsIotqqjOyTM78CbLDqzYiSOjcuajBG1SsUqpOd+AUKAzxA6IE/r2Z/Z5Zl5GzDiTC63UVDFoSfsnIxI/rWgA=="
+          },
+          {
+            "data": "MIIDMjCCApOgAwIBAgITEwAAAAJhuO7EBtQWugAAAAAAAjAKBggqhkjOPQQDAzA+MQswCQYDVQQGEwJSVTESMBAGA1UEChMJS2FzcGVyc2t5MRswGQYDVQQDExJLU04gR2xvYmFsIFJvb3QgQ0EwHhcNMjAwNjEyMTEzMjQzWhcNMzUwNjEyMTAwMjM1WjBAMQswCQYDVQQGEwJSVTESMBAGA1UEChMJS2FzcGVyc2t5MR0wGwYDVQQDExRLU04gR2xvYmFsIElzc3VlciBDQTCBmzAQBgcqhkjOPQIBBgUrgQQAIwOBhgAEAYdnhe3PShol1oVucxBAq+a+nwqetkcdOpz+gQcd9P08bM9ImKPyPczxSG/LOJ+6GrgjPU2eqdasWdx2Jl8nvNahAPK5aGCq5J5FzD7lCtV1dV9bfafl5LbiO2mtlir/vEVBlzZ3NfL2ccRXQCkxpzvKq7NZrojr5LJ5qN6xRfZi1y4no4IBKTCCASUwEAYJKwYBBAGCNxUBBAMCAQAwHQYDVR0OBBYEFAtq/V2qEhynG3WVthkF8A6psaURMBkGCSsGAQQBgjcUAgQMHgoAUwB1AGIAQwBBMAsGA1UdDwQEAwIBhjASBgNVHRMBAf8ECDAGAQH/AgEAMB8GA1UdIwQYMBaAFEUxxSF7nMy7jf9zbROUM1EhPIvcMEQGA1UdHwQ9MDswOaA3oDWGM2h0dHA6Ly9jcmwua2FzcGVyc2t5LmNvbS9jZHAvS1NOR2xvYmFsUm9vdENBRUNDLmNybDBPBggrBgEFBQcBAQRDMEEwPwYIKwYBBQUHMAKGM2h0dHA6Ly9jcmwua2FzcGVyc2t5LmNvbS9haWEvS1NOR2xvYmFsUm9vdENBRUNDLmNydDAKBggqhkjOPQQDAwOBjAAwgYgCQgGM6LNe+tU3nTwMHWmFOfpEdrhIT4f4l6dx2AdvYoZqpP3OTAnhVkGgoATP0tINxmnv94Q90f7mIjAcA65ID7XF6AJCALn1QDmd+nJJ04F9GJ8hGs87M51/Pbr312+TJjTcHztzSn7Z66CfHfvbqD0eZsKRhyARd7DpkhRJvlUmqvE3zR7b"
+          }
+        ],
+        "ksnPublicKey": {
+          "data": "BgIAAACkAABSU0ExAAgAAAEAAQC/ikA2fi8DYzCZ2UFO9KWZI7diIYLmAPfCpg4FUedlPasxdJ+5DJvM/oB+C29OjoLYVXodxkPJL00MOnNfYXa4zWmajyA8MU9JeByNRPfppiouZX7E4tnqE0DJdHROaWWbVWHRgulUZ44wKLsa/Yd3NcaKPbWxFVtyWnX+hSpsrcq9IYoAr5hbirVed1ZEvyz2dqsdctQy8CzVW4ScEdzaol0bqDzbvg+GlESiypsfGzMGtYlUJO/OMFTkTj+2I07kShekH0sxTbL0/sTmtmfTeZiUkhLg35LHt5F7V6K2ltrivdp7TJczw229KYFQ2dky1jGg3besGv6IL8rsq7+7",
+          "keyId": 37,
+          "validTo": "2027-11-17T10:50:18+00:00",
+          "validFrom": "2026-05-18T10:50:18+00:00"
+        }
+      }
+    ],
+    "networkConfig": {
+      "dns": {
+        "maxResolveTtl": 86400,
+        "minResolveTtl": 60
+      },
+      "services": [
+        {
+          "routes": [
+            {
+              "port": 443,
+              "address": "ksn-stat-geo.kaspersky-labs.com",
+              "protocol": "ksn"
+            },
+            {
+              "port": 443,
+              "address": "dc1-st.ksn.kaspersky-labs.com",
+              "protocol": "http"
+            }
+          ],
+          "useKsn1": 0.0,
+          "serviceId": "S",
+          "categories": [
+            3
+          ],
+          "maxPacketSize": 4096,
+          "responseTimeout": 10000,
+          "connectingTimeout": 10000,
+          "packetProcessingTimeout": 20000
+        },
+        {
+          "routes": [
+            {
+              "port": 443,
+              "address": "ksn-verdict-geo.kaspersky-labs.com",
+              "protocol": "ksn"
+            },
+            {
+              "port": 443,
+              "address": "dc1.ksn.kaspersky-labs.com",
+              "protocol": "http"
+            }
+          ],
+          "useKsn1": 0.0,
+          "serviceId": "V",
+          "categories": [
+            1
+          ],
+          "maxPacketSize": 4096,
+          "responseTimeout": 10000,
+          "connectingTimeout": 10000,
+          "packetProcessingTimeout": 20000
+        },
+        {
+          "routes": [
+            {
+              "port": 443,
+              "address": "ksn-url-geo.kaspersky-labs.com",
+              "protocol": "ksn"
+            },
+            {
+              "port": 443,
+              "address": "dc1.ksn.kaspersky-labs.com",
+              "protocol": "http"
+            }
+          ],
+          "useKsn1": 0.0,
+          "serviceId": "U",
+          "categories": [
+            2
+          ],
+          "maxPacketSize": 4096,
+          "responseTimeout": 10000,
+          "connectingTimeout": 10000,
+          "packetProcessingTimeout": 20000
+        },
+        {
+          "routes": [
+            {
+              "port": 443,
+              "address": "ksn-pp.kaspersky-labs.com",
+              "protocol": "ksn"
+            },
+            {
+              "port": 443,
+              "address": "dc1-pp.ksn.kaspersky-labs.com",
+              "protocol": "http"
+            }
+          ],
+          "useKsn1": 0.0,
+          "serviceId": "P2P",
+          "categories": [
+            1,
+            3
+          ],
+          "maxPacketSize": 4096,
+          "responseTimeout": 10000,
+          "connectingTimeout": 10000,
+          "packetProcessingTimeout": 20000
+        },
+        {
+          "routes": [
+            {
+              "port": 443,
+              "address": "ksn-tcert-geo.kaspersky-labs.com",
+              "protocol": "ksn"
+            },
+            {
+              "port": 443,
+              "address": "dc1-cert.ksn.kaspersky-labs.com",
+              "protocol": "http"
+            }
+          ],
+          "useKsn1": 0.0,
+          "serviceId": "TC",
+          "maxPacketSize": 4096,
+          "responseTimeout": 10000,
+          "connectingTimeout": 10000,
+          "packetProcessingTimeout": 20000
+        },
+        {
+          "routes": [
+            {
+              "port": 443,
+              "address": "ksn-tcert-geo.kaspersky-labs.com",
+              "protocol": "ksn"
+            },
+            {
+              "port": 443,
+              "address": "dc1-cert.ksn.kaspersky-labs.com",
+              "protocol": "http"
+            }
+          ],
+          "useKsn1": 0.0,
+          "serviceId": "PTC",
+          "maxPacketSize": 4096,
+          "responseTimeout": 10000,
+          "connectingTimeout": 10000,
+          "packetProcessingTimeout": 20000
+        },
+        {
+          "routes": [
+            {
+              "port": 443,
+              "address": "ksn-crypto-wifiplus-geo.kaspersky-labs.com",
+              "protocol": "ksn"
+            },
+            {
+              "port": 443,
+              "address": "dc1.ksn.kaspersky-labs.com",
+              "protocol": "http"
+            }
+          ],
+          "useKsn1": 0.0,
+          "serviceId": "WFP",
+          "maxPacketSize": 4096,
+          "responseTimeout": 10000,
+          "connectingTimeout": 10000,
+          "packetProcessingTimeout": 20000
+        },
+        {
+          "routes": [
+            {
+              "port": 443,
+              "address": "ksn-file-geo.kaspersky-labs.com",
+              "protocol": "ksn"
+            },
+            {
+              "port": 443,
+              "address": "dc1-file.ksn.kaspersky-labs.com",
+              "protocol": "http"
+            }
+          ],
+          "useKsn1": 0.0,
+          "serviceId": "FR",
+          "categories": [
+            1
+          ],
+          "maxPacketSize": 30720,
+          "responseTimeout": 10000,
+          "connectingTimeout": 10000,
+          "packetProcessingTimeout": 20000
+        }
+      ],
+      "connectionPool": {
+        "maximumConnections": 10,
+        "connectionIdleTimeout": 20
+      }
+    },
+    "statistics": {
+      "items": [
+        {
+          "id": "0x1413ab69",
+          "name": "AGR",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "0xdb3f9ff2",
+          "name": "DntTrackingDetect",
+          "time": 0,
+          "amount": 0,
+          "probability": 1.0
+        },
+        {
+          "id": "0x16445daf",
+          "name": "KSNQ_2",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0,
+          "usersPercent": 0.033
+        },
+        {
+          "id": "0x139ed45f",
+          "name": "LIN",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0,
+          "additionalInfo": [
+            "0xbd8f6221"
+          ]
+        },
+        {
+          "id": "0xa707d8d0",
+          "name": "NpsFeedbackStatistics",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "0xd1f52f69",
+          "name": "PCFSD",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "0xd02eec5e",
+          "name": "SMURL",
+          "time": 1,
+          "amount": 20,
+          "probability": 100.0
+        },
+        {
+          "id": "0xd71ab188",
+          "name": "WiFi_Plus",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0,
+          "additionalInfo": [
+            "0xbd8f6221"
+          ]
+        },
+        {
+          "id": "0x47f80d36",
+          "name": "AP",
+          "time": 1,
+          "amount": 200,
+          "probability": 100.0
+        },
+        {
+          "id": "0x676df55e",
+          "name": "APCLOUD",
+          "time": 1,
+          "amount": 200,
+          "probability": 100.0
+        },
+        {
+          "id": "0xc9875459",
+          "name": "APHTTP",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "0x4bd546c1",
+          "name": "ClickEvent",
+          "time": 0,
+          "amount": 0,
+          "streamId": "GUI",
+          "probability": 100.0,
+          "usersPercent": 1.0
+        },
+        {
+          "id": "0x6fa09683",
+          "name": "PageView",
+          "time": 0,
+          "amount": 0,
+          "streamId": "GUI",
+          "probability": 100.0,
+          "usersPercent": 1.0
+        },
+        {
+          "id": "0x9062ce1a",
+          "name": "IDS",
+          "time": 1,
+          "amount": 200,
+          "probability": 100.0
+        },
+        {
+          "id": "0xa774e39a",
+          "name": "OAS",
+          "time": 1,
+          "amount": 500,
+          "probability": 100.0
+        },
+        {
+          "id": "0x3fd7948a",
+          "name": "ODS",
+          "time": 1,
+          "amount": 500,
+          "probability": 100.0
+        },
+        {
+          "id": "0x38273a6f",
+          "name": "WAV",
+          "time": 1,
+          "amount": 500,
+          "probability": 100.0
+        },
+        {
+          "id": "0x90dbe9b1",
+          "name": "KSNFA",
+          "time": 1,
+          "amount": 500,
+          "probability": 100.0
+        },
+        {
+          "id": "0x45807187",
+          "name": "RawData",
+          "time": 1,
+          "amount": 200,
+          "params": "10 20 2",
+          "probability": 100.0
+        },
+        {
+          "id": "0xc344dec2",
+          "name": "VHODetect",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0,
+          "additionalInfo": [
+            "0xbd8f6221"
+          ]
+        },
+        {
+          "id": "0xa241cf3d",
+          "name": "VHOFalse",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0,
+          "additionalInfo": [
+            "0xbd8f6221"
+          ]
+        },
+        {
+          "id": "0xce5d68f4",
+          "name": "VHOPreDetect",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0,
+          "additionalInfo": [
+            "0xbd8f6221"
+          ]
+        },
+        {
+          "id": "0x23ac7640",
+          "name": "VHS",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "0xb0b0137d",
+          "name": "FLP",
+          "time": 0,
+          "amount": 0,
+          "params": "ResendPeriod=14400",
+          "probability": 100.0
+        },
+        {
+          "id": "0xaf6f1d57_oas_sfa",
+          "name": "SFA",
+          "time": 0,
+          "amount": 0,
+          "params": "7200 64 100 1209600",
+          "probability": 1.0
+        },
+        {
+          "id": "UFE-Common",
+          "name": "UFE-Common",
+          "time": 0,
+          "amount": 0,
+          "params": "",
+          "streamId": "UfeStream",
+          "probability": 50.0
+        },
+        {
+          "id": "UFE-1",
+          "name": "UFE-1",
+          "time": 1,
+          "serId": [
+            "0x6c0ae77a"
+          ],
+          "amount": 20,
+          "params": "2592000",
+          "streamId": "UfeStream",
+          "probability": 0.0
+        },
+        {
+          "id": "UFE-2",
+          "name": "UFE-2",
+          "time": 1,
+          "serId": [
+            "0x6c0ae77a"
+          ],
+          "amount": 20,
+          "params": "2592000",
+          "streamId": "UfeStream",
+          "probability": 50.0
+        },
+        {
+          "id": "UFE-3",
+          "name": "UFE-3",
+          "time": 1,
+          "serId": [
+            "0x6c0ae77a"
+          ],
+          "amount": 20,
+          "params": "2592000",
+          "streamId": "UfeStream",
+          "probability": 50.0
+        },
+        {
+          "id": "UFE-4",
+          "name": "UFE-4",
+          "time": 1,
+          "serId": [
+            "0x6c0ae77a"
+          ],
+          "amount": 20,
+          "params": "2592000",
+          "streamId": "UfeStream",
+          "probability": 0.5
+        },
+        {
+          "id": "UFE-5",
+          "name": "UFE-5",
+          "time": 1,
+          "serId": [
+            "0x6c0ae77a"
+          ],
+          "amount": 20,
+          "params": "2592000",
+          "streamId": "UfeStream",
+          "probability": 100.0
+        },
+        {
+          "id": "DNL-Common",
+          "name": "DNL-Common",
+          "time": 0,
+          "amount": 0,
+          "streamId": "DnlStream",
+          "probability": 100.0
+        },
+        {
+          "id": "DNL-1",
+          "name": "DNL-1",
+          "time": 0,
+          "serId": [
+            "0xfd0556cb"
+          ],
+          "amount": 0,
+          "streamId": "DnlStream",
+          "probability": 10.0
+        },
+        {
+          "id": "DNL-2",
+          "name": "DNL-2",
+          "time": 0,
+          "serId": [
+            "0xfd0556cb"
+          ],
+          "amount": 0,
+          "streamId": "DnlStream",
+          "probability": 100.0
+        },
+        {
+          "id": "DNL-3",
+          "name": "DNL-3",
+          "time": 0,
+          "serId": [
+            "0xfd0556cb"
+          ],
+          "amount": 0,
+          "streamId": "DnlStream",
+          "probability": 100.0
+        },
+        {
+          "id": "DNL-4",
+          "name": "DNL-4",
+          "time": 0,
+          "serId": [
+            "0xfd0556cb"
+          ],
+          "amount": 0,
+          "streamId": "DnlStream",
+          "probability": 100.0
+        },
+        {
+          "id": "DnlForTrustedUrlProductFactor",
+          "name": "DnlForTrustedUrlProductFactor",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "P2PStorSend",
+          "name": "P2PStorSend",
+          "time": 0,
+          "amount": 0,
+          "params": "30 30",
+          "probability": 100.0
+        },
+        {
+          "id": "0x4c2be98f",
+          "name": "SUPD",
+          "time": 24,
+          "amount": 10,
+          "probability": 10.0
+        },
+        {
+          "id": "0xa7778f0b",
+          "name": "SUPDR",
+          "time": 24,
+          "amount": 10,
+          "probability": 10.0
+        },
+        {
+          "id": "0x52b0556a",
+          "name": "PUN",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "PWA-Common",
+          "name": "PWA-Common",
+          "time": 0,
+          "amount": 0,
+          "params": "{'sentRecordsTableSize': 1000, 'sentRecordsTtlSeconds': 86400, 'maxAccumulationBufferSize': 1000, 'minAccumulationPeriodSeconds': 20, 'sendMd5': true, 'sendSha256': true}",
+          "probability": 100.0
+        },
+        {
+          "id": "PWA-TrustedAppPopularDomain",
+          "name": "PWA-TrustedAppPopularDomain",
+          "time": 24,
+          "serId": [
+            "0x8255da32"
+          ],
+          "amount": 1,
+          "probability": 0.1
+        },
+        {
+          "id": "PWA-TrustedAppUnpopularDomain",
+          "name": "PWA-TrustedAppUnpopularDomain",
+          "time": 24,
+          "serId": [
+            "0x8255da32"
+          ],
+          "amount": 1,
+          "probability": 1.0
+        },
+        {
+          "id": "PWA-UntrustedAppPopularDomain",
+          "name": "PWA-UntrustedAppPopularDomain",
+          "time": 24,
+          "serId": [
+            "0x8255da32"
+          ],
+          "amount": 1,
+          "probability": 1.0
+        },
+        {
+          "id": "PWA-UntrustedAppUnpopularDomain",
+          "name": "PWA-UntrustedAppUnpopularDomain",
+          "time": 24,
+          "serId": [
+            "0x8255da32"
+          ],
+          "amount": 12,
+          "probability": 100.0
+        },
+        {
+          "id": "SHA256-MODE-CONTROL",
+          "name": "SHA256-MODE-CONTROL",
+          "time": 0,
+          "amount": 0,
+          "params": "0",
+          "probability": 0.0,
+          "usersPercent": 100.0,
+          "serviceId": "FR"
+        },
+        {
+          "id": "DUPLICATE-CONTROL",
+          "name": "DUPLICATE-CONTROL",
+          "time": 0,
+          "amount": 0,
+          "params": "180",
+          "probability": 100.0
+        },
+        {
+          "id": "S",
+          "name": "S",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "Z",
+          "name": "Z",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "V",
+          "name": "V",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "TC",
+          "name": "TC",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "PTC",
+          "name": "PTC",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "U",
+          "name": "U",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "P2P",
+          "name": "P2P",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "WFP",
+          "name": "WFP",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "FR",
+          "name": "FR",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "0x0a38fde9",
+          "name": "ucp-pdk-access-control",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        }
+      ],
+      "streamItems": [
+        {
+          "id": "0x1413ab69",
+          "sizeLimit": 128,
+          "overflowPolicy": 0
+        },
+        {
+          "id": "DnlStream",
+          "sizeLimit": 128,
+          "overflowPolicy": 0
+        },
+        {
+          "id": "0xdb3f9ff2",
+          "sizeLimit": 500,
+          "overflowPolicy": 0
+        },
+        {
+          "id": "0xb0b0137d",
+          "sizeLimit": 100,
+          "overflowPolicy": 0
+        },
+        {
+          "id": "GUI",
+          "sizeLimit": 1000,
+          "overflowPolicy": 1
+        },
+        {
+          "id": "0x16445daf",
+          "sizeLimit": 100,
+          "overflowPolicy": 0
+        },
+        {
+          "id": "0x139ed45f",
+          "sizeLimit": 10,
+          "overflowPolicy": 0
+        },
+        {
+          "id": "0xa707d8d0",
+          "sizeLimit": 10,
+          "overflowPolicy": 0
+        },
+        {
+          "id": "0x45807187",
+          "sizeLimit": 100,
+          "overflowPolicy": 0
+        },
+        {
+          "id": "0xaf6f1d57_oas_sfa",
+          "sizeLimit": 1000,
+          "overflowPolicy": 0
+        },
+        {
+          "id": "UfeStream",
+          "sizeLimit": 128,
+          "overflowPolicy": 0
+        },
+        {
+          "id": "0xd71ab188",
+          "sizeLimit": 100,
+          "overflowPolicy": 0
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,71 @@
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+col_dev_address = $ip + ':' + $port
+
+col_tag_type = $type
+col_tag_value = $value
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+col_tag_address = $area + $index
+col_tag_address_Bool = '%' + $area + $index + '.' + $bitReference
+
+tag_lab_datatype = '数据类型'
+tag_descr_datatype = '标记值数据类型'
+tag_lab_area = '内存区域'
+tag_descr_area = '标记内存区域'
+tag_lab_index = '索引'
+tag_descr_index = '标记索引'
+tag_lab_bitReference = '位数'
+tag_descr_bitReference = '位数'
+tag_lab_strlen = '字符串长度'
+tag_descr_strlen = '标记数据字符串长度'
+
+st_ValueType_Bool = 'bool'
+st_ValueType_Int8 = 'int8'
+st_ValueType_Uint8 = 'unsigned int8'
+st_ValueType_Int16 = 'int16'
+st_ValueType_Uint16 = 'unsigned int16'
+st_ValueType_Int32 = 'int32'
+st_ValueType_Uint32 = 'unsigned int32'
+st_ValueType_Int64 = 'int64'
+st_ValueType_Uint64 = 'unsigned int64'
+st_ValueType_Float = 'float'
+st_ValueType_Double = 'double'
+st_ValueType_String = 'string'
+
+tag_val_datatype_Bool = 'bool'
+tag_val_datatype_Int8 = 'int8'
+tag_val_datatype_Uint8 = 'unsigned int8'
+tag_val_datatype_Int16 = 'int16'
+tag_val_datatype_Uint16 = 'unsigned int16'
+tag_val_datatype_Int32 = 'int32'
+tag_val_datatype_Uint32 = 'unsigned int32'
+tag_val_datatype_Int64 = 'int64'
+tag_val_datatype_Uint64 = 'unsigned int64'
+tag_val_datatype_Float = 'float'
+tag_val_datatype_Double = 'double'
+tag_val_datatype_String = 'string'
+
+tag_val_area_I = 'I'
+tag_val_area_Q = 'Q'
+tag_val_area_T = 'T'
+tag_val_area_M = 'M'
+tag_val_area_G = 'G'
+tag_val_area_AI = 'AI'
+tag_val_area_AQ = 'AQ'
+tag_val_area_R = 'R'
+tag_val_area_P = 'P'
+tag_val_area_L = 'L'
+tag_val_area_W = 'W'
+
+dev_lab_port = '网络服务 TCP 端口'
+dev_lab_netAddress = '网络地址'
+dev_lab_stationAddress = '站地址'
+dev_lab_moduleAddress = '模块地址'
+
+addr_lab_ip = 'IP 地址'
+addr_descr_ip = '控制器 IP 地址'
+addr_lab_port = 'TCP 端口'
+addr_descr_port = '网络服务 TCP 端口'

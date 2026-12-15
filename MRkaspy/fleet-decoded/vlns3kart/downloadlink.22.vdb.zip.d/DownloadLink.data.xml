@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadLinks>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>5295</PatchID>
+		<SigVendorID>30</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>googleearth-win-7.1.8.3036.exe</DownloadNameS>
+		<FileNameS>googleearth-win-7.1.8.3036.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Google Earth 7.x</DescrS>
+		<ID>22083</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Google Inc.</VendorS>
+		<PatchID>5349</PatchID>
+		<SigVendorID>30</SigVendorID>
+		<ProductS>Google Chrome Installer</ProductS>
+		<DownloadNameS>56.0.2924.87_chrome_installer.exe</DownloadNameS>
+		<FileNameS>56.0.2924.87_chrome_installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright 2016 Google Inc. All rights reserved.</CopyrightS>
+		<DescriptionS>Google Chrome Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>56.0.2924.87</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Google Chrome 56.x x32</DescrS>
+		<ID>22535</ID>
+		<FileVersionS>56.0.2924.87</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Google Inc.</VendorS>
+		<PatchID>5356</PatchID>
+		<SigVendorID>30</SigVendorID>
+		<ProductS>Google Chrome Installer</ProductS>
+		<DownloadNameS>56.0.2924.87_chrome_installer.exe</DownloadNameS>
+		<FileNameS>56.0.2924.87_chrome_installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright 2016 Google Inc. All rights reserved.</CopyrightS>
+		<DescriptionS>Google Chrome Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>56.0.2924.87</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Google Chrome 56.x x64</DescrS>
+		<ID>22542</ID>
+		<FileVersionS>56.0.2924.87</FileVersionS>
+	</DownloadLink>
+</DownloadLinks>

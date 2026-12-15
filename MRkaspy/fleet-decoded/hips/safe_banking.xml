@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <Description>
+    <CreateDate>28.10.2010 11:00::00</CreateDate>
+    <PackageVersion>2010-09-17T15:47:54.5756083Z</PackageVersion>
+    <PackageSignature />
+    <QuantityRules>1</QuantityRules>
+    <Hash />
+  </Description>
+  <Categories>
+    <Category Name="HasTrustedVersionInfo" Id="00000000-0000-0000-0000-000000000001" Description="">
+      <Criteria>
+        <Like Field="Vendor.Name" Value="?*" />
+      </Criteria>
+    </Category>
+
+    <Category Name="HasTrustedSignatureInfo" Id="00000000-0000-0000-0000-000000000002" Description="">
+      <Criteria>
+        <Like Field="Vendor.Name" Value="?*" />
+      </Criteria>
+    </Category>
+
+    <Category Name="HasUntrustedVersionInfo" Id="00000000-0000-0000-0000-000000000003" Description="">
+      <Criteria>
+        <And>
+          <Equal Field="File.Name" Value="npjp2.dll" />
+          <Equal Field="Vendor.Name" Value="Sun Microsystems, Inc." />
+        </And>
+      </Criteria>
+      <Criteria>
+        <And>
+          <Equal Field="File.Name" Value="jkernel.dll" />
+          <Equal Field="Vendor.Name" Value="Sun Microsystems, Inc." />
+        </And>
+      </Criteria>
+      <Criteria>
+        <And>
+          <Equal Field="File.Name" Value="j2pcsc.dll" />
+          <Equal Field="Vendor.Name" Value="Sun Microsystems, Inc." />
+        </And>
+      </Criteria>
+      <Criteria>
+        <And>
+          <Equal Field="File.Name" Value="iconoverlay.dll" />
+          <BeginsWith Field="Vendor.Name" Value="TODO: " />
+        </And>
+      </Criteria>
+      <Criteria>
+        <And>
+          <Equal Field="File.Name" Value="cmbedit.dll" />
+          <Equal Field="Product.Name" Value="CMBHtmlControl Module" />
+        </And>
+      </Criteria>
+      <Criteria>
+        <And>
+          <Equal Field="File.Name" Value="safeInput4jh.dll" />
+          <Equal Field="Product.Name" Value="safeInput Module" />
+        </And>
+      </Criteria>
+      <Criteria>
+        <And>
+          <Equal Field="File.Name" Value="msvcr71.dll" />
+          <And>
+            <Equal Field="File.Version" Value="7.10.3052.4" />
+            <And>
+              <Equal Field="Vendor.Name" Value="Microsoft Corporation" />
+              <Equal Field="Product.Name" Value="Microsoft® Visual Studio .NET" />
+            </And>
+          </And>
+        </And>
+      </Criteria>
+      <Criteria>
+        <And>
+          <Equal Field="File.Name" Value="atl80.dll" />
+          <And>
+            <Equal Field="File.Version" Value="8.0.50727.6195" />
+            <And>
+              <Equal Field="Vendor.Name" Value="Microsoft Corporation" />
+              <Equal Field="Product.Name" Value="Microsoft® Visual Studio® 2005" />
+            </And>
+          </And>
+        </And>
+      </Criteria>
+      <Criteria>
+        <And>
+          <Equal Field="File.Name" Value="pkcs11wrapper.dll" />
+          <And>
+            <Equal Field="Vendor.Name" Value="IAIK" />
+            <BeginsWith Field="Product.Name" Value="PKCS" />
+          </And>
+        </And>
+      </Criteria>
+      <Criteria>
+        <And>
+          <Equal Field="File.Name" Value="lmxgbziv.dll" />
+          <And>
+            <Equal Field="Vendor.Name" Value="Lexmark" />
+            <Equal Field="Product.Name" Value="Lexmark Printer Driver" />
+          </And>
+        </And>
+      </Criteria>
+      <Criteria>
+        <And>
+          <Equal Field="File.Name" Value="lmxgbkdm.dll" />
+          <And>
+            <Equal Field="Vendor.Name" Value="Lexmark" />
+            <Equal Field="Product.Name" Value="Lexmark Printer Driver" />
+          </And>
+        </And>
+      </Criteria>
+
+    </Category>
+  </Categories>
+</Package>

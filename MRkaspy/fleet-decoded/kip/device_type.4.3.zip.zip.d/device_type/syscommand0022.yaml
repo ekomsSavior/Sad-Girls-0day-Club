@@ -1,0 +1,296 @@
+# Rules for Dnp3, stack type 22
+
+device_type_detects:
+    - device_type_detect:
+        id: Dnp3_ImmedFreeze_SenderIsScada
+        device_type: 17
+        system_command: Dnp3SysCommand_ImmedFreeze
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Dnp3_FreezeClear_SenderIsScada
+        device_type: 17
+        system_command: Dnp3SysCommand_FreezeClear
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Dnp3_FreezeClearAtTime_SenderIsScada
+        device_type: 17
+        system_command: Dnp3SysCommand_FreezeClearAtTime
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Dnp3_ColdRestart_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_ColdRestart
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_WarmRestart_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_WarmRestart
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_InitializeData_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_InitializeData
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_InitializeApplication_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_InitializeApplication
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_StartApplication_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_StartApplication
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_StopApplication_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_StopApplication
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_SaveConfiguration_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_SaveConfiguration
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_EnableUnsolicited_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_EnableUnsolicited
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_DisableUnsolicited_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_DisableUnsolicited
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_AssignClass_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_AssignClass
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_DelayMesuarment_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_DelayMesuarment
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_OpenFileForUnOperation_SenderIsEngineering
+        device_type: 22
+        system_command: OpenFileForUnOperation
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_CloseFile_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_CloseFile
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_AuthenticateFile_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_AuthenticateFile
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_AbortFile_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_AbortFile
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_ActivateConfig_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_ActivateConfig
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_AuthenticateReq_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_AuthenticateReq
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_DeleteFile_SenderIsEngineering
+        device_type: 22
+        system_command: SysCommand_DeleteFile
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_GetFileInformation_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_GetFileInformation
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_ActivateConfigFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_ActivateConfigFailed
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_AuthenticationError_ReceiverIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_AuthenticationError
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_AdditionalClass1Events_ReceiverIsScada
+        device_type: 17
+        system_command: Dnp3SysCommand_AdditionalClass1Events
+        target: receiver
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_AdditionalClass2Events_ReceiverIsScada
+        device_type: 17
+        system_command: Dnp3SysCommand_AdditionalClass2Events
+        target: receiver
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_AdditionalClass3Events_ReceiverIsScada
+        device_type: 17
+        system_command: Dnp3SysCommand_AdditionalClass3Events
+        target: receiver
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_Dnp3Select_SenderIsScada
+        device_type: 17
+        system_command: Dnp3SysCommand_Dnp3Select
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_Dnp3SelectSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: Dnp3SysCommand_Dnp3SelectSuccess
+        target: receiver
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_Dnp3SelectFailed_ReceiverIsScada
+        device_type: 17
+        system_command: Dnp3SysCommand_Dnp3SelectFailed
+        target: receiver
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_Dnp3Operate_SenderIsScada
+        device_type: 17
+        system_command: Dnp3SysCommand_Dnp3Operate
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_Dnp3DirectOperate_SenderIsScada
+        device_type: 17
+        system_command: Dnp3SysCommand_Dnp3DirectOperate
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_Dnp3DirectOperateWithoutAck_SenderIsScada
+        device_type: 17
+        system_command: Dnp3SysCommand_Dnp3DirectOperateWithoutAck
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_Dnp3OperateSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: Dnp3SysCommand_Dnp3OperateSuccess
+        target: receiver
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_Dnp3OperateFailed_ReceiverIsScada
+        device_type: 17
+        system_command: Dnp3SysCommand_Dnp3OperateFailed
+        target: receiver
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_Dnp3ReadFileBlock_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_Dnp3ReadFileBlock
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_Dnp3ReadFileBlockSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_Dnp3ReadFileBlockSuccess
+        target: receiver
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_Dnp3ReadFileBlockFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_Dnp3ReadFileBlockFailed
+        target: receiver
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_Dnp3WriteFileBlock_SenderIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_Dnp3WriteFileBlock
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_Dnp3WriteFileBlockSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_Dnp3WriteFileBlockSuccess
+        target: receiver
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_Dnp3WriteFileBlockFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_Dnp3WriteFileBlockFailed
+        target: receiver
+        confidence: 70
+
+    - device_type_detect:
+        id: Dnp3_ActivateConfigSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: Dnp3SysCommand_ActivateConfigSuccess
+        target: receiver
+        confidence: 70

@@ -1,0 +1,406 @@
+[https://aes.s.kaspersky-labs.com/b2b/NextPROView/1.0.0.136/multilanguage-INT-1.0.0.136/20eeb154776456660786912c2134eb10/KES-14.0.0.504-16.2.0.1352-fr.exe]
+LCID=1036
+internal_version=11.0.0.0
+kscmode=2
+lang=fr
+nagent_uid=0A3FA23A-38CB-4C44-A782-D1A8086E8502
+platform=2
+product=KES
+product_name=[fr]Kaspersky Endpoint Security for Windows 14.0.0 + Nagent
+product_uid=1e4cfe74-86c3-0768-040e-e8a576ed1437
+sha256=fafb4c94d298af8dd031a16f50d28aadffa468958b0295038f44d43c76ed155e
+timestamp=2026-07-09 16:18:44
+type=128
+uid=20eeb154-7764-5666-0786-912c2134eb10
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/b2b/NextPROView/1.0.0.136/multilanguage-INT-1.0.0.136/31d5156155f0590daf0f0408c6f1b2bb/KES-14.0.0.504-16.2.0.1352-de.exe]
+LCID=1031
+internal_version=11.0.0.0
+kscmode=2
+lang=de
+nagent_uid=09AE9CD9-37A2-402D-AC01-748F712D81AD
+platform=2
+product=KES
+product_name=[de]Kaspersky Endpoint Security für Windows 14.0.0 + Nagent
+product_uid=df9f7215-4979-fd0e-32a2-98e1fed6dd87
+sha256=be897e5d20f5de0e8f46bee494bacc698c9de4faf1ba13bc776d32d8fc818101
+timestamp=2026-07-09 16:18:44
+type=128
+uid=31d51561-55f0-590d-af0f-0408c6f1b2bb
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/b2b/NextPROView/1.0.0.136/multilanguage-INT-1.0.0.136/54fbe72e083509635dba7c45ac2f6862/KES-14.0.0.504-16.2.0.1352-pt-BR.exe]
+LCID=1046
+internal_version=11.0.0.0
+kscmode=2
+lang=pt-br
+nagent_uid=368F9F52-4903-47C8-B628-1D833CA35474
+platform=2
+product=KES
+product_name=[pt-BR]Kaspersky Endpoint Security for Windows 14.0.0 + Nagent
+product_uid=4c5d9750-0fae-61db-cf5c-3e09e29328fb
+sha256=7e549fea68fd547f90ae672b380337aa3b5b92d815d9162abed76306933d10e4
+timestamp=2026-07-09 16:18:44
+type=128
+uid=54fbe72e-0835-0963-5dba-7c45ac2f6862
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/b2b/NextPROView/1.0.0.136/multilanguage-INT-1.0.0.136/7f4dd1be7bc5f76453eb583202ba56d5/KES-14.0.0.504-16.2.0.1352-ru.exe]
+LCID=1049
+internal_version=11.0.0.0
+kscmode=2
+lang=ru
+nagent_uid=98612B1C-485D-48F3-ABC1-81C42D5012BD
+platform=2
+product=KES
+product_name=[ru]Kaspersky Endpoint Security для Windows 14.0.0 + Nagent
+product_uid=10188307-1e45-a9a0-b060-6ed79e9afdd5
+sha256=008bd1d9cf7157faa00d0d35d279ff49b7a61496160ac31bce6f35f74c2e0c9c
+timestamp=2026-07-09 16:18:44
+type=128
+uid=7f4dd1be-7bc5-f764-53eb-583202ba56d5
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/b2b/NextPROView/1.0.0.136/multilanguage-INT-1.0.0.136/8c5f7cd3bdab408eaec9478199595410/KES-14.0.0.504-16.2.0.1352-es-MX.exe]
+LCID=2058
+internal_version=11.0.0.0
+kscmode=2
+lang=es-mx
+nagent_uid=8168AC27-B322-4909-B788-14FB85547F77
+platform=2
+product=KES
+product_name=[es-MX]Kaspersky Endpoint Security para Windows 14.0.0 + Nagent
+product_uid=bd715376-b16d-1f52-1e75-85553d38986a
+sha256=56923712be7047889ed06eaf4f7a27d07483d1b3d3893ea0b7e91c387f3765dd
+timestamp=2026-07-09 16:18:44
+type=128
+uid=8c5f7cd3-bdab-408e-aec9-478199595410
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/b2b/NextPROView/1.0.0.136/multilanguage-INT-1.0.0.136/8cca227a42ed2bb85f14cadf3f65b83a/KES-14.0.0.504-16.2.0.1352-zh-Hant.exe]
+LCID=1028
+internal_version=11.0.0.0
+kscmode=2
+lang=zh-hant
+nagent_uid=E0A27006-B421-4F26-AEA1-5D4CB3207BC0
+platform=2
+product=KES
+product_name=[zh-Hant]Kaspersky Endpoint Security for Windows 14.0.0 + Nagent
+product_uid=34157b45-0641-1f67-855c-7cf2cbfae95a
+sha256=5fa34828918511b0e085e451ff36935c23cf160c032e43daadee9ee958868721
+timestamp=2026-07-09 16:18:44
+type=128
+uid=8cca227a-42ed-2bb8-5f14-cadf3f65b83a
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/b2b/NextPROView/1.0.0.136/multilanguage-INT-1.0.0.136/a8a56d454a9bf0615f62c157e71608ca/KES-14.0.0.504-16.2.0.1352-it.exe]
+LCID=1040
+internal_version=11.0.0.0
+kscmode=2
+lang=it
+nagent_uid=8501CF5D-5B53-47AE-B5EE-07DCA082EB7E
+platform=2
+product=KES
+product_name=[it]Kaspersky Endpoint Security for Windows 14.0.0 + Nagent
+product_uid=f40ca7d0-0bc3-ac53-2efd-1d931cb61c5f
+sha256=c031b0df3ba6f47899026fab98ee8e5af733ffbd5f78559b8802da7d2e8fb5fa
+timestamp=2026-07-09 16:18:44
+type=128
+uid=a8a56d45-4a9b-f061-5f62-c157e71608ca
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/b2b/NextPROView/1.0.0.136/multilanguage-INT-1.0.0.136/b5b6d1eb3beb4271278a7be461579481/KES-14.0.0.504-16.2.0.1352-es.exe]
+LCID=1034
+internal_version=11.0.0.0
+kscmode=2
+lang=es
+nagent_uid=78330F51-769F-4D25-8706-7DD288D93C2B
+platform=2
+product=KES
+product_name=[es]Kaspersky Endpoint Security para Windows 14.0.0 + Nagent
+product_uid=141d2408-ea2e-50e7-ba7f-81525306db36
+sha256=5a84524ab3a629c65cada59071e763a050ce03a4497064bc96fff21413957f32
+timestamp=2026-07-09 16:18:44
+type=128
+uid=b5b6d1eb-3beb-4271-278a-7be461579481
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/b2b/NextPROView/1.0.0.136/multilanguage-INT-1.0.0.136/cd2b5e142ff0978cd3cc7fbca388bff0/KES-14.0.0.504-16.2.0.1352-ja.exe]
+LCID=1041
+internal_version=11.0.0.0
+kscmode=2
+lang=ja
+nagent_uid=B2E065DD-285E-4574-BBCE-604D4E62F1F4
+platform=2
+product=KES
+product_name=[ja]Kaspersky Endpoint Security for Windows 14.0.0 + Nagent
+product_uid=9bb17e84-53d4-5e66-2c75-991f169aaa5d
+sha256=008783f872f8eea84dcfa2dc83e970f5e9fbc6895518e9af9c0f9cb1a982ee53
+timestamp=2026-07-09 16:18:44
+type=128
+uid=cd2b5e14-2ff0-978c-d3cc-7fbca388bff0
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/b2b/NextPROView/1.0.0.136/multilanguage-INT-1.0.0.136/eb02d93163cb5b53ca83844ea1631335/KES-14.0.0.504-16.2.0.1352-en.exe]
+LCID=1033
+internal_version=11.0.0.0
+kscmode=2
+lang=en
+nagent_uid=F8764F5F-925E-45CF-9265-E1ED720CF579
+platform=2
+product=KES
+product_name=[en]Kaspersky Endpoint Security for Windows 14.0.0 + Nagent
+product_uid=6c49b668-d199-99dd-d48f-f61a802fa85a
+sha256=e926107d7f7158ac15110252a1934d76a054df8676bad0f5f343c2c6e6b0f92e
+timestamp=2026-07-09 16:18:44
+type=128
+uid=eb02d931-63cb-5b53-ca83-844ea1631335
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/b2b/NextPROView/1.0.0.136/multilanguage-INT-1.0.0.136/f38e4c25611ae2acbd2a0920ce084574/KES-14.0.0.504-16.2.0.1352-zh-Hans.exe]
+LCID=2052
+internal_version=11.0.0.0
+kscmode=2
+lang=zh-hans
+nagent_uid=94AA07D8-209D-49AB-A7B8-EFBA4CE68CB5
+platform=2
+product=KES
+product_name=[zh-Hans]Kaspersky Endpoint Security for Windows 14.0.0 + Nagent
+product_uid=6caa0cd6-4afc-1931-1546-1ac88db6e2c7
+sha256=5ed5ecc905e87125a8338a6bb66b0ee1a584448775246ad49ef489423505f0c0
+timestamp=2026-07-09 16:18:44
+type=128
+uid=f38e4c25-611a-e2ac-bd2a-0920ce084574
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/chinese_simplified-INT-21.25.7.504.0.147.0/6caa0cd64afc193115461ac88db6e2c7/keswin_14.0.0.504_zh-Hans_aes56.zip]
+LCID=2052
+encodingmode=2
+eula_id=fc486313-2e2e-49f0-8bde-0ce21671352f
+eula_sha256=2019ef643bdbcea393fbaae841ac17fe1a450139554fc50c28e24ab8f4de5d74
+eula_timestamp=2026-06-24 13:41:12
+eula_url=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.0.0.504/chinese_simplified-INT-21.25.7.504.0.404.0/522c6474c1987dff11fe2ef0d078e2e6/license_aes56.txt
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=2
+lang=zh-hans
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows 14.0.0 (简体中文) (Lite encryption)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/chinese_simplified-INT-21.25.7.504.0.147.0/64a85f7ebdfeff33a92ae91b2831227a/Release_notes_kes_zh-Hans.txt
+sha256=3e69c2b73cc85ec2501c8ef6a39837f2d46c786d648b03acbcfbf60f9dea9d25
+timestamp=2026-06-24 13:45:12
+type=1
+uid=6caa0cd6-4afc-1931-1546-1ac88db6e2c7
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/chinese_traditional-INT-21.25.7.504.0.150.0/34157b4506411f67855c7cf2cbfae95a/keswin_14.0.0.504_zh-Hant_aes56.zip]
+LCID=1028
+encodingmode=2
+eula_id=fc486313-2e2e-49f0-8bde-0ce21671352f
+eula_sha256=d0d14dd15b905ff7157a6945e38da1b4f252528737526ce7dbcb6f0dd8316b10
+eula_timestamp=2026-06-24 13:41:12
+eula_url=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.0.0.504/chinese_traditional-INT-21.25.7.504.0.405.0/f58d132f8bf78f09f2de21d380f05a47/license_aes56.txt
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=2
+lang=zh-hant
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows 14.0.0 (繁體中文) (Lite encryption)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/chinese_traditional-INT-21.25.7.504.0.150.0/26b3e87bbf359c7aef02d2cecef13d98/Release_notes_kes_zh-Hant.txt
+sha256=f97a734ecdd47148bfabd4ea805ec6e904fd0197f9875f430a5d2031488e8b26
+timestamp=2026-06-24 13:45:12
+type=1
+uid=34157b45-0641-1f67-855c-7cf2cbfae95a
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/english-INT-21.25.7.504.0.23.0/6c49b668d19999ddd48ff61a802fa85a/keswin_14.0.0.504_en_aes56.zip]
+LCID=1033
+encodingmode=2
+eula_id=fc486313-2e2e-49f0-8bde-0ce21671352f
+eula_sha256=515fd7abee86509acf53c3ad60b7bb6df1e457bce92d59cc95a7f25989e6a2eb
+eula_timestamp=2026-06-24 13:41:12
+eula_url=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.0.0.504/english-INT-21.25.7.504.0.387.0/dea8d56bca26984f4a180ec0d10d726c/license_aes56.txt
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=2
+lang=en
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows 14.0.0 (English) (Lite encryption)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/english-INT-21.25.7.504.0.23.0/91eb250d8894a2f467fc8210b2a533db/Release_notes_kes_en.txt
+sha256=d12db65761f54315c52516cbe336d3b7df947697cc607ff37449ad705ab3068c
+timestamp=2026-06-24 13:45:12
+type=1
+uid=6c49b668-d199-99dd-d48f-f61a802fa85a
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/french-INT-21.25.7.504.0.80.0/1e4cfe7486c30768040ee8a576ed1437/keswin_14.0.0.504_fr_aes56.zip]
+LCID=1036
+encodingmode=2
+eula_id=fc486313-2e2e-49f0-8bde-0ce21671352f
+eula_sha256=53f44d0928c5c2563fdf456e52290f1aeb2c8cb82f2d4f6a1ce3f0a4b18ca48c
+eula_timestamp=2026-06-24 13:41:12
+eula_url=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.0.0.504/french-INT-21.25.7.504.0.390.0/a5a9ca002db8ba8c0acda63a8cee8382/license_aes56.txt
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=2
+lang=fr
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows 14.0.0 (Français (France)) (Lite encryption)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/french-INT-21.25.7.504.0.80.0/4fadbe081f36fab83b6a0a40c9e07b63/Release_notes_kes_fr.txt
+sha256=326250de0f90a579569b3c50301234185c0b4742b4017b44cdd9d969619a8429
+timestamp=2026-06-24 13:45:12
+type=1
+uid=1e4cfe74-86c3-0768-040e-e8a576ed1437
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/german-INT-21.25.7.504.0.12.0/df9f72154979fd0e32a298e1fed6dd87/keswin_14.0.0.504_de_aes56.zip]
+LCID=1031
+encodingmode=2
+eula_id=fc486313-2e2e-49f0-8bde-0ce21671352f
+eula_sha256=c6b9581d79cbffcc2f2e6371653a6107fdb61d93941f642dfae59f771b2c8106
+eula_timestamp=2026-06-24 13:41:12
+eula_url=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.0.0.504/german-INT-21.25.7.504.0.386.0/ab2c5fd8c02092d2ef21f22e61b1ed5c/license_aes56.txt
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=2
+lang=de
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security für Windows 14.0.0 (Deutsch) (Lite encryption)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/german-INT-21.25.7.504.0.12.0/b403a3df7439bb3be911942dccfbec90/Release_notes_kes_de.txt
+sha256=4d74f6da372739f2d4ecda47b7ccc18ec2be2ad111be7eae3e7b6a5f080d1ec6
+timestamp=2026-06-24 13:45:12
+type=1
+uid=df9f7215-4979-fd0e-32a2-98e1fed6dd87
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/italian-INT-21.25.7.504.0.90.0/f40ca7d00bc3ac532efd1d931cb61c5f/keswin_14.0.0.504_it_aes56.zip]
+LCID=1040
+encodingmode=2
+eula_id=fc486313-2e2e-49f0-8bde-0ce21671352f
+eula_sha256=7a1d492176ab10bebbc89ce8f8e463c2e3163ff2cd7437c8480e70ba425ce182
+eula_timestamp=2026-06-24 13:41:12
+eula_url=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.0.0.504/italian-INT-21.25.7.504.0.392.0/64737afa246411abd5f65adeca37dea3/license_aes56.txt
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=2
+lang=it
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows 14.0.0 (Italiano) (Lite encryption)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/italian-INT-21.25.7.504.0.90.0/73e5f0414d61353832ad2366c9cdb233/Release_notes_kes_it.txt
+sha256=e6d959b820e8d85470f3bdc1ca08b2dc11a1a821c4778c0691c01e4444df5137
+timestamp=2026-06-24 13:45:12
+type=1
+uid=f40ca7d0-0bc3-ac53-2efd-1d931cb61c5f
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/japanese-INT-21.25.7.504.0.94.0/9bb17e8453d45e662c75991f169aaa5d/keswin_14.0.0.504_ja_aes56.zip]
+LCID=1041
+encodingmode=2
+eula_id=fc486313-2e2e-49f0-8bde-0ce21671352f
+eula_sha256=92e735fb4bb5c71b813a4dd1a9d95920603babec2494dae4fe078f0c1818400c
+eula_timestamp=2026-05-14 12:55:12
+eula_url=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/japanese-INT-21.25.7.504.0.94.0/d2be426eb256f6b09e24533a6019c373/license_aes56.txt
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=2
+lang=ja
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows 14.0.0 (日本語) (Lite encryption)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/japanese-INT-21.25.7.504.0.94.0/291a2b0a4351e0f05200d09634d37f74/Release_notes_kes_ja.txt
+sha256=31955d3ab9463b9d1cf8333d29e0e5c30d988aafa812a5d3d174807e6b17951f
+timestamp=2026-05-14 14:55:13
+type=1
+uid=9bb17e84-53d4-5e66-2c75-991f169aaa5d
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/portuguese-BR-21.25.7.504.0.119.0/4c5d97500fae61dbcf5c3e09e29328fb/keswin_14.0.0.504_pt-BR_aes56.zip]
+LCID=1046
+encodingmode=2
+eula_id=fc486313-2e2e-49f0-8bde-0ce21671352f
+eula_sha256=88c7b3e66fa37454c1ea50f912fc463fe0aaa04fca2384f985154d04f97986fd
+eula_timestamp=2026-06-24 13:41:12
+eula_url=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.0.0.504/portuguese-BR-21.25.7.504.0.399.0/56b120ff2dc49216a1fe7be22db4f398/license_aes56.txt
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=2
+lang=pt-br
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security for Windows 14.0.0 (Português (Brasil)) (Lite encryption)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/portuguese-BR-21.25.7.504.0.119.0/ad357c92f1c5cede9d04134b2722f7bb/Release_notes_kes_pt-BR.txt
+sha256=09f1013d8bb64fc416d9f6df9c6916ba755eace7a642e9c9d209fa1601329a07
+timestamp=2026-06-24 13:45:12
+type=1
+uid=4c5d9750-0fae-61db-cf5c-3e09e29328fb
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/russian-INT-21.25.7.504.0.66.0/101883071e45a9a0b0606ed79e9afdd5/keswin_14.0.0.504_ru_aes56.zip]
+LCID=1049
+encodingmode=2
+eula_id=fc486313-2e2e-49f0-8bde-0ce21671352f
+eula_sha256=117db5d6d71dde8400f088f87093fafdd8fa593bf486555a59bbbc219f303292
+eula_timestamp=2026-06-24 13:41:12
+eula_url=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.0.0.504/russian-INT-21.25.7.504.0.401.0/7e09722691face706517d25fa1690f96/license_aes56.txt
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=2
+lang=ru
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security для Windows 14.0.0 (Русский) (Lite encryption)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/russian-INT-21.25.7.504.0.66.0/c5721786a76998685b1874a22937c8a0/Release_notes_kes_ru.txt
+sha256=e762691522bc31907f9f57fae05178e5560c635ad7c4ba5bf46906d19d4a8aa6
+timestamp=2026-06-24 13:45:12
+type=1
+uid=10188307-1e45-a9a0-b060-6ed79e9afdd5
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/spanish-INT-21.25.7.504.0.57.0/141d2408ea2e50e7ba7f81525306db36/keswin_14.0.0.504_es_aes56.zip]
+LCID=1034
+encodingmode=2
+eula_id=fc486313-2e2e-49f0-8bde-0ce21671352f
+eula_sha256=24b1dcb5eda5a2b8a32334aef43d7ccc13cd722703ad33975b742222df0cb1fc
+eula_timestamp=2026-06-24 13:41:12
+eula_url=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.0.0.504/spanish-INT-21.25.7.504.0.388.0/49a47c7c579d5d59a8ba04d6a8b12039/license_aes56.txt
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=2
+lang=es
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security para Windows 14.0.0 (Español (España)) (Lite encryption)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/spanish-INT-21.25.7.504.0.57.0/5bee88a6067ed878bcad97ecef7f9359/Release_notes_kes_es.txt
+sha256=1b04518a662e83e99d15b86dc2ae8170462b1d463528f8b971f637d3ac18afde
+timestamp=2026-06-24 13:45:12
+type=1
+uid=141d2408-ea2e-50e7-ba7f-81525306db36
+version=14.0.0.504
+
+[https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/spanish-MX-21.25.7.504.0.61.0/bd715376b16d1f521e7585553d38986a/keswin_14.0.0.504_es-MX_aes56.zip]
+LCID=2058
+encodingmode=2
+eula_id=fc486313-2e2e-49f0-8bde-0ce21671352f
+eula_sha256=719547b31742c45714856c490e9bc324d234e9151a64ad60f04151a6db2412d4
+eula_timestamp=2026-06-24 13:41:12
+eula_url=https://aes.s.kaspersky-labs.com/b2b/KESforWin/14.0.0.504/spanish-MX-21.25.7.504.0.389.0/8220c39711f7c8d9b97685b7b54e3fb3/license_aes56.txt
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=2
+lang=es-mx
+platform=2
+product=KES
+product_name=Kaspersky Endpoint Security para Windows 14.0.0 (Español (Mexico)) (Lite encryption)
+readme=https://aes.s.kaspersky-labs.com/endpoints/keswin11/14.0.0.504/spanish-MX-21.25.7.504.0.61.0/b8c0c0a86cf749d05e4edfaa72b4744e/Release_notes_kes_es-MX.txt
+sha256=0391742d18c3fbaad256d5b79099101d01ec7238fc848bd9bd636ba4ebb0991d
+timestamp=2026-06-24 13:45:12
+type=1
+uid=bd715376-b16d-1f52-1e75-85553d38986a
+version=14.0.0.504

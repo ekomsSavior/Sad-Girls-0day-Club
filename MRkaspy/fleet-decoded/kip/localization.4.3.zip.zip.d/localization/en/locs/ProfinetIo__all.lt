@@ -1,0 +1,79 @@
+st_ValueType_Bool = 'bool'
+st_ValueType_Int8 = 'int8'
+st_ValueType_Uint8 = 'unsigned int8'
+st_ValueType_Int16 = 'int16'
+st_ValueType_Uint16 = 'unsigned int16'
+st_ValueType_Int32 = 'int32'
+st_ValueType_Uint32 = 'unsigned int32'
+st_ValueType_Int64 = 'int64'
+st_ValueType_Uint64 = 'unsigned int64'
+st_ValueType_Float = 'float'
+st_ValueType_Double = 'double'
+st_ValueType_String = 'string'
+
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+col_dev_address = $mac
+col_tag_address = $io + ':' + $subslot + ':' + $index + ':' + $offset
+col_tag_address_Bool = $io + ':' + $subslot + ':' + $offset + ':' + $index + '.' + $bitoffset
+col_tag_type = $type
+col_tag_value = $value
+
+col_tag_values_Bool = $value + $type
+col_tag_values_Int8 = $value + $type
+col_tag_values_Uint8 = $value + $type
+col_tag_values_Int16 = $value + $type
+col_tag_values_Uint16 = $value + $type
+col_tag_values_Int32 = $value + $type
+col_tag_values_Uint32 = $value + $type
+col_tag_values_Int64 = $value + $type
+col_tag_values_Uint64 = $value + $type
+col_tag_values_Float = $value + $type
+col_tag_values_Double = $value + $type
+col_tag_values_String = $value + $type
+
+addr_lab_mac = 'MAC address'
+addr_descr_mac = 'Controller MAC address'
+
+tag_lab_datatype = 'Data type'
+tag_descr_datatype = 'Tag value data type'
+tag_lab_io = 'Variable direction'
+tag_descr_io = 'Variable direction'
+tag_lab_subslot = 'Subslot'
+tag_descr_subslot = 'Tag subslot'
+tag_lab_index = 'Index'
+tag_descr_index = 'Tag index'
+tag_lab_offset = 'Byte address'
+tag_descr_offset = 'Tag byte address'
+tag_lab_bitoffset = 'Bit number'
+tag_descr_bitoffset = 'Bit number for binary tag'
+tag_lab_strlen = 'String length'
+tag_descr_strlen = 'Tag data string length'
+
+dev_lab_gsdml = 'Device profile file'
+dev_descr_gsdml = 'Device profile file'
+dev_lab_frame_type = 'Frame type'
+dev_descr_frame_type = 'Frame type'
+
+tag_val_datatype_Bool = 'bool'
+tag_val_datatype_Int8 = 'int8'
+tag_val_datatype_Uint8 = 'unsigned int8'
+tag_val_datatype_Int16 = 'int16'
+tag_val_datatype_Uint16 = 'unsigned int16'
+tag_val_datatype_Int32 = 'int32'
+tag_val_datatype_Uint32 = 'unsigned int32'
+tag_val_datatype_Int64 = 'int64'
+tag_val_datatype_Uint64 = 'unsigned int64'
+tag_val_datatype_Float = 'float'
+tag_val_datatype_Double = 'double'
+tag_val_datatype_String = 'string'
+
+tag_val_io_input = 'Input'
+tag_val_io_output = 'Output'
+
+err_dev_gsdml = 'GSDML file is corrupted or has an invalid format'
+err_dev_frame = 'Frame type not selected. Select one of the available types used by the device: ' + $frame_type
+err_input_frame = 'Incorrect frame type entered. Select one of the available types used by the device: ' + $frame_type

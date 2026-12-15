@@ -1,0 +1,4683 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Vulns>
+	<Vuln>
+		<GlobalID>62001</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2015-11-10</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in LibreOffice</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10699</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62001</ID>
+		<NameS>KLA10699</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62002</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2015-11-10</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Code execution vulnerability in LibreOffice</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10700</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62002</ID>
+		<NameS>KLA10700</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62004</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2015-10-14</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerability in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10701</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62004</ID>
+		<NameS>KLA10701</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62009</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2015-12-01</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10703</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62009</ID>
+		<NameS>KLA10703</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62010</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2015-11-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Code execution vulnerabilities in Tibbo AggreGate.</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10705</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62010</ID>
+		<NameS>KLA10705</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62013</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2015-12-03</DetectDate>
+		<SolutionS>Try to avoid using this accessory in accountable issues.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in ARRIS cable modems.</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10704</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62013</ID>
+		<NameS>KLA10704</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62014</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2015-12-30</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Potentially vulnerable Dell certificate</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10706</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62014</ID>
+		<NameS>KLA10706</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62020</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2015-11-25</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10707</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62020</ID>
+		<NameS>KLA10707</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62021</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2015-11-26</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial Of Service vulnerability in FFmpeg</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10708</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62021</ID>
+		<NameS>KLA10708</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62022</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2015-12-03</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Cyrus IMAP</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10709</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62022</ID>
+		<NameS>KLA10709</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62023</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2015-12-01</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in PCRE</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10710</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62023</ID>
+		<NameS>KLA10710</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62024</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2015-12-08</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10711</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62024</ID>
+		<NameS>KLA10711</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62031</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2015-12-08</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple  vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10712</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62031</ID>
+		<NameS>KLA10712</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62032</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2015-12-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10713</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62032</ID>
+		<NameS>KLA10713</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62033</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2015-12-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10714</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62033</ID>
+		<NameS>KLA10714</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62034</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2015-12-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>*** RESERVED FOR KLA***</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10715</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62034</ID>
+		<NameS>KLA10715</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62035</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2015-12-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Code execution vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10716</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62035</ID>
+		<NameS>KLA10716</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62036</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2015-12-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Silverlight</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10717</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62036</ID>
+		<NameS>KLA10717</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62040</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2015-12-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Code execution vulnerabilities in Microsoft Graphics Component</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10718</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62040</ID>
+		<NameS>KLA10718</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62041</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2015-12-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft VBScript</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10719</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62041</ID>
+		<NameS>KLA10719</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62042</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2015-12-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Internet Explorer &amp; Edge</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10720</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62042</ID>
+		<NameS>KLA10720</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62044</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2015-12-12</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Apple iTunes</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10721</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62044</ID>
+		<NameS>KLA10721</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62047</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2015-12-15</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10722</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62047</ID>
+		<NameS>KLA10722</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62048</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2015-12-15</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox and Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10723</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62048</ID>
+		<NameS>KLA10723</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62051</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2015-12-16</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Code execution vulnerability in Foxit products</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10724</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62051</ID>
+		<NameS>KLA10724</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62052</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2015-10-28</DetectDate>
+		<SolutionS>If you use older version you must update to 2013 and install hotfix. If you already use 2013 version - install hotfix</SolutionS>
+		<DescriptionS>Code execution vulnerabilities in Aurodesk Design Review</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10725</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62052</ID>
+		<NameS>KLA10725</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62056</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2015-12-23</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Security bypass vulnerability in Dovetones AD Self Password Reset</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10726</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62056</ID>
+		<NameS>KLA10726</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62057</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2015-12-28</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Code execution vulnerabilities in Adobe Flash Player and AIR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10727</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62057</ID>
+		<NameS>KLA10727</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62059</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2015-12-29</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10728</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62059</ID>
+		<NameS>KLA10728</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62061</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2015-12-17</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Privilege escalation vulnerability in WinRAR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10729</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62061</ID>
+		<NameS>KLA10729</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62064</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-01-04</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10730</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62064</ID>
+		<NameS>KLA10730</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62065</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-01-07</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Apple QuickTime</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10731</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62065</ID>
+		<NameS>KLA10731</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62074</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2015-12-22</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Security bypass vulnerability in Mozilla Firefox and Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10732</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62074</ID>
+		<NameS>KLA10732</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62075</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-01-07</DetectDate>
+		<SolutionS>Update to the latest version and after patch applied update VMware Tools in every Windows-based guest.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in VMware products</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10733</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62075</ID>
+		<NameS>KLA10733</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62076</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-01-12</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe products</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10734</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62076</ID>
+		<NameS>KLA10734</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62077</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-01-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10735</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62077</ID>
+		<NameS>KLA10735</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62084</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-01-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10738</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62084</ID>
+		<NameS>KLA10738</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62085</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2016-01-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Code execution vulnerability in Microsoft VBScript</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10739</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62085</ID>
+		<NameS>KLA10739</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62086</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-01-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Internet Explorer and Edge</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10740</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62086</ID>
+		<NameS>KLA10740</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62089</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-01-13</DetectDate>
+		<SolutionS>Since vulnerability was introduced at 2.5.5 version you can downgrade to earlier versions or wait for update to next version which isn't released right now</SolutionS>
+		<DescriptionS>Denial of service vulnerability in FireBird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10741</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62089</ID>
+		<NameS>KLA10741</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62090</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-01-15</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Security bypass vulnerability in Gajim</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10742</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62090</ID>
+		<NameS>KLA10742</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62092</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-01-20</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle Java SE</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10743</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62092</ID>
+		<NameS>KLA10743</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62095</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-02-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle VM VirtualBox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10744</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62095</ID>
+		<NameS>KLA10744</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62096</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-01-20</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10745</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62096</ID>
+		<NameS>KLA10745</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62099</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-01-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in PHP</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10746</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62099</ID>
+		<NameS>KLA10746</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62100</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-01-19</DetectDate>
+		<SolutionS>Update XAMPP or WAMP if vendor released corresponding patch or update PHP module individually.</SolutionS>
+		<DescriptionS>Obsolete PHP version in XAMPP &amp; WAMP</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10747</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62100</ID>
+		<NameS>KLA10747</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62102</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-01-26</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox and Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10748</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62102</ID>
+		<NameS>KLA10748</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62105</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-01-27</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in MariaDB</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10749</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62105</ID>
+		<NameS>KLA10749</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62106</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-01-29</DetectDate>
+		<SolutionS>Update to the latest version, avoid using -O and -OJ parameters or apply patch listed in original advisory and rebuild.</SolutionS>
+		<DescriptionS>Data manipulations vulnerability in cURL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10750</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62106</ID>
+		<NameS>KLA10750</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62115</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-02-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10751</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62115</ID>
+		<NameS>KLA10751</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62116</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-01-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Denial of service vulnerability in Microsoft Acrtive Directory Federation Services</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10752</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62116</ID>
+		<NameS>KLA10752</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62117</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2016-02-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft .NET Framework</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10753</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62117</ID>
+		<NameS>KLA10753</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62118</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2016-02-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10754</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62118</ID>
+		<NameS>KLA10754</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62119</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-02-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Edge</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10755</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62119</ID>
+		<NameS>KLA10755</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62120</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-02-09</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Arbitrary code execution in Adobe Flash Player &amp; AIR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10756</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62120</ID>
+		<NameS>KLA10756</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62121</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-02-09</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10757</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62121</ID>
+		<NameS>KLA10757</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62122</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-02-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10758</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62122</ID>
+		<NameS>KLA10758</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62124</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-02-11</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox and Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10759</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62124</ID>
+		<NameS>KLA10759</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62127</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-02-18</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Security bypass vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10760</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62127</ID>
+		<NameS>KLA10760</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62128</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-02-17</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in PostgreSQL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10761</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62128</ID>
+		<NameS>KLA10761</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62130</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-02-17</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerabilities in LibreOffice</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10762</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62130</ID>
+		<NameS>KLA10762</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62132</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-02-27</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10763</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62132</ID>
+		<NameS>KLA10763</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62134</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-03-02</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10764</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62134</ID>
+		<NameS>KLA10764</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62139</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-03-08</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox and Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10765</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62139</ID>
+		<NameS>KLA10765</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62140</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-03-08</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10766</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62140</ID>
+		<NameS>KLA10766</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62141</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2016-03-08</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Acrobat &amp; Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10767</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62141</ID>
+		<NameS>KLA10767</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62146</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-03-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Security bypass vulnerability in Microsoft .NET Framework</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10768</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62146</ID>
+		<NameS>KLA10768</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62147</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-03-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10769</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62147</ID>
+		<NameS>KLA10769</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62148</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-03-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10770</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62148</ID>
+		<NameS>KLA10770</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62149</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-03-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Internet Explorer and Edge</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10771</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62149</ID>
+		<NameS>KLA10771</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62151</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-03-10</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Flash Player &amp; AIR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10772</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62151</ID>
+		<NameS>KLA10772</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62154</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-03-10</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Code execution vulnerability in Apple Software Update</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10773</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62154</ID>
+		<NameS>KLA10773</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62155</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-03-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10774</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62155</ID>
+		<NameS>KLA10774</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62158</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-03-23</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>An unknown vulnerability in Oracle Java SE</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10775</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62158</ID>
+		<NameS>KLA10775</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62159</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-03-24</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10776</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62159</ID>
+		<NameS>KLA10776</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62161</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-03-14</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Code execution vulnerability in ABB Panel Builder 800</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10777</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62161</ID>
+		<NameS>KLA10777</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62163</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-03-28</DetectDate>
+		<SolutionS>At this moment vendor does not released patch. Try to update as soon as patch released. While there is no update you can restrict access to manager service. For further instructions and links look at original advisory.</SolutionS>
+		<DescriptionS>arbitrary code execution vulnerability in Autodesk Backburner</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10778</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62163</ID>
+		<NameS>KLA10778</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62165</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-03-31</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Privilege escalation vulnerability at Cogent DataHub</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10779</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62165</ID>
+		<NameS>KLA10779</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62172</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-04-07</DetectDate>
+		<SolutionS>Update to the latest version.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10780</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62172</ID>
+		<NameS>KLA10780</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62177</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-04-11</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Code execution vulnerability in pidgin-otr plugin.</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10781</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62177</ID>
+		<NameS>KLA10781</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62178</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-04-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for  Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10782</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62178</ID>
+		<NameS>KLA10782</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62179</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-04-13</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10783</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62179</ID>
+		<NameS>KLA10783</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62180</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-04-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10784</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62180</ID>
+		<NameS>KLA10784</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62183</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-04-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Code execution vulnerability in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10785</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62183</ID>
+		<NameS>KLA10785</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62184</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-04-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Code execution vulnerabilities in Microsoft Developer Tools</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10786</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62184</ID>
+		<NameS>KLA10786</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62189</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2016-04-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Code execution vulnerability in Micrsoft XML Core Services</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10787</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62189</ID>
+		<NameS>KLA10787</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62190</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-04-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Graphics Component</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10788</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62190</ID>
+		<NameS>KLA10788</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62191</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-04-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Internet Explorer and Edge</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10789</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62191</ID>
+		<NameS>KLA10789</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62192</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-04-11</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in PostgreSQL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10790</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62192</ID>
+		<NameS>KLA10790</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62200</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-04-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Buffer overflow vulnerability in VLC media player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10791</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62200</ID>
+		<NameS>KLA10791</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62201</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-01-14</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerability in Apache Subversion</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10792</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62201</ID>
+		<NameS>KLA10792</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62202</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-04-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle Java SE</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10793</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62202</ID>
+		<NameS>KLA10793</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62203</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-04-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle MySQL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10794</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62203</ID>
+		<NameS>KLA10794</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62204</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-04-26</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox and Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10795</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62204</ID>
+		<NameS>KLA10795</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62205</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-04-25</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10796</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62205</ID>
+		<NameS>KLA10796</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62206</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-04-22</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Foxit Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10797</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62206</ID>
+		<NameS>KLA10797</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62209</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-04-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities at Oracle VM VirtualBox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10798</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62209</ID>
+		<NameS>KLA10798</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62210</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-04-28</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10799</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62210</ID>
+		<NameS>KLA10799</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62222</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-05-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10801</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62222</ID>
+		<NameS>KLA10801</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62223</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-05-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Information disclosure vulnerability in Microsoft .NET Framework</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10802</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62223</ID>
+		<NameS>KLA10802</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62225</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-05-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Code execution vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10804</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62225</ID>
+		<NameS>KLA10804</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62226</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-05-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in the JScript and VBScript</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10805</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62226</ID>
+		<NameS>KLA10805</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62227</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-05-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Internet Explorer and Edge</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10806</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62227</ID>
+		<NameS>KLA10806</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62228</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-05-10</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Acrobat</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10807</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62228</ID>
+		<NameS>KLA10807</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62229</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2016-05-05</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Apache Subversion</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10808</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62229</ID>
+		<NameS>KLA10808</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62230</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-05-11</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10809</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62230</ID>
+		<NameS>KLA10809</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62231</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-05-12</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Code execution vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10810</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62231</ID>
+		<NameS>KLA10810</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62232</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-05-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10811</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62232</ID>
+		<NameS>KLA10811</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62237</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-06-22</DetectDate>
+		<SolutionS>Install update via Lenovo Solution Center, Lenovo System Update or manually. Instructions for update can be found at original advisory</SolutionS>
+		<DescriptionS>Privilege escalation vulnerabilities in Lenovo Solution Center</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10812</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62237</ID>
+		<NameS>KLA10812</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62238</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-05-20</DetectDate>
+		<SolutionS>Don't install vulnerable Apple iTunes versions from untrusted folders</SolutionS>
+		<DescriptionS>Privilege escalation vulnerability in Apple iTunes</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10813</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62238</ID>
+		<NameS>KLA10813</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62239</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-05-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Privilege escalation vulnerability in VMware Player and Workstation</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10814</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62239</ID>
+		<NameS>KLA10814</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62240</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-05-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Security bypass vulnerability in cURL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10815</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62240</ID>
+		<NameS>KLA10815</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62242</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-05-25</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10816</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62242</ID>
+		<NameS>KLA10816</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62244</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-05-29</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Privilege escalation in cURL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10817</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62244</ID>
+		<NameS>KLA10817</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62246</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-06-01</DetectDate>
+		<SolutionS>Update to the latest version.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10818</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62246</ID>
+		<NameS>KLA10818</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62255</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-06-01</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>IBM Security AppScan vulnerability</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10819</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62255</ID>
+		<NameS>KLA10819</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62256</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-06-01</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Privilege escalation vulnerability in Docker</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10820</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62256</ID>
+		<NameS>KLA10820</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62257</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-06-03</DetectDate>
+		<SolutionS>Uninstall Lenovo Accelerator Application</SolutionS>
+		<DescriptionS>Arbitrary code execution vulnerability in Lenovo Accelerator Application</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10821</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62257</ID>
+		<NameS>KLA10821</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62258</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-06-07</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox and Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10822</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62258</ID>
+		<NameS>KLA10822</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62266</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-06-01</DetectDate>
+		<SolutionS>Update to the latest version.</SolutionS>
+		<DescriptionS>Denial of service and arbitrary code execution  vulnerabilities in 7-Zip</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10823</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62266</ID>
+		<NameS>KLA10823</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62267</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-06-08</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service and arbitrary code execution vulnerabilities in VideoLAN VLC media player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10824</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62267</ID>
+		<NameS>KLA10824</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62268</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>9728</Flag>
+		<DetectDate>2016-06-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10825</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62268</ID>
+		<NameS>KLA10825</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62269</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-06-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>OSI vulnerability in Microsoft Server Software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10826</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62269</ID>
+		<NameS>KLA10826</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62270</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-06-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10827</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62270</ID>
+		<NameS>KLA10827</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62271</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-06-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Code execution vulnerabilities in Microsoft JScript and VBScript</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10828</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62271</ID>
+		<NameS>KLA10828</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62272</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-06-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Edge and Internet Explorer</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10829</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62272</ID>
+		<NameS>KLA10829</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62277</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-06-16</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10830</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62277</ID>
+		<NameS>KLA10830</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62278</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-06-16</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Code execution vulnerability in Adobe AIR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10831</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62278</ID>
+		<NameS>KLA10831</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62279</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-06-16</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10832</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62279</ID>
+		<NameS>KLA10832</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62280</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-06-15</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple unknown vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10833</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62280</ID>
+		<NameS>KLA10833</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62282</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-06-28</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Arbitrary code execution vulnerability in Opera Mail</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10834</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62282</ID>
+		<NameS>KLA10834</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62285</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2015-11-09</DetectDate>
+		<SolutionS>Upgrade your operation system to a newer version</SolutionS>
+		<DescriptionS>Vulnerable end-of-life version of Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10835</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62285</ID>
+		<NameS>KLA10835</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62286</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-06-27</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Foxit Reader and Foxit PhantomPDF</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10836</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62286</ID>
+		<NameS>KLA10836</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62289</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-06-28</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Code execution vulnerabilities in LibreOffice</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10837</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62289</ID>
+		<NameS>KLA10837</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62290</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-07-12</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Acrobat &amp; Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10838</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62290</ID>
+		<NameS>KLA10838</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62304</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-07-12</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10839</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62304</ID>
+		<NameS>KLA10839</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62305</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-07-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10840</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62305</ID>
+		<NameS>KLA10840</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62306</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-07-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Information disclosure vulnerability in Microsoft .NET Framework</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10841</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62306</ID>
+		<NameS>KLA10841</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62307</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-07-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple code execution vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10842</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62307</ID>
+		<NameS>KLA10842</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62308</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-07-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Code execution vulnerability in Microsoft JScript and VBScript engines</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10843</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62308</ID>
+		<NameS>KLA10843</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62309</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-07-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Edge and Internet Explorer</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10844</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62309</ID>
+		<NameS>KLA10844</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62310</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-07-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10845</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62310</ID>
+		<NameS>KLA10845</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62312</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-07-20</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10846</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62312</ID>
+		<NameS>KLA10846</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62316</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-07-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle MySQL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10847</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62316</ID>
+		<NameS>KLA10847</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62317</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-07-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle VM VirtualBox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10848</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62317</ID>
+		<NameS>KLA10848</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62318</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-07-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle Java SE</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10849</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62318</ID>
+		<NameS>KLA10849</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62320</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-08-03</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10850</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62320</ID>
+		<NameS>KLA10850</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62323</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-08-06</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10851</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62323</ID>
+		<NameS>KLA10851</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62324</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-08-02</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox and Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10852</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62324</ID>
+		<NameS>KLA10852</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62328</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-08-08</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Foxit Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10853</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62328</ID>
+		<NameS>KLA10853</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62329</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-08-07</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Privileges escalation vulnerabilities in VMware products</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10854</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62329</ID>
+		<NameS>KLA10854</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62330</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2016-07-21</DetectDate>
+		<SolutionS>Avoid to use Apache OpenOffice Impress within untrusted files. Install updates as soon as developer will release it. For further instructions take a look at original advisory.</SolutionS>
+		<DescriptionS>Memory corruption vulnerability in Apache OpenOffice</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10855</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62330</ID>
+		<NameS>KLA10855</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62335</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>9728</Flag>
+		<DetectDate>2016-08-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10856</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62335</ID>
+		<NameS>KLA10856</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62336</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-08-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10857</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62336</ID>
+		<NameS>KLA10857</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62337</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-08-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Edge and Internet Explorer</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10858</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62337</ID>
+		<NameS>KLA10858</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62338</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-08-03</DetectDate>
+		<SolutionS>Update to the latest version or apply patches</SolutionS>
+		<DescriptionS>Security bypass vulnerabilities in cURL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10859</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62338</ID>
+		<NameS>KLA10859</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62341</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-07-12</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Code execution vulnerability in GIMP</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10860</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62341</ID>
+		<NameS>KLA10860</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62347</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-08-25</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Acrobat, Adobe Reader, Acrobat and Acrobat Reader DC Classic, Acrobat and Acrobat Reader DC Continuous</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10861</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62347</ID>
+		<NameS>KLA10861</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62348</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-08-25</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Reader and Acrobat, Acrobat and Acrobat Reader DC Classic, Acrobat and Acrobat Reader DC Continuous</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10862</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62348</ID>
+		<NameS>KLA10862</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62349</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-06-15</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple cross-site scripting (XSS) vulnerabilities in Zimbra Collaboration</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10863</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62349</ID>
+		<NameS>KLA10863</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62350</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-08-25</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Acrobat, Adobe Reader, Acrobat and Acrobat Reader DC Classic, Acrobat and Acrobat Reader DC Continuous</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10864</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62350</ID>
+		<NameS>KLA10864</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62351</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-08-31</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10865</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62351</ID>
+		<NameS>KLA10865</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62354</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-02-09</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Python</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10866</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62354</ID>
+		<NameS>KLA10866</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62355</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-09-09</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10867</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62355</ID>
+		<NameS>KLA10867</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62358</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-09-13</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10868</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62358</ID>
+		<NameS>KLA10868</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62359</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-09-13</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10869</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62359</ID>
+		<NameS>KLA10869</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62361</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-09-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10870</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62361</ID>
+		<NameS>KLA10870</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62368</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-09-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Code execution vulnerability in Microsoft Silverlight</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10872</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62368</ID>
+		<NameS>KLA10872</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62369</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-09-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Server Software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10873</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62369</ID>
+		<NameS>KLA10873</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62370</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-09-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10874</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62370</ID>
+		<NameS>KLA10874</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62371</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-09-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Edge and Internet Explorer</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10875</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62371</ID>
+		<NameS>KLA10875</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62374</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-09-13</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox and Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10876</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62374</ID>
+		<NameS>KLA10876</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62376</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-09-25</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in iTunes</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10877</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62376</ID>
+		<NameS>KLA10877</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62380</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-09-29</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Denial of service vulnerability in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10878</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62380</ID>
+		<NameS>KLA10878</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62405</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-10-11</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10879</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62405</ID>
+		<NameS>KLA10879</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62406</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-10-11</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Acrobat Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10880</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62406</ID>
+		<NameS>KLA10880</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62408</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-10-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10882</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62408</ID>
+		<NameS>KLA10882</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62409</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-10-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft products</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10883</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62409</ID>
+		<NameS>KLA10883</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62410</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-10-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Code execution vulnerability in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10884</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62410</ID>
+		<NameS>KLA10884</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62411</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-10-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Edge and Internet Explorer</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10885</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62411</ID>
+		<NameS>KLA10885</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62412</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-10-12</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10886</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62412</ID>
+		<NameS>KLA10886</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62417</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-10-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle Java SE</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10887</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62417</ID>
+		<NameS>KLA10887</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62418</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-10-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle VM VirtualBox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10888</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62418</ID>
+		<NameS>KLA10888</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62422</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-10-20</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10889</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62422</ID>
+		<NameS>KLA10889</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62423</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-04-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10890</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62423</ID>
+		<NameS>KLA10890</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62424</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-10-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Foxit Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10891</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62424</ID>
+		<NameS>KLA10891</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62427</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-10-26</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Code execution vulnerability in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10892</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62427</ID>
+		<NameS>KLA10892</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62428</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-10-26</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Yandex browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10893</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62428</ID>
+		<NameS>KLA10893</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62431</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-10-27</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for  Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10894</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62431</ID>
+		<NameS>KLA10894</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62436</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-10-28</DetectDate>
+		<SolutionS>Avoid opening .QCP files from untrusted sources.</SolutionS>
+		<DescriptionS>Denial of service vulnerability in RealNetworks RealPlayer</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10895</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62436</ID>
+		<NameS>KLA10895</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62445</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-11-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10897</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62445</ID>
+		<NameS>KLA10897</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62446</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-11-08</DetectDate>
+		<SolutionS>Update to the latest version. If you have Flash Player ESR migrate to the current Flash Player release.</SolutionS>
+		<DescriptionS>Code execution vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10898</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62446</ID>
+		<NameS>KLA10898</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62448</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-11-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Edge and Microsoft Internet Explorer</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10900</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62448</ID>
+		<NameS>KLA10900</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62449</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-11-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft SQL Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10901</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62449</ID>
+		<NameS>KLA10901</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62450</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-11-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10902</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62450</ID>
+		<NameS>KLA10902</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62451</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-11-09</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10903</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62451</ID>
+		<NameS>KLA10903</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62453</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-07-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10904</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62453</ID>
+		<NameS>KLA10904</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62456</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-11-16</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple denial of service vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10905</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62456</ID>
+		<NameS>KLA10905</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62459</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-11-30</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Use-after-free vulnerability in Mozilla products</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10906</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62459</ID>
+		<NameS>KLA10906</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62484</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-12-05</DetectDate>
+		<SolutionS>For a 2.4.23 version a patch is supplied. This will be included in the next release.</SolutionS>
+		<DescriptionS>Denial of service vulnerability in Apache HTTP Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10907</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62484</ID>
+		<NameS>KLA10907</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62485</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-09-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for  Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10908</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62485</ID>
+		<NameS>KLA10908</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62486</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-11-28</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Security vulnerabilitity in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10909</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62486</ID>
+		<NameS>KLA10909</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62487</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-12-09</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in PostgreSQL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10910</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62487</ID>
+		<NameS>KLA10910</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62488</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-12-14</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10911</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62488</ID>
+		<NameS>KLA10911</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62489</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-12-13</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10912</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62489</ID>
+		<NameS>KLA10912</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62490</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-12-13</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10913</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62490</ID>
+		<NameS>KLA10913</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62491</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-12-17</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10914</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62491</ID>
+		<NameS>KLA10914</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62492</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-12-16</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Arbitrary code execution vulnerability in 7-Zip</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10915</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62492</ID>
+		<NameS>KLA10915</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62493</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-11-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Development Tools</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10916</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62493</ID>
+		<NameS>KLA10916</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62494</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-10-25</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10917</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62494</ID>
+		<NameS>KLA10917</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62495</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>9728</Flag>
+		<DetectDate>2017-12-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Products (ESU)</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10918</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62495</ID>
+		<NameS>KLA10918</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62499</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-12-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10919</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62499</ID>
+		<NameS>KLA10919</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62500</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-12-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10920</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62500</ID>
+		<NameS>KLA10920</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62501</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-12-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10921</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62501</ID>
+		<NameS>KLA10921</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62528</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-12-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Graphics Component</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10922</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62528</ID>
+		<NameS>KLA10922</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62529</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-12-20</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Privilege escalation vulnerability in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10923</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62529</ID>
+		<NameS>KLA10923</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62530</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-12-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Privilege escalation and information disclosure vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10924</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62530</ID>
+		<NameS>KLA10924</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62531</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-12-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Information Disclosure vulnerability in Microsoft .NET Framework 4.6.2</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10925</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62531</ID>
+		<NameS>KLA10925</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62532</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-01-05</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Cross-site scripting vulnerability in Tenable Nessus</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10926</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62532</ID>
+		<NameS>KLA10926</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62533</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-01-04</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Denial of service vulnerabilities in PHP</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10927</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62533</ID>
+		<NameS>KLA10927</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62534</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-01-04</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Denial of service vulnerabilities in PHP</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10928</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62534</ID>
+		<NameS>KLA10928</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62535</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-01-04</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerability in PHP</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10929</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62535</ID>
+		<NameS>KLA10929</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62536</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-01-04</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerability in PHP</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10930</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62536</ID>
+		<NameS>KLA10930</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62537</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-01-04</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerability in PHP</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10931</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62537</ID>
+		<NameS>KLA10931</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62538</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-06-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Pidgin</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10932</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62538</ID>
+		<NameS>KLA10932</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62539</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-12-29</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in VMware Workstation Pro and VMware Workstation Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10933</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62539</ID>
+		<NameS>KLA10933</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62540</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-12-29</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Arbitrary code execution and denial of service vulnerability in VMware products</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10934</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62540</ID>
+		<NameS>KLA10934</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62561</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-01-05</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Acrobat and Adobe Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10935</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62561</ID>
+		<NameS>KLA10935</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62562</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-01-10</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10936</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62562</ID>
+		<NameS>KLA10936</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62563</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-01-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10937</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62563</ID>
+		<NameS>KLA10937</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62564</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2017-01-10</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Information disclosure and bypass security restrictions vulnerability in Foxit Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10938</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62564</ID>
+		<NameS>KLA10938</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62565</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2017-01-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Arbitrary code execution vulnerability in Microsoft Office Word 2016 and Microsoft SharePoint Enterprise Server 2016</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10939</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62565</ID>
+		<NameS>KLA10939</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62566</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-01-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Privilege escalation vulnerability in Microsoft Edge</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10940</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62566</ID>
+		<NameS>KLA10940</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62567</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2017-01-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Denial of service vulnerability in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10941</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62567</ID>
+		<NameS>KLA10941</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62568</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2016-06-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Pidgin</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10942</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62568</ID>
+		<NameS>KLA10942</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62569</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-01-11</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Denial of service vulnerability in PHP</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10943</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62569</ID>
+		<NameS>KLA10943</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62570</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-01-11</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service and arbitrary code execution vulnerabilities in PHP</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10944</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62570</ID>
+		<NameS>KLA10944</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62603</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-01-06</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Information leak and denial of service vulnerabilities in Kaspersky products</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10945</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62603</ID>
+		<NameS>KLA10945</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62604</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-01-06</DetectDate>
+		<SolutionS>Install all updates for the products</SolutionS>
+		<DescriptionS>Denial of service vulnerability in Kaspersky products</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10946</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62604</ID>
+		<NameS>KLA10946</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62605</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-01-06</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Denial of service vulnerability in Kaspersky products</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10947</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62605</ID>
+		<NameS>KLA10947</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62606</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-01-23</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Denial of service and code execution vulnerability in Foxit Reader and Foxit PhantomPDF</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10948</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62606</ID>
+		<NameS>KLA10948</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62607</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-01-19</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10949</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62607</ID>
+		<NameS>KLA10949</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62608</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-01-19</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10950</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62608</ID>
+		<NameS>KLA10950</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62609</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-01-19</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>ACE vulnerability in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10951</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62609</ID>
+		<NameS>KLA10951</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62610</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-12-28</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10952</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62610</ID>
+		<NameS>KLA10952</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62611</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-01-24</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox and Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10953</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62611</ID>
+		<NameS>KLA10953</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62612</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-06-16</DetectDate>
+		<SolutionS>Update to latest versions</SolutionS>
+		<DescriptionS>Remote Security Vulnerability in Oracle VM VirtualBox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10954</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62612</ID>
+		<NameS>KLA10954</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62613</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-01-25</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Denial of service vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10955</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62613</ID>
+		<NameS>KLA10955</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62630</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-01-26</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10956</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62630</ID>
+		<NameS>KLA10956</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62631</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-01-27</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle Java SE</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10957</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62631</ID>
+		<NameS>KLA10957</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62632</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-01-27</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle Java SE</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10958</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62632</ID>
+		<NameS>KLA10958</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62633</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-01-27</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>An unspecified vulnerability in Oracle Java SE</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10959</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62633</ID>
+		<NameS>KLA10959</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62664</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-02-14</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Code execution vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10960</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62664</ID>
+		<NameS>KLA10960</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62665</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-02-17</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerability in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10961</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62665</ID>
+		<NameS>KLA10961</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62666</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-02-17</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10962</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62666</ID>
+		<NameS>KLA10962</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62667</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-01-27</DetectDate>
+		<SolutionS>Update to latest versions</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle VM VirtualBox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10963</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62667</ID>
+		<NameS>KLA10963</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62668</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-02-21</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10964</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62668</ID>
+		<NameS>KLA10964</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62719</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-03-03</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10965</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62719</ID>
+		<NameS>KLA10965</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62720</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-05</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>****REJECTED****</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10966</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62720</ID>
+		<NameS>KLA10966</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62721</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Internet Explorer</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10967</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62721</ID>
+		<NameS>KLA10967</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62722</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Edge</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10968</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62722</ID>
+		<NameS>KLA10968</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62723</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-07</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox and Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10969</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62723</ID>
+		<NameS>KLA10969</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62724</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-07</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10970</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62724</ID>
+		<NameS>KLA10970</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62725</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-03-17</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Vulnerability in Mozilla Firefox and Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10971</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62725</ID>
+		<NameS>KLA10971</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62727</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10973</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62727</ID>
+		<NameS>KLA10973</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62728</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10974</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62728</ID>
+		<NameS>KLA10974</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62729</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Windows Hyper-V</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10975</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62729</ID>
+		<NameS>KLA10975</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62730</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Microsoft Windows PDF Library vulnerability</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10976</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62730</ID>
+		<NameS>KLA10976</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62731</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Server Message Block (SMB)</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10977</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62731</ID>
+		<NameS>KLA10977</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62732</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Windows Uniscribe</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10978</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62732</ID>
+		<NameS>KLA10978</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62733</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10979</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62733</ID>
+		<NameS>KLA10979</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62734</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Graphics Component</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10980</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62734</ID>
+		<NameS>KLA10980</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62735</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10981</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62735</ID>
+		<NameS>KLA10981</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62736</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Server Software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10982</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62736</ID>
+		<NameS>KLA10982</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62737</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Privilege escalation vulnerability in Windows IIS</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10983</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62737</ID>
+		<NameS>KLA10983</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62738</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Privilege escalation vulnerabilities in Windows kernel</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10984</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62738</ID>
+		<NameS>KLA10984</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62739</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Privilege escalation vulnerabilities in Windows kernel-mode drivers</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10985</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62739</ID>
+		<NameS>KLA10985</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62740</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Information disclosure vulnerability in Microsoft Active Directory Federation Services</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10986</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62740</ID>
+		<NameS>KLA10986</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62741</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Information disclosure in Windows DVD Maker</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10987</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62741</ID>
+		<NameS>KLA10987</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62742</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Information disclosure vulnerability in Windows DirectShow</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10988</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62742</ID>
+		<NameS>KLA10988</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62743</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Information disclosure vulnerability in Microsoft XML Core Services</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10989</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62743</ID>
+		<NameS>KLA10989</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62754</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2014-06-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Vulnerability in VideoLAN VLC media player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10990</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62754</ID>
+		<NameS>KLA10990</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62755</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Privilege escalation vulnerability in Adobe Shockwave Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10991</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62755</ID>
+		<NameS>KLA10991</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62756</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-04-06</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Acrobat and Adobe Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10992</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62756</ID>
+		<NameS>KLA10992</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62757</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-04-11</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Arbitrary code execution vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10993</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62757</ID>
+		<NameS>KLA10993</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62758</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-04-05</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10994</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62758</ID>
+		<NameS>KLA10994</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62772</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2016-09-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple arbitrary code execution vulnerabilities in Microsoft office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10995</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62772</ID>
+		<NameS>KLA10995</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62773</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-04-04</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE Vulnerability in Foxit Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10996</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62773</ID>
+		<NameS>KLA10996</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62774</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-04-14</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Vulnerability in LibreOffice</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10997</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62774</ID>
+		<NameS>KLA10997</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62775</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Information disclosure vulnerability in Microsoft Windows Media Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10998</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62775</ID>
+		<NameS>KLA10998</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62776</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-23</DetectDate>
+		<SolutionS>Follow the instructions from the solution link to install a micropatch.</SolutionS>
+		<DescriptionS>Arbitrary code execution vulnerability in Microsoft IIS</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10999</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62776</ID>
+		<NameS>KLA10999</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62777</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-04-19</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11000</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62777</ID>
+		<NameS>KLA11000</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62778</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-05-05</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Use-after-free vulnerability in Mozilla Firefox and Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11001</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62778</ID>
+		<NameS>KLA11001</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62779</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-05-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Edge and Microsoft Internet Explorer</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11002</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62779</ID>
+		<NameS>KLA11002</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62780</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2016-04-24</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Spoofing user interface vulnerability in Opera products</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11003</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62780</ID>
+		<NameS>KLA11003</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62781</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-04-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox and Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11004</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62781</ID>
+		<NameS>KLA11004</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62782</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-04-24</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle Java SE</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11005</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62782</ID>
+		<NameS>KLA11005</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62783</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-04-24</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle Java SE</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11006</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62783</ID>
+		<NameS>KLA11006</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62784</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-04-30</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11007</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62784</ID>
+		<NameS>KLA11007</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62793</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-05-09</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Arbitrary code execution vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11008</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62793</ID>
+		<NameS>KLA11008</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62794</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-05-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11009</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62794</ID>
+		<NameS>KLA11009</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62795</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-05-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Remote code execution and elevation of privilege vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11010</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62795</ID>
+		<NameS>KLA11010</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62796</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-05-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Security Bypass vulnerability in Microsoft .NET Framework</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11011</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62796</ID>
+		<NameS>KLA11011</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62797</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-05-09</DetectDate>
+		<SolutionS>Verify that the latest version of the Microsoft Malware Protection Engine and all definition updates for Microsoft antimalware products are being actively downloaded. If necessary, install the update (version of the Microsoft Malware Protection Engine should be 1.1.13704.0 or later).</SolutionS>
+		<DescriptionS>Remote code execution vulnerability in the Microsoft Malware Protection Engine</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11012</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62797</ID>
+		<NameS>KLA11012</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62798</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-05-15</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Buffer overflow vulnerability in Apple iTunes</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11013</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62798</ID>
+		<NameS>KLA11013</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62799</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-05-11</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Mupltiple vulnerabilities in PostgreSQL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11014</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62799</ID>
+		<NameS>KLA11014</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62800</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-05-02</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Race condition vulnerability in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11015</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62800</ID>
+		<NameS>KLA11015</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62810</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-04-30</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerability in IrfanView</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11016</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62810</ID>
+		<NameS>KLA11016</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62811</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-04-30</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>A buffer overflow vulnerability in LibreOffice</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11017</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62811</ID>
+		<NameS>KLA11017</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62812</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-05-18</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Multuple vulnerabilities in VMware products</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11018</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62812</ID>
+		<NameS>KLA11018</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62813</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-05-18</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in VMware products</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11019</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62813</ID>
+		<NameS>KLA11019</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62814</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-04-12</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11020</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62814</ID>
+		<NameS>KLA11020</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62815</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-04-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11021</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62815</ID>
+		<NameS>KLA11021</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62816</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-05-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11022</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62816</ID>
+		<NameS>KLA11022</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62817</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-05-23</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in VideoLAN VLC Media Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11023</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62817</ID>
+		<NameS>KLA11023</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62818</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-04-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Defense-in-Depth Update for Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11024</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62818</ID>
+		<NameS>KLA11024</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62828</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-01-28</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Buffer overflow vulnerability in QuickTime</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11025</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62828</ID>
+		<NameS>KLA11025</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62829</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2016-09-28</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Unspecified vulnerability in 7-Zip</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11026</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62829</ID>
+		<NameS>KLA11026</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62830</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-04-24</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle VM VirtualBox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11027</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62830</ID>
+		<NameS>KLA11027</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62831</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-04-24</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>A read/write local files vulnerability in Oracle VM Virtual Box</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11028</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62831</ID>
+		<NameS>KLA11028</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62832</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-05-09</DetectDate>
+		<SolutionS>Enterprise administrators or end users do not have to take any actions to install updates for Microsoft Malware Protection Engine because the update will be detected and applied automatically within 48 hours of release.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in the Microsoft Malware Protection Engine</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11029</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62832</ID>
+		<NameS>KLA11029</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62834</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-05-05</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Foxit Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11031</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62834</ID>
+		<NameS>KLA11031</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62835</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-05-29</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerabilities in VideoLAN VLC media player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11032</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62835</ID>
+		<NameS>KLA11032</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62836</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-05-29</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerability in RealPlayer</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11033</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62836</ID>
+		<NameS>KLA11033</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62838</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-06-02</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11034</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62838</ID>
+		<NameS>KLA11034</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62842</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-06-05</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11035</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62842</ID>
+		<NameS>KLA11035</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62843</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-03-09</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in VMware products</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11036</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62843</ID>
+		<NameS>KLA11036</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62844</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-03-14</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Arbitrary code execution vulnerability in VMware products</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11037</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62844</ID>
+		<NameS>KLA11037</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62845</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>30208</Flag>
+		<DetectDate>2019-06-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11039</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62845</ID>
+		<NameS>KLA11039</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62879</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-06-05</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Elevation of privilege vulnerability in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11040</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62879</ID>
+		<NameS>KLA11040</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62880</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-06-13</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Arbitrary code execution vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11041</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62880</ID>
+		<NameS>KLA11041</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62881</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-06-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11042</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62881</ID>
+		<NameS>KLA11042</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62882</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-06-13</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Arbitrary code execution vulnerability in Adobe Shockwave Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11043</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62882</ID>
+		<NameS>KLA11043</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62883</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-06-13</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox and Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11044</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62883</ID>
+		<NameS>KLA11044</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62884</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-06-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Edge and Microsoft Internet Explorer</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11045</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62884</ID>
+		<NameS>KLA11045</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62886</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-06-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Development Tools</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11047</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62886</ID>
+		<NameS>KLA11047</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62887</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-06-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Windows Kernel</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11048</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62887</ID>
+		<NameS>KLA11048</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62888</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-06-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11049</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62888</ID>
+		<NameS>KLA11049</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62889</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-06-14</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11050</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62889</ID>
+		<NameS>KLA11050</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62890</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-06-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11051</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62890</ID>
+		<NameS>KLA11051</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62891</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-06-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Windows Uniscribe</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11052</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62891</ID>
+		<NameS>KLA11052</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62892</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-06-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>XSS vulnerabilities in Microsoft Sharepoint</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11053</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62892</ID>
+		<NameS>KLA11053</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62893</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-06-15</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11054</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62893</ID>
+		<NameS>KLA11054</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62897</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-04-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11055</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62897</ID>
+		<NameS>KLA11055</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62898</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-06-15</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple arbitrary code execution vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11056</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62898</ID>
+		<NameS>KLA11056</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62899</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-06-23</DetectDate>
+		<SolutionS>Check whether version of  Microsoft Malware Protection Engine is later than 1.1.13804.0 or not. If it is necessary - install update. However, enterprise administrators or end users do not have to take any actions to install updates for Microsoft Malware Protection Engine because the update will be detected and applied automatically within 48 hours of release.</SolutionS>
+		<DescriptionS>Arbitrary code execution vulnerability in Microsoft Malware Protection Engine</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11057</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62899</ID>
+		<NameS>KLA11057</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62902</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-04-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Edge and Internet Explorer</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11058</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62902</ID>
+		<NameS>KLA11058</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62916</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-04-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows Hyper-V</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11060</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62916</ID>
+		<NameS>KLA11060</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62917</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-04-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Information disclosure vulnerability in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11061</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62917</ID>
+		<NameS>KLA11061</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62918</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-07-05</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Arbitrary code execution vulnerability in Notepad++</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11062</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62918</ID>
+		<NameS>KLA11062</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62919</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-06-14</DetectDate>
+		<SolutionS>Avoid processing MP4 data and DAAP data with vulnerable Wireshark version.</SolutionS>
+		<DescriptionS>Denial of service vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11063</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62919</ID>
+		<NameS>KLA11063</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62920</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-10-11</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in IrfanView</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11064</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62920</ID>
+		<NameS>KLA11064</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62921</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2017-07-04</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Foxit Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11065</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62921</ID>
+		<NameS>KLA11065</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62922</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-07-11</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11066</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62922</ID>
+		<NameS>KLA11066</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62923</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-07-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11067</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62923</ID>
+		<NameS>KLA11067</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62924</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-07-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Denial of Service Vulnerability in Microsoft .NET Framework</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11068</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62924</ID>
+		<NameS>KLA11068</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62925</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-07-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11069</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62925</ID>
+		<NameS>KLA11069</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62926</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-07-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Edge and Microsoft Internet Explorer</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11070</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62926</ID>
+		<NameS>KLA11070</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62927</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-07-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for  Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11071</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62927</ID>
+		<NameS>KLA11071</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62935</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-07-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11072</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62935</ID>
+		<NameS>KLA11072</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62936</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-07-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerability in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11073</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62936</ID>
+		<NameS>KLA11073</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62937</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-07-18</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle VM VirtualBox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11074</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62937</ID>
+		<NameS>KLA11074</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62938</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-07-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Apple iTunes</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11075</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62938</ID>
+		<NameS>KLA11075</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62939</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-07-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle Java SE</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11076</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62939</ID>
+		<NameS>KLA11076</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62940</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>5632</Flag>
+		<DetectDate>2017-05-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Products (ESU)</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11077</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62940</ID>
+		<NameS>KLA11077</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62941</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-04-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>ACE vulnerability in Microsoft .NET Framework</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11078</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62941</ID>
+		<NameS>KLA11078</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62945</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-07-25</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11079</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62945</ID>
+		<NameS>KLA11079</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62946</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-07-27</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11080</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62946</ID>
+		<NameS>KLA11080</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62947</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-08-04</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Arbitrary code execution vulnerability in Microsoft Edge</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11081</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62947</ID>
+		<NameS>KLA11081</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62964</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-08-08</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox and Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11082</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62964</ID>
+		<NameS>KLA11082</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62965</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-08-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Information Disclosure vulnerability in Microsoft SQL Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11083</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62965</ID>
+		<NameS>KLA11083</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62966</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-08-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Edge and Microsoft Internet Explorer</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11084</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62966</ID>
+		<NameS>KLA11084</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62967</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-08-08</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Flash Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11085</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62967</ID>
+		<NameS>KLA11085</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62968</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-08-08</DetectDate>
+		<SolutionS>Update to the latest versions</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Acrobat and Adobe Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11086</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62968</ID>
+		<NameS>KLA11086</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62969</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-08-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11087</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62969</ID>
+		<NameS>KLA11087</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62970</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-08-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Obsolete Adobe Flash Player for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11088</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62970</ID>
+		<NameS>KLA11088</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62971</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-08-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>XSS vulnerability in Microsoft Sharepoint Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11089</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62971</ID>
+		<NameS>KLA11089</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62976</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-08-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11090</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62976</ID>
+		<NameS>KLA11090</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62977</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-08-10</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in PostgreSQL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11091</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62977</ID>
+		<NameS>KLA11091</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62978</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-08-10</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerability in PostgreSQL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11092</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62978</ID>
+		<NameS>KLA11092</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62979</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-08-17</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Arbitrary code execution vulnerabilities in Foxit Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11093</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62979</ID>
+		<NameS>KLA11093</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62983</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-08-29</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11094</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62983</ID>
+		<NameS>KLA11094</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62984</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-08-29</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerability in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11095</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62984</ID>
+		<NameS>KLA11095</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62985</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2017-08-29</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Denial of service vulnerability in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11096</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62985</ID>
+		<NameS>KLA11096</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62987</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-09-05</DetectDate>
+		<SolutionS>Update to the latest version. File with name old_chrome can be still detected after update. It caused by Google Chrome update policy which does not remove old versions when installing updates. Try to contact vendor for further delete instructions or ignore such kind of alerts at your own risk.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11097</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62987</ID>
+		<NameS>KLA11097</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62995</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-09-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Edge and Microsoft Internet Explorer</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11098</UrlS>
+		<KLRating>2</KLRating>
+		<ID>62995</ID>
+		<NameS>KLA11098</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62996</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-09-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11099</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62996</ID>
+		<NameS>KLA11099</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62997</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-09-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11100</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62997</ID>
+		<NameS>KLA11100</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62998</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2017-09-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Arbitrary code execution vulnerability in Microsoft .NET Framework</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11101</UrlS>
+		<KLRating>3</KLRating>
+		<ID>62998</ID>
+		<NameS>KLA11101</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>62999</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2017-09-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Exchange Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA11102</UrlS>
+		<KLRating>1</KLRating>
+		<ID>62999</ID>
+		<NameS>KLA11102</NameS>
+	</Vuln>
+</Vulns>

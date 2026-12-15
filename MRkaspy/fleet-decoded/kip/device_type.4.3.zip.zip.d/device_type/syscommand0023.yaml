@@ -1,0 +1,534 @@
+# Rules for OmronFinsTcp, stack type 23
+
+device_type_detects:
+    - device_type_detect:
+        id: OmronFinsTcp_ParameterAreaReadSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ParameterAreaReadSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ParameterAreaReadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ParameterAreaReadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ParameterAreaWriteSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ParameterAreaWriteSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ParameterAreaWriteFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ParameterAreaWriteFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ReadHardwareInfoSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ReadHardwareInfoSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ReadHardwareInfoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ReadHardwareInfoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ProgramAreaProtectSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ProgramAreaProtectSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ProgramAreaProtectFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ProgramAreaProtectFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ProgramAreaProtectClearSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ProgramAreaProtectClearSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ProgramAreaProtectClearFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ProgramAreaProtectClearFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ProgramAreaReadSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ProgramAreaReadSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ProgramAreaReadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ProgramAreaReadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ProgramAreaWriteSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ProgramAreaWriteSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ProgramAreaWriteFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ProgramAreaWriteFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ProgramAreaClearSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ProgramAreaClearSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ProgramAreaClearFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ProgramAreaClearFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_RunSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_RunSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_RunFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_RunFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_StopSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_StopSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_StopFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_StopFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ControllerDataReadSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ControllerDataReadSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ControllerDataReadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ControllerDataReadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ConnectionDataReadSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ConnectionDataReadSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ConnectionDataReadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ConnectionDataReadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ControllerStatusReadSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ControllerStatusReadSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ControllerStatusReadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ControllerStatusReadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ClockReadSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ClockReadSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ClockReadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ClockReadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ClockWriteSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ClockWriteSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ClockWriteFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ClockWriteFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_AccessRightAcquireSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_AccessRightAcquireSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_AccessRightAcquireFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_AccessRightAcquireFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_AccessRightReleaseSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_AccessRightReleaseSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_AccessRightReleaseFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_AccessRightReleaseFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ErrorClearSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ErrorClearSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ErrorClearFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ErrorClearFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ErrorLogReadSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ErrorLogReadSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ErrorLogReadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ErrorLogReadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ErrorLogClearSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ErrorLogClearSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ErrorLogClearFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ErrorLogClearFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ClearAllMemorySucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ClearAllMemorySucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ClearAllMemoryFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ClearAllMemoryFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_FileNameReadSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_FileNameReadSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_FileNameReadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_FileNameReadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_SingleFileReadSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_SingleFileReadSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_SingleFileReadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_SingleFileReadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_SingleFileWriteSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_SingleFileWriteSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_SingleFileWriteFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_SingleFileWriteFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_FileDeleteSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_FileDeleteSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_FileDeleteFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_FileDeleteFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_GetPlcNameSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_GetPlcNameSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_GetPlcNameFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_GetPlcNameFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_SetPlcNameSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_SetPlcNameSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_SetPlcNameFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_SetPlcNameFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ParameterAreaFillSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ParameterAreaFillSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ParameterAreaFillFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ParameterAreaFillFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_AccessRightForcedAcquireSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_AccessRightForcedAcquireSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_AccessRightForcedAcquireFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_AccessRightForcedAcquireFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_WriteAccessLogClearSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_WriteAccessLogClearSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_WriteAccessLogClearFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_WriteAccessLogClearFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_FileMemoryFormatSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_FileMemoryFormatSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_FileMemoryFormatFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_FileMemoryFormatFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_FileCopySucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_FileCopySucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_FileCopyFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_FileCopyFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_FileNameChangeSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_FileNameChangeSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_FileNameChangeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_FileNameChangeFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_MemoryAreaFileTransferSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_MemoryAreaFileTransferSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_MemoryAreaFileTransferFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_MemoryAreaFileTransferFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ParameterAreaFileTransferSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ParameterAreaFileTransferSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ParameterAreaFileTransferFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ParameterAreaFileTransferFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ProgramAreaFileTransferSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ProgramAreaFileTransferSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_ProgramAreaFileTransferFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_ProgramAreaFileTransferFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_DirectoryCreateDeleteSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_DirectoryCreateDeleteSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_DirectoryCreateDeleteFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_DirectoryCreateDeleteFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_MemoryCassetteTransferSucceeded_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_MemoryCassetteTransferSucceeded
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: OmronFinsTcp_MemoryCassetteTransferFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: OmronFins_MemoryCassetteTransferFailed
+        target: receiver
+        confidence: 100

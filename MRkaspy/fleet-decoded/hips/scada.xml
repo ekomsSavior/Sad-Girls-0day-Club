@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Categories>
+	<Category Name="SafeScadaContainer" Id="00000000-0000-0004-0000-000000000000" Description="Container for SC">
+		<Criteria Id="40505054-0000-0000-0000-000000000001" Weight="100">
+				<EndsWith Field="File.Name" Value="sv32.exe" />
+		</Criteria>
+	</Category> 
+</Categories>

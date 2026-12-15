@@ -1,0 +1,34 @@
+addr_lab_ip     = 'IP-адрес'
+addr_descr_ip   = 'IP-адрес контроллера'
+addr_lab_port   = 'UDP-порт'
+addr_descr_port = 'UDP-порт сетевого сервиса'
+
+col_dev_address = $ip + ':' + $port
+
+st_ValueType_AData              = 'float'
+st_ValueType_BData              = 'bool'
+st_ValueType_IData              = 'int32'
+
+tag_val_datatype_AData          = 'float'
+tag_val_datatype_BData          = 'bool'
+tag_val_datatype_IData          = 'int32'
+
+col_descr_ts                    = $timestamp
+col_descr_ts_status             = ''
+col_descr_data_status           = $quality___
+col_descr_initiator             = ''
+col_descr_cause_of_transmission = ''
+
+col_tag_address                 = $index
+col_tag_type                    = $type
+col_tag_value                   = $value
+col_tag_values_quality          = ', отказ устройства: ' + $quality__deviceFailure + ', отказ канала передачи: ' + $quality__channelFailure + ', не инициализировано: ' + $quality__notInitialized + ', время не достоверно: ' + $quality__timeFailure + ', данные по запросу: ' + $quality__requestData + ', циклические данные: ' + $quality__cyclicData + ', фильтр изменений: ' + $quality__changeFilter + ', восстановленные данные: ' + $quality__recoveredData + ', имитация: ' + $quality__imitation + ', выход за диапазон: ' + $quality__outOfRange + ', отказ канала подсистемы передачи данных: ' + $quality__channelFailurePdd + ', циклические данные подсистемы передачи данных: ' + $quality__cyclicDataPdd
+col_tag_values                  = 'значение: ' + $value + col_tag_values_quality  + ', тип: ' + $type
+col_tag_values_AData            = 'значение: ' + $value + col_tag_values_quality  + ', тип: ' + $type
+col_tag_values_BData            = 'значение: ' + $value + col_tag_values_quality  + ', тип: ' + $type
+col_tag_values_IData            = 'значение: ' + $value + col_tag_values_quality  + ', тип: ' + $type
+
+tag_lab_datatype                = 'Тип данных'
+tag_descr_datatype              = 'Тип данных значения тега'
+tag_lab_index                   = 'Индекс'
+tag_descr_index                 = 'Индекс значения: идентификатор сигнала в БД СВУ'

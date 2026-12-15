@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Vendors>
+	<Vendor>
+		<NameS>DoubleGIS</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>15127</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Eric Lawrence</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>15729</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>The qBittorrent project</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>15802</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>AIMP DevTeam</NameS>
+		<Flag>10</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>15803</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Electrum Technologies GmbH</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://electrum.org</UrlS>
+		<ID>15828</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>FastStone Soft</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>http://www.faststone.org</UrlS>
+		<ID>15845</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>EaseUs</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://www.easeus.com</UrlS>
+		<ID>15887</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Sublime HQ Pty Ltd</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://www.sublimetext.com</UrlS>
+		<ID>15888</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>0 MR Igor Vapm Developer</NameS>
+		<Flag>34</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://newintranet.kaspersky.com/SitePages/user.aspx?userName=KL\Khoroshilov</UrlS>
+		<ID>15889</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>The Git Development Community</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>15891</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>DbVis Software AB</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>NULL</UrlS>
+		<ID>15893</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Code Sector</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://www.codesector.com</UrlS>
+		<ID>15899</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>0 VATG Team</NameS>
+		<Flag>34</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://rd.kaspersky.com/sites/tr/AMR/AMT/Vulnerability/default.aspx</UrlS>
+		<ID>15902</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>iterate GmbH</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://iterate.ch</UrlS>
+		<ID>15908</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>PDF44</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://en.pdf24.org</UrlS>
+		<ID>15909</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>OpenVPN INC</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://openvpn.net</UrlS>
+		<ID>15911</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>Sober Lemur S.a.s</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://pdfsam.org</UrlS>
+		<ID>15914</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>AnyDesk</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://anydesk.com</UrlS>
+		<ID>15937</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>New Cloud Technologies Ltd.</NameS>
+		<Flag>10</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://myoffice.ru/</UrlS>
+		<ID>15940</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>flameshot-org</NameS>
+		<Flag>2</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://flameshot.org/</UrlS>
+		<ID>15942</ID>
+	</Vendor>
+	<Vendor>
+		<NameS>1C-Bitrix</NameS>
+		<Flag>0</Flag>
+		<IANA>0</IANA>
+		<UrlS>https://www.1c-bitrix.ru/</UrlS>
+		<ID>15943</ID>
+	</Vendor>
+</Vendors>

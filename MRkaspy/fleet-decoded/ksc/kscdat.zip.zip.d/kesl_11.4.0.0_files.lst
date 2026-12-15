@@ -1,0 +1,27 @@
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.4.0.1096/multilanguage-11.4.0.1096/3732393738367c44454c7c4e554c4c/kesl-klever-11.4.0.1096.zip]
+LCID=1031,2052,1033,1036,1049,1041
+extract_unsupported=3
+internal_version=11.4.0.0
+kscmode=4
+lang=de,zh-hans,en,fr,ru,ja
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 11.4.0 for Linux
+product_name_1031=Kaspersky Endpoint Security 11.4.0 für Linux (Deutsch)
+product_name_1033=Kaspersky Endpoint Security 11.4.0 for Linux (English)
+product_name_1036=Kaspersky Endpoint Security 11.4.0 for Linux (Français (France))
+product_name_1041=Kaspersky Endpoint Security 11.4.0 for Linux (日本語)
+product_name_1049=Kaspersky Endpoint Security 11.4.0 для Linux (Русский)
+product_name_2052=Kaspersky Endpoint Security 11.4.0 for Linux (简体中文)
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.4.0.1096/english-20230502_095504/3732393739357c44454c7c4e554c4c/release_notes_KESL_11.4.0_en.txt
+readme_1031=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.4.0.1096/german-20230502_095504/3732393738397c44454c7c4e554c4c/release_notes_KESL_11.4.0_de.txt
+readme_1033=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.4.0.1096/english-20230502_095504/3732393739357c44454c7c4e554c4c/release_notes_KESL_11.4.0_en.txt
+readme_1036=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.4.0.1096/french-20230502_095504/3732393739387c44454c7c4e554c4c/release_notes_KESL_11.4.0_fr.txt
+readme_1041=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.4.0.1096/japanese-20230502_095504/3732393830317c44454c7c4e554c4c/release_notes_KESL_11.4.0_ja.txt
+readme_1049=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.4.0.1096/russian-20230502_095504/3732393830367c44454c7c4e554c4c/release_notes_KESL_11.4.0_ru.txt
+readme_2052=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.4.0.1096/chinese_simplified-20230502_095504/3732393739327c44454c7c4e554c4c/release_notes_KESL_11.4.0_zh-Hans.txt
+sha256=02c9a0e8710a01fecb3f99f9fcb25867f451532fe3b63ff4ed84e53897f48a82
+timestamp=2023-05-05 13:15:53
+type=1
+uid=b5519690-aef3-4cc0-9753-fb17ce7c431e
+version=11.4.0.1096

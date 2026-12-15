@@ -1,0 +1,274 @@
+<root unique_id="28781853">
+
+  <items>
+		<!-- Misc statistics, listed in alphabetical order -->
+	<item_0000 unique_id="4116561639" id="0xd3ab865b" name="ALS"      		 probability="100" amount="0"   time="0" checkKsn="1" service="S"/>
+	<item_0001 unique_id="4116561639" id="0x55f966b0" name="IPM"			 probability="100" amount="300" time="1" checkKsn="0" service="S" params=""/>
+	<item_0003 unique_id="4116561639" id="0x139ed45f" name="LIN"			 probability="100" amount="2"   time="24" checkKsn="0" service="S"/>
+	<item_0004 unique_id="4116561639" id="0xd1f52f69" name="PCFSD"			 probability="100" amount="0"   time="0" checkKsn="1" service="S"/>
+	<item_0005 unique_id="4116561639" id="0xd02eec5e" name="SMURL"			 probability="100" amount="20"	time="1" checkKsn="1" service="S"/>
+	<item_0006 unique_id="4116561639" id="0xd60bcb19" name="SDS" 			 probability="1"   probabilityDenominator="100" amount="24"  time="1" checkKsn="1" service="S"/>
+    <item_0007 unique_id="4116561639" id="0xd3baa2a7" name="SSDS"			 probability="10"  amount="24"  time="1" checkKsn="1" service="S"/>
+	<item_0008 unique_id="4116561639" id="0x6b4a3604" name="SSL"			 probability="10"  amount="50"	time="1" checkKsn="1" service="S"/>
+		
+		<!-- Dummy records for Install and Uninstall statistics, which are sent without KSN PDK -->
+	<!-- _STATPANEL_  serId="0x52b0556a" name="InstallEvent" probability="100" amount="0" time="0" checkKsn="0" -->
+	<!-- _STATPANEL_  serId="0x914bc16a" name="UninstallEvent" probability="100" amount="0" time="0" checkKsn="0" -->
+
+		<!-- Antiphishing statistics -->	
+	<item_0020 unique_id="4116561639" id="0x47f80d36" name="AP"				 probability="100" amount="200" time="1" checkKsn="1" service="S"/>
+	<item_0021 unique_id="4116561639" id="0x676df55e" name="APCLOUD"		 probability="100" amount="200" time="1" checkKsn="1" service="S"/>
+	<item_0022 unique_id="4116561639" id="0xc9875459" name="APHTTP"			 probability="100" amount="0"   time="0" checkKsn="1" service="S"/>
+	<item_0023 unique_id="4116561639" id="0xa707dad4" name="APMAIL"			 probability="100" amount="0"   time="0" checkKsn="1" service="S"/>
+	
+		<!-- GUI statistics -->	
+    <item_0030 unique_id="4116561639" id="0xa32b72cd" name="Alert"           probability="100" amount="0"   time="0" checkKsn="1" service="S" usersPercent="1000" streamId="GUI"/>
+    <item_0031 unique_id="4116561639" id="0x4bd546c1" name="ClickEvent"      probability="100" amount="0"   time="0" checkKsn="1" service="S" usersPercent="1000" streamId="GUI"/>
+	<item_0032 unique_id="4116561639" id="0x5ee8d257" name="Notification"	 probability="100" amount="0"   time="0" checkKsn="1" service="S" usersPercent="1000" streamId="GUI"/>
+	<item_0033 unique_id="4116561639" id="0x6fa09683" name="PageView"        probability="100" amount="0"   time="0" checkKsn="1" service="S" usersPercent="1000" streamId="GUI"/>
+    <item_0034 unique_id="4116561639" id="0x162e2299" name="SettingsChanged" probability="100" amount="0"   time="0" checkKsn="1" service="S" usersPercent="1000" streamId="GUI"/>
+	
+		<!-- SHA statistics -->
+    <item_0040 unique_id="4116561639" id="SHA-A1"	  name=""				 probability="100" amount="0"   time="0" checkKsn="1" service="S" serId="0x21d75e91"/>
+    <item_0041 unique_id="4116561639" id="SHA-A2"	  name=""				 probability="100" amount="0"   time="0" checkKsn="1" service="S" serId="0x21d75e91"/>
+	<item_0042 unique_id="4116561639" id="SHA-S"	  name=""				 probability="100" amount="0"   time="0" checkKsn="1" service="S" serId="0x21d75e91"/>
+	
+		<!-- Statistics about updates -->
+	<item_0050 unique_id="4116561639" id="0x701e6b9a" name="ProductUpdateEvent" probability="100" amount="0" time="0" checkKsn="0" service="S"/>
+    <item_0051 unique_id="4116561639" id="0x4c2be98f" name="SUPD"			 probability="1"  amount="10"  time="24" checkKsn="1" service="S"/>
+    <item_0052 unique_id="4116561639" id="0xa7778f0b" name="SUPDR"			 probability="100"  amount="1"  time="1" checkKsn="1" service="S"/>
+	<item_0053 unique_id="4116561639" id="0x931f1b19" name="UPDQ"			 probability="10"  amount="5"	time="1" checkKsn="1" service="S" params=""/>
+	
+		<!-- UCP and socialization statistics -->	
+	<item_0060 unique_id="4116561639" id="0xf453e3d"  name="UCPQ"			 probability="100" amount="0"	time="0" checkKsn="1" service="S"/>    
+    <item_0061 unique_id="4116561639" id="kisucptest" name="kisucptest"		 probability="1"   amount="0"	time="0" checkKsn="0" service="UCP" params="kistesting.ucp-ntfy.kaspersky-labs.com"/>
+    <item_0062 unique_id="4116561639" id="0x1b94b70b" name="BringAFriendStatistics"				  probability="0" amount="0" time="0" checkKsn="0" service="S"/>
+    <item_0063 unique_id="4116561639" id="0xca768b92" name="SocializationBadgesStatistics"		  probability="0" amount="0" time="0" checkKsn="0" service="S"/>
+    <item_0064 unique_id="4116561639" id="0xa56704e6" name="SocializationBadgesLicenseStatistics" probability="0" amount="0" time="0" checkKsn="0" service="S"/>
+	
+		<!-- Statistics about detects -->	
+	<item_0070 unique_id="4116561639" id="0x9062ce1a" name="IDS"			 probability="100" amount="200" time="1" checkKsn="1" service="Z"/>
+    <item_0071 unique_id="4116561639" id="0xb67ffa93" name="MAV"			 probability="100" amount="200" time="1" checkKsn="1" service="Z"/>
+    <item_0072 unique_id="4116561639" id="0xa774e39a" name="OAS"			 probability="100" amount="500" time="1" checkKsn="1" service="Z"/>
+    <item_0073 unique_id="4116561639" id="0x3fd7948a" name="ODS"			 probability="100" amount="500" time="1" checkKsn="1" service="Z"/>
+    <item_0074 unique_id="4116561639" id="0xa913d145" name="SC"				 probability="100" amount="200" time="1" checkKsn="1" service="Z"/>
+	<item_0075 unique_id="4116561639" id="0x38273a6f" name="WAV"			 probability="100" amount="500" time="1" checkKsn="1" service="Z"/>
+	
+		<!-- Other statistics used by AMR -->	
+    <item_0076 unique_id="4116561639" id="0x90dbe9b1" name="KSNFA"			 probability="100" amount="500"	time="1" checkKsn="1" service="Z"/>
+	<item_0077 unique_id="4116561639" id="0x45807187" name="RawData" 		 probability="100" amount="200" time="1" checkKsn="1" service="S" params="10 20 2"/>
+    <item_0078 unique_id="4116561639" id="USW2"		  name="USW2_RawData" 	 probability="100" amount="3"	time="1" checkKsn="0" service="Z" serId="0x45807187"/>
+	
+	<!-- Statistics generated by updatable modules -->
+		<!-- PBS VHS VHO statistics -->	
+	<item_0080 unique_id="4116561639" id="0x23ac7640" name="VHS"			 probability="100"   amount="0"	time="0" checkKsn="1" service="Z"/>
+		<!-- System Watcher statistics -->
+    <item_0083 unique_id="4116561639" id="0x8e012bb3" name="BSS2"			 probability="100" amount="500" time="1" checkKsn="1" service="Z"/>
+    <item_0084 unique_id="4116561639" id="BSSFA"	  name="BSSFA"			 probability="100" amount="0"	time="0" checkKsn="1" service="Z" serId="0x85750140"/>
+    <item_0085 unique_id="4116561639" id="0xf6dfaed7" name="IC"				 probability="100" amount="500" time="1" checkKsn="1" service="S"/>
+    <item_0086 unique_id="4116561639" id="0x3425c36e" name="RollBackExt"     probability="100" amount="0"	time="0" checkKsn="1" service="S"/>
+    <item_0087 unique_id="4116561639" id="0x28f54b1b" name="SFS_P2P"    	 probability="100" amount="0"	time="0" checkKsn="1" service="S"/>
+    <item_0088 unique_id="4116561639" id="0x708a169d" name="SwSyncEventTimeoutStatistics"	probability="100" amount="500" time="1" checkKsn="1" service="Z"/>
+    <item_0089 unique_id="4116561639" id="0x323d257"  name="SwEventDelayStatistics"			probability="100" amount="500" time="1" checkKsn="1" service="Z"/>
+    <item_0090 unique_id="4116561639" id="0x1d5482ef" name="SwEventOverloadStatistics"		probability="100" amount="500" time="1" checkKsn="1" service="Z"/>
+	<item_0091 unique_id="4116561639" id="BSS2-SCC"   name="BSS2-SCC"        probability="100" amount="500" time="1" checkKsn="1" service="Z" serId="0x8e012bb3"/>
+    <item_0092 unique_id="4116561639" id="BSSFA-SCC"  name="BSSFA-SCC"       probability="100" amount="0"   time="0" checkKsn="1" service="Z" serId="0x8e012bb3"/>
+	
+    <!-- Statistics about executable objects -->	
+		<!-- UFE and EFN -->
+    <item_0100 unique_id="4116561639" id="0xc6e299c2" name="EFN"			 probability="1"   amount="0" 	time="0" checkKsn="1" service="S"/>
+	<item_0101 unique_id="4116561639" id="UFE-Common" name="UFE-Common"		 probability="26"  amount="0"	time="0" checkKsn="1" service="S" params=""			streamId="UfeStream"/>
+    <item_0102 unique_id="4116561639" id="UFE-1"	  name="UFE-1" 			 probability="0"   amount="20"	time="1" checkKsn="1" service="S" params="2592000"  streamId="UfeStream" serId="0x6c0ae77a"/>
+    <item_0103 unique_id="4116561639" id="UFE-2"	  name="UFE-2"			 probability="50"  amount="20"	time="1" checkKsn="1" service="S" params="2592000"  streamId="UfeStream" serId="0x6c0ae77a"/>
+    <item_0104 unique_id="4116561639" id="UFE-3"	  name="UFE-3"			 probability="50"  amount="20"	time="1" checkKsn="1" service="S" params="2592000"  streamId="UfeStream" serId="0x6c0ae77a"/>
+    <item_0105 unique_id="4116561639" id="UFE-4"	  name="UFE-4"			 probability="1"   probabilityDenominator="2" amount="20"	time="1" checkKsn="1" service="S" params="2592000" streamId="UfeStream" serId="0x6c0ae77a"/>
+	<item_0106 unique_id="4116561639" id="UFE-5"	  name="UFE-5"			 probability="100"  amount="20"	time="1" checkKsn="1" service="S" params="2592000"  streamId="UfeStream" serId="0x6c0ae77a"/>
+		<!-- DML and SDML statistics -->
+	<item_0110 unique_id="4116561639" id="DML-Common" name="DML-Common"		 probability="5"   amount="0"	time="0" checkKsn="1" service="S" streamId="DmlStream"/>
+    <item_0111 unique_id="4116561639" id="DML-1" 	  name="DML-1" 			 probability="100" amount="0"	time="0" checkKsn="1" service="S" streamId="DmlStream" serId="0xb319c8ad"/>
+    <item_0112 unique_id="4116561639" id="DML-2" 	  name="DML-2"			 probability="10"  amount="0"	time="0" checkKsn="1" service="S" streamId="DmlStream" serId="0xb319c8ad"/>
+    <item_0113 unique_id="4116561639" id="DML-3"	  name="DML-3"			 probability="100" amount="0"	time="0" checkKsn="1" service="S" streamId="DmlStream" serId="0xb319c8ad"/>
+    <item_0114 unique_id="4116561639" id="DML-4"	  name="DML-4"			 probability="0"   amount="0"	time="0" checkKsn="1" service="S" streamId="DmlStream" serId="0xb319c8ad"/>
+    <item_0115 unique_id="4116561639" id="DML-5"	  name="DML-5"			 probability="100" amount="0"	time="0" checkKsn="1" service="S" streamId="DmlStream" serId="0xb319c8ad"/>
+    <item_0116 unique_id="4116561639" id="DML-6"	  name="DML-6"			 probability="10"  amount="0"	time="0" checkKsn="1" service="S" streamId="DmlStream" serId="0xb319c8ad"/>
+    <item_0117 unique_id="4116561639" id="DML-7"	  name="DML-7"			 probability="100" amount="0"	time="0" checkKsn="1" service="S" streamId="DmlStream" serId="0xb319c8ad"/>
+    <item_0118 unique_id="4116561639" id="DML-8"	  name="DML-8"			 probability="100" amount="0"	time="0" checkKsn="1" service="S" streamId="DmlStream" serId="0xb319c8ad"/>
+	<item_0119 unique_id="4116561639" id="0xfd55a196" name="SDML"			 probability="100" amount="0"	time="0" checkKsn="1" service="S"/>
+		<!-- FLP, WOC, SFA -->
+	<item_0120 unique_id="4116561639" id="0xb0b0137d" name="FLP"			 probability="100" amount="0"   time="0" checkKsn="1" service="S" params="ResendPeriod=14400 FileMaxCount=512"/>
+	<item_0121 unique_id="4116561639" id="0xaf6f1d57_oas_sfa"	name="SFA"	 probability="1"   amount="0"	time="0" checkKsn="1" service="S" params="7200 64 100 1209600"/>
+    <item_0122 unique_id="4116561639" id="0xe65bc3e8" name="WOC"			 probability="100" amount="0"   time="0" checkKsn="1" service="Z"/>
+		<!-- DNL etc. -->
+	<item_0130 unique_id="4116561639" id="DNL-Common" name="DNL-Common"		 probability="100" amount="0"	time="0" checkKsn="1" service="S" streamId="DnlStream"/>
+    <item_0131 unique_id="4116561639" id="DNL-1"	  name="DNL-1"			 probability="10"  amount="0"	time="0" checkKsn="1" service="S" streamId="DnlStream" serId="0xfd0556cb"/>
+    <item_0132 unique_id="4116561639" id="DNL-2"	  name="DNL-2"			 probability="100" amount="0"	time="0" checkKsn="1" service="S" streamId="DnlStream" serId="0xfd0556cb"/>
+    <item_0133 unique_id="4116561639" id="DNL-3"	  name="DNL-3"			 probability="100" amount="0"	time="0" checkKsn="1" service="S" streamId="DnlStream" serId="0xfd0556cb"/>
+    <item_0134 unique_id="4116561639" id="DNL-4"	  name="DNL-4"			 probability="100" amount="0"	time="0" checkKsn="1" service="S" streamId="DnlStream" serId="0xfd0556cb"/>
+	<item_0135 unique_id="4116561639" id="DnlForTrustedUrlProductFactor" name="" probability="100" amount="0" time="0" checkKsn="1" service="S" />
+	<item_0136 unique_id="4116561639" id="P2PStorSend" name=""				 probability="100" amount="0"	time="0" checkKsn="1" service="S" params="30 30"/>
+	
+		<!-- Default Deny (TAM) statistics -->
+    <item_0140 unique_id="4116561639" id="CRTS-1"	  name=""				 probability="100" amount="500"	time="1" checkKsn="1" service="S" serId="0x69bdc872"/>
+    <item_0141 unique_id="4116561639" id="CRTS-2"	  name=""				 probability="0"   amount="0"	time="0" checkKsn="1" service="S" serId="0x69bdc872"/>
+    <item_0142 unique_id="4116561639" id="CRTS-3"	  name=""				 probability="0"   amount="0"	time="0" checkKsn="1" service="S" serId="0x69bdc872"/>
+    <item_0143 unique_id="4116561639" id="CRTS-4"	  name=""				 probability="0"   amount="0"	time="0" checkKsn="1" service="S" serId="0x69bdc872"/>
+	<item_0144 unique_id="4116561639" id="WLCS-0-0"	  name=""				 probability="0"   amount="0"	time="0" checkKsn="1" service="S" serId="0xb003a75f"/>
+	<item_0145 unique_id="4116561639" id="WLCS-0-1"	  name=""				 probability="100" amount="0"	time="0" checkKsn="1" service="S" serId="0xb003a75f"/>
+	<item_0146 unique_id="4116561639" id="WLCS-0-3"   name=""				 probability="100" amount="0"	time="0" checkKsn="1" service="S" serId="0xb003a75f"/>
+    <item_0147 unique_id="4116561639" id="WLCS-0-4"   name=""				 probability="100" amount="0"	time="0" checkKsn="1" service="S" serId="0xb003a75f"/>
+    <item_0148 unique_id="4116561639" id="WLCS-1-0"	  name=""				 probability="100" amount="0"	time="0" checkKsn="1" service="S" serId="0xb003a75f"/>
+    <item_0149 unique_id="4116561639" id="WLCS-1-1"   name=""				 probability="0"   amount="0"	time="0" checkKsn="1" service="S" serId="0xb003a75f"/>
+    <item_0150 unique_id="4116561639" id="WLCS-1-2"   name=""				 probability="0"   amount="0"	time="0" checkKsn="1" service="S" serId="0xb003a75f"/>
+    <item_0151 unique_id="4116561639" id="WLCS-1-3"   name=""				 probability="0"   amount="0"	time="0" checkKsn="1" service="S" serId="0xb003a75f"/>
+    <item_0152 unique_id="4116561639" id="WLCS-1-4"   name=""				 probability="0"   amount="0"	time="0" checkKsn="1" service="S" serId="0xb003a75f"/>
+    <item_0153 unique_id="4116561639" id="WLCS-1-5"   name=""				 probability="0"   amount="0"	time="0" checkKsn="1" service="S" serId="0xb003a75f"/>
+	<item_0154 unique_id="4116561639" id="WLCS-1-6"   name=""				 probability="1"   amount="0"	time="0" checkKsn="1" service="S" serId="0xb003a75f"/>
+	<item_0155 unique_id="4116561639" id="WLCS-2-0"   name=""				 probability="100" amount="0"	time="0" checkKsn="1" service="S" serId="0xb003a75f"/>
+	<item_0156 unique_id="4116561639" id="WLCS-2-1"   name=""				 probability="0"   amount="0"	time="0" checkKsn="1" service="S" serId="0xb003a75f"/>
+    <item_0157 unique_id="4116561639" id="WLCS-2-3"   name=""				 probability="0"   amount="0"	time="0" checkKsn="1" service="S" serId="0xb003a75f"/>
+    <item_0158 unique_id="4116561639" id="0x1bb69e4c" name="WLCSS"			 probability="100" amount="0"	time="0" checkKsn="1" service="S"/>
+	
+		<!-- Statistics about errors, dumps etc. -->
+	<item_0170 unique_id="4116561639" id="ErrorWatch" name="ErrorWatch"		 	probability="10"  amount="0" time="0" checkKsn="1" service="S" streamId="ErrWatch" serId="0x3f4bc120"/>
+	<item_0171 unique_id="4116561639" id="0x43bd1e8b" name="Product_Dump_Info"	probability="100" amount="0" time="0" checkKsn="1" service="S"/>
+	<item_0172 unique_id="4116561639" id="0x73be09bc" name="OSDumps"            probability="100" amount="2"  time="1" checkKsn="1" service="Z"/>
+    <item_0173 unique_id="4116561639" id="0xb83e2222" name="OSFreeze"           probability="100" amount="2"  time="1" checkKsn="1" service="Z"/>
+    <item_0174 unique_id="4116561639" id="0xc43e784"  name="TPACrash"           probability="100" amount="10" time="1" checkKsn="1" service="Z"/>
+    <item_0175 unique_id="4116561639" id="0x9f5a6a40" name="ProductFreeze"      probability="100" amount="2"  time="1" checkKsn="1" service="Z"/> 
+	
+		<!-- Statistics about self-defense -->
+	<item_0180 unique_id="4116561639" id="SDT-Common" name="SDT-Common"         probability="5"	  amount="0"  time="0" checkKsn="1" service="Z"/> 
+    <item_0181 unique_id="4116561639" id="SDT-1"      name="SDT-1"              probability="100" amount="3"  time="1" checkKsn="1" service="Z" serId="0x265d9f32"/>
+    <item_0182 unique_id="4116561639" id="SDT-2"      name="SDT-2"              probability="20"  amount="2"  time="1" checkKsn="1" service="Z" serId="0x265d9f32"/>
+	
+		<!-- Statistics about DNT feature -->
+	<item_0190 unique_id="4116561639" id="0xd6069033" name="DntSiteExclusionListChange"		probability="100" amount="0"  time="0" checkKsn="1" service="Z"/>
+	<item_0191 unique_id="4116561639" id="0xdb3f9ff2" name="DntTrackingDetect"				probability="1" amount="0"  time="0" checkKsn="1" service="Z"/>
+	<item_0192 unique_id="4116561639" id="0x86199a5"  name="DntSettingsChange"				probability="100" amount="0"  time="0" checkKsn="1" service="Z"/>
+	
+		<!-- NOT statistics, record for enabling or disabling SHA256 mode, ENabled on 12 Dec 2019 for 100 percent of users -->	
+	<item_0200 unique_id="4116561639" id="SHA256-MODE-CONTROL"	name=""		 probability="100" amount="0"	time="0" checkKsn="0" service="F" params="0" usersPercent="100000"/>
+
+		<!-- NOT statistics, filtering records for URL Reputation service -->	
+	<item_0210 unique_id="4116561639" id="Uds4UrlSend" name=""				 probability="100" amount="0"	time="0" checkKsn="0" service="U"/>
+	
+		<!-- Statistics that are NOT used -->
+	<item_0300 unique_id="4116561639" id="0x16a44a06" name="ADBS"			 probability="100" amount="0"   time="0" checkKsn="1" service="S"/>
+	<item_0301 unique_id="4116561639" id="0x2df11a09" name="KAS"			 probability="0"   amount="0" 	time="0" checkKsn="1" service="S" usersPercent="10"/>		
+	<item_0302 unique_id="4116561639" id="0xdc466508" name="PCFS"			 probability="0"   amount="0"   time="0" checkKsn="1" service="S"/>
+	<item_0303 unique_id="4116561639" id="0x4796b08a" name="SYST"			 probability="100" amount="0"	time="0" checkKsn="1" service="S" usersPercent="100"/>
+	<item_0304 unique_id="4116561639" id="0x2aa3ae66" name="TPM"			 probability="100" amount="1"	time="24" checkKsn="1" service="S" params=""/>
+	<item_0305 unique_id="4116561639" id="0xd060c7cc" name="WTB"			 probability="100" amount="0"   time="0" checkKsn="1" service="S"/>
+		<!-- ESR -->
+	<item_0310 unique_id="4116561639" id="ESR-Common" name="ESR-Common" 	 probability="0"   amount="0"	time="0" checkKsn="1" service="S"/>
+    <item_0311 unique_id="4116561639" id="ESR-0"	  name="ESR-0"			 probability="1"   amount="0"   time="0" checkKsn="1" service="S" serId="0x2c70eaa8"/>
+    <item_0312 unique_id="4116561639" id="ESR-1"	  name="ESR-1"			 probability="100" amount="0"   time="0" checkKsn="1" service="S" serId="0x2c70eaa8"/>
+	<!-- Also MAVFA, OASFA, ODSFA, WAVFA are not used, records were deleted -->
+		<!-- NOT sent anymore since 2018, but record is required for Web AV component operation -->
+	<item_0320 unique_id="4116561639" id="0x2715e6fd" name="DNSR"			 probability="0"   amount="0"	time="0" checkKsn="1" service="S" params="60 240"/>
+	
+
+			<!-- NEW statistics for 2017 -->
+			
+		<!-- NOT statistics, filtering record for Certificate Information service -->	
+	<item_0400 unique_id="4116561639" id="CertInfoReq"	name=""				 probability="100" amount="0"	time="0" checkKsn="0" service="CERTINFO"/>
+		<!-- NOT statistics, filtering record for WiFi Protection service -->	
+	<item_0401 unique_id="4116561639" id="WifiReq"		name=""				 probability="100" amount="0"	time="0" checkKsn="0" service="WFP"/>
+
+	<item_0410 unique_id="4116561639" id="0xd71ab188" name="WiFi_Plus"		 probability="100" amount="0"   time="0" checkKsn="1" service="Z" osInfo="1"/>
+
+	
+			<!-- NEW statistics for 2017 MR1 -->
+				
+		<!-- NOT statistics, filtering records for Fnew (FR) service -->	
+	<item_0450 unique_id="4116561639" id="FileRepReq" name=""				 probability="100" amount="0"	time="0" checkKsn="0" service="FR"/>
+
+		<!-- UDNS Statistics -->
+	<item_0460 unique_id="4116561639" id="UDNS-COMMON"		name="UDNS-COMMON"		probability="100" amount="0"	time="0"	checkKsn="1" service="S" params="{'maxResponseSize': 512, 'sentRecordsTableSize': 1000, 'sentRecordsTtlSeconds': 86400, 'minAccumulationPeriodSeconds': 20, 'maxNxBufferSize': 10, 'maxGeneralBufferSize': 1000}"/>
+	<item_0461 unique_id="4116561639" id="UDNS-POPULAR"		name="UDNS-POPULAR"		probability="1" probabilityDenominator="10" amount="5" time="24" checkKsn="1" service="S" serId="0x9b649443"/>
+	<item_0462 unique_id="4116561639" id="UDNS-UNPOPULAR"	name="UDNS-UNPOPULAR"	probability="100" amount="75"	time="24"	checkKsn="1" service="S" serId="0x9b649443"/>
+	<item_0463 unique_id="4116561639" id="UDNS-NX"			name="UDNS-NX"			probability="0" amount="20"	time="24"	checkKsn="1" service="S" serId="0x9b649443"/>
+		
+		<!-- PWA Statistics -->
+	<item_0464 unique_id="4116561639" id="PWA-Common"						name="PWA-Common"						probability="100"	amount="0" time="0" checkKsn="1" service="S" params="{'sentRecordsTableSize': 1000, 'sentRecordsTtlSeconds': 86400, 'maxAccumulationBufferSize': 1000, 'minAccumulationPeriodSeconds': 20, 'sendMd5': true, 'sendSha256': true}"/>
+	<item_0465 unique_id="4116561639" id="PWA-TrustedAppPopularDomain"		name="PWA-TrustedAppPopularDomain"		probability="1" probabilityDenominator="10" amount="1" time="24" checkKsn="1" service="S" serId="0x8255da32"/>
+	<item_0466 unique_id="4116561639" id="PWA-TrustedAppUnpopularDomain"	name="PWA-TrustedAppUnpopularDomain"	probability="1"		amount="1" time="24" checkKsn="1" service="S" serId="0x8255da32"/>
+	<item_0467 unique_id="4116561639" id="PWA-UntrustedAppPopularDomain"	name="PWA-UntrustedAppPopularDomain"	probability="1"		amount="1" time="24" checkKsn="1" service="S" serId="0x8255da32"/>
+	<item_0468 unique_id="4116561639" id="PWA-UntrustedAppUnpopularDomain"	name="PWA-UntrustedAppUnpopularDomain"	probability="100"	amount="12" time="24" checkKsn="1" service="S" serId="0x8255da32"/>
+
+		<!-- VHO statistics -->
+    <item_0470 unique_id="4116561639" id="0xc344dec2"  name="VHODetect"		probability="100" amount="0" time="0" checkKsn="0" service="Z" osInfo="1"/>
+    <item_0471 unique_id="4116561639" id="0xa241cf3d"  name="VHOFalse"		probability="100" amount="0" time="0" checkKsn="0" service="Z" osInfo="1"/>
+	<item_0472 unique_id="4116561639" id="0xce5d68f4"  name="VHOPreDetect"	probability="100" amount="0" time="0" checkKsn="0" service="Z" osInfo="1"/>
+	
+		<!-- Stats set to 0 probability due to 1946500 -->
+	<item_0480 unique_id="4116561639" id="0x7687ee15" name="BusyUserNotification"	probability="0" amount="0"   time="0" checkKsn="1" service="Z" osInfo="1"/>
+
+	<item_0490 unique_id="4116561639" id="0x16445daf" name="KSNQ_2"			probability="100" amount="0"	time="0" checkKsn="1" service="S" usersPercent="100"/>
+	
+  </items>
+  
+  <streamItems>
+	<!-- Persistent statistics, listed in alphabetical order -->
+	<!-- ALS -->
+		<item_0000 unique_id="684473791" id="0xd3ab865b" sizeLimit="0"		overflowPolicy="0" service="S" checkKsn="1"/>
+	<!-- BringAFriendStatistics -->
+		<item_0001 unique_id="684473791" id="0x1b94b70b" sizeLimit="1000"	overflowPolicy="0" service="S" checkKsn="0"/>
+	<!-- BusyUserNotification -->
+		<item_0002 unique_id="684473791" id="0x7687ee15" sizeLimit="128"	overflowPolicy="0" service="Z" checkKsn="1"/>			
+	<!-- DML -->
+		<item_0003 unique_id="684473791" id="DmlStream"	 sizeLimit="128"	overflowPolicy="0" service="S" checkKsn="1"/>
+	<!-- DNL -->
+		<item_0004 unique_id="684473791" id="DnlStream"	 sizeLimit="128"	overflowPolicy="0" service="S" checkKsn="1"/>	
+	<!-- DntSiteExclusionListChange -->
+		<item_0005 unique_id="684473791" id="0xd6069033" sizeLimit="500"	overflowPolicy="0" service="Z" checkKsn="1"/>
+	<!-- DntTrackingDetect -->
+		<item_0006 unique_id="684473791" id="0xdb3f9ff2" sizeLimit="500"	overflowPolicy="0" service="Z" checkKsn="1"/>
+	<!-- DntSettingsChange -->
+		<item_0007 unique_id="684473791" id="0x86199a5"  sizeLimit="500"	overflowPolicy="0" service="Z" checkKsn="1"/>					
+	<!-- ErrWatch -->
+		<item_0008 unique_id="684473791" id="ErrWatch"	 sizeLimit="500"	overflowPolicy="0" service="S" checkKsn="1"/>
+    <!-- FilePopularity -->
+		<item_0009 unique_id="684473791" id="0xb0b0137d" sizeLimit="100"	overflowPolicy="0" service="S" checkKsn="1"/>
+	<!-- GUI -->
+		<item_0010 unique_id="684473791" id="GUI"		 sizeLimit="10000"	overflowPolicy="1" service="S" checkKsn="1"/>
+	<!-- IPM -->
+		<item_0011 unique_id="684473791" id="0x55f966b0" sizeLimit="180"	overflowPolicy="0" service="S" checkKsn="0"/>
+	<!-- KSNQ_2 -->
+		<item_0013 unique_id="684473791" id="0x16445daf" sizeLimit="1000"	overflowPolicy="0" service="S" checkKsn="1"/>
+	<!-- LIN -->
+		<item_0014 unique_id="684473791" id="0x139ed45f" sizeLimit="10"		overflowPolicy="0" service="S" checkKsn="0"/>
+	<!-- Product_Dump_Info -->
+		<item_0015 unique_id="684473791" id="0x43bd1e8b" sizeLimit="50"		overflowPolicy="0" service="S" checkKsn="1"/>
+	<!-- Product Update Event -->
+		<item_0016 unique_id="684473791" id="0x701e6b9a" sizeLimit="50"		overflowPolicy="0" service="S" checkKsn="0"/>		
+    <!-- Raw -->
+		<item_0017 unique_id="684473791" id="0x45807187" sizeLimit="100"	overflowPolicy="0" service="S" checkKsn="1"/>
+	<!-- SFA_OAS -->
+		<item_0018 unique_id="684473791" id="0xaf6f1d57_oas_sfa" sizeLimit="1000"	overflowPolicy="0" service="S" checkKsn="1"/>
+	<!-- SocializationBadgesLicenseStatistics -->
+		<item_0019 unique_id="684473791" id="0xa56704e6" sizeLimit="1000"	overflowPolicy="0" service="S" checkKsn="0"/>
+    <!-- SocializationBadgesStatistics -->
+		<item_0020 unique_id="684473791" id="0xca768b92" sizeLimit="1000"	overflowPolicy="0" service="S" checkKsn="0"/>
+ 	<!-- SSL -->
+		<item_0021 unique_id="684473791" id="0x6b4a3604" sizeLimit="1000"	overflowPolicy="0" service="S" checkKsn="1"/>
+	<!-- UCPQ -->
+		<item_0022 unique_id="684473791" id="0xf453e3d"	 sizeLimit="10"		overflowPolicy="0" service="S" checkKsn="1"/>
+	<!-- UFE -->
+		<item_0023 unique_id="684473791" id="UfeStream"	 sizeLimit="128"	overflowPolicy="0" service="S" checkKsn="1"/>		
+	<!-- USW2 -->
+		<item_0024 unique_id="684473791" id="USW2"	 	 sizeLimit="100"	overflowPolicy="0" service="Z" checkKsn="0"/>			
+	<!-- WiFi-Plus -->
+		<item_0025 unique_id="684473791" id="0xd71ab188" sizeLimit="100"	overflowPolicy="0" service="Z" checkKsn="1"/>
+	<!-- WLCSS -->
+		<item_0026 unique_id="684473791" id="0x1bb69e4c" sizeLimit="100"	overflowPolicy="0" service="S" checkKsn="1"/>
+    <!-- WOC -->
+		<item_0027 unique_id="684473791" id="0xe65bc3e8" sizeLimit="100"	overflowPolicy="0" service="Z" checkKsn="1"/>
+    
+	<!-- Persistent statistics that are NOT used -->
+	<!-- SYST -->
+		<item_0030 unique_id="684473791" id="0x4796b08a" sizeLimit="1000"	overflowPolicy="0" service="S" checkKsn="1"/>
+	<!-- TPM -->
+		<item_0031 unique_id="684473791" id="0x2aa3ae66" sizeLimit="10"		overflowPolicy="0" service="S" checkKsn="1"/>
+  </streamItems>
+</root>

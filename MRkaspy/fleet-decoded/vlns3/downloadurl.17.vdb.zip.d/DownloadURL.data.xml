@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadURLs>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>17299</DownloadLinkID>
+		<Flag>2</Flag>
+		<UrlS>https://netcologne.dl.sourceforge.net/project/sevenzip/7-Zip/15.14/7z1514-x64.exe</UrlS>
+		<SHA256>80baa787724bf9be9f6d2c3b42cbc2124cfa662db081e2a5f885bfa60389d6ff</SHA256>
+		<ID>17244</ID>
+		<Size>1371668</Size>
+	</DownloadURL>
+</DownloadURLs>

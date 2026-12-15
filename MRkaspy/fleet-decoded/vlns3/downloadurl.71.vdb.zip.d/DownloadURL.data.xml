@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadURLs>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>71725</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>NULL</UrlS>
+		<SHA256>fcae2ea9504d7d1a6dbd69b848bb7720b2594e010fca4c380545e10f3970e774</SHA256>
+		<ID>71561</ID>
+		<Size>80015360</Size>
+	</DownloadURL>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>72103</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://clientupdates.dropboxstatic.com/dbx-releng/client/Dropbox%20135.4.4221%20Offline%20Installer.exe</UrlS>
+		<SHA256>cde86a140c52f289caa5a0536edf229004fbf163c950c12a41955c127f39630d</SHA256>
+		<ID>71939</ID>
+		<Size>142787984</Size>
+	</DownloadURL>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>72124</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://get.enterprisedb.com/postgresql/postgresql-9.6.24-1-windows.exe</UrlS>
+		<SHA256>a8c77e99a336d701d4acb565ae32f82876b092c521142a3cf5bc7c81027ce9d4</SHA256>
+		<ID>71960</ID>
+		<Size>181114096</Size>
+	</DownloadURL>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>72125</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://get.enterprisedb.com/postgresql/postgresql-9.6.24-1-windows-x64.exe</UrlS>
+		<SHA256>45318653155eacf1320367b06b13328222464ecf409bd68906952b4abe73817a</SHA256>
+		<ID>71961</ID>
+		<Size>252850232</Size>
+	</DownloadURL>
+</DownloadURLs>

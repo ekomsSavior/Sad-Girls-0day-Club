@@ -1,0 +1,68 @@
+st_ValueType_Bool = 'bool'
+st_ValueType_Int8 = 'int8'
+st_ValueType_Uint8 = 'unsigned int8'
+st_ValueType_Int16 = 'int16'
+st_ValueType_Uint16 = 'unsigned int16'
+st_ValueType_Int32 = 'int32'
+st_ValueType_Uint32 = 'unsigned int32'
+st_ValueType_Int64 = 'int64'
+st_ValueType_Uint64 = 'unsigned int64'
+st_ValueType_Float = 'float'
+st_ValueType_Double = 'double'
+st_ValueType_String = 'string'
+
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+col_dev_address = $ip + ':' + $port
+col_tag_address = '%' + $memArea + 'B' + $address
+col_tag_address_Bool = '%' + $memArea + 'X' + $address + '.' + $addressBit
+col_tag_address_Datablock = '%DB' + $dbNumber + ':DBB' + $address
+col_tag_address_DatablockBool = '%DB' + $dbNumber + ':DBX' + $address + '.' + $addressBit
+col_tag_type = $type
+col_tag_value = $value
+
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+
+addr_lab_ip = 'IP address'
+addr_descr_ip = 'Controller IP address'
+addr_lab_port = 'TCP port'
+addr_descr_port = 'Network service TCP port'
+
+tag_lab_datatype = 'Data type'
+tag_descr_datatype = 'Tag value data type'
+tag_lab_address = 'Address'
+tag_descr_address = 'Tag address'
+tag_lab_memArea = 'Memory area'
+tag_descr_memArea = 'Tag memory area'
+tag_lab_dbNumber = 'Data block number'
+tag_descr_dbNumber = 'Tag data block number'
+tag_lab_addressBit = 'Bit number'
+tag_descr_addressBit = 'Bit number'
+tag_lab_strlen = 'String length'
+tag_descr_strlen = 'String length'
+
+tag_val_datatype_Bool = 'bool'
+tag_val_datatype_Int8 = 'int8'
+tag_val_datatype_Uint8 = 'unsigned int8'
+tag_val_datatype_Int16 = 'int16'
+tag_val_datatype_Uint16 = 'unsigned int16'
+tag_val_datatype_Int32 = 'int32'
+tag_val_datatype_Uint32 = 'unsigned int32'
+tag_val_datatype_Int64 = 'int64'
+tag_val_datatype_Uint64 = 'unsigned int64'
+tag_val_datatype_Float = 'float'
+tag_val_datatype_Double = 'double'
+tag_val_datatype_String = 'string'
+
+tag_val_memArea_M = 'M'
+tag_val_memArea_I = 'I'
+tag_val_memArea_Q = 'Q'
+tag_val_memArea_D = 'DB'
+tag_val_memArea_C = 'C'
+tag_val_memArea_T = 'T'
+
+dev_lab_rack = 'Rack'
+dev_lab_slot = 'Slot'

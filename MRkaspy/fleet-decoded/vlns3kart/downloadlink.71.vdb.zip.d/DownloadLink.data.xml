@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadLinks>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>15045</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>GoogleChromeStandaloneEnterprise64.msi</DownloadNameS>
+		<FileNameS>GoogleChromeStandaloneEnterprise64.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>191</Revision>
+		<DescrS>Google Chrome Enterprise 95.x x64</DescrS>
+		<ID>71725</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+</DownloadLinks>

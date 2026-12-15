@@ -1,0 +1,136 @@
+[https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/3.1.0.157/multilanguage-20211224.09.10/3531303031327c44454c7c31/kics4net-web-ksc-plugin_3.1.0-157.zip]
+LCID=1033,1049
+extract_unsupported=2
+internal_version=3.1.0.0
+lang=en,ru
+platform=6
+product=KICS4NET
+product_name=Kaspersky Industrial CyberSecurity for Networks
+product_name_1033=Kaspersky Industrial CyberSecurity for Networks
+product_name_1049=Kaspersky Industrial CyberSecurity for Networks
+readme=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/3.1.0.157/english-20220203_133500/3531303032307c44454c7c4e554c4c/ReleaseNotes_KICS_for_Networks_3.1UR_EN.txt
+readme_1033=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/3.1.0.157/english-20220203_133500/3531303032307c44454c7c4e554c4c/ReleaseNotes_KICS_for_Networks_3.1UR_EN.txt
+readme_1049=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/3.1.0.157/russian-20220203_133500/3531303032347c44454c7c4e554c4c/ReleaseNotes_KICS_for_Networks_3.1UR_RU.txt
+sha256=99b6405deffb5bcb0bb57e890a1307ec58174e127956f5dccb4072461578dcfc
+timestamp=2022-02-18 16:57:51
+type=16
+uid=1069e95b-3797-4f32-a868-009e37fd2e51
+version=3.1.0.157
+
+[https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.1.0.463/multilanguage-20231024.02.29/3739303635387c44454c7c4e554c4c/kics4net-web-ksc-plugin_4.1.0-34.zip]
+LCID=1033,1049
+extract_unsupported=2
+internal_version=3.1.0.0
+lang=en,ru
+platform=6
+product=KICS4NET
+product_name=Kaspersky Industrial CyberSecurity for Networks
+product_name_1033=Kaspersky Industrial CyberSecurity for Networks
+product_name_1049=Kaspersky Industrial CyberSecurity for Networks
+readme=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.1.0.463/english-20231101_080120/3739303636327c44454c7c4e554c4c/ReleaseNotes_KICS_for_Networks_4.1_EN.txt
+readme_1033=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.1.0.463/english-20231101_080120/3739303636327c44454c7c4e554c4c/ReleaseNotes_KICS_for_Networks_4.1_EN.txt
+readme_1049=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.1.0.463/russian-20231101_080120/3739303636357c44454c7c4e554c4c/ReleaseNotes_KICS_for_Networks_4.1_RU.txt
+sha256=0028c5ae4b1b5551e078d813fefd4a4c35d0e125da6b4831e9a69ad59423e4fe
+timestamp=2024-01-29 14:14:46
+type=16
+uid=7d155540-f7a8-4aa0-a8ba-31df70d4f99b
+version=4.1.0.34
+
+[https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.2.0.337/multilanguage-20240923.14.06/3931303433387c44454c7c4e554c4c/kics4net-web-ksc-plugin_4.2.0-28.zip]
+LCID=1033,1049
+extract_unsupported=2
+internal_version=3.1.0.0
+lang=en,ru
+platform=6
+product=KICS4NET
+product_name=Kaspersky Industrial CyberSecurity for Networks
+product_name_1033=Kaspersky Industrial CyberSecurity for Networks
+product_name_1049=Kaspersky Industrial CyberSecurity for Networks
+readme=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.2.0.337/english-20240924_164236/3931303434317c44454c7c4e554c4c/ReleaseNotes_KICS_for_Networks_4.2_EN.txt
+readme_1033=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.2.0.337/english-20240924_164236/3931303434317c44454c7c4e554c4c/ReleaseNotes_KICS_for_Networks_4.2_EN.txt
+readme_1049=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.2.0.337/russian-20240924_164236/3931303434347c44454c7c4e554c4c/ReleaseNotes_KICS_for_Networks_4.2_RU.txt
+sha256=0bffaa6d27baf264b5aeab7785f5fc4ada681152d7879d7e9e15a0ed14120551
+timestamp=2024-10-03 02:11:57
+type=16
+uid=44013e9b-8913-4435-9e2c-4c411cb4d2d9
+version=4.2.0.28
+
+[https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.2.1.70/multilanguage-20241204.07.26/3935303137397c44454c7c4e554c4c/kics4net-web-ksc-plugin_4.2.1-2.zip]
+LCID=2052,1033,1049
+extract_unsupported=2
+internal_version=3.1.0.0
+lang=zh-hans,en,ru
+platform=6
+product=KICS4NET
+product_name=Kaspersky Industrial CyberSecurity for Networks
+product_name_1033=Kaspersky Industrial CyberSecurity for Networks
+product_name_1049=Kaspersky Industrial CyberSecurity for Networks
+product_name_2052=Kaspersky Industrial CyberSecurity for Networks
+readme=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.2.1.70/english-20241210_095133/3935303138327c44454c7c4e554c4c/ReleaseNotes_KICS_for_Networks_4.2_EN.txt
+readme_1033=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.2.1.70/english-20241210_095133/3935303138327c44454c7c4e554c4c/ReleaseNotes_KICS_for_Networks_4.2_EN.txt
+readme_1049=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.2.1.70/russian-20241210_095133/3935303138357c44454c7c4e554c4c/ReleaseNotes_KICS_for_Networks_4.2_RU.txt
+readme_2052=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.2.1.70/chinese_simplified-20241210_095133/3935303138397c44454c7c4e554c4c/ReleaseNotes_KICS_for_Networks_4.2_CN.txt
+sha256=d926d4f70164965c9be8ef9dd0f865332018a274dbd4ad79e39cdf9dfbc2fc93
+timestamp=2026-04-15 17:56:28
+type=16
+uid=70031860-95ef-4674-ba69-60a9de6b022a
+version=4.2.1.2
+
+[https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.3.0.231/multilanguage-20250326.09.59/3937333931367c44454c7c4e554c4c/kics4net-web-ksc-plugin_4.3.0-47.zip]
+LCID=1033,1049
+extract_unsupported=2
+internal_version=3.1.0.0
+lang=en,ru
+platform=6
+product=KICS4NET
+product_name=Kaspersky Industrial CyberSecurity for Networks
+product_name_1033=Kaspersky Industrial CyberSecurity for Networks
+product_name_1049=Kaspersky Industrial CyberSecurity for Networks
+readme=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.3.0.231/english-20250331_073622/3937333931397c44454c7c4e554c4c/ReleaseNotes_KICS_for_Networks_4.3_EN.txt
+readme_1033=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.3.0.231/english-20250331_073622/3937333931397c44454c7c4e554c4c/ReleaseNotes_KICS_for_Networks_4.3_EN.txt
+readme_1049=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.3.0.231/russian-20250331_073622/3937333932337c44454c7c4e554c4c/ReleaseNotes_KICS_for_Networks_4.3_RU.txt
+sha256=bb5871a020e6ab3ebbfd4373eec7fe47980de898fd78a0e7162f62d43d1a89f9
+timestamp=2025-04-02 19:54:02
+type=16
+uid=650e6430-d1f4-4a40-a644-0eb20002568c
+version=4.3.0.47
+
+[https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.5.0.248/multilanguage-INT-20251023.14.43/96b502e710a34572bcc1c89a654dd7c3/kics4net-web-ksc-plugin_4.5.0-39.zip]
+LCID=1033,1049
+extract_unsupported=2
+internal_version=3.1.0.0
+lang=en,ru
+platform=6
+product=KICS4NET
+product_name=Kaspersky Industrial CyberSecurity for Networks
+product_name_1033=Kaspersky Industrial CyberSecurity for Networks
+product_name_1049=Kaspersky Industrial CyberSecurity for Networks
+readme=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.5.0.248/multilanguage-INT-20251023.14.43/english-INT/58d376bc87fe4f578c7f872c86a29e98/ReleaseNotes_KICS_for_Networks_4.5_EN.txt
+readme_1033=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.5.0.248/multilanguage-INT-20251023.14.43/english-INT/58d376bc87fe4f578c7f872c86a29e98/ReleaseNotes_KICS_for_Networks_4.5_EN.txt
+readme_1049=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.5.0.248/multilanguage-INT-20251023.14.43/russian-INT/03e4d4c46e4f4fa2bd991f133b5c0afc/ReleaseNotes_KICS_for_Networks_4.5_RU.txt
+sha256=73ae16d9e518430bd913ed746911c435146e18cee1d9a3640d79f53753fd17dd
+timestamp=2026-04-15 17:56:28
+type=16
+uid=96b502e7-10a3-4572-bcc1-c89a654dd7c3
+version=4.5.0.39
+
+[https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.5.1.75/multilanguage-INT-20260126.08.59/c21c670a2a8d41c6a8643e08991b3619/kics4net-web-ksc-plugin_4.5.1-12.zip]
+LCID=2052,1033,1049
+extract_unsupported=2
+internal_version=3.1.0.0
+lang=zh-hans,en,ru
+platform=6
+product=KICS4NET
+product_name=Kaspersky Industrial CyberSecurity for Networks
+product_name_1033=Kaspersky Industrial CyberSecurity for Networks
+product_name_1049=Kaspersky Industrial CyberSecurity for Networks
+product_name_2052=Kaspersky Industrial CyberSecurity for Networks
+readme=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.5.1.75/multilanguage-INT-20260126.08.59/english-INT/682a8d4e52874b80bebf4cd8413c7a1b/ReleaseNotes_KICS_for_Networks_4.5_EN.txt
+readme_1033=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.5.1.75/multilanguage-INT-20260126.08.59/english-INT/682a8d4e52874b80bebf4cd8413c7a1b/ReleaseNotes_KICS_for_Networks_4.5_EN.txt
+readme_1049=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.5.1.75/multilanguage-INT-20260126.08.59/russian-INT/dd23e17bd07e4cb3b08eeaabf28b7253/ReleaseNotes_KICS_for_Networks_4.5_RU.txt
+readme_2052=https://products.s.kaspersky-labs.com/special/KICSforNetworks3.1/4.5.1.75/multilanguage-INT-20260126.08.59/chinese_simplified-INT/062808d4859e453b8b8a5d85db58f252/ReleaseNotes_KICS_for_Networks_4.5_CN.txt
+sha256=a6dbf43bc58c9fb9c712082146f8ad1196fd61bb2bfb93656ea364a4b129b3c2
+timestamp=2026-04-15 17:56:28
+type=16
+uid=c21c670a-2a8d-41c6-a864-3e08991b3619
+version=4.5.1.12

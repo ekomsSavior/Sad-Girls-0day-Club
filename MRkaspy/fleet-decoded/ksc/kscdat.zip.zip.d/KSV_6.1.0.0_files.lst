@@ -1,0 +1,26 @@
+[https://products.s.kaspersky-labs.com/administrationkit/ksv5.0_agentless/6.1.0.992/multilanguage-6.1.0.992/3437383534307c44454c7c31/ksv-6.1.0.992d.x86_64.el7.signed_mlg.zip]
+LCID=1033,1049,1036,1031,2052,1041
+lang=en,ru,fr,de,zh-Hans,ja
+product=KSV
+internal_version=6.1.0.0
+platform=-1
+type=8
+product_name=Kaspersky Security for Virtualization 6.1 Agentless, File Threat Protection component
+product_name_1033=Kaspersky Security for Virtualization 6.1 Agentless, File Threat Protection component
+product_name_1049=Kaspersky Security для виртуальных сред 6.1 Защита без агента, компонент Защита от файловых угроз
+product_name_1036=Kaspersky Security for Virtualization 6.1 Agentless, composant Protection contre les fichiers malicieux
+product_name_1031=Kaspersky Security for Virtualization 6.1 Agentless, Komponente Schutz vor bedrohlichen Dateien
+product_name_2052=Kaspersky Security for Virtualization 6.1 Agentless，文件威胁防护组件
+product_name_1041=Kaspersky Security for Virtualization 6.1 Agentless (ファイルアンチウイルス)
+readme=https://support.kaspersky.com/ksv/6.1/en-US/index.htm
+readme_1033=https://support.kaspersky.com/ksv/6.1/en-US/index.htm
+readme_1049=https://support.kaspersky.com/ksv/6.1/ru-RU/index.htm
+readme_1036=https://support.kaspersky.com/ksv/6.1/fr-FR/index.htm
+readme_1031=https://support.kaspersky.com/ksv/6.1/de-DE/index.htm
+readme_2052=https://support.kaspersky.com/ksv/6.1/zh-Hans/index.htm
+readme_1041=https://support.kaspersky.com/ksv/6.1/ja-JP/index.htm
+extract_unsupported=2
+sha256=EE2FD38984CB9E63B64A80617E104DB3EE3BD7135361EE767507E4C285077211
+uid=32ccaf78-956e-4560-88fc-de2fa7582b8a
+timestamp=2021-09-13 23:00:00
+version=6.1.0.992

@@ -1,0 +1,33 @@
+<root unique_id="28781853">
+
+  <items>
+	
+		<!-- Statistics about detects -->	
+  <item_0000 unique_id="4116561639" id="0x9062ce1a" name="IDS"			 probability="100" amount="500" time="1" productInfo="1" service="S"/>
+  <item_0001 unique_id="4116561639" id="0xa774e39a" name="OAS"			 probability="100" amount="500" time="1" service="S"/>
+  <item_0002 unique_id="4116561639" id="0x3fd7948a" name="ODS"			 probability="100" amount="500" time="1" service="S"/>
+	
+		<!-- Other statistics used by AMR -->	
+  <item_0010 unique_id="4116561639" id="0x90dbe9b1" name="KSNFA"			 probability="100" amount="500"	time="1" service="S"/>
+	<item_0011 unique_id="4116561639" id="0x45807187" name="RawData" 		 probability="100" amount="200" time="1" service="S" params="10 20 2"/>
+	
+	  <!-- AGR statistics -->
+  <item_0020 unique_id="4116561639" id="0x1413ab69"	name="AGR"			 probability="100" amount="7"  	time="24" service="S"/>
+	
+		<!-- Also product Install/Deinstall statistics might be sent from product, but it does not need a record in KSN Helper -->	
+	
+		<!-- NOT statistics, filtering records for KSN SERVICES; service="S" parameter is ignored here -->
+	<item_0100 unique_id="4116561639" id="F"			name="F"			 probability="100" amount="0"	time="0" service="S"/>
+	<item_0101 unique_id="4116561639" id="S"			name="S"			 probability="100" amount="0"	time="0" service="S"/>
+	<item_0102 unique_id="4116561639" id="V"			name="V"			 probability="100" amount="0"	time="0" service="S"/>
+
+  </items>
+  
+  <streamItems>
+	<!-- Persistent statistics, listed in alphabetical order -->	
+    <!-- Raw -->
+		  <item_0000 unique_id="684473791" id="0x45807187" sizeLimit="100"	overflowPolicy="0" service="S"/>
+    <!-- AGR -->
+      <item_0002 unique_id="684473791" id="0x1413ab69" sizeLimit="128"	overflowPolicy="0" service="S"/>
+  </streamItems>
+</root>

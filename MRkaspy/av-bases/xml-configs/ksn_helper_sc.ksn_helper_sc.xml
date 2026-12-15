@@ -1,0 +1,27 @@
+<root unique_id="28781853">
+
+  <items>
+    <!-- statistics -->
+    <item_0001 unique_id="4116561639" id="0x2640c45a" name="PMS" 			 probability="100" amount="100000" time="1" checkKsn="1" service="S"/>
+    <item_0002 unique_id="4116561639" id="0x8de296cb" name="MSP" 			 probability="100" amount="0" time="0" checkKsn="1" service="S"/>
+    <item_0003 unique_id="4116561639" id="0x1413ab69" name="AGR"       probability="100" amount="0"   time="0" checkKsn="0" service="Z"/>
+    
+    <!-- NOT statistics, filtering records for services -->
+    <item_0100 unique_id="4116561639" id="FileRepReq"  name="FileRepReq"				probability="100" amount="0"	time="0" checkKsn="0" service="FR"/>
+    <item_0101 unique_id="4116561639" id="U"			name="U"			probability="100" amount="0"	time="0" checkKsn="0" service="U"/>
+    <item_0102 unique_id="4116561639" id="FR"			name="FR"			probability="100" amount="0"	time="0" checkKsn="0" service="FR"/>
+
+    <!--Records for compatibility with old products (F-old) -->
+    <item_0103 unique_id="4116561639" id="UdsSync"	  name=""				probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+    <item_0104 unique_id="4116561639" id="UdsAsync"	  name=""				probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+    
+  </items>
+  
+  <streamItems>
+  <!-- Persistent statistics, listed in alphabetical order --> 
+    <item_0000 unique_id="684473791" id="0x8de296cb" sizeLimit="100" 	overflowPolicy="0" service="S" checkKsn="1"/>
+  <!-- AGR -->
+    <item_0001 unique_id="684473791" id="0x1413ab69" sizeLimit="100"   overflowPolicy="0" service="Z" checkKsn="0"/>
+  </streamItems>
+
+</root>

@@ -1,0 +1,49 @@
+; НЕ ЗАЛИВАЙТЕ многострочные значения ключей локализации. Это ломает скрипты локализации. Подробности у Doc&Loc.
+; DON'T UPLOAD multiline values. These are not compatible with localization scripts. Contact Doc&Loc for details.
+
+LuaScriptTemplate_default_title = 'Lua-скрипт по умолчанию'
+LuaScriptTemplate_default_description = 'Шаблон Lua-скрипта по умолчанию'
+LuaScriptTemplate_default_script = '-- Это Lua-скрипт из шаблона по умолчанию\n' + $used_tags + '\n-- Напишите здесь код триггера.\n-- Для регистрации события заполните\n-- параметры путем вызова _AddEventParam\n-- и укажите возвращаемое значение true.\n-- Если регистрировать событие не нужно,\n-- укажите возвращаемое значение false.\nreturn false'
+
+LuaScriptTemplate_default_global_title = 'Глобальный Lua-скрипт по умолчанию'
+LuaScriptTemplate_default_global_description = 'Шаблон глобального Lua-скрипта с описанием допустимого содержимого'
+LuaScriptTemplate_default_global_script = '-- Это глобальный Lua-скрипт из шаблона\n-- по умолчанию\n\n-- Инициализируйте здесь функции и переменные\n-- для их использования в коде триггеров.\n-- Для доступа к объектам глобального скрипта\n-- вам нужно их указывать в Lua-скриптах\n-- с префиксом `global.`.\n-- В глобальном Lua-скрипте нельзя указывать\n-- ссылки на теги.'
+
+LuaRules_ts_modifier_descr = 'Время UTC для последнего обновления значения тега в микросекундах с 1970.01.01.'
+LuaRules_type_modifier_descr = 'Название типа поля'
+LuaRules_str_modifier_descr = 'Значение строкового типа'
+LuaRules_loc_modifier_descr = 'Локализованное значение поля'
+
+LuaRules_GetCurrentTimestamp_descr = 'Получить текущее время UTC в микросекундах с 1970.01.01.'
+
+LuaRules_WriteDebugLog_descr = 'Запись в журнал сообщения logString с уровнем Отладка.'
+LuaRules_WriteDebugLog_logString_descr = 'текст сообщения'
+
+LuaRules_WriteInfoLog_descr = 'Запись в журнал сообщения logString с уровнем Инфо.'
+LuaRules_WriteInfoLog_logString_descr = 'текст сообщения'
+
+LuaRules_WriteWarningLog_descr = 'Запись в журнал сообщения logString с уровнем Важные.'
+LuaRules_WriteWarningLog_logString_descr = 'текст сообщения'
+
+LuaRules_WriteErrorLog_descr = 'Запись в журнал сообщения logString с уровнем Ошибки.'
+LuaRules_WriteErrorLog_logString_descr = 'текст сообщения'
+
+LuaRules_AddEventParam_descr = 'Добавление параметра к событию (используется, если функция Lua-скрипта возвращает значение true).'
+LuaRules_AddEventParam_paramName_descr = 'имя параметра в событии (для использования параметра требуется указать его имя с префиксом "extra.")'
+LuaRules_AddEventParam_paramValue_descr = 'значение параметра в событии'
+
+LuaRules_print_descr = 'Запись в журнал аргументов varg с уровнем Отладка (в качестве разделителя - символ табуляции).'
+LuaRules_print_varg_descr = 'список аргументов для записи в журнал (разделяются запятыми)'
+
+; deprecated
+
+LuaRules_WriteCriticalLog_descr = '[Устаревшая функция: дублирует _WriteErrorLog.]\nЗапись в журнал сообщения logString с уровнем Ошибки.'
+LuaRules_WriteCriticalLog_logString_descr = 'текст сообщения'
+
+LuaRules_AddAlertParam_descr = '[Устаревшая функция: дублирует _AddEventParam.]\nДобавление параметра к событию (используется, если функция Lua-скрипта возвращает значение true).'
+LuaRules_AddAlertParam_paramName_descr = 'имя параметра в событии (для использования параметра требуется указать его имя с префиксом "extra.")'
+LuaRules_AddAlertParam_paramValue_descr = 'значение параметра в событии'
+
+LuaRules_AddAlertParamDeprecated_descr = '[Устаревшая функция: дублирует _AddEventParam.]\nДобавление параметра к событию (используется, если функция Lua-скрипта возвращает значение true).'
+LuaRules_AddAlertParamDeprecated_paramName_descr = 'имя параметра в событии (для использования параметра требуется указать его имя с префиксом "extra.")'
+LuaRules_AddAlertParamDeprecated_paramValue_descr = 'значение параметра в событии'

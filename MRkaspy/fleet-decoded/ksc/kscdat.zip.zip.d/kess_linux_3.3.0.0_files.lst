@@ -1,0 +1,20 @@
+[https://products.s.kaspersky-labs.com/special/KESSL/3.3.0.147/multilanguage-3.3.0.147/3837353734347c44454c7c4e554c4c/kess-klever-3.3.0.147.zip]
+LCID=1033,1049
+extract_unsupported=3
+internal_version=3.3.0.0
+kscmode=4
+lang=en,ru
+platform=6
+product=kess_linux
+product_name=Kaspersky Embedded Systems Security 3.3 for Linux
+product_name_1033=Kaspersky Embedded Systems Security 3.3 for Linux (English)
+product_name_1049=Kaspersky Embedded Systems Security 3.3 for Linux (Русский)
+readme=https://products.s.kaspersky-labs.com/special/KESSL/3.3.0.147/english-20240709_195653/3837353734387c44454c7c4e554c4c/release_notes_KESS_3.3_en.txt
+readme_1033=https://products.s.kaspersky-labs.com/special/KESSL/3.3.0.147/english-20240709_195653/3837353734387c44454c7c4e554c4c/release_notes_KESS_3.3_en.txt
+readme_1049=https://products.s.kaspersky-labs.com/special/KESSL/3.3.0.147/russian-20240709_195653/3837353735307c44454c7c4e554c4c/release_notes_KESS_3.3_ru.txt
+sha256=d766ccf34c7f4c3f9cf14cd845da408acebcee00c2809a312a55bd42b30bcd07
+timestamp=2024-07-11 18:04:08
+type=1
+uid=64e84e72-894a-414a-baa0-0e1ae9e92ad6
+version=3.3.0.147
+

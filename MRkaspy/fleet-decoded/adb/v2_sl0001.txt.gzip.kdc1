@@ -1,0 +1,7 @@
+/^(?:http(s)?:\/\/)?[\w.-]*bmw\.si\/sl\/all-models\/.*$/$popup,domain=golfportal.si
+/^(?:http(s)?:\/\/)?[\w.-]*hit\.gemius\.pl(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*podocnjaki\.si(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=studentarija.net
+/^(?:http(s)?:\/\/)?[\w.-]*s-graf\.si(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=mojblink.si
+/^(?:http(s)?:\/\/)?[\w.-]*triglav\.si(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*triglavtek\.si(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*www\.posita\.si(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,domain=reporter.si

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OperationTypes>
+	<OperationType>
+		<ID>1</ID>
+		<NameS>install</NameS>
+	</OperationType>
+	<OperationType>
+		<ID>2</ID>
+		<NameS>uninstall</NameS>
+	</OperationType>
+	<OperationType>
+		<ID>3</ID>
+		<NameS>clean</NameS>
+	</OperationType>
+	<OperationType>
+		<ID>7</ID>
+		<NameS>loudinstall</NameS>
+	</OperationType>
+</OperationTypes>

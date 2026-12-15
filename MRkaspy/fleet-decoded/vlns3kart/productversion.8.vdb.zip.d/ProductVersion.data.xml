@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProductVersions>
+	<ProductVersion>
+		<Probability>0</Probability>
+		<MajorVersionS>1</MajorVersionS>
+		<PlatformS>NULL</PlatformS>
+		<BrowserType>0</BrowserType>
+		<LangCnvNameID>NULL</LangCnvNameID>
+		<ID>40241</ID>
+		<OsMask>49</OsMask>
+		<BundleTime>0</BundleTime>
+		<Flag>258</Flag>
+		<UrlS>https://www.piriform.com/speccy/download</UrlS>
+		<InstallLocationS>NULL</InstallLocationS>
+		<NextPrVerID>NULL</NextPrVerID>
+		<DisplayProductS>Speccy 1.x</DisplayProductS>
+		<Class>0</Class>
+		<ProductID>32140</ProductID>
+	</ProductVersion>
+	<ProductVersion>
+		<Probability>0</Probability>
+		<MajorVersionS>2</MajorVersionS>
+		<PlatformS>NULL</PlatformS>
+		<BrowserType>0</BrowserType>
+		<LangCnvNameID>NULL</LangCnvNameID>
+		<ID>41015</ID>
+		<OsMask>49</OsMask>
+		<BundleTime>0</BundleTime>
+		<Flag>258</Flag>
+		<UrlS>http://www.gpg4win.org</UrlS>
+		<InstallLocationS>NULL</InstallLocationS>
+		<NextPrVerID>70995</NextPrVerID>
+		<DisplayProductS>Gpg4win 2.x</DisplayProductS>
+		<Class>0</Class>
+		<ProductID>32984</ProductID>
+	</ProductVersion>
+	<ProductVersion>
+		<Probability>0</Probability>
+		<MajorVersionS>3</MajorVersionS>
+		<PlatformS>NULL</PlatformS>
+		<BrowserType>0</BrowserType>
+		<LangCnvNameID>NULL</LangCnvNameID>
+		<ID>41111</ID>
+		<OsMask>49</OsMask>
+		<BundleTime>0</BundleTime>
+		<Flag>258</Flag>
+		<UrlS>https://www.piriform.com/ccleaner/download</UrlS>
+		<InstallLocationS>NULL</InstallLocationS>
+		<NextPrVerID>52655</NextPrVerID>
+		<DisplayProductS>CCleaner 3.x</DisplayProductS>
+		<Class>0</Class>
+		<ProductID>33100</ProductID>
+	</ProductVersion>
+</ProductVersions>

@@ -1,0 +1,23 @@
+<root unique_id="28781853">
+
+  <items>
+		<!-- Misc statistics, listed in alphabetical order -->
+      
+    <item_0001 unique_id="4116561639" id="0x5a54c8d6" name="SBHLTH"		probability="100" amount="0"	time="0" service="S"/> 
+ 
+    <!-- NOT statistics, record for enabling or disabling SHA256 mode  -->
+    <item_0150 unique_id="4116561639" id="SHA256-MODE-CONTROL"	name="SHA256-MODE-CONTROL"		probability="0"	amount="0"		time="0" service="F" params="0" usersPercent="100000"/>
+
+    <!-- NOT statistics, records for KSN SERVICES --> 
+    <item_0200 unique_id="4116561639" id="S"			name="S"			probability="100" amount="0"	time="0" service="S"/>
+    <item_0201 unique_id="4116561639" id="F"			name="F"			probability="100" amount="0"	time="0" service="F"/> 
+
+  </items>
+  
+  <streamItems>
+	<!-- Persistent statistics, listed in alphabetical order --> 
+    <!-- SBHLTH -->
+    <item_0001 unique_id="684473791" id="0x5a54c8d6" sizeLimit="100"		overflowPolicy="0" service="S"/>
+  </streamItems>
+  
+</root>

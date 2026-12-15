@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EULAs>
+	<EULA>
+		<EulaGroupID>176</EulaGroupID>
+		<IntNameS>Yandex_Browser_ru</IntNameS>
+		<LangCode>1049</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://yandex.ru/legal/browser_agreement/</URLS>
+		<ID>175</ID>
+		<DataS>				
+		</DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>178</EulaGroupID>
+		<IntNameS>Gpg4win</IntNameS>
+		<LangCode>1033</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.gpg4win.org/license.html</URLS>
+		<ID>176</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>179</EulaGroupID>
+		<IntNameS>DropBox EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.dropbox.com/terms</URLS>
+		<ID>177</ID>
+		<DataS>				
+		</DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>180</EulaGroupID>
+		<IntNameS>Mit licence</IntNameS>
+		<LangCode>1033</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://opensource.org/license/mit/</URLS>
+		<ID>178</ID>
+		<DataS>				
+		</DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>181</EulaGroupID>
+		<IntNameS>FBackup EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.fbackup.com/download/pdf/fbackup-eula.pdf</URLS>
+		<ID>179</ID>
+		<DataS>								  
+		
+		</DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>182</EulaGroupID>
+		<IntNameS>FastStone Viewer</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://documentation.help/FastStone-Capture/License.htm</URLS>
+		<ID>180</ID>
+		<DataS>				 
+		</DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>183</EulaGroupID>
+		<IntNameS>Jaxx EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://jaxx.io/legal.html</URLS>
+		<ID>181</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>184</EulaGroupID>
+		<IntNameS>Spotify EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.spotify.com/us/legal/end-user-agreement/</URLS>
+		<ID>182</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>185</EulaGroupID>
+		<IntNameS>mSIGNA Eula</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://github.com/ciphrex/mSIGNA/blob/master/docs/eula.txt</URLS>
+		<ID>183</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>187</EulaGroupID>
+		<IntNameS>EasyUS</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.easeus.com/license.htm</URLS>
+		<ID>185</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>188</EulaGroupID>
+		<IntNameS>Sublime EUla</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.sublimetext.com/eula</URLS>
+		<ID>186</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>189</EulaGroupID>
+		<IntNameS>Adobe Universal EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.adobe.com/legal/licenses-terms.html</URLS>
+		<ID>187</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>190</EulaGroupID>
+		<IntNameS>K-lite EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://codecguide.com/termsofuse.htm</URLS>
+		<ID>188</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>191</EulaGroupID>
+		<IntNameS>AppleSoftwareUpdater</IntNameS>
+		<LangCode>1033</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.apple.com/legal/macapps/stdeula/</URLS>
+		<ID>189</ID>
+		<DataS>				
+		</DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>201</EulaGroupID>
+		<IntNameS>Adobe Acrobat Reader Japan</IntNameS>
+		<LangCode>1041</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://wwwimages2.adobe.com/content/dam/acom/en/legal/licenses-terms/pdf/PlatformClients_PC_WWEULA-ja_JP-20150407_1357.pdf</URLS>
+		<ID>190</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>NULL</EulaGroupID>
+		<IntNameS>Adobe Acrobat Reader Deutch</IntNameS>
+		<LangCode>1031</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://wwwimages2.adobe.com/content/dam/acom/en/legal/licenses-terms/pdf/PlatformClients_PC_WWEULA-de_DE-20150407_1357.pdf</URLS>
+		<ID>191</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>192</EulaGroupID>
+		<IntNameS>Git for Windows EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://github.com/apps/desktop/eula</URLS>
+		<ID>192</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>193</EulaGroupID>
+		<IntNameS>Telegram Desktop EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://telegram.org/tos</URLS>
+		<ID>193</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>194</EulaGroupID>
+		<IntNameS>DbVisualizer EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.dbvis.com/eula/</URLS>
+		<ID>194</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>195</EulaGroupID>
+		<IntNameS>Git LFS EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://github.com/git-lfs/git-lfs/blob/main/LICENSE.md</URLS>
+		<ID>195</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>196</EulaGroupID>
+		<IntNameS>Altap Salamander EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.altap.cz/salamander/eula/</URLS>
+		<ID>196</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>197</EulaGroupID>
+		<IntNameS>Everything EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.voidtools.com/License.txt</URLS>
+		<ID>197</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>198</EulaGroupID>
+		<IntNameS>AIMP EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.aimp.ru/?do=eula&amp;os=windows</URLS>
+		<ID>198</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>199</EulaGroupID>
+		<IntNameS>foobar2000 EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>http://www.foobar2000.org/license</URLS>
+		<ID>199</ID>
+		<DataS></DataS>
+	</EULA>
+</EULAs>

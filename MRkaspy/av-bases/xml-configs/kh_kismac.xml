@@ -1,0 +1,69 @@
+<root unique_id="28781853">
+
+  <items>
+    
+		<!-- Misc statistics, listed in alphabetical order -->
+	<item_0001 unique_id="4116561639" id="0x2715e6fd" name="DNSR"      probability="0" amount="0" time="0" checkKsn="1" service="S" params="50 240"/>
+	<item_0002 unique_id="4116561639" id="0x55f966b0" name="IPM"			 probability="100" amount="300" time="1" checkKsn="0" service="S" params=""/>
+	<item_0004 unique_id="4116561639" id="0x139ed45f" name="LIN"			 probability="100" amount="0"   time="0" checkKsn="0" service="S"/>
+	<item_0005 unique_id="4116561639" id="0xd02eec5e" name="SMURL"			 probability="0"   amount="20"	time="1" checkKsn="1" service="S"/>
+	
+		<!-- Antiphishing statistics -->	
+	<item_0011 unique_id="4116561639" id="0x47f80d36" name="AP"				 probability="100" amount="200" time="1" checkKsn="1" service="S"/>
+	<item_0012 unique_id="4116561639" id="0x676df55e" name="APCLOUD"		 probability="100" amount="200" time="1" checkKsn="1" service="S"/>
+	<item_0013 unique_id="4116561639" id="0xc9875459" name="APHTTP"			 probability="100" amount="0"   time="0" checkKsn="1" service="S"/>
+	
+		<!-- GUI statistics -->	
+  <item_0021 unique_id="4116561639" id="0x4bd546c1" name="ClickEvent"      probability="100" amount="0"   time="0" checkKsn="1" service="S" usersPercent="1000" streamId="GUI"/>
+	<item_0022 unique_id="4116561639" id="0x6fa09683" name="PageView"        probability="100" amount="0"   time="0" checkKsn="1" service="S" usersPercent="1000" streamId="GUI"/>
+
+		<!-- Statistics about detects -->	
+	<item_0041 unique_id="4116561639" id="0x9062ce1a" name="IDS"			 probability="100" amount="200" time="1" checkKsn="1" service="Z"/>
+  <item_0042 unique_id="4116561639" id="0xa774e39a" name="OAS"			 probability="100" amount="500" time="1" checkKsn="1" service="Z"/>
+  <item_0043 unique_id="4116561639" id="0x3fd7948a" name="ODS"			 probability="100" amount="500" time="1" checkKsn="1" service="Z"/>
+	<item_0044 unique_id="4116561639" id="0x38273a6f" name="WAV"			 probability="100" amount="500" time="1" checkKsn="1" service="Z"/>
+
+  <!-- Other statistics used by AMR -->
+  <item_0051 unique_id="4116561639" id="0x90dbe9b1" name="KSNFA"			 probability="100" amount="500"	time="1" checkKsn="1" service="Z"/>
+    
+		<!-- FLP and WOC -->
+	<item_0061 unique_id="4116561639" id="0xb0b0137d" name="FLP"			 probability="100" amount="0"   time="0" checkKsn="1" service="S" params="ResendPeriod=14400"/>
+	  
+    <!-- DNL etc. -->
+	<item_0071 unique_id="4116561639" id="DNL-Common" name="DNL-Common"		 probability="100" amount="0"	time="0" checkKsn="1" service="S"/>
+  <item_0072 unique_id="4116561639" id="DNL-1"	  name="DNL-1"			 probability="10"  amount="0"	time="0" checkKsn="1" service="S"/>
+  <item_0073 unique_id="4116561639" id="DNL-2"	  name="DNL-2"			 probability="100" amount="0"	time="0" checkKsn="1" service="S"/>
+  <item_0074 unique_id="4116561639" id="DNL-3"	  name="DNL-3"			 probability="100" amount="0"	time="0" checkKsn="1" service="S"/>
+  <item_0075 unique_id="4116561639" id="DNL-4"	  name="DNL-4"			 probability="100" amount="0"	time="0" checkKsn="1" service="S"/>
+	<item_0076 unique_id="4116561639" id="DnlForTrustedUrlProductFactor" name="" probability="100" amount="0" time="0" checkKsn="1" service="S"/>
+	<item_0077 unique_id="4116561639" id="P2PStorSend" name=""				 probability="100" amount="0"	time="0" checkKsn="1" service="S" params="30 30"/>
+		
+		<!-- NOT statistics, filtering records for File Reputation service -->	
+	<item_0081 unique_id="4116561639" id="UdsSync"	  name=""				 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+  <item_0082 unique_id="4116561639" id="UdsAsync"	  name=""				 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+	<item_0083 unique_id="4116561639" id="FMT_PE"     name=""      			 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+  <item_0084 unique_id="4116561639" id="FMT_PDF"    name=""      			 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+  <item_0085 unique_id="4116561639" id="FMT_MACHO"  name=""      			 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+  <item_0086 unique_id="4116561639" id="FMT_SCRIPT" name=""     			 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+  <item_0087 unique_id="4116561639" id="FMT_ELF"    name=""     			 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+  <item_0088 unique_id="4116561639" id="FMT_XAR"    name=""     			 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+  <item_0089 unique_id="4116561639" id="FMT_JAR"    name=""     			 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+  <item_0090 unique_id="4116561639" id="FMT_DMG"    name=""     			 probability="100" amount="0"	time="0" checkKsn="0" service="F"/>
+	
+		<!-- NOT statistics, filtering records for URL  Reputation service -->	
+	<item_0091 unique_id="4116561639" id="Uds4UrlSend" name=""				 probability="100" amount="0"	time="0" checkKsn="0" service="U"/>
+	 
+  </items>
+  
+  <streamItems>
+	<!-- Persistent statistics, listed in alphabetical order -->
+  <!-- FilePopularity -->
+		<item_0001 unique_id="684473791" id="0xb0b0137d" sizeLimit="100"	overflowPolicy="0" service="S" checkKsn="1"/>
+	<!-- GUI -->
+		<item_0002 unique_id="684473791" id="GUI"		 sizeLimit="10000"	overflowPolicy="1" service="S" checkKsn="1"/>
+	<!-- LIN -->
+		<item_0004 unique_id="684473791" id="0x139ed45f" sizeLimit="10"		overflowPolicy="0" service="S" checkKsn="0"/>
+  <!-- IPM -->
+    <item_0005 unique_id="684473791" id="0x55f966b0" sizeLimit="180"	overflowPolicy="0" service="S" checkKsn="0"/>
+  </streamItems>
+</root>

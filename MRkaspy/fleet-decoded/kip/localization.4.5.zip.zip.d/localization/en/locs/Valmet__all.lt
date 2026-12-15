@@ -1,0 +1,67 @@
+addr_lab_ip      = 'IP address'
+addr_descr_ip    = 'Controller IP address'
+addr_lab_port    = 'PCS UDP port'
+addr_descr_port  = 'PCS network service UDP port'
+addr_lab_port2   = 'FBCL UDP port'
+addr_descr_port2 = 'FBCL network service UDP port'
+
+dev_lab_config   = 'Valmet DNA configuration file'
+dev_descr_config = 'Archive with Valmet DNA device configuration'
+
+st_ValueType_Float  = 'float'
+st_ValueType_Double = 'double'
+st_ValueType_Bin    = 'bin'
+st_ValueType_Bo     = 'bo'
+st_ValueType_Fails  = 'fails'
+st_ValueType_Ints   = 'ints'
+st_ValueType_Intl   = 'intl'
+st_ValueType_Ana    = 'ana'
+st_ValueType_Binev  = 'binev'
+st_ValueType_Intsev = 'intsev'
+st_ValueType_Intlev = 'intlev'
+st_ValueType_Anaev  = 'anaev'
+
+col_descr_ts                    = ''
+col_descr_ts_status             = ''
+col_descr_data_status           = ''
+col_descr_initiator             = ''
+col_descr_cause_of_transmission = ''
+col_dev_address                 = $ip + ':' + $port + ',' + $port2
+col_tag_address                 = $identifier
+col_tag_type                    = $type
+col_tag_value                   = $value
+col_tag_values                  = 'value: ' + $value + ', type: ' + $type
+
+col_tag_values_Bo     = 'value: ' + $value + ', pw: ' + $pw + ', type: ' + $type
+col_tag_values_Ints   = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+col_tag_values_Intl   = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+col_tag_values_Ana    = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+col_tag_values_Intsev = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+col_tag_values_Intlev = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+col_tag_values_Anaev  = 'value: ' + $value + ', fails: 0x' + 'fmt:(%02X)' + $fails + ', type: ' + $type
+
+tag_lab_datatype      = 'Data type'
+tag_descr_datatype    = 'Tag value data type'
+tag_lab_identifier    = 'Address'
+tag_descr_identifier  = 'Tag address'
+
+tag_val_datatype_Float  = 'float'
+tag_val_datatype_Double = 'double'
+tag_val_datatype_Bin    = 'bin'
+tag_val_datatype_Bo     = 'bo'
+tag_val_datatype_Fails  = 'fails'
+tag_val_datatype_Ints   = 'ints'
+tag_val_datatype_Intl   = 'intl'
+tag_val_datatype_Ana    = 'ana'
+tag_val_datatype_Binev  = 'binev'
+tag_val_datatype_Intsev = 'intsev'
+tag_val_datatype_Intlev = 'intlev'
+tag_val_datatype_Anaev  = 'anaev'
+
+valmetLoader_FailedToGenerateServiceMap  = 'Failed to generate network service map'
+valmetLoader_FailedToParseLog            = 'Error parsing network service initialization log'
+valmetLoader_FailedToParseProcesses      = 'Error parsing network service address file'
+valmetLoader_FailedToReadArchive         = 'Failed to read archive'
+valmetLoader_FailedToReadArchiveContents = 'Error extracting archive contents'
+valmetLoader_LogMissed                   = 'Network service initialization log missing'
+valmetLoader_UnknownVersion              = 'Unknown hardware version. Network service address file required'

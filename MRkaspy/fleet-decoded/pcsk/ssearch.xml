@@ -1,0 +1,291 @@
+<propertiesmap>
+	<key name="SafeSearch">
+		<key name="Items">
+			<key name="0000">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">google.???/s\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0001">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">google.???/search\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0002">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">google.???/complete/search\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0003">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">google.??/s\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0004">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">google.??/search\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0005">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">google.??/complete/search\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0006">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">google.com.??/s\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0007">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">google.com.??/search\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0008">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">google.com.??/complete/search\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0009">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">google.co.??/s\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0010">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">google.co.??/search\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0011">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">google.co.??/complete/search\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0012">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">images.google.???/search\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0013">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">images.google.???/complete/search\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0014">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">images.google.??/search\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0015">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">images.google.??/complete/search\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0016">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">images.google.co.??/search\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0017">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">images.google.co.??/complete/search\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0018">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">images.google.com.??/search\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0019">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">images.google.com.??/complete/search\?*</tSTRING>
+				<tSTRING name="Rule">safe=active</tSTRING>
+			</key>
+			<key name="0020">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">yandex.??/images/search\?*</tSTRING>
+				<tSTRING name="Rule">fyandex=1</tSTRING>
+			</key>
+			<key name="0021">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">yandex.com/images/search\?*</tSTRING>
+				<tSTRING name="Rule">fyandex=1</tSTRING>
+			</key>
+			<key name="0022">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">yandex.??/search\?*</tSTRING>
+				<tSTRING name="Rule">fyandex=1</tSTRING>
+			</key>
+			<key name="0023">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">yandex.com/search\?*</tSTRING>
+				<tSTRING name="Rule">fyandex=1</tSTRING>
+			</key>
+			<key name="0024">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">yandex.??/search/\?*</tSTRING>
+				<tSTRING name="Rule">fyandex=1</tSTRING>
+			</key>
+			<key name="0025">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">yandex.com/search/\?*</tSTRING>
+				<tSTRING name="Rule">fyandex=1</tSTRING>
+			</key>
+			<key name="0026">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">yandex.??/yandsearch\?*</tSTRING>
+				<tSTRING name="Rule">fyandex=1</tSTRING>
+			</key>
+			<key name="0027">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">yandex.com/yandsearch\?*</tSTRING>
+				<tSTRING name="Rule">fyandex=1</tSTRING>
+			</key>
+			<key name="0028">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">images.yandex.??/search\?*</tSTRING>
+				<tSTRING name="Rule">fyandex=1</tSTRING>
+			</key>
+			<key name="0029">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">images.yandex.com/search\?*</tSTRING>
+				<tSTRING name="Rule">fyandex=1</tSTRING>
+			</key>
+			<key name="0030">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">yandex.??/video/search\?*</tSTRING>
+				<tSTRING name="Rule">fyandex=1</tSTRING>
+			</key>
+			<key name="0031">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">yandex.com/video/search\?*</tSTRING>
+				<tSTRING name="Rule">fyandex=1</tSTRING>
+			</key>
+			<key name="0032">
+				<tDWORD name="ActionId">3</tDWORD>
+				<tSTRING name="Mask">bing.com/search\?*</tSTRING>
+				<tSTRING name="Rule">SRCHHPGUSR=ADLT=STRICT</tSTRING>
+			</key>
+			<key name="0033">
+				<tDWORD name="ActionId">3</tDWORD>
+				<tSTRING name="Mask">*.bing.com/search\?*</tSTRING>
+				<tSTRING name="Rule">SRCHHPGUSR=ADLT=STRICT</tSTRING>
+			</key>
+			<key name="0034">
+				<tDWORD name="ActionId">3</tDWORD>
+				<tSTRING name="Mask">bing.com/images/search\?*</tSTRING>
+				<tSTRING name="Rule">SRCHHPGUSR=ADLT=STRICT</tSTRING>
+			</key>
+			<key name="0035">
+				<tDWORD name="ActionId">3</tDWORD>
+				<tSTRING name="Mask">*.bing.com/images/search\?*</tSTRING>
+				<tSTRING name="Rule">SRCHHPGUSR=ADLT=STRICT</tSTRING>
+			</key>
+			<key name="0036">
+				<tDWORD name="ActionId">3</tDWORD>
+				<tSTRING name="Mask">bing.com/videos/search\?*</tSTRING>
+				<tSTRING name="Rule">SRCHHPGUSR=ADLT=STRICT</tSTRING>
+			</key>
+			<key name="0037">
+				<tDWORD name="ActionId">3</tDWORD>
+				<tSTRING name="Mask">*.bing.com/videos/search\?*</tSTRING>
+				<tSTRING name="Rule">SRCHHPGUSR=ADLT=STRICT</tSTRING>
+			</key>
+			<key name="0038">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">go.mail.ru/search\?*</tSTRING>
+				<tSTRING name="Rule">fs=1</tSTRING>
+			</key>
+			<key name="0039">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">go.mail.ru/search_images\?*</tSTRING>
+				<tSTRING name="Rule">fs=1</tSTRING>
+			</key>
+			<key name="0040">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">go.mail.ru/search_video\?*</tSTRING>
+				<tSTRING name="Rule">fs=1</tSTRING>
+			</key>
+			<key name="0041">
+				<tDWORD name="ActionId">3</tDWORD>
+				<tSTRING name="Mask">youtube.com</tSTRING>
+				<tSTRING name="Rule">PREF=f2=8000000</tSTRING>
+			</key>
+			<key name="0042">
+				<tDWORD name="ActionId">3</tDWORD>
+				<tSTRING name="Mask">youtube.com/results\?search_query*</tSTRING>
+				<tSTRING name="Rule">PREF=f2=8000000</tSTRING>
+			</key>
+			<key name="0043">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">*.search.yahoo.com/search*</tSTRING>
+				<tSTRING name="Rule">vm=r</tSTRING>
+			</key>
+			<key name="0044">
+				<tDWORD name="ActionId">1</tDWORD>
+				<tSTRING name="Mask">search.yahoo.com/search*</tSTRING>
+				<tSTRING name="Rule">vm=r</tSTRING>
+			</key>
+			<key name="0045">
+				<tDWORD name="ActionId">2</tDWORD>
+				<tSTRING name="Mask">vk.com/search\?*</tSTRING>
+				<tSTRING name="Rule">c%5Badult%5D=0</tSTRING>
+			</key>
+			<key name="0046">
+				<tDWORD name="ActionId">2</tDWORD>
+				<tSTRING name="Mask">vk.com/video\?*</tSTRING>
+				<tSTRING name="Rule">notsafe=0</tSTRING>
+			</key>
+		</key>
+	</key>
+	<search_activity>
+		<request mask="google.???/s\?*"/>
+		<request mask="google.???/search*"/>
+		<request mask="google.??/s\?*"/>
+		<request mask="google.??/search*"/>
+		<request mask="google.com.??/s\?*"/>
+		<request mask="google.com.??/search*"/>
+		<request mask="google.co.??/s\?*"/>
+		<request mask="google.co.??/search*"/>
+		<request mask="images.google.???/search*"/>
+		<request mask="images.google.??/search*"/>
+		<request mask="images.google.co.??/search*"/>
+		<request mask="images.google.com.??/search*"/>
+		<request mask="yandex.??/images/search*"/> <!-- TODO: ? -->
+		<request mask="yandex.com/images/search*"/> <!-- TODO: ? -->
+		<request mask="yandex.??/search\?*"/>
+		<request mask="yandex.com/search\?*"/>
+		<request mask="yandex.??/search/\?*"/>
+		<request mask="yandex.com/search/\?*"/>
+		<request mask="yandex.??/yandsearch*"/> <!-- TODO: ? -->
+		<request mask="yandex.com/yandsearch*"/> <!-- TODO: ? -->
+		<request mask="images.yandex.??/search*"/> <!-- TODO: ? -->
+		<request mask="images.yandex.com/search*"/> <!-- TODO: ? -->
+		<request mask="yandex.??/video/search*"/> <!-- TODO: ? -->
+		<request mask="yandex.com/video/search*"/> <!-- TODO: ? -->
+		<request mask="bing.com/search*"/>
+		<request mask="*.bing.com/search*"/>
+		<request mask="bing.com/images/search*"/>
+		<request mask="*.bing.com/images/search*"/>
+		<request mask="bing.com/videos/search*"/>
+		<request mask="*.bing.com/videos/search*"/>
+		<request mask="go.mail.ru/search*"/>
+		<request mask="go.mail.ru/search_images*"/>
+		<request mask="go.mail.ru/search_video*"/>
+		<request mask="youtube.com/results\?search_query*"/>
+		<request mask="*.search.yahoo.com/search*"/>
+		<request mask="search.yahoo.com/search*"/>
+		<request mask="bing.com/AS/API*"/>
+		<request mask="*.bing.com/AS/API*"/>
+		<request mask="windowssearch.com/suggestions*"/>
+		<request mask="*.windowssearch.com/suggestions*"/>
+		<request mask="windowssearch.com/videos/search*"/>
+		<request mask="*.windowssearch.com/videos/search*"/>
+		<request mask="windowssearch.com/search*"/>
+		<request mask="*.windowssearch.com/search*"/>
+		<request mask="windowssearch.com/images/search*"/>
+		<request mask="*.windowssearch.com/images/search*"/>
+	</search_activity>
+	
+	<version>1.0.132.0</version>
+</propertiesmap>

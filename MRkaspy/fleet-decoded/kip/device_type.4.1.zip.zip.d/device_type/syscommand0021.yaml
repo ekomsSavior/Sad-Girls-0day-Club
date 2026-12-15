@@ -1,0 +1,311 @@
+# Rules for Codesys Gateway V3, stack types 21 and 32
+
+device_type_detects:
+    - device_type_detect:
+        id: CodesysGatewayV3_DeviceSetOperatingMode_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_DeviceSetOperatingMode
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_DeviceGetOperatingMode_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_DeviceGetOperatingMode
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationCreateApp_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationCreateApp
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationDeleteApp_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationDeleteApp
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationDownload_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationDownload
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationOnlineChange_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationOnlineChange
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationStart_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationStart
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationStop_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationStop
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationReset_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationReset
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationSetBP_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationSetBP
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationReadStatus_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationReadStatus
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationDeleteBP_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationDeleteBP
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationReadCallStack_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationReadCallStack
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationReadApplicationList_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationReadApplicationList
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationCreateBootProject_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationCreateBootProject
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationReinitApp_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationReinitApp
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationReadApplicationListWithStates_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationReadApplicationListWithStates
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationReadApplicationInfo_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationReadApplicationInfo
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationReadApplicationContent_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationReadApplicationContent
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_ApplicationLeaveExecutionpointsActive_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_ApplicationLeaveExecutionpointsActive
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_LogGetEntries_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_LogGetEntries
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_LogGetComponentNames_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_LogGetComponentNames
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_LogGetLoggerList_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_LogGetLoggerList
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_FileTransferGetFileInfo_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_FileTransferGetFileInfo
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_FileTransferStartDownload_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_FileTransferStartDownload
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_FileTransferDownload_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_FileTransferDownload
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_FileTransferStartUpload_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_FileTransferStartUpload
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_FileTransferUpload_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_FileTransferUpload
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_FileTransferEnd_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_FileTransferEnd
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_FileTransferCancel_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_FileTransferCancel
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_FileTransferGetDirectoryInfo_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_FileTransferGetDirectoryInfo
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_FileTransferDeleteFile_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_FileTransferDeleteFile
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_FileTransferRenameFile_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_FileTransferRenameFile
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_FileTransferCreateDirectory_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_FileTransferCreateDirectory
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_FileTransferDeleteDirectory_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_FileTransferDeleteDirectory
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_FileTransferRenameDirectory_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_FileTransferRenameDirectory
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_UserAndRightsManagementReadUser_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_UserAndRightsManagementReadUser
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_UserAndRightsManagementWriteUser_SenderIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_UserAndRightsManagementWriteUser
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_UserAndRightsManagementReadRights_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_UserAndRightsManagementReadRights
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_UserAndRightsManagementWriteRights_SenderIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_UserAndRightsManagementWriteRights
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_UserAndRightsManagementAddUser_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_UserAndRightsManagementAddUser
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_UserAndRightsManagementRemoveUser_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_UserAndRightsManagementRemoveUser
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_UserAndRightsManagementChangePassword_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_UserAndRightsManagementChangePassword
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: CodesysGatewayV3_PlcShellExecuteCommand_ReceiverIsEngineering
+        device_type: 22
+        system_command: CodesysGatewayV3SysCommand_PlcShellExecuteCommand
+        target: receiver
+        confidence: 100
+

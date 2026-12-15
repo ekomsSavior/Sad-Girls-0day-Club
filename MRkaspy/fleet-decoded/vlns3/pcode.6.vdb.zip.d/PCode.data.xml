@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PCodes>
+	<PCode>
+		<Flag>578</Flag>
+		<CodeS>Opera.*</CodeS>
+		<ProductVersionID>74437</ProductVersionID>
+		<ID>6000</ID>
+		<ProductID>NULL</ProductID>
+	</PCode>
+	<PCode>
+		<Flag>578</Flag>
+		<CodeS>.*</CodeS>
+		<ProductVersionID>74438</ProductVersionID>
+		<ID>6001</ID>
+		<ProductID>NULL</ProductID>
+	</PCode>
+	<PCode>
+		<Flag>98</Flag>
+		<CodeS>Dropbox</CodeS>
+		<ProductVersionID>74439</ProductVersionID>
+		<ID>6002</ID>
+		<ProductID>NULL</ProductID>
+	</PCode>
+	<PCode>
+		<Flag>1570</Flag>
+		<CodeS>.*_is1</CodeS>
+		<ProductVersionID>74441</ProductVersionID>
+		<ID>6004</ID>
+		<ProductID>NULL</ProductID>
+	</PCode>
+	<PCode>
+		<Flag>1570</Flag>
+		<CodeS>.*_is1</CodeS>
+		<ProductVersionID>74442</ProductVersionID>
+		<ID>6005</ID>
+		<ProductID>NULL</ProductID>
+	</PCode>
+</PCodes>

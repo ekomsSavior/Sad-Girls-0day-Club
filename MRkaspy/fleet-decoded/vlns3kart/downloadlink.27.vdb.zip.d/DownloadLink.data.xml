@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadLinks>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>6350</PatchID>
+		<SigVendorID>113</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>vlc-2.2.8-win32.exe</DownloadNameS>
+		<FileNameS>vlc-2.2.8-win32.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>VLC media player 2.x</DescrS>
+		<ID>27796</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>6351</PatchID>
+		<SigVendorID>113</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>vlc-2.2.8-win64.exe</DownloadNameS>
+		<FileNameS>vlc-2.2.8-win64.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>VLC media player 2.x x64</DescrS>
+		<ID>27797</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+</DownloadLinks>

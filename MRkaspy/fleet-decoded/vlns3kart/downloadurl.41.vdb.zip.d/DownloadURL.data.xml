@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadURLs>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>41268</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://netcologne.dl.sourceforge.net/project/sevenzip/7-Zip/19.00/7z1900.msi</UrlS>
+		<SHA256>b49d55a52bc0eab14947c8982c413d9be141c337da1368a24aa0484cbb5e89cd</SHA256>
+		<ID>41145</ID>
+		<Size>1369600</Size>
+	</DownloadURL>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>41269</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://netcologne.dl.sourceforge.net/project/sevenzip/7-Zip/19.00/7z1900-x64.msi</UrlS>
+		<SHA256>a7803233eedb6a4b59b3024ccf9292a6fffb94507dc998aa67c5b745d197a5dc</SHA256>
+		<ID>41146</ID>
+		<Size>1748480</Size>
+	</DownloadURL>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>41270</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://download.sublimetext.com/Sublime%20Text%20Build%203200%20Setup.exe</UrlS>
+		<SHA256>4f913c9d21591f853452a672605e005593e09bbf7151b2ea94d7f6e1d1581b30</SHA256>
+		<ID>41147</ID>
+		<Size>10302686</Size>
+	</DownloadURL>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>41271</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://download.sublimetext.com/Sublime%20Text%20Build%203200%20x64%20Setup.exe</UrlS>
+		<SHA256>feceb7621e0126a49bda1d4e2355e7caf758fdeecbfa06ad304adadca5689254</SHA256>
+		<ID>41148</ID>
+		<Size>10904944</Size>
+	</DownloadURL>
+</DownloadURLs>

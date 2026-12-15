@@ -1,0 +1,26 @@
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.2.0.2412/multilanguage-12.2.0.2412/3935323831307c44454c7c4e554c4c/kes_linux_12_2_local_12.2.0.1709.zip]
+LCID=2052,1033,1036,1031,1041,1049
+extract_unsupported=2
+internal_version=12.2.0.0
+lang=zh-hans,en,fr,de,ja,ru
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 12.2 for Linux
+product_name_1031=Kaspersky Endpoint Security 12.2 für Linux
+product_name_1033=Kaspersky Endpoint Security 12.2 for Linux
+product_name_1036=Kaspersky Endpoint Security 12.2 for Linux
+product_name_1041=Kaspersky Endpoint Security 12.2 for Linux
+product_name_1049=Kaspersky Endpoint Security 12.2 для Linux
+product_name_2052=Kaspersky Endpoint Security 12.2 for Linux
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.2.0.2412/english-20241224_090605/3935323831397c44454c7c4e554c4c/release_notes_KESL_12.2_en.txt
+readme_1031=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.2.0.2412/german-20241224_090605/3935323831367c44454c7c4e554c4c/release_notes_KESL_12.2_de.txt
+readme_1033=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.2.0.2412/english-20241224_090605/3935323831397c44454c7c4e554c4c/release_notes_KESL_12.2_en.txt
+readme_1036=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.2.0.2412/french-20241224_090605/3935323832327c44454c7c4e554c4c/release_notes_KESL_12.2_fr.txt
+readme_1041=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.2.0.2412/japanese-20241224_090605/3935323832357c44454c7c4e554c4c/release_notes_KESL_12.2_ja.txt
+readme_1049=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.2.0.2412/russian-20241224_090605/3935323832397c44454c7c4e554c4c/release_notes_KESL_12.2_ru.txt
+readme_2052=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.2.0.2412/chinese_simplified-20241224_090605/3935323833337c44454c7c4e554c4c/release_notes_KESL_12.2_zh-hans.txt
+sha256=a77bc8265c3ac8cf5916e2017dcf219324db130b4e792ec3ae393c3db1ab7eee
+timestamp=2024-12-28 01:32:45
+type=16
+uid=a01191ca-f65a-42eb-bc08-3b378726e723
+version=12.2.0.1709

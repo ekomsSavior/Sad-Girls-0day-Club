@@ -1,0 +1,11 @@
+addr_lab_ip = 'IP address'
+addr_descr_ip = 'Controller IP address'
+addr_lab_port = 'TCP port'
+addr_descr_port = 'Network service TCP port'
+
+col_dev_address = $ip + ':' + $port
+
+tag_lab_datatype = 'Data type'
+tag_descr_datatype = 'Data type'
+tag_lab_identifier = 'FEU ID'
+tag_descr_identifier = 'FEU tag ID'

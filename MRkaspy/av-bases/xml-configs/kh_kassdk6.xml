@@ -1,0 +1,14 @@
+<root unique_id="28781853">
+
+  <items>
+	
+	<!-- NOT statistics, filtering record for URL  Reputation service -->	
+	<item_0000 unique_id="4116561639" id="Uds4UrlSend" name=""		probability="100" amount="0" time="0" checkKsn="0" service="U"/>
+	
+	<item_0001 unique_id="4116561639" id="0x2df11a09"  name="KAS"	probability="10"  amount="0" time="0" checkKsn="1" service="S" usersPercent="1000"/> 
+	
+  </items>
+  
+  <streamItems>
+  </streamItems>
+</root>

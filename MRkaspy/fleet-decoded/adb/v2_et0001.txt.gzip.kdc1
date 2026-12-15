@@ -1,0 +1,7 @@
+delfi.ee#?#body:style(overflow:visible !important)
+delfi.ee#?#.flex.col-300.col:-abp-has(> .col-has-ad)
+postimees.ee#?#.digipakett-branding-root-container:style(display: none)
+postimees.ee#?#.digipakett-branding-visible .site-header:style(top: 0px !important)
+postimees.ee#?#.site-header:style(top: 0 !important)
+postimees.ee#?#html,body:style(overflow:auto !important)
+postimees.ee#?#.flex--direction-column.flex.layout--right:-abp-has(> .flex--equal-width.aside--ad)

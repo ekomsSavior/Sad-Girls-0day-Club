@@ -1,0 +1,41 @@
+addr_lab_ip = 'IP address'
+addr_descr_ip = 'Controller IP address'
+addr_lab_port = 'Recipient UDP port'
+addr_descr_port = 'Data recipient network service UDP port'
+addr_lab_port2 = 'Transfer UDP port'
+addr_descr_port2 = 'Data transfer network service UDP port'
+col_dev_address = $ip + ':' + $port
+
+tag_lab_datatype = 'Data type'
+tag_descr_datatype = 'Data type'
+tag_lab_identifier = 'YARD ID'
+tag_descr_identifier = 'YARD tag ID'
+tag_lab_type = 'Message type'
+tag_descr_type = 'Message type'
+tag_lab_offset = 'Offset (bit)'
+tag_descr_offset = 'Bit offset'
+tag_lab_size = 'Size (bit)'
+tag_descr_size = 'Size in bits'
+tag_lab_address = 'Address'
+tag_descr_address = 'Address'
+
+tag_val_type_Order = 'Order'
+tag_val_type_Status = 'Status'
+
+col_tag_type = $type
+col_tag_value = $value
+col_tag_address = $type + ': 0x' + $address + ':' + $offset + ':' + $size
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+
+tag_addr_fmt_address = '04X'
+
+tag_val_datatype_Uint8  = 'unsigned int8'
+
+col_descr_ts                    = ''
+col_descr_ts_status             = ''
+col_descr_data_status           = ''
+col_descr_initiator             = ''
+col_descr_cause_of_transmission = ''
+
+st_ValueType_Uint8 = 'unsigned int8'
+

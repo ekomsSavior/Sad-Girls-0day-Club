@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ExitCodeLists>
+	<ExitCodeList>
+		<DescrS>Firefox silent</DescrS>
+		<ID>1</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>flash player silent</DescrS>
+		<ID>2</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>GoogleChrome silent</DescrS>
+		<ID>3</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>IE8 silent install</DescrS>
+		<ID>4</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>IE9 silent install</DescrS>
+		<ID>5</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>InnoSetup silent</DescrS>
+		<ID>6</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>JRE silent</DescrS>
+		<ID>7</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>MSI silent install</DescrS>
+		<ID>8</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>NSIS silent install</DescrS>
+		<ID>9</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>opera silent</DescrS>
+		<ID>10</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>TeamViewer silent</DescrS>
+		<ID>11</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>Test command</DescrS>
+		<ID>12</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>uTorrent silent</DescrS>
+		<ID>13</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>WinRar install</DescrS>
+		<ID>14</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>test list</DescrS>
+		<ID>15</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>Test again</DescrS>
+		<ID>16</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>Dropbox errors</DescrS>
+		<ID>17</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>SAP</DescrS>
+		<ID>18</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>Microsoft office test</DescrS>
+		<ID>19</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>Reader exit codes</DescrS>
+		<ID>20</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>PDFCreator exit codes</DescrS>
+		<ID>21</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>Paint.NET exit code list</DescrS>
+		<ID>22</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>Opera exitcode list</DescrS>
+		<ID>23</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>Test reboot</DescrS>
+		<ID>24</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>Torrent</DescrS>
+		<ID>25</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>PPAPI_FLASHPLAYER</DescrS>
+		<ID>26</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>JavaCodeList</DescrS>
+		<ID>27</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>OpenOffice install</DescrS>
+		<ID>28</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>NotePad Exit codes KSC</DescrS>
+		<ID>29</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>Dropbox KSC error shower</DescrS>
+		<ID>30</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>Firebird exit codes</DescrS>
+		<ID>31</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>PDFCreator error message</DescrS>
+		<ID>32</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>VMWare install</DescrS>
+		<ID>33</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>VATG msi reboot</DescrS>
+		<ID>34</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>Jre Check old folder</DescrS>
+		<ID>35</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>VAPM test retcode list</DescrS>
+		<ID>36</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>VMware reboot</DescrS>
+		<ID>37</ID>
+	</ExitCodeList>
+	<ExitCodeList>
+		<DescrS>VirtualBox silent</DescrS>
+		<ID>38</ID>
+	</ExitCodeList>
+</ExitCodeLists>

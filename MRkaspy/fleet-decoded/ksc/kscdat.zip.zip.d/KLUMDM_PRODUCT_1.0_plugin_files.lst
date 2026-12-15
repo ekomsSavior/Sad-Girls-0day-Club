@@ -1,0 +1,539 @@
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.34.3.53/chinese_simplified-20220126_143210/3531323435327c44454c7c4e554c4c/klmdminst.exe]
+LCID=2052
+extract_unsupported=2
+internal_version=1.0
+lang=zh-hans
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=76bdaeda31f648771a702f60de6f2db52180a97705b014171fa8b4a6623511be
+timestamp=2022-01-31 12:33:27
+type=2
+uid=2e03b839-516a-df18-060f-e00a70155644
+version=10.34.3.53
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.34.3.53/chinese_traditional-20220126_143210/3531323435367c44454c7c4e554c4c/klmdminst.exe]
+LCID=1028
+extract_unsupported=2
+internal_version=1.0
+lang=zh-hant
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=654d2d79b7f306055b56acf2894aa6f28cd306c9f01499d9c12165e4d51539ed
+timestamp=2022-01-31 12:33:27
+type=2
+uid=041aa42b-b3f8-1e21-89b3-d5065f6112a2
+version=10.34.3.53
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.34.3.53/english-20220126_143210/3531323431367c44454c7c4e554c4c/klmdminst.exe]
+LCID=1033
+extract_unsupported=2
+internal_version=1.0
+lang=en
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=500bb7a3c0abb972a8b0c7fe6c55393b2e0fd404efe711d2b1a8acbba119ea68
+timestamp=2022-01-31 12:33:27
+type=2
+uid=2427ba56-26fe-1caa-7944-dd142768cadb
+version=10.34.3.53
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.34.3.53/french-20220126_143210/3531323433327c44454c7c4e554c4c/klmdminst.exe]
+LCID=1036
+extract_unsupported=2
+internal_version=1.0
+lang=fr
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/fr/ks10mob
+sha256=4fde1924b50892ec39209163870578a049625422aab15a35fa1d032ad3b5cf30
+timestamp=2022-01-31 12:33:27
+type=2
+uid=83840de4-e055-9c47-edd2-a926222e0a26
+version=10.34.3.53
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.34.3.53/german-20220126_143210/3531323432387c44454c7c4e554c4c/klmdminst.exe]
+LCID=1031
+extract_unsupported=2
+internal_version=1.0
+lang=de
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management für iOS
+readme=https://support.kaspersky.com/de/ks10mob
+sha256=749276bfe6059d3fee9df86836371ec030577e64a832c885549afb49e685ec13
+timestamp=2022-01-31 12:33:27
+type=2
+uid=0b1458c3-9ca3-5fed-9e92-0cd29e64364c
+version=10.34.3.53
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.34.3.53/italian-20220126_143210/3531323434347c44454c7c4e554c4c/klmdminst.exe]
+LCID=1040
+extract_unsupported=2
+internal_version=1.0
+lang=it
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=74824608f375265b4694f0897d4cd8529ccdc84db235b6cdda5f854b89fcfb85
+timestamp=2022-01-31 12:33:27
+type=2
+uid=86ab3871-8730-1893-34e0-0610344e3b4d
+version=10.34.3.53
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.34.3.53/japanese-20220126_143210/3531323436307c44454c7c4e554c4c/klmdminst.exe]
+LCID=1041
+extract_unsupported=2
+internal_version=1.0
+lang=ja
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.co.jp/ks10mob
+sha256=d3012afe82963128e623d6bd4abd618124d685ef228b5df5dcacfe5fc29d4ee3
+timestamp=2022-01-31 12:33:27
+type=2
+uid=370f23b7-a064-7c72-4ac8-204ca8104473
+version=10.34.3.53
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.34.3.53/polish-20220126_143210/3531323432347c44454c7c4e554c4c/klmdminst.exe]
+LCID=1045
+extract_unsupported=2
+internal_version=1.0
+lang=pl
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/pl/ks10mob
+sha256=44db3fed9eba326cdce848667462e88aa9fa8470e0178054599b95f886dd1c9a
+timestamp=2022-01-31 12:33:27
+type=2
+uid=151f27cd-05af-c768-150d-1f9abc2ab34b
+version=10.34.3.53
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.34.3.53/portuguese-20220126_143210/3531323434387c44454c7c4e554c4c/klmdminst.exe]
+LCID=1046
+extract_unsupported=2
+internal_version=1.0
+lang=pt-br
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=01ce75b6e542e63bafa7eb4bb65f1cbdaa906afa242e7efc778f41b08756e0a8
+timestamp=2022-01-31 12:33:27
+type=2
+uid=fd25c403-8774-a41f-006b-f967b31651ae
+version=10.34.3.53
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.34.3.53/russian-20220126_143210/3531323432307c44454c7c4e554c4c/klmdminst.exe]
+LCID=1049
+extract_unsupported=2
+internal_version=1.0
+lang=ru
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management для iOS
+readme=https://support.kaspersky.ru/ks10mob
+sha256=30ce6195951990969f90eba3dc6a1407b76693b726d7af363c252ab9e3a7a165
+timestamp=2022-01-31 12:33:27
+type=2
+uid=9b50eba9-bb28-05ff-c062-2c2647b6c067
+version=10.34.3.53
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.34.3.53/spanish-20220126_143210/3531323433367c44454c7c4e554c4c/klmdminst.exe]
+LCID=1034
+extract_unsupported=2
+internal_version=1.0
+lang=es
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=2d13dbae50854c4ebcd38b7f0e40d105492280b261031e9bed671aa0106744bd
+timestamp=2022-01-31 12:33:27
+type=2
+uid=6faa6541-e50b-caba-2cd6-b646e2742854
+version=10.34.3.53
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.34.3.53/spanish-20220126_143210/3531323434307c44454c7c4e554c4c/klmdminst.exe]
+LCID=2058
+extract_unsupported=2
+internal_version=1.0
+lang=es-mx
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management para iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=18477563e8e274640739f52cc029b6df802da1c56ffedb2a14dcb60762fad78d
+timestamp=2022-01-31 12:33:27
+type=2
+uid=bd15ee37-b4d7-1274-f26a-e58f612460a4
+version=10.34.3.53
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/chinese_simplified-20221222_145235/3636333030317c44454c7c4e554c4c/klmdminst.exe]
+LCID=2052
+extract_unsupported=2
+internal_version=1.0
+lang=zh-hans
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=683fbf9bc58fd69275f1c09b8d5e7472ee503049db02e761df28a22b438773f2
+timestamp=2023-01-10 13:21:14
+type=2
+uid=14b99e28-e7d5-de72-9fc6-450c0d473ff0
+version=10.46.3.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/chinese_traditional-20221222_145235/3636333030357c44454c7c4e554c4c/klmdminst.exe]
+LCID=1028
+extract_unsupported=2
+internal_version=1.0
+lang=zh-hant
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=dc584df2fc363306c4bd760b3ce5084c2f99aec93b24847c82b986159e87094f
+timestamp=2023-01-10 13:21:14
+type=2
+uid=5e291eb0-42b5-6917-2dc7-66d56ea7d0f2
+version=10.46.3.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/english-20221222_145235/3636323935397c44454c7c4e554c4c/klmdminst.exe]
+LCID=1033
+extract_unsupported=2
+internal_version=1.0
+lang=en
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=fdb1c62c146118259f100222a6f3bdcc2457a38ff7dfc3573a74690444f36ddb
+timestamp=2023-01-10 13:21:14
+type=2
+uid=864392ea-3387-f7b8-0b86-deaa0805ec5a
+version=10.46.3.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/french-20221222_145235/3636323938317c44454c7c4e554c4c/klmdminst.exe]
+LCID=1036
+extract_unsupported=2
+internal_version=1.0
+lang=fr
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/fr/ks10mob
+sha256=bf73f5822a176e8c7c8b61ecfea0dafc67ac23a4d06bf54c9705e67fd0c44833
+timestamp=2023-01-10 13:21:14
+type=2
+uid=138f3947-9d22-6d15-d930-ddf2cc28226a
+version=10.46.3.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/german-20221222_145235/3636323937367c44454c7c4e554c4c/klmdminst.exe]
+LCID=1031
+extract_unsupported=2
+internal_version=1.0
+lang=de
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management für iOS
+readme=https://support.kaspersky.com/de/ks10mob
+sha256=c6ee95585a8d63883fb68ac1e0f5f30ee6d50c69c28c7a5e24eb4d2446257586
+timestamp=2023-01-10 13:21:14
+type=2
+uid=2e31da46-ac5e-bfac-4b44-9c459bfdbe0d
+version=10.46.3.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/italian-20221222_145235/3636323939337c44454c7c4e554c4c/klmdminst.exe]
+LCID=1040
+extract_unsupported=2
+internal_version=1.0
+lang=it
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=bc156f273c39485e8932c29459bb587f918fddaeff2a99a0a1a30c859d5d58c8
+timestamp=2023-01-10 13:21:14
+type=2
+uid=e950d550-bc47-77a2-899a-15a79fe12e72
+version=10.46.3.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/japanese-20221222_145235/3636333030397c44454c7c4e554c4c/klmdminst.exe]
+LCID=1041
+extract_unsupported=2
+internal_version=1.0
+lang=ja
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.co.jp/ks10mob
+sha256=69c2c22a0c3e7a8cb299df4f9349782226e2d9859b712ce0a919eb9bcef64c41
+timestamp=2023-01-10 13:21:14
+type=2
+uid=d0de55d3-7f7f-a0bf-eb3d-7702b709e0a8
+version=10.46.3.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/polish-20221222_145235/3636323937317c44454c7c4e554c4c/klmdminst.exe]
+LCID=1045
+extract_unsupported=2
+internal_version=1.0
+lang=pl
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/pl/ks10mob
+sha256=3e85087026097673d4ab4ebf4ff074f803418f3d43322098f72ee6c79c78f867
+timestamp=2023-01-10 13:21:14
+type=2
+uid=806f42aa-976f-ebd4-1f6c-cb124739c45b
+version=10.46.3.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/portuguese-20221222_145235/3636323939377c44454c7c4e554c4c/klmdminst.exe]
+LCID=1046
+extract_unsupported=2
+internal_version=1.0
+lang=pt-br
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=a14c3fbfcf7c2c377e0daacbe2504877964616c5e76f99b1073ac30f6da0d10d
+timestamp=2023-01-10 13:21:14
+type=2
+uid=c74aa801-e604-8428-d219-cdf2a2a0cd49
+version=10.46.3.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/russian-20221222_145235/3636323936377c44454c7c4e554c4c/klmdminst.exe]
+LCID=1049
+extract_unsupported=2
+internal_version=1.0
+lang=ru
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management для iOS
+readme=https://support.kaspersky.ru/ks10mob
+sha256=7cfe360a6d9bb0739755f447bde6164f9df7623ea8ea32572e3bf282d266291d
+timestamp=2023-01-10 13:21:14
+type=2
+uid=b552d094-1e70-606b-75bb-5144b29d553e
+version=10.46.3.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/spanish-20221222_145235/3636323938357c44454c7c4e554c4c/klmdminst.exe]
+LCID=1034
+extract_unsupported=2
+internal_version=1.0
+lang=es
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=0179ec36334b0ecff646497d00dddd41fd804dfad917d13899815a56573a2b58
+timestamp=2023-01-10 13:21:14
+type=2
+uid=5d8a7f9a-3078-61c8-0c66-377fe00135e3
+version=10.46.3.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.46.1.12/spanish-20221222_145235/3636323938397c44454c7c4e554c4c/klmdminst.exe]
+LCID=2058
+extract_unsupported=2
+internal_version=1.0
+lang=es-mx
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management para iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=ab2ed323a5931dcc3f29e5f8f0c0b86989513eb55f0757abde656e0f320d2857
+timestamp=2023-01-10 13:21:14
+type=2
+uid=13fb6688-8793-f42c-07e6-939395e7bdee
+version=10.46.3.3
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.45/japanese-JP-toj-10.8.3.45/3239393038327c44454c7c4e554c4c/klmdminst.exe]
+LCID=1041
+extract_unsupported=2
+internal_version=1.0
+lang=ja
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.co.jp/ks10mob
+sha256=475036968e930ec3a587e615441147d930bb42c6b5d92d48f5b58289f59ef33c
+timestamp=2021-11-11 15:51:04
+type=2
+uid=7e1fdb68-fa8c-4500-8949-f60a2a328bed
+version=10.8.3.8
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.48/chinese_simplified-CN-20200424_095422/3330373537307c44454c7c4e554c4c/klmdminst.exe]
+LCID=2052
+extract_unsupported=2
+internal_version=1.0
+lang=zh-hans
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=30d427eb3e6377fb9b62fe70268462b44f22cf1a0e14cbabfb486867cc6c8674
+timestamp=2021-11-11 15:51:04
+type=2
+uid=8db0e674-8040-47de-b9c9-6441d93c3561
+version=10.8.3.9
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.48/chinese_traditional-TW-20200424_095422/3330373537357c44454c7c4e554c4c/klmdminst.exe]
+LCID=1028
+extract_unsupported=2
+internal_version=1.0
+lang=zh-hant
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=b8ca64590d94337ceb8de79e229f27d05202c5ff6532884d3fbb33cb2ef49eac
+timestamp=2021-11-11 15:51:04
+type=2
+uid=d1e9fadc-cfb3-48aa-98ce-1aa44e2cfe68
+version=10.8.3.9
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.48/english-US-20200424_095422/3330373532357c44454c7c4e554c4c/klmdminst.exe]
+LCID=1033
+extract_unsupported=2
+internal_version=1.0
+lang=en
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=3fc3f1870e43a2846c0097c24ac66b69a0ac708eda40f7ac1e611a2f6ea7d964
+timestamp=2021-11-11 15:51:04
+type=2
+uid=62033097-8f3b-47d0-a6b2-75a8ee5761d4
+version=10.8.3.9
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.48/french-FR-20200424_095422/3330373534357c44454c7c4e554c4c/klmdminst.exe]
+LCID=1036
+extract_unsupported=2
+internal_version=1.0
+lang=fr
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/fr/ks10mob
+sha256=078a194aba9b5f2be09a7865cbd7027e95e5a6431b17787e40bab4cac6e1a060
+timestamp=2021-11-11 15:51:04
+type=2
+uid=b93a98ea-3277-414e-bdc1-53bf406849b1
+version=10.8.3.9
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.48/german-DE-20200424_095422/3330373534307c44454c7c4e554c4c/klmdminst.exe]
+LCID=1031
+extract_unsupported=2
+internal_version=1.0
+lang=de
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management für iOS
+readme=https://support.kaspersky.com/de/ks10mob
+sha256=07b2f3bc3847599d57ea309dad2fe9cafb9e9827e9a0289e1a2479a7a5464c41
+timestamp=2021-11-11 15:51:04
+type=2
+uid=2019a23f-481d-49ca-9479-eb085c2d6089
+version=10.8.3.9
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.48/italian-IT-20200424_095422/3330373536307c44454c7c4e554c4c/klmdminst.exe]
+LCID=1040
+extract_unsupported=2
+internal_version=1.0
+lang=it
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=43186a1e54d2620147aa1174a2bd01d3a932ea48f6a689bd7d1b54ed69bf04fb
+timestamp=2021-11-11 15:51:04
+type=2
+uid=72650ec5-f220-4792-8ad7-9d504b395d0a
+version=10.8.3.9
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.48/polish-PL-20200424_095422/3330373533357c44454c7c4e554c4c/klmdminst.exe]
+LCID=1045
+extract_unsupported=2
+internal_version=1.0
+lang=pl
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/pl/ks10mob
+sha256=4ff1dfc7ca825c90a2933bfd14256b802033ad8c9b4fd44b1262ae5bac799c6d
+timestamp=2021-11-11 15:51:04
+type=2
+uid=3d3098f6-f62c-4662-a34b-3e3c23a96397
+version=10.8.3.9
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.48/portuguese-BR-20200424_095422/3330373536357c44454c7c4e554c4c/klmdminst.exe]
+LCID=1046
+extract_unsupported=2
+internal_version=1.0
+lang=pt-br
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=ffce6d2a43553bde9ffd4f447347a9b4c830d7881dd5b565b50bb5b9bea94b75
+timestamp=2021-11-11 15:51:04
+type=2
+uid=9bb612fe-8ee1-4a4a-b7a4-d23c342830a0
+version=10.8.3.9
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.48/russian-RU-20200424_095422/3330373533307c44454c7c4e554c4c/klmdminst.exe]
+LCID=1049
+extract_unsupported=2
+internal_version=1.0
+lang=ru
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management для iOS
+readme=https://support.kaspersky.ru/ks10mob
+sha256=ef105a3e1df354ed64047fad798c8c175dbb0546baf4174bff75a569c77e04ad
+timestamp=2021-11-11 15:51:04
+type=2
+uid=a48a6e04-7cd4-495c-9710-e9c57e37f1ab
+version=10.8.3.9
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.48/spanish-ES-20200424_095422/3330373535307c44454c7c4e554c4c/klmdminst.exe]
+LCID=1034
+extract_unsupported=2
+internal_version=1.0
+lang=es
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management for iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=9638517d57bc4074572a8fe905aa0a3efb4008095472b98b30d934df2b85ee9d
+timestamp=2021-11-11 15:51:04
+type=2
+uid=74a2a81e-4112-4e74-9e76-43b54eb56ab9
+version=10.8.3.9
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/10.8.3.48/spanish-MX-20200424_095422/3330373535357c44454c7c4e554c4c/klmdminst.exe]
+LCID=2058
+extract_unsupported=2
+internal_version=1.0
+lang=es-mx
+platform=13
+product=KLUMDM_PRODUCT
+product_name=Kaspersky Device Management para iOS
+readme=https://support.kaspersky.com/ks10mob
+sha256=28b17394a5c8aefa3fb2428b06ca1efee50908145cdd59019cc659475cbbc302
+timestamp=2021-11-11 15:51:04
+type=2
+uid=c8189240-65fe-4a44-91ca-5d7097ff4e64
+version=10.8.3.9

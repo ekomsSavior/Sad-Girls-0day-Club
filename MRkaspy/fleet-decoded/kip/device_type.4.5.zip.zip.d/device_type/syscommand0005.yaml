@@ -1,0 +1,45 @@
+# Rules for MelsecQ, stack type 5
+
+device_type_detects:
+    - device_type_detect:
+        id: MelsecQ_PlcPause_SenderIsEngineering
+        device_type: 22
+        system_command: MelsecQSysCommand_PlcPause
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MelsecQ_PlcOpenFileUnknownOperation_SenderIsEngineering
+        device_type: 22
+        system_command: MelsecQSysCommand_PlcOpenFileUnknownOperation
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MelsecQ_PlcFileReadDataBlock_SenderIsEngineering
+        device_type: 22
+        system_command: MelsecQSysCommand_PlcFileReadDataBlock
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MelsecQ_PlcFileWriteDataBlock_SenderIsEngineering
+        device_type: 22
+        system_command: MelsecQSysCommand_PlcFileWriteDataBlock
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MelsecQ_PlcCloseFile_SenderIsEngineering
+        device_type: 22
+        system_command: MelsecQSysCommand_PlcCloseFile
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: MelsecQ_PlcFileDataModify_SenderIsEngineering
+        device_type: 22
+        system_command: MelsecQSysCommand_PlcFileDataModify
+        target: sender
+        confidence: 100
+

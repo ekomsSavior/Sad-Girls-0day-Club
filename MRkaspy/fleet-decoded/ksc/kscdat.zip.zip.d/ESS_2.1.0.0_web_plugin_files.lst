@@ -1,0 +1,314 @@
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.2.0.200/english-0.1.0/3635313639367c44454c7c4e554c4c/archive.zip]
+LCID=1033
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=en
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.2
+readme=https://support.kaspersky.com/KESS/3.2/en-US/147896.htm
+sha256=a5e918c45727ccc6aff329d72e236d8807374f6c550bae62b40ce41766b2157c
+timestamp=2022-11-15 23:58:50
+type=16
+uid=430d5876-f0ed-404a-b91b-c2c91731759c
+version=3.2.0.200
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.2.0.200/german-0.1.0/3635313731367c44454c7c4e554c4c/archive.zip]
+LCID=1031
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=de
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.2
+readme=https://support.kaspersky.com/KESS/3.2/de-DE/147896.htm
+sha256=a5e918c45727ccc6aff329d72e236d8807374f6c550bae62b40ce41766b2157c
+timestamp=2022-11-15 23:58:50
+type=16
+uid=39dc9c49-e5e2-4c07-ae64-d30dcf179b44
+version=3.2.0.200
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.2.0.200/russian-0.1.0/3635313730367c44454c7c4e554c4c/archive.zip]
+LCID=1049
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=ru
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.2
+readme=https://support.kaspersky.com/KESS/3.2/ru-RU/147896.htm
+sha256=a5e918c45727ccc6aff329d72e236d8807374f6c550bae62b40ce41766b2157c
+timestamp=2022-11-15 23:58:50
+type=16
+uid=c6693c24-a439-4955-9553-32a86bf71b42
+version=3.2.0.200
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.3.0.87/chinese_simplified-0.1.0/3831343932327c44454c7c4e554c4c/archive.zip]
+LCID=2052
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=zh-hans
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.3 for Windows
+readme=https://support.kaspersky.com/KESS/3.3/zh-Hans/147896.htm
+sha256=ea0591c675ddcfa3d835c5089842a69eaa5a33766a449170ebbb3a1ddf07fe58
+timestamp=2024-03-20 13:54:20
+type=16
+uid=bb1c2f89-d5c1-5e54-80bb-98ac57ecbbf7
+version=3.3.0.87
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.3.0.87/chinese_traditional-0.1.0/3831343839337c44454c7c4e554c4c/archive.zip]
+LCID=1028
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=zh-hant
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.3 for Windows
+readme=https://support.kaspersky.com/KESS/3.3/zh-Hant/147896.htm
+sha256=ea0591c675ddcfa3d835c5089842a69eaa5a33766a449170ebbb3a1ddf07fe58
+timestamp=2024-03-20 13:54:20
+type=16
+uid=d50c15e2-5177-5534-abdc-69e0a2f21154
+version=3.3.0.87
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.3.0.87/english-0.1.0/3739303631347c44454c7c4e554c4c/archive.zip]
+LCID=1033
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=en
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.3 for Windows
+readme=https://support.kaspersky.com/KESS/3.3/en-US/147896.htm
+sha256=a92476c440c6bfba7bc44cf95c55ceafdcfc24a0c92b300e338948644c529fbe
+timestamp=2023-12-13 13:00:01
+type=16
+uid=2183fbab-e0be-55a7-97bb-95125a0b7572
+version=3.3.0.87
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.3.0.87/french-0.1.0/3831343931327c44454c7c4e554c4c/archive.zip]
+LCID=1036
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=fr
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.3 for Windows
+readme=https://support.kaspersky.com/KESS/3.3/fr-FR/147896.htm
+sha256=ea0591c675ddcfa3d835c5089842a69eaa5a33766a449170ebbb3a1ddf07fe58
+timestamp=2024-03-20 13:54:20
+type=16
+uid=639378fc-ab7d-5e36-8bb2-6a3583294c2a
+version=3.3.0.87
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.3.0.87/german-0.1.0/3739303630337c44454c7c4e554c4c/archive.zip]
+LCID=1031
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=de
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.3 für Windows
+readme=https://support.kaspersky.com/KESS/3.3/de-DE/147896.htm
+sha256=a92476c440c6bfba7bc44cf95c55ceafdcfc24a0c92b300e338948644c529fbe
+timestamp=2023-12-13 13:00:01
+type=16
+uid=354ec6e4-cbc8-5f93-a1cf-f2b5ebadab16
+version=3.3.0.87
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.3.0.87/japanese-0.1.0/3831343933327c44454c7c4e554c4c/archive.zip]
+LCID=1041
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=ja
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.3 for Windows
+readme=https://support.kaspersky.com/KESS/3.3/ja-JP/147896.htm
+sha256=ea0591c675ddcfa3d835c5089842a69eaa5a33766a449170ebbb3a1ddf07fe58
+timestamp=2024-03-20 13:54:20
+type=16
+uid=f542143c-c4d7-54f9-9ff4-9937c13cd7d0
+version=3.3.0.87
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.3.0.87/portuguese-0.1.0/3831343934337c44454c7c4e554c4c/archive.zip]
+LCID=1046
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=pt-br
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.3 for Windows
+readme=https://support.kaspersky.com/KESS/3.3/pt-BR/147896.htm
+sha256=ea0591c675ddcfa3d835c5089842a69eaa5a33766a449170ebbb3a1ddf07fe58
+timestamp=2024-03-20 13:54:20
+type=16
+uid=fc80ff5d-ae87-5fd2-b1f5-781e4f85ae2a
+version=3.3.0.87
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.3.0.87/russian-0.1.0/3739303632347c44454c7c4e554c4c/archive.zip]
+LCID=1049
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=ru
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.3 для Windows
+readme=https://support.kaspersky.com/KESS/3.3/ru-RU/147896.htm
+sha256=a92476c440c6bfba7bc44cf95c55ceafdcfc24a0c92b300e338948644c529fbe
+timestamp=2023-12-13 13:00:01
+type=16
+uid=c500d01d-ec32-50c8-9703-7d791366720f
+version=3.3.0.87
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.3.0.87/spanish-0.1.0/3831343930327c44454c7c4e554c4c/archive.zip]
+LCID=2058
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=es-mx
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.3 para Windows
+readme=https://support.kaspersky.com/KESS/3.3/es-MX/147896.htm
+sha256=ea0591c675ddcfa3d835c5089842a69eaa5a33766a449170ebbb3a1ddf07fe58
+timestamp=2024-03-20 13:54:20
+type=16
+uid=6ff070e3-53cc-548b-b1b8-a9db49b79721
+version=3.3.0.87
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.4.0.36/chinese_simplified-0.1.0/3937353337317c44454c7c4e554c4c/archive.zip]
+LCID=2052
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=zh-hans
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.4 for Windows
+readme=https://support.kaspersky.com/KESS/3.4/zh-Hans/147896.htm
+sha256=caa2e9c45ae8c3c31d13f883e8859958d250fab1b054632a11c2b1311381fe6e
+timestamp=2025-04-14 23:11:54
+type=16
+uid=548a088a-92b6-59b0-8a02-b28ae56e858d
+version=3.4.0.36
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.4.0.36/chinese_traditional-0.1.0/3937353337367c44454c7c4e554c4c/archive.zip]
+LCID=1028
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=zh-hant
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.4 for Windows
+readme=https://support.kaspersky.com/KESS/3.4/zh-Hant/147896.htm
+sha256=caa2e9c45ae8c3c31d13f883e8859958d250fab1b054632a11c2b1311381fe6e
+timestamp=2025-04-14 23:11:54
+type=16
+uid=d802ba82-5803-5774-b892-dae1d1bc0195
+version=3.4.0.36
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.4.0.36/english-0.1.0/3933393734377c44454c7c4e554c4c/archive.zip]
+LCID=1033
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=en
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.4 for Windows
+readme=https://support.kaspersky.com/KESS/3.4/en-US/147896.htm
+sha256=f8063478e9a8ae34cb3e4a642f0d228b5804d8df515f35249966c52fa456996a
+timestamp=2024-12-04 11:36:19
+type=16
+uid=4fbf3269-c14c-521b-a51b-1be2b26e4373
+version=3.4.0.36
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.4.0.36/french-0.1.0/3937353337327c44454c7c4e554c4c/archive.zip]
+LCID=1036
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=fr
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.4 for Windows
+readme=https://support.kaspersky.com/KESS/3.4/fr-FR/147896.htm
+sha256=caa2e9c45ae8c3c31d13f883e8859958d250fab1b054632a11c2b1311381fe6e
+timestamp=2025-04-14 23:11:54
+type=16
+uid=e473993a-4c78-54d1-a279-2efb1bfee801
+version=3.4.0.36
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.4.0.36/german-0.1.0/3933393732357c44454c7c4e554c4c/archive.zip]
+LCID=1031
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=de
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.4 für Windows
+readme=https://support.kaspersky.com/KESS/3.4/de-DE/147896.htm
+sha256=f8063478e9a8ae34cb3e4a642f0d228b5804d8df515f35249966c52fa456996a
+timestamp=2024-12-04 11:36:19
+type=16
+uid=e6d43259-ca53-5157-b6e1-82f1ddbd8517
+version=3.4.0.36
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.4.0.36/japanese-0.1.0/3937353337357c44454c7c4e554c4c/archive.zip]
+LCID=1041
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=ja
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.4 for Windows コンソール
+readme=https://support.kaspersky.com/KESS/3.4/ja-JP/147896.htm
+sha256=caa2e9c45ae8c3c31d13f883e8859958d250fab1b054632a11c2b1311381fe6e
+timestamp=2025-04-14 23:11:54
+type=16
+uid=b46fa427-cecb-5fe5-98ca-68299b1c1a4d
+version=3.4.0.36
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.4.0.36/portuguese-0.1.0/3937353337337c44454c7c4e554c4c/archive.zip]
+LCID=1046
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=pt-br
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.4 for Windows
+readme=https://support.kaspersky.com/KESS/3.4/pt-BR/147896.htm
+sha256=caa2e9c45ae8c3c31d13f883e8859958d250fab1b054632a11c2b1311381fe6e
+timestamp=2025-04-14 23:11:54
+type=16
+uid=ab571ce5-94bc-5ee1-a9a0-1795c33f2d15
+version=3.4.0.36
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.4.0.36/russian-0.1.0/3933393733367c44454c7c4e554c4c/archive.zip]
+LCID=1049
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=ru
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.4 для Windows
+readme=https://support.kaspersky.com/KESS/3.4/ru-RU/147896.htm
+sha256=f8063478e9a8ae34cb3e4a642f0d228b5804d8df515f35249966c52fa456996a
+timestamp=2024-12-04 11:36:19
+type=16
+uid=436311c4-a58a-5512-b7c8-611fa40c00ed
+version=3.4.0.36
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/3.4.0.36/spanish-0.1.0/3937353337347c44454c7c4e554c4c/archive.zip]
+LCID=2058
+extract_unsupported=2
+internal_version=2.1.0.0
+lang=es-mx
+platform=2
+product=ESS
+product_name=Kaspersky Embedded Systems Security 3.4 para Windows
+readme=https://support.kaspersky.com/KESS/3.4/es-MX/147896.htm
+sha256=caa2e9c45ae8c3c31d13f883e8859958d250fab1b054632a11c2b1311381fe6e
+timestamp=2025-04-14 23:11:54
+type=16
+uid=7adc1e5f-771f-5951-a830-163088117f5e
+version=3.4.0.36

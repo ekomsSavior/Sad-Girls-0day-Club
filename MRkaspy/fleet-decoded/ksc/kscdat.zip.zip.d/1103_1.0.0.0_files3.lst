@@ -1,0 +1,284 @@
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/chinese_simplified-INT-31399820-zh-Hans/3f59abcd4dac43589c0204ec50b36c4c/klnagent-all-16.3.0.1207-glibc2.5-all-zh-Hans.tar.gz]
+LCID=2052
+bitmode=0
+compatibility_suffix=glibc2.5
+extract_unsupported=3
+internal_version=1.0.0.0
+is_universal=1
+kscmode=4
+lang=zh-hans
+platform=6
+product=1103
+product_name=Kaspersky Network Agent for Linux Legacy (简体中文)
+readme=https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/chinese_simplified-INT-31399820-zh-Hans/b33b47a2635a4516a6dbdac410b4b89a/release_notes_KSC_Linux_16.3_ZH-HANS.txt
+sha256=5ad97950c0dd6904221855362b5bbf84a8c9afe62839290f75826bab11a84982
+timestamp=2026-07-24 18:01:08
+type=1
+uid=3f59abcd-4dac-4358-9c02-04ec50b36c4c
+version=16.3.0.1207
+
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/chinese_traditional-INT-31399834-zh-Hant/160ba49756ee498c816768f5385d2a2a/klnagent-all-16.3.0.1207-glibc2.5-all-zh-Hant.tar.gz]
+LCID=1028
+bitmode=0
+compatibility_suffix=glibc2.5
+extract_unsupported=3
+internal_version=1.0.0.0
+is_universal=1
+kscmode=4
+lang=zh-hant
+platform=6
+product=1103
+product_name=Kaspersky Network Agent for Linux Legacy (繁體中文)
+readme=https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/chinese_traditional-INT-31399834-zh-Hant/20b648afc13f41cbb523aa959ed323ce/release_notes_KSC_Linux_16.3_ZH-HANT.txt
+sha256=c1fb149d63c804e4eb1d9a54d6ccd86b79841c7157e932e0b91e5069221b5e45
+timestamp=2026-07-24 18:01:08
+type=1
+uid=160ba497-56ee-498c-8167-68f5385d2a2a
+version=16.3.0.1207
+
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/english-INT-16301207-en/291f0cf1787c492d95d0d795f39adf5b/klnagent-all-16.3.0.1207-glibc2.5-all-en.tar.gz]
+LCID=1033
+bitmode=0
+compatibility_suffix=glibc2.5
+extract_unsupported=3
+internal_version=1.0.0.0
+is_universal=1
+kscmode=4
+lang=en
+platform=6
+product=1103
+product_name=Kaspersky Network Agent for Linux Legacy (English)
+readme=https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/english-INT-16301207-en/c00b021fe87840c785ab902b01e42260/release_notes_KSC_Linux_16.3_EN.txt
+sha256=60a95f81412fbeff479d84f59d4a082adf501f3348e88103727ad4fad33bb72c
+timestamp=2026-07-24 18:01:08
+type=1
+uid=291f0cf1-787c-492d-95d0-d795f39adf5b
+version=16.3.0.1207
+
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/french-INT-31399825-fr/e65666c44ed2437ca6cf39016ba9db16/klnagent-all-16.3.0.1207-glibc2.5-all-fr.tar.gz]
+LCID=1036
+bitmode=0
+compatibility_suffix=glibc2.5
+extract_unsupported=3
+internal_version=1.0.0.0
+is_universal=1
+kscmode=4
+lang=fr
+platform=6
+product=1103
+product_name=Kaspersky Network Agent for Linux Legacy (Français (France))
+readme=https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/french-INT-31399825-fr/e8abb993419c4badab6d63c511ad93e4/release_notes_KSC_Linux_16.3_DE.txt
+sha256=5cad1c4bf5668097c08e5f8236fe18700f22e5d58d16d48ab4c33629deee9a87
+timestamp=2026-07-24 18:01:08
+type=1
+uid=e65666c4-4ed2-437c-a6cf-39016ba9db16
+version=16.3.0.1207
+
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/german-INT-31399828-de/2d3f5352e2a84947b10b9d32ffd98702/klnagent-all-16.3.0.1207-glibc2.5-all-de.tar.gz]
+LCID=1031
+bitmode=0
+compatibility_suffix=glibc2.5
+extract_unsupported=3
+internal_version=1.0.0.0
+is_universal=1
+kscmode=4
+lang=de
+platform=6
+product=1103
+product_name=Kaspersky Network Agent for Linux Legacy (Deutsch)
+readme=https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/german-INT-31399828-de/7a36d82b59744317924ac57a95b460a3/release_notes_KSC_Linux_16.3_DE.txt
+sha256=dbdaae280eddbfb55d6d5255e4ad3b79cf5d99a1da314c6f45bf3ba37d3d6064
+timestamp=2026-07-24 18:01:08
+type=1
+uid=2d3f5352-e2a8-4947-b10b-9d32ffd98702
+version=16.3.0.1207
+
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/italian-INT-31399841-it/0f5a95d1055048d8b3911e6f1ccc2457/klnagent-all-16.3.0.1207-glibc2.5-all-it.tar.gz]
+LCID=1040
+bitmode=0
+compatibility_suffix=glibc2.5
+extract_unsupported=3
+internal_version=1.0.0.0
+is_universal=1
+kscmode=4
+lang=it
+platform=6
+product=1103
+product_name=Kaspersky Network Agent for Linux Legacy (Italiano)
+readme=https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/italian-INT-31399841-it/7033ef36074c42d09687d7d58216ff7f/release_notes_KSC_Linux_16.3_IT.txt
+sha256=e87dc85d0879aaafbc76338344d5129fbffbc95e48f3febe17dde0e15d403a98
+timestamp=2026-07-24 18:01:08
+type=1
+uid=0f5a95d1-0550-48d8-b391-1e6f1ccc2457
+version=16.3.0.1207
+
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/japanese-INT-31666419-ja/f983d5a4bece4811a611762797a09a65/klnagent-all-16.3.0.1207-glibc2.5-all-ja.tar.gz]
+LCID=1041
+bitmode=0
+compatibility_suffix=glibc2.5
+extract_unsupported=3
+internal_version=1.0.0.0
+is_universal=1
+kscmode=4
+lang=ja
+platform=6
+product=1103
+product_name=Kaspersky Network Agent for Linux Legacy (日本語)
+readme=https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/japanese-INT-31666419-ja/639f72f4647e49f9ac44ddcf74244822/release_notes_KSC_Linux_16.3_JA.txt
+sha256=d25b8ac066e06f77ff3438adf43d8dcf330f1bd886ea1ea6c351ebac84a6d0cb
+timestamp=2026-08-12 14:49:41
+type=1
+uid=f983d5a4-bece-4811-a611-762797a09a65
+version=16.3.0.1207
+
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/kazakh-INT-31666826-kk/270f7eac7a024fa8be6785cf67181a47/klnagent-all-16.3.0.1207-glibc2.5-all-kk.tar.gz]
+LCID=1087
+bitmode=0
+compatibility_suffix=glibc2.5
+extract_unsupported=3
+internal_version=1.0.0.0
+is_universal=1
+kscmode=4
+lang=kk
+platform=6
+product=1103
+product_name=Kaspersky Network Agent for Linux Legacy (Қазақ)
+readme=https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/kazakh-INT-31666826-kk/bb42d32711e7437e843679c3f6ee8ba1/release_notes_KSC_Linux_16.3_KK.txt
+sha256=0b39ccad96ff0206fe1aadf3ac8d1ce75259a70685e0b35eb5fdc8691b7a41ad
+timestamp=2026-08-12 14:49:41
+type=1
+uid=270f7eac-7a02-4fa8-be67-85cf67181a47
+version=16.3.0.1207
+
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/korean-INT-31666867-ko/1d5a1238c1154d2894d8c0f63ecc0ee3/klnagent-all-16.3.0.1207-glibc2.5-all-ko.tar.gz]
+LCID=1042
+bitmode=0
+compatibility_suffix=glibc2.5
+extract_unsupported=3
+internal_version=1.0.0.0
+is_universal=1
+kscmode=4
+lang=ko
+platform=6
+product=1103
+product_name=Kaspersky Network Agent for Linux Legacy (한국어)
+readme=https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/korean-INT-31666867-ko/9eaaec8d9862442483e5d6361f2f6097/release_notes_KSC_Linux_16.3_KO.txt
+sha256=fa8403b07eabab7f9ea5a205ea61ebb38c2a689ab86bde6020de66a9cdc9a35f
+timestamp=2026-08-12 14:49:41
+type=1
+uid=1d5a1238-c115-4d28-94d8-c0f63ecc0ee3
+version=16.3.0.1207
+
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/polish-INT-31666590-pl/537d12e5206843379494d7c7439e56e0/klnagent-all-16.3.0.1207-glibc2.5-all-pl.tar.gz]
+LCID=1045
+bitmode=0
+compatibility_suffix=glibc2.5
+extract_unsupported=3
+internal_version=1.0.0.0
+is_universal=1
+kscmode=4
+lang=pl
+platform=6
+product=1103
+product_name=Kaspersky Network Agent for Linux Legacy (Polski)
+readme=https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/polish-INT-31666590-pl/1dfec3c2410e433b896e8b94a661f4ff/release_notes_KSC_Linux_16.3_PL.txt
+sha256=fac7e3a5ebe4f484c28b1bdaa35a00209f9f799335a52764494f5932a3ad8bd2
+timestamp=2026-08-12 14:49:41
+type=1
+uid=537d12e5-2068-4337-9494-d7c7439e56e0
+version=16.3.0.1207
+
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/portuguese-BR-31399840-pt-BR/0ee33cce15e84c839aeb72c6a541593e/klnagent-all-16.3.0.1207-glibc2.5-all-pt-BR.tar.gz]
+LCID=1046
+bitmode=0
+compatibility_suffix=glibc2.5
+extract_unsupported=3
+internal_version=1.0.0.0
+is_universal=1
+kscmode=4
+lang=pt-br
+platform=6
+product=1103
+product_name=Kaspersky Network Agent for Linux Legacy (Português (Brasil))
+readme=https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/portuguese-BR-31399840-pt-BR/fde752c0765d42beba497e217e5be328/release_notes_KSC_Linux_16.3_PT-BR.txt
+sha256=af59adb1df6eca095d550505c0ebcee864125005b2b9b51e007b662d59c8090e
+timestamp=2026-07-24 18:01:08
+type=1
+uid=0ee33cce-15e8-4c83-9aeb-72c6a541593e
+version=16.3.0.1207
+
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/russian-INT-31399824-ru/9e1e857e530d4d3db2ea28b4707da70b/klnagent-all-16.3.0.1207-glibc2.5-all-ru.tar.gz]
+LCID=1049
+bitmode=0
+compatibility_suffix=glibc2.5
+extract_unsupported=3
+internal_version=1.0.0.0
+is_universal=1
+kscmode=4
+lang=ru
+platform=6
+product=1103
+product_name=Kaspersky Network Agent for Linux Legacy (Русский)
+readme=https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/russian-INT-31399824-ru/fe3aecc5b4cd47ed84ddb77d1280ae13/release_notes_KSC_Linux_16.3_RU.txt
+sha256=51e04c35b664d4157298346f1208893a07f684f2b5af25dbaf054ba59f580620
+timestamp=2026-07-24 18:01:08
+type=1
+uid=9e1e857e-530d-4d3d-b2ea-28b4707da70b
+version=16.3.0.1207
+
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/spanish-INT-31399854-es/e82d3450681b4ccf8345a3d696acb0d6/klnagent-all-16.3.0.1207-glibc2.5-all-es.tar.gz]
+LCID=1034
+bitmode=0
+compatibility_suffix=glibc2.5
+extract_unsupported=3
+internal_version=1.0.0.0
+is_universal=1
+kscmode=4
+lang=es
+platform=6
+product=1103
+product_name=Kaspersky Network Agent for Linux Legacy (Español (España))
+readme=https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/spanish-INT-31399854-es/c162421a88e642a8a56e5246f6416c26/release_notes_KSC_Linux_16.3_ES.txt
+sha256=f3f4684e7726e31b9205fb33eb72057530087d6e367ff4ef5afa78f56e2d1fc7
+timestamp=2026-07-24 18:01:08
+type=1
+uid=e82d3450-681b-4ccf-8345-a3d696acb0d6
+version=16.3.0.1207
+
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/spanish-MX-31399866-es-MX/f09c4bf09dc04481a2922bdbdb29a9c1/klnagent-all-16.3.0.1207-glibc2.5-all-es-MX.tar.gz]
+LCID=2058
+bitmode=0
+compatibility_suffix=glibc2.5
+extract_unsupported=3
+internal_version=1.0.0.0
+is_universal=1
+kscmode=4
+lang=es-mx
+platform=6
+product=1103
+product_name=Kaspersky Network Agent for Linux Legacy (Español (Mexico))
+readme=https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/spanish-MX-31399866-es-MX/2833fbe0eb70437ab68ec26379327b49/release_notes_KSC_Linux_16.3_ES-MX.txt
+sha256=61b16cb2fe3e71878602e9b2337317050ebd97fb423e272816f6e488c0b92858
+timestamp=2026-07-24 18:01:08
+type=1
+uid=f09c4bf0-9dc0-4481-a292-2bdbdb29a9c1
+version=16.3.0.1207
+
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/turkish-INT-31666561-tr/3a4e9aa2fe1f41feac53bfd809ff475a/klnagent-all-16.3.0.1207-glibc2.5-all-tr.tar.gz]
+LCID=1055
+bitmode=0
+compatibility_suffix=glibc2.5
+extract_unsupported=3
+internal_version=1.0.0.0
+is_universal=1
+kscmode=4
+lang=tr
+platform=6
+product=1103
+product_name=Kaspersky Network Agent for Linux Legacy (Türkçe)
+readme=https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.3.0.1207/turkish-INT-31666561-tr/fb2170a778104573868a8653fcd35919/release_notes_KSC_Linux_16.3_TR.txt
+sha256=115aa6070581bb9f1b7f0fb4aadbab7a010eb0841b57ccb105a3c56bc0bc2836
+timestamp=2026-08-12 14:49:41
+type=1
+uid=3a4e9aa2-fe1f-41fe-ac53-bfd809ff475a
+version=16.3.0.1207

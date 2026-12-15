@@ -1,0 +1,18 @@
+[https://products.s.kaspersky-labs.com/special/KESSL/3.3.0.67/multilanguage-3.3.0.67/3734363638307c44454c7c4e554c4c/kess_linux_3_3_local_3.3.0.43.zip]
+LCID=1033,1049
+extract_unsupported=2
+internal_version=3.3.0.0
+lang=en,ru
+platform=6
+product=kess_linux
+product_name=Kaspersky Embedded Systems Security 3.3.0 for Linux
+product_name_1033=Kaspersky Embedded Systems Security 3.3.0 for Linux
+product_name_1049=Kaspersky Embedded Systems Security 3.3.0 for Linux
+readme=https://products.s.kaspersky-labs.com/special/KESSL/3.3.0.147/english-20240709_195653/3837353734387c44454c7c4e554c4c/release_notes_KESS_3.3_en.txt
+readme_1033=https://products.s.kaspersky-labs.com/special/KESSL/3.3.0.147/english-20240709_195653/3837353734387c44454c7c4e554c4c/release_notes_KESS_3.3_en.txt
+readme_1049=https://products.s.kaspersky-labs.com/special/KESSL/3.3.0.147/russian-20240709_195653/3837353735307c44454c7c4e554c4c/release_notes_KESS_3.3_ru.txt
+sha256=6d5f58a24655aa45ec23fa6f70ae676eb7ef51f4d73c0aa2fb025d475883369e
+timestamp=2026-03-10 15:10:24
+type=16
+uid=12f9f940-89ae-447b-8979-fd051e4b92ab
+version=3.3.0.43

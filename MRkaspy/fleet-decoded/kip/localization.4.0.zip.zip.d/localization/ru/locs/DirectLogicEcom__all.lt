@@ -1,0 +1,63 @@
+addr_lab_ip = 'IP-адрес'
+addr_descr_ip = 'IP-адрес контроллера'
+addr_lab_port = 'UDP-порт'
+addr_descr_port = 'UDP-порт сетевого сервиса'
+
+st_ValueType_Bool = 'bool'
+st_ValueType_Int8 = 'int8'
+st_ValueType_Uint8 = 'unsigned int8'
+st_ValueType_Int16 = 'int16'
+st_ValueType_Uint16 = 'unsigned int16'
+st_ValueType_Int32 = 'int32'
+st_ValueType_Uint32 = 'unsigned int32'
+st_ValueType_Float = 'float'
+
+tag_val_datatype_Bool = 'bool'
+tag_val_datatype_Int8 = 'int8'
+tag_val_datatype_Uint8 = 'unsigned int8'
+tag_val_datatype_Int16 = 'int16'
+tag_val_datatype_Uint16 = 'unsigned int16'
+tag_val_datatype_Int32 = 'int32'
+tag_val_datatype_Uint32 = 'unsigned int32'
+tag_val_datatype_Float = 'float'
+
+tag_val_area_GX = 'GX'
+tag_val_area_X = 'X'
+tag_val_area_SP = 'SP'
+tag_val_area_GY = 'GY'
+tag_val_area_Y = 'Y'
+tag_val_area_C = 'C'
+tag_val_area_S = 'S'
+tag_val_area_T = 'T'
+tag_val_area_CT = 'CT'
+tag_val_area_V = 'V'
+tag_val_area_L = 'L'
+tag_val_area_Z = 'Z'
+
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+col_dev_address = $ip + ':' + $port
+col_tag_address = $area + ':' + $address
+col_tag_type = $type
+col_tag_value = $value
+
+col_tag_values_Bool = $value + ' ' + $type
+col_tag_values_Int8 = $value + ' ' + $type
+col_tag_values_Uint8 = $value + ' ' + $type
+col_tag_values_Int16 = $value + ' ' + $type
+col_tag_values_Uint16 = $value + ' ' + $type
+col_tag_values_Int32 = $value + ' ' + $type
+col_tag_values_Uint32 = $value + ' ' + $type
+col_tag_values_Float = $value + ' ' + $type
+
+tag_lab_datatype = 'Тип данных'
+tag_descr_datatype = 'Тип данных значения тега'
+tag_lab_area = 'Область памяти'
+tag_descr_area = 'Область памяти тега'
+tag_lab_address = 'Адрес'
+tag_descr_address = 'Адрес тега'
+tag_lab_bitoffset = 'Номер бита'
+tag_descr_bitoffset = 'Номер бита для двоичного тега'

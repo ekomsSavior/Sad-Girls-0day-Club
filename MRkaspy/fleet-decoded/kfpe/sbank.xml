@@ -1,0 +1,3080 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sbank_base version="124">
+  
+  <filters_v3>
+    <!-- Особые элементы исключения.
+			 Тут размещаем ресурсы, с которыми мы заведомо не можем корректно работать.
+		-->
+    <excludes>
+      <!--Yandex-money embeddable form. No need to open safe browser for it-->
+      <item>money.yandex.ru/embed/</item>
+      <item>yoomoney.ru/embed/</item>
+      <!--TF1890701: Embeddable widget on yandex main page -->
+      <item>money.yandex.ru/get/widget/*</item>
+      <item>yoomoney.ru/get/widget/*</item>
+      <!--TF2077689: SB: Frame: Html stub in frame at khazin.ru -->
+      <item>money.yandex.ru/quickpay/shop-widget*</item>
+      <item>yoomoney.ru/quickpay/shop-widget*</item>
+      <!--TF2115541: Oauth form contains only pin-code entering form designed for embedding into other web-sites. Opening it in safe browser seem to be pointless-->
+      <!--Requests sent to this url are also non-idempotent.-->
+      <item>money.yandex.ru/oauth*</item>
+      <item>yookassa.ru/oauth*</item>
+      <!--TF3252602: Yandex ajax services used for scripts -->
+      <item>money.yandex.ru/ajax*</item>
+      <item>yoomoney.ru/ajax*</item>
+      <!--TF 5177038, 5254387: non-idempotent requests-->
+      <item>yoomoney.ru/checkout*</item>
+      <item>s*.partner.yoomoney.ru/fp/*</item>
+      <!--TF7523042: Yandex payment API is broken by our product -->
+      <item>https://paymentcard.yoomoney.ru/webservice/storecard/api*</item>
+
+      <!-- Paypal statistics urls-->
+      <item>c.paypal.com</item>
+      <item>*.stats.paypal.com</item>
+
+      <!-- TF1091303: amazon internal prefetch urls. Loaded into invisible frame 
+			Example: <iframe name="checkoutPrefetch;" src="https://www.amazon.de/gp/buy/prefetch/pipeline-assets.html" style="width: 0px; height: 0px; display: none; position: absolute;"> -->
+      <item>*.amazon.*/gp/buy/prefetch/*</item>
+
+      <!-- TF1101616: wirecard internal processing url. It is used for internal POST requests made by script.-->
+      <!-- Capital letter S is replaces with asterisk because UrlExcludes did not process capital letters in urls correctly before 16.0.0 -->
+      <item>checkout.wirecard.com/seamless/data*torage/store</item>
+
+      <!-- TF1302140, 1847611: taobao login form is displayed inside small frame -->
+      <item>https://login.taobao.com/*style=wbfast*</item>
+      <item>https://login.taobao.com/*style=miniall*</item>
+      <item>https://login.taobao.com/*redirectURL=*</item>
+
+      <!-- TF1591696: this url contains payment selection frame for injection into web-sites. It is shown before entering credit card info-->
+      <item>https://www.paypal.com/paymentwall/payment-selection</item>
+
+      <!-- TF5770797: this url contains payment selection frame for injection into web-sites. It interacts with main page so our html stub breaks scenario -->
+      <item>https://www.paypal.com/smart</item>
+      <!-- Also exclude analytics urls -->
+      <item>https://www.paypalobjects.com/muse/analytics</item>
+
+      <!-- TF1591696: Hidden internal frame in ecomm.sella.it-->
+      <item>https://ecomm.sella.it/*/hiddenIframe.aspx</item>
+
+      <!-- stripe.com resource urls that are injected into other websites via invisible frames. Example:  https://secure.karelia.com/buy_now/ -->
+      <item>https://js.stripe.com</item>
+      <item>https://api.stripe.com</item>
+      <!-- stripe.com websites that are incapable of running outside of special frame. examples: shodan.io, mozio.com -->
+      <item>https://checkout.stripe.com</item>
+
+      <!-- TF5159264: similar as above with m.stripe.network on different sites -->
+      <item>https://m.stripe.network</item>
+
+      <!--  TF2587903: payzen has similar to stripe.com solution. They inject invisible urls into webpages. -->
+      <!-- iframe url is: https://secure.payzen.eu/static/js/krypton-client/V3.1/checkout/checkout.html?assets=9520#%7B%22awareId%22%3A%22aware1%22%2C%22wsApi%22%3A%22V3.1%22%2C%22parentDomain%22%3A%22https%3A%2F%2Fedge.purebilling.io%22%7D-->
+      <!-- Demo integration: https://edge.purebilling.io/minimalEmbeddedForm.kps.php -->
+      <!-- This system requires tight integration of child frames with parents. So exclude it entirely-->
+      <item recursive="1">https://secure.payzen.eu</item>
+      <item recursive="1">https://secure.lyra.com</item>
+      <item recursive="1">https://demo.payzen.eu</item>
+      <item recursive="1">https://secure.payzen.lat</item>
+      <item recursive="1">https://secure.payzen.com.br</item>
+      <item recursive="1">https://secure.payzen.co.in</item>
+      <item recursive="1">https://secure.payzen.co.id</item>
+
+      <!-- TF 2587903: 3dsecure of redsys-->
+      <item recursive="1">https://sas.redsys.es</item>
+
+      <!-- TF 4560661: add recursive exclude for redsys -->
+      <item recursive="1">https://sas.redsys.es/*</item>
+      <item root_problem="exact recursive exclude" recursive="1">https://www.bankinter.com/www/*/cgi/ebk*</item>
+
+      <!-- TF 4560661: add more recursive exclude for payzen -->
+      <item recursive="1">https://api.payzen.eu</item>
+      <item recursive="1">https://static.payzen.eu</item>
+      <item recursive="1">https://api.payzen.lat</item>
+      <item recursive="1">https://static.payzen.lat</item>
+      <item recursive="1">https://api.payzen.com.br</item>
+      <item recursive="1">https://api.payzen.co.in</item>
+      <item recursive="1">https://api.lyra.com</item>
+      <item recursive="1">https://api.in.lyra.com</item>
+      <item recursive="1">https://payment.systempay.fr</item>
+      <item recursive="1">https://api.systempay.fr</item>
+      <item recursive="1">https://secure.osb.pf</item>
+      <item recursive="1">https://api.secure.osb.pf</item>
+      <item recursive="1">https://dgfip.payzen.eu</item>
+      <item recursive="1">https://sogecommerce.societegenerale.eu</item>
+      <item recursive="1">https://api-sogecommerce.societegenerale.eu</item>
+      <item recursive="1">https://e-paiement-securite-bici.com</item>
+      <item recursive="1">https://ecomm.firstdatacorp.com.br</item>
+      <item recursive="1">https://api.scelliuspaiement.labanquepostale.fr</item>
+      <item recursive="1">https://secure.scelliuspaiement.labanquepostale.fr</item>
+      <item recursive="1">https://api.payty.com</item>
+      <item recursive="1">https://secure.payty.com</item>
+      <item recursive="1">https://paiement2.secure.lcl.fr</item>
+
+      <!-- TF1558441: Multiple instances of frame is inserted into other web-sites. They are managed from the web-site container. -->
+      <item>https://checkout.wirecard.com</item>
+      <item>https://api.wirecard.com</item>
+      <item>https://api-test.wirecard.com</item>
+      
+      <!-- TF3834529: Wirecard asked to add these urls to excludes. They are related to embeddable payment API. -->
+      <item>https://*.wirecard.com/api*</item>
+      <item>https://*.wirecard.com/seamless*</item>
+
+      <!-- TF2315451: World Pay asked to add these urls to excludes. They are related to embeddable payment API. -->
+      <item>https://payments.worldpay.com</item>
+      <item>https://test.worldpay.com</item>
+      <item>https://cdn.worldpay.com</item>
+      <item>https://cdn-test.worldpay.com</item>
+
+      <!-- TF8605396: Exclude more World Pay urls (see above) -->
+      <item>https://xiecomm.worldpay.com</item>
+
+      <!-- TF1599960: GET request that cannot be retried is sent to this url: -->
+      <!-- the request contains session ids and the response contains cookie data that SHOULD be processed by the client. The initial request is invalid after it has been processed by server -->
+      <item>https://cashier*.alipay.com/login/trust_login.do*</item>
+      <!-- TF2217089:SUPPORT: Blank page in Protected browser after attempt to purchase something on aliexpress.-->
+      <!-- Not tried to reproduce in lab-->
+      <item>https://icashier.alipay.com/initconnection.html</item>
+
+      <!-- TF1628837: tiny frames from these domains are inserted into different web-sites.-->
+      <!-- most common urls: https://assets.braintreegateway.com/hosted-fields/<version>/hosted-fields-frame.html,  https://assets.braintreegateway.com/dropin/<version>/inline-frame.html -->
+      <item>https://assets.braintreegateway.com</item>
+      <item>https://api.braintreegateway.com</item>
+
+      <!-- TF1628837: context-transfer does not work for this url. Example: jane.com, use paypal payment method.-->
+      <item>https://*.paypal.com/*/braintree-frame.html*</item>
+      <!-- TF2169780: [Shopping] checkout.paypal.com blocked by antivirus. -->
+      <!-- Invisible dispatch-frame. Real url is https://checkout.paypal.com/web/3.6.3/html/dispatch-frame.min.html-->
+      <item>https://checkout.paypal.com/web/*/dispatch-frame.min.html</item>
+
+      <!-- TF1656722: small frame is inserted into http web-page. It does not requre safe money protection-->
+      <item>https://ok.sberbank.ru/ok/feedback.nsf/index.html*</item>
+      <!-- TF2338927: unsuported form content type is sent there-->
+      <item>https://scr.online.sberbank.ru/api/*</item>
+
+      <!-- TF1661102, 1757559: XHR is sent to these urls -->
+      <item>https://secure*.store.apple.com/shop/sentryx/sign_in</item>
+      <item>https://secure*.store.apple.com/*/shop/sentryx/sign_in</item>
+      <item>https://api.tinkoff.ru</item>
+
+      <!-- TF4580620: XHR is sent to this url -->
+      <item>https://api.syf.com</item>
+
+      <!-- TF 2810350: widget opened on icloud-->
+      <item>https://appleid.apple.com/widget/*</item>
+
+      <!-- TF 7431334: UIS redirects us to this Apple authorization url, referer is empty and we miss cookie -->
+      <item>https://appleid.apple.com/auth/authorize*</item>
+
+      <!-- TF 1784772: Important hidden iframe that does automatic POST-request-->
+      <item>https://ecomm.sella.it/Pagam/hiddenIframe.aspx*</item>
+
+      <!-- TF 1821492: small login frame from this page is displayed inside http-webpage -->
+      <item>https://valido.credem.it/ValidoFrontend/loginShortNewC.xhtml*</item>
+
+      <!-- TF 1798934: internal api. POST requests are sent there by script -->
+      <item>https://webpayment.payline.com/webpayment/getToken</item>
+
+      <!-- From Flavio Negrini: frame inside popup menu on www.friuladria.it -->
+      <item>*.cariparma.it/IT/Pagine/Login_iFrame.aspx*</item>
+
+      <!-- VPN-Client specific excludes: -->
+      <!--TF1660053: Facebook Cross Domain Communication Frame.-->
+      <item>static*.facebook.com</item>
+      <item>www.facebook.com/plugins/*</item>
+      <item>www.facebook.com/v*.*/plugins/*</item>
+      <item>www.vk.com/widget_*.php*</item>
+
+      <!-- TF2753995: some weird case with google in SafeMoney settings. Here are excludes for the most annoying cases-->
+      <item>https://www.google.com/recaptcha/*</item>
+
+      <!-- TF 1697728: Finland banking authorization services. TUPAS authorization uses governmental proxy web-site -->
+      <!-- to identify Finland citizens on many Finnish web sites, using their online bank account. So the request context is not passed in single request, -->
+      <!-- and we can't carry context through this navigation chain: site -> gov. proxy -> bank -> gov. proxy -> site -->
+      <item>https://tupas.nordea.fi</item>
+      <item>https://tupas.handelsbanken.fi</item>
+      <item>https://tupas.poppankki.fi</item>
+      <item>https://tupas.saastopankki.fi</item>
+      <item>https://tupas.omasp.fi</item>
+      <item>https://auth.aktia.fi/tupas</item>
+      <item>https://verkkopankki.danskebank.fi/SP/tupaha/TupahaApp</item>
+
+      <!-- TF 1920500: login frame inside http-content. Note: fullscreen login pages are on login.bankhapoalim.co.il. Domain login2 seem to be dedicated to embedded login forms. -->
+      <item>https://login2.bankhapoalim.co.il/cgi-bin/poalwwwc*</item>
+
+      <!-- Bug 1978216: Amazon Prime Video -->
+      <item>https://atv-ps-*.amazon.com/cdp/*</item>
+      <item>https://fls-*.amazon.com/1/aiv-web-player/1/OE</item>
+
+      <!-- Bug 2037807: Webmoney payment widgets -->
+      <item>https://funding.webmoney.ru/widgets/*</item>
+
+      <!-- Bug 4746442 : [SUPPORT] Unable to purchase the ticket on meloman.ru site-->
+      <item>https://wpay.uniteller.ru/pay/3ds*</item>
+
+      <!-- Feedback: 3d secure websites from user feedback. Only ones with multiple negative feedback replies included -->
+      <item>https://3dsecure.bpce.fr</item><!--/dacsissuer/dacspa-->
+      <item>https://www.3dsecure.icicibank.com</item><!--/ACSWeb/EnrollWeb/ICICIBank/server/AccessControlServer-->
+      <item>https://3dsecure.cartasi.it/cartasi/pareq/*</item>
+      <item>https://www.denizbank.com/3ds/*</item><!--default.aspx-->
+      <item>https://aacsw.3ds.verifiedbyvisa.com</item><!--/aacs/pahandler-->
+      <item>https://3dsecureprd.fnb.co.za</item><!--/mdpayacs/pareq-->
+      <item>https://3dsecure.bw-bank.de</item><!--/acs-pa-->
+      <item>https://acsabsa.bankserv.co.za/V3DSStart*</item>
+
+      <!-- Feedback: blank pops all the time on ebay cart selection. Url: https://api.ebay.com/sifr.html-->
+      <item>https://api.ebay.com</item>
+
+      <!-- Feedback: pops up every second and its annoying -->
+      <item>https://payments.amazon.com/gp/widgets/widgets*</item>
+
+      <!-- Feedback: pops up for no reason. please stop-->
+      <item recursive="1">https://www.paypal.com/webapps/hermes/*</item>
+
+      <!-- Bug 2888719: [SM] Incorrect frame detection on nordwindairlines.ru -->
+      <!-- Frame script interacts with main page so our html stub breaks scenario -->
+      <!-- Bug 4410557: [SM] Payment scenario broken if you refuse to run safe browser (nordwindairlines.ru) -->
+      <!-- Frame is sandboxed so our intermediate frame can't work correctly -->
+      <item recursive="2">https://secure.sirena-travel.ru/payments*</item>
+
+      <!-- TF 2085402: Non-idempotent GET requests are sent to this URL. Requests are sent after entering banking card info-->
+      <item>https://securepay.rsb.ru/ecomm2/ClientHandler*</item>
+
+      <!-- Bug 3346674: [OB] Problems in shopping scenario using https://securepay.rsb.ru/ service -->
+      <item>https://securepay.rsb.ru/mdpaympi/MerchantServer*</item>
+
+      <!-- TF 2315114: Non-idempotent GET requests are sent to this URL. Retrying those requests causes invalid redirections. -->
+      <item>https://pg.payconnect.ru/index.jsp*</item>
+	  
+	  <!-- TF 4254337: Non-idempotent GET requests are sent to this URL. -->
+      <item>https://pespay.pes.spb.ru/WidgetAPI/MyPayWidget/index.aspx*</item>
+
+      <!-- TF 3234777: Non-idempotent GET requests are sent to https://esia.gosuslugi.ru/idp/AuthnEngine ; behavior is determined by cookies.-->
+      <item>https://esia.gosuslugi.ru/idp/*</item>
+
+      <!-- TF 2112612: invisible hidden frames are loaded into https://www.calbanktrust.com-->
+      <item>https://www.calbanktrust.com/metrics/*</item>
+      <!-- This frame contains login forms data-->
+      <item>https://w3.calbanktrust.com/fp/HP*</item>
+
+      <!-- TF 2157045: server doesn't like when referer is a CUP url, it returns error page in this case -->
+      <item>https://paycenter.piraeusbank.gr</item>
+
+      <!-- TF 2211011: binbank promo frame url. No important info is entered there.
+            Full url: https://app.binbank.ru/frame/direct_avia/ozon/step1.html?skip_preapp=1&bbh=1&xml_prefix=PRC&bank_product_code=PRR_CRLM_OZ_GO_MR
+      -->
+      <item>https://app.binbank.ru/frame/direct*</item>
+      <item>https://www.binbank.ru/landing/*</item>
+
+      <!-- TF 2894330: page contains frame with credit card info and 'Pay' button -->
+      <item>https://securepayments.paypal.com/webapps/*</item>
+
+      <!-- TF 8777850 -->
+      <item recursive="2">https://www.paypal.com/checkoutnow*</item>
+
+      <!-- TF 3073896: data frame with scripts required for login on site-->
+      <item>https://portal.bancomer.com/comun/ingreso.jsp</item>
+
+      <!-- TF 2322139: tcsbank REST api is held there. Beware-->
+      <item>https://securepay.tcsbank.ru/rest/*</item>
+
+      <!-- TF 2539793: server returns error page if %2D is replaced with dash in request url -->
+      <item root_problem="Server doesn't like normalized urls">https://betalen.rabobank.nl</item>
+
+	  <!-- TF 6648242: Non-idempotent GET requests are sent to this URL, retrying leads to error page -->
+      <item>https://betalen.rabobank.nl/*/payment*</item>
+
+      <!-- TF 3141330: frames with special content are inserted into pages from this domain. Link example: https://checkoutshopper-live.adyen.com/checkoutshopper/assets/ -->
+      <item>https://checkoutshopper-live.adyen.com</item>
+
+      <!-- TF 3152853: scrolling down to ATM list shows SafeBrowser stub -->
+      <item>https://www.binbank.ru/branches/branches_map*</item>
+
+      <!-- TF 3239808: some script requests are sent here -->
+      <item>https://ec.nicos.co.jp/token/RequestTokenForJs.ashx</item>
+	  
+	    <!-- TF 3297212: looks like data from hidden frame is sent via POST there -->
+	    <item>https://secureacceptance.cybersource.com/silent/*</item>
+
+      <!-- TF 3295443: bancobrasil requires auth using its own bank client which is incompatible with our container -->
+      <item>https://www.bb.com.br</item>
+      <item>https://www2.bancobrasil.com.br</item>
+
+      <!-- TF 3667011: frame is too small to fit our stub, user can't interact with it -->
+      <item root_problem="small frame">https://tvrain.ru/payture/*</item>
+      <item root_problem="small frame">https://*.payture.com/*=TVRain*</item>
+
+      <!-- TF 3751064: logging out from Aliexpress uses an URL that is classified as financial, although nothing really sensitive is sent there -->
+      <item>https://login.aliexpress.com/xman/xlogout.htm*</item>
+
+      <!-- TF 4255698: Non-idempotent GET requests are sent to this URL. No duplicate calls allowed to SaferPay as stated by their support -->
+      <item>https://www.saferpay.com</item>
+
+      <!-- TF 4559951: Non-idempotent GET requests are sent to this URLs. -->
+      <item>https://*.desjardins.com/auth/oauth/*</item>
+
+      <!-- TF 4288626, 4288379: payture frame is sandboxed so our intermediate frame can't work correctly -->
+      <item>https://yandex.payture.com</item>
+
+      <!-- TF 5809707: payment frame is sandboxed so our nested frame can't work correctly -->
+      <item>https://ecom.alfabank.ru/payments*</item>
+
+      <!-- TF 9975032: payment frame is sandboxed so our nested frame can't work correctly -->
+      <item>https://acs*.sbrf.ru</item>
+
+      <!-- TF 4818100 our stub is displayed below frame with loading icon -->
+      <item recursive="2">https://ivi.ru/cert</item>
+
+      <!-- TF 5545215 our stub is displayed below frame with loading icon, redirects are made from different locations -->
+      <item recursive="2">https://www.ivi.ru</item>
+
+      <!-- TF 5045043: Returning to elba.kontur.ru from SafeBrowser doesn't work for unknown reason. -->
+      <!-- Referer rule doesn't help. Exclude oauth as a quick fix -->
+      <item>https://oauth.modulbank.ru</item>
+
+      <!-- Feedback: Domains with negative replies only. They seem to contain internal data for webapplications not suitable for opening in SafeBrowser-->
+      <!-- one of feedback samples: "Too intrusive - keeps opening tabs of its own accord!"-->
+      <!-- domain samples: identity.browserapps.amazon.com, storage.browserapps.amazon.com, reporter.browserapps.amazon.com, dossier.browserapps.amazon.com -->      
+      <!-- TF Bug 5074328 : [Support] blank screen in Protected browser with Amazon Assistant installed -->
+      <item>https://*.browserapps.amazon.*</item>
+
+      <!-- TF 5048224: Non-idempotent GET requests are sent to this URLs. -->
+      <item>https://pay.site*.europsl.eu</item>
+
+      <!-- TF 5184774: : XHR is sent to this url -->
+      <item>https://mortgages.lloydsbank.co.uk/bff/v1/pt*</item>
+
+      <!-- TF 6482490: Page contains experimental SDK scripts -->
+      <item>https://www.paypal.com/credit-presentment/experiments/local*</item>
+
+      <!-- TF 6548033: Script from https://bancadigital.ruralvia.com/CA-FRONT/NBE/web/particulares/#/login makes requests to several oauth urls, with empty referers -->
+      <!-- TF 8106762: [SafeMoney] Add oauth2-appback-nbeweb.ruralserviciosinformaticos.com to sbank exclusion -->
+      <item>https://oauth2-appback*ruralserviciosinformaticos.com</item>
+      <item>https://gw*.ruralserviciosinformaticos.com</item>
+      <item>https://webapp-challenges*.ruralserviciosinformaticos.com</item>
+
+      <!-- Bug 6552277: [Safebanking] Order paying page on Delivery-club opens too long -->
+      <item recursive="2">https://trust.yandex.ru/web</item>
+
+      <!-- Colleagues suggested to add this exclude -->
+      <item>https://3ds-ds*.mirconnect.ru</item>
+
+      <!-- TF 7408209: do not trigger SB for 3ds frame url, all sensitive data has been provided already -->
+      <item>https://acs.vtb.ru/acs</item>
+
+      <!-- TF 9180033: do not trigger SB for 3ds frame url, all sensitive data has been provided already -->
+      <item>https://secure.tbank.ru/acs</item>
+
+      <!-- TF 9671831: do not trigger SB for 3ds frame url, all sensitive data has been provided already -->
+      <!-- TF 9823796: do not trigger SB for 3ds frame url, all sensitive data has been provided already -->
+      <item>https://*wlp-acs.com</item>
+
+      <!-- TF 6924443: Payment frame sends a lot of GET & POST requests to these urls, these requests are blocked by product -->
+      <item>https://ipay.arca.am/api*</item>
+
+      <!-- TF 7073047: Payment frame script interacts with main page so our html stub breaks scenario -->
+      <item>https://ksa.gateway.mastercard.com</item>
+
+      <!-- TF 7118698: XHR is sent to this url -->
+      <item>https://api.mtsbank.ru</item>
+
+      <!-- TF 7771944: Frame script interacts with main page so our html stub breaks scenario -->
+      <item>https://v-jet.inplat.ru</item>
+
+      <!-- TF 8197461: These are authorization services urls, we should not intercept them -->
+      <item>https://api.aldautomotive.com*oauth2*</item>
+
+      <!-- TF 9032676: These are authorization services urls, we should not intercept them -->
+      <item>https://api.caixaseguradora.com.br*oauth2*</item>
+
+      <!-- TF 10073331: These are authorization services urls, we should not intercept them -->
+      <item>https://alfabeto-api.fideuram.it*oauth*</item>
+
+      <!-- TF 8975777: Hidden internal frame -->
+      <item>https://*cybersource.com*microform*</item>
+
+      <!-- TF 9623567: Embeddable payment API. Payment frame script interacts with main page so our html stub breaks scenario.  -->
+      <item>https://*stripecdn.com</item>
+
+      <!-- TF 4305826: TEMP exlude for ebill  -->
+      <item recursive="1">https://ebill-portal.paynet.ch</item>
+      <item recursive="1">https://ebill-portal.six-group.com</item>
+
+      <!-- TEMPORARY Excludes for SM impact on purchases. Url list was provided by Leonid Granovsky-->
+      <item>https://payments324.paysecure.ru* </item>
+      <item>https://payments319.paysecure.ru* </item>
+      <item>https://payments267.paysecure.ru*</item>
+      <item>https://payments267.paysecure.ru*</item>
+      <item>https://payments319.paysecure.ru*</item>
+      <!-- TF 4270273: Non-idempotent GET requests are sent to this URL, retrying leads to invalid page -->
+      <item>https://payments153.paysecure.ru*</item>
+      <!-- End of Temp Excludes-->      
+      </excludes>
+
+    <!-- TF 1848049
+    Sites listed here rely on cookies set on their domains in unsafe browser,
+    so they can't work properly in safe browser after finishing payment,
+    because that cookies are absent in safe browser, so return to unsafe
+    browser is required in this scenario.
+    -->
+    
+    <!-- Rules below are used to transfer referer cookies into SafeBrowser -->
+    
+    <return_to_unsafe_browser_required>
+      <!-- TF 3855755: [SM] Payment scenario failed on kaspersky.ca using paypal.com -->
+      <item>
+        <protectedUrlMask>*</protectedUrlMask>
+        <refererUrlMask>store.kaspersky.ca</refererUrlMask>
+      </item>
+      <!-- TF 3315424: [Support] White screen when paying for subscription at xakep.ru -->
+      <item>
+        <protectedUrlMask>*</protectedUrlMask>
+        <refererUrlMask>widget.cloudpayments.ru</refererUrlMask>
+      </item>
+      <!-- TF 3290784: [SUPPORT] "Error 500 attempting to send a request before defining a url endpoint" error after payment in Safe Money and redirection to website -->
+      <item>
+        <protectedUrlMask>*</protectedUrlMask>
+        <refererUrlMask>sostieni.greenpeace.it</refererUrlMask>
+      </item>
+      <!-- TF 3218509: [SUPPORT] Unable to complete transaction on http://lk.regiongaz.ru -->
+      <item>
+        <protectedUrlMask>*</protectedUrlMask>
+        <refererUrlMask>lk.regiongaz.ru</refererUrlMask>
+      </item>
+      <!-- TF 3233062 : [SUPPORT] unable to complete order on teeträume.de with PayPal and Safe Money -->
+      <item>
+        <protectedUrlMask>*</protectedUrlMask>
+        <refererUrlMask>www.teetraeume.de</refererUrlMask>
+      </item>
+      <!-- TF 3052232 : [SUPPORT] unable to complete purchase on kl-ruppert.de with Safe Money and paypal -->
+      <item>
+        <protectedUrlMask>*</protectedUrlMask>
+        <refererUrlMask>www.kl-ruppert.de</refererUrlMask>
+      </item>      
+      <!-- TF 2928549 : [SUPPORT] Unable to purchase online via Safe money and Paypal -->
+      <item>
+        <protectedUrlMask>*</protectedUrlMask>
+        <refererUrlMask>www.lefrecce.it</refererUrlMask>
+      </item>
+      <item>
+        <protectedUrlMask>paypal.com</protectedUrlMask>
+        <refererUrlMask>kinderwagen-ersatzteil-profi.com</refererUrlMask>
+      </item>
+      <item>
+        <!--TF 2176301 : [Shopping] Payment scenario failed on store.playstation.com-->
+        <protectedUrlMask>*</protectedUrlMask>
+        <refererUrlMask>store.playstation.com</refererUrlMask>
+      </item>
+      <item>
+        <!--TF 1848049 -->
+        <!--payments are going through https://secure.ogone.com/ncol/prod/orderstandard_utf8.asp
+        (payment aggregator Ingenico) that trigger safe browser scenario,
+        comeback to shop shows blank page, but money are withdrawn -->
+        <protectedUrlMask>secure.ogone.com</protectedUrlMask>
+        <refererUrlMask>conrad.de</refererUrlMask>
+      </item>
+      <item>
+        <!--TF 1848049 -->
+        <!--payments are going through https://www.paypal.com/cgi-bin/webscr?cmd=_express-checkout
+        and after finishing payment on PayPal the shop site shows error about incorrect token-->
+        <protectedUrlMask>*.paypal.com</protectedUrlMask>
+        <refererUrlMask>*.polo-motorrad.de</refererUrlMask>
+      </item>
+      <item>
+        <!--TF 238058 (Test Case) -->
+        <!--account registration goes through https://www.paypal.com/cgi-bin/webscr?cmd=_express-checkout&token=...-->
+        <protectedUrlMask>*.paypal.com</protectedUrlMask>
+        <refererUrlMask>www.netflix.com/*</refererUrlMask>
+      </item>
+      <item>
+        <!--TF 1848049 (NOT CONFIRMED in lab)-->
+        <!--payments are going through https://www.paypal.com/cgi-bin/webscr?cmd=_express-checkout&token=...-->
+        <protectedUrlMask>*.paypal.com</protectedUrlMask>
+        <refererUrlMask>www.picard-lederwaren.de</refererUrlMask>
+      </item>
+      <item>
+        <!--TF 1848049 (NOT CONFIRMED in lab)-->
+        <protectedUrlMask>*.paypal.com</protectedUrlMask>
+        <refererUrlMask>www.melitta.de</refererUrlMask>
+      </item>
+      <item>
+        <!--TF 2359092 : paypal redirects to source web site after payment where login information is important -->
+        <protectedUrlMask>*.paypal.com</protectedUrlMask>
+        <refererUrlMask>www.medimops.de</refererUrlMask>
+      </item>
+
+      <item>
+        <!--TC 2151291 : payment system redirects back to softkey where login is required -->
+        <protectedUrlMask>*</protectedUrlMask>
+        <refererUrlMask>www.softkey.ru</refererUrlMask>
+      </item>
+      
+     <item>
+        <!--TF 2508128 : shopping cart is empty after opening in SB (transfer from order.shopping.yahoo.co.jp to login.yahoo.co.jp)-->
+        <protectedUrlMask>*.yahoo.co.jp</protectedUrlMask>
+        <refererUrlMask>*.shopping.yahoo.co.jp</refererUrlMask>
+      </item>
+      <item>
+        <!--TF 2467651-->
+        <protectedUrlMask>*</protectedUrlMask>
+        <refererUrlMask>client.pik-comfort.ru</refererUrlMask>
+      </item>
+     <item>
+        <!--TF 4865335 -->
+        <protectedUrlMask>*</protectedUrlMask>
+        <refererUrlMask>www.mvideo.ru</refererUrlMask>
+      </item>
+     <item>
+        <!--TF 8426609 -->
+        <protectedUrlMask>*</protectedUrlMask>
+        <refererUrlMask>www.my.commbank.com.au</refererUrlMask>
+      </item>      
+    </return_to_unsafe_browser_required>
+    
+	  <url_with_malformed_html>
+		  <item>https://www2.onlinecreditcenter6.com/consumergen2/*</item>
+	  </url_with_malformed_html>
+  </filters_v3>
+
+  <cookie_scope>
+    <item>
+      <domain_mask>joshinweb.jp</domain_mask>
+      <scope>domain_and_subdomains</scope>
+      <explicitDomain>.joshinweb.jp</explicitDomain>
+    </item>
+    <item>
+      <domain_mask>*.rakuten.co.jp</domain_mask>
+      <scope>domain</scope>
+    </item>
+    <item>
+      <domain_mask>*.muji.net</domain_mask>
+      <scope>domain</scope>
+    </item>
+    <item>
+      <domain_mask>*.jwell.com</domain_mask>
+      <scope>domain</scope>
+    </item>
+    <item>
+      <domain_mask>*.shopping.yahoo.co.jp</domain_mask>
+      <scope>domain_and_subdomains</scope>
+      <explicitDomain>.shopping.yahoo.co.jp</explicitDomain>
+    </item>
+    <item>
+      <domain_mask>*.yahoo.co.jp</domain_mask>
+      <scope>domain</scope>
+    </item>
+    <item>
+      <domain_mask>*.amazon.de</domain_mask>
+      <scope>domain_and_subdomains</scope>
+      <explicitDomain>.amazon.de</explicitDomain>
+      <cookies>
+        <item>
+          <cookie_name>JSESSIONID</cookie_name>
+          <scope>domain</scope>
+          <explicitDomain>www.amazon.de</explicitDomain>
+        </item>
+        <item>
+          <cookie_name>csm-hit</cookie_name>
+          <scope>domain</scope>
+          <explicitDomain>www.amazon.de</explicitDomain>
+        </item>
+        <item>
+          <cookie_name>ap-fid</cookie_name>
+          <scope>path</scope>
+          <explicitPath>/ap/</explicitPath>
+        </item>
+      </cookies>
+    </item>
+    <item>
+      <domain_mask>*.amazon.com</domain_mask>
+      <scope>domain_and_subdomains</scope>
+      <explicitDomain>.amazon.com</explicitDomain>
+      <cookies>
+        <item>
+          <cookie_name>JSESSIONID</cookie_name>
+          <scope>domain</scope>
+          <explicitDomain>www.amazon.com</explicitDomain>
+        </item>
+        <item>
+          <cookie_name>csm-hit</cookie_name>
+          <scope>domain</scope>
+          <explicitDomain>www.amazon.com</explicitDomain>
+        </item>
+        <item>
+          <cookie_name>ap-fid</cookie_name>
+          <scope>path</scope>
+          <explicitPath>/ap/</explicitPath>
+        </item>
+      </cookies>
+    </item>
+    <item>
+      <domain_mask>i.ubrr.ru</domain_mask>
+      <scope>domain</scope>
+      <cookies>
+        <item>
+          <cookie_name>IBANK_SESSION</cookie_name>
+          <scope>path</scope>
+          <explicitPath>/home</explicitPath>
+        </item>
+      </cookies>
+    </item>
+    <item>
+      <domain_mask>tinkoff.ru</domain_mask>
+      <scope>domain</scope>
+      <cookies>
+        <item>
+          <cookie_name>session-mybank</cookie_name>
+          <scope>domain_and_subdomains</scope>
+		      <explicitDomain>.tinkoff.ru</explicitDomain>
+          <secure>1</secure>
+        </item>
+      </cookies>
+    </item>
+    <item>
+      <domain_mask>www.tescobank.com</domain_mask>
+      <scope>domain</scope>
+      <cookies>
+        <item>
+          <cookie_name>gpv_pn</cookie_name>
+          <scope>domain_and_subdomains</scope>
+          <explicitDomain>.tescobank.com</explicitDomain>
+        </item>
+        <item>
+          <cookie_name>s_cc</cookie_name>
+          <scope>domain_and_subdomains</scope>
+          <explicitDomain>.tescobank.com</explicitDomain>
+        </item>
+        <item>
+          <cookie_name>s_ev20</cookie_name>
+          <scope>domain_and_subdomains</scope>
+          <explicitDomain>.tescobank.com</explicitDomain>
+        </item>
+        <item>
+          <cookie_name>s_sq</cookie_name>
+          <scope>domain_and_subdomains</scope>
+          <explicitDomain>.tescobank.com</explicitDomain>
+        </item>
+        <item>
+          <cookie_name>TBANKVISITOR</cookie_name>
+          <scope>domain_and_subdomains</scope>
+          <explicitDomain>.tescobank.com</explicitDomain>
+        </item>
+      </cookies>
+    </item>
+    <item>
+      <domain_mask>uk.virginmoneygiving.com</domain_mask>
+      <scope>domain</scope>
+      <cookies>
+        <item>
+          <!-- TF 1932409: 'your session has timed out' stub is displayed in SafeBrowser instead of 'Make donation' page -->
+          <cookie_name>JSESSIONID</cookie_name>
+          <remove>1</remove>
+          <scope>domain</scope>
+        </item>
+      </cookies>
+    </item>
+    <item>
+      <domain_mask>secure.asos.com</domain_mask>
+      <scope>domain_and_subdomains</scope>
+      <explicitDomain>.asos.com</explicitDomain>
+    </item>
+    <item>
+      <domain_mask>www.paypal.com</domain_mask>
+      <!-- TF 2082640:[OB][Shopping] Impossible to login in paypal account in payment scenario -->
+      <scope>domain_and_subdomains</scope>
+      <explicitDomain>.paypal.com</explicitDomain>
+      <cookies>
+        <item>
+          <cookie_name>Apache</cookie_name>
+          <scope>domain</scope>
+        </item>
+        <item>
+          <cookie_name>akavpau_ppsd</cookie_name>
+          <scope>domain</scope>
+        </item>
+        <item>
+          <cookie_name>tcs</cookie_name>
+          <scope>domain</scope>
+        </item>
+        <item>
+          <cookie_name>nsid</cookie_name>
+          <scope>domain</scope>
+        </item>
+      </cookies>
+    </item>
+    <item>
+      <domain_mask>*.ebay.com</domain_mask>
+      <!-- TF 2148747:[OB][Shopping] Impossible login into ebay.com using SafeBrowser -->
+      <!-- Verified domains are: signin.ebay.com, cart.payments.ebay.com-->
+      <scope>domain_and_subdomains</scope>
+      <explicitDomain>.ebay.com</explicitDomain>
+    </item>
+    <item>
+      <domain_mask>*.ebay.co.uk</domain_mask>
+      <!-- TF 2296313 : [SUPPORT] unable to log in to ebay.co.uk when using Safe Money -->
+      <scope>domain_and_subdomains</scope>
+      <explicitDomain>.ebay.co.uk</explicitDomain>
+    </item>
+	<item>
+      <domain_mask>*.ebay.co.jp</domain_mask>
+      <!-- TF 2296313 : [SUPPORT] unable to log in to ebay.co.uk when using Safe Money -->
+      <scope>domain_and_subdomains</scope>
+      <explicitDomain>.ebay.co.jp</explicitDomain>
+    </item>
+	<item>
+      <domain_mask>*.ebay.de</domain_mask>
+      <!-- TF 2296313 : [SUPPORT] unable to log in to ebay.co.uk when using Safe Money -->
+      <scope>domain_and_subdomains</scope>
+      <explicitDomain>.ebay.de</explicitDomain>
+    </item>
+	<item>
+      <domain_mask>*.ebay.fr</domain_mask>
+      <!-- TF 2296313 : [SUPPORT] unable to log in to ebay.co.uk when using Safe Money -->
+      <scope>domain_and_subdomains</scope>
+      <explicitDomain>.ebay.fr</explicitDomain>
+    </item>
+	<item>
+      <domain_mask>*.ebay.es</domain_mask>
+      <!-- TF 2296313 : [SUPPORT] unable to log in to ebay.co.uk when using Safe Money -->
+      <scope>domain_and_subdomains</scope>
+      <explicitDomain>.ebay.es</explicitDomain>
+    </item>
+    <item>
+      <domain_mask>shoppingcart.aliexpress.com</domain_mask>
+      <!-- TF 2205764:[Safe Money] Shopping cart on Aliexpress.com become empty after redirect to Safemoney window -->
+      <scope>domain_and_subdomains</scope>
+      <explicitDomain>.aliexpress.com</explicitDomain>
+      <cookies>
+        <item>
+          <cookie_name>JSESSIONID</cookie_name>
+          <scope>domain</scope>
+        </item>
+         </cookies>
+    </item>
+    <item>
+      <domain_mask>online.lloydsbank.co.uk</domain_mask>
+      <!-- TF 2269410: Impossible login to internet bank in SafeBrowser -->
+      <scope>domain_and_subdomains</scope>
+      <explicitDomain>.lloydsbank.co.uk</explicitDomain>
+      <cookies>
+        <item>
+          <cookie_name>IBCOOKIE03</cookie_name>
+          <scope>domain_and_subdomains</scope>
+          <explicitDomain>.lloydsbank.co.uk</explicitDomain>
+          <explicitPath>/personal</explicitPath>
+        </item>
+        <item>
+          <cookie_name>IBCOOKIE08</cookie_name>
+          <scope>domain</scope>
+          <explicitDomain>online.lloydsbank.co.uk</explicitDomain>
+        </item>
+      </cookies>
+    </item>
+    <item>
+      <domain_mask>*.medimops.de</domain_mask>
+      <!-- TF 2359092:SUPPORT: Incorrect redirect from paypal site to https://www.medimops.de -->
+      <scope>domain_and_subdomains</scope>
+      <explicitDomain>.medimops.de</explicitDomain>
+    </item>
+   
+    
+    <item>
+      <domain_mask>www.polo-motorrad.de</domain_mask>
+      <!-- TF 2341355: Cookie rules for referer -->
+      <scope>domain</scope>
+      <cookies>
+        <item>
+          <cookie_name>frontend_cid</cookie_name>
+          <scope>domain_and_subdomains</scope>
+          <explicitDomain>.www.polo-motorrad.de</explicitDomain>
+        </item>
+        <item>
+          <cookie_name>frontend</cookie_name>
+          <scope>domain_and_subdomains</scope>
+          <explicitDomain>.www.polo-motorrad.de</explicitDomain>
+        </item>
+        <item>
+          <cookie_name>aoestatic_w1_isloggedin</cookie_name>
+          <scope>domain_and_subdomains</scope>
+          <explicitDomain>.www.polo-motorrad.de</explicitDomain>
+        </item>
+        <item>
+          <cookie_name>aoestatic_w1_customername</cookie_name>
+          <scope>domain_and_subdomains</scope>
+          <explicitDomain>.www.polo-motorrad.de</explicitDomain>
+        </item>
+        <item>
+          <cookie_name>aoestatic_w1_numberofitemsincart</cookie_name>
+          <scope>domain_and_subdomains</scope>
+          <explicitDomain>.www.polo-motorrad.de</explicitDomain>
+        </item>
+        <item>
+          <cookie_name>aoestatic_w1_questionname</cookie_name>
+          <scope>domain_and_subdomains</scope>
+          <explicitDomain>.www.polo-motorrad.de</explicitDomain>
+        </item>
+        <item>
+          <cookie_name>_uetsid</cookie_name>
+          <scope>domain_and_subdomains</scope>
+          <explicitDomain>.polo-motorrad.de</explicitDomain>
+        </item>
+        <item>
+          <cookie_name>emos_jcsid</cookie_name>
+          <scope>domain_and_subdomains</scope>
+          <explicitDomain>.polo-motorrad.de</explicitDomain>
+        </item>
+        <item>
+          <cookie_name>emos_jcvid</cookie_name>
+          <scope>domain_and_subdomains</scope>
+          <explicitDomain>.polo-motorrad.de</explicitDomain>
+        </item>
+      </cookies>
+    </item>
+
+    <!-- TF 2541470: [OB] Payment error on netflix after purchasing subscription-->
+    <item>
+      <domain_mask>*.netflix.com</domain_mask>
+      <scope>domain_and_subdomains</scope>
+      <explicitDomain>.netflix.com</explicitDomain>
+      <cookies>
+        <item>
+          <cookie_name>cL</cookie_name>
+          <scope>domain_and_subdomains</scope>
+          <explicitDomain>.www.netflix.com</explicitDomain>
+        </item>
+      </cookies>
+    </item>
+    
+    <!-- TF 2787354: cannot finish payment on gosuslugi-->
+    <item>
+      <domain_mask>*.gosuslugi.ru</domain_mask>
+      <scope>domain_and_subdomains</scope>
+      <explicitDomain>.gosuslugi.ru</explicitDomain>
+    </item>
+  </cookie_scope>
+
+  <content_type_filter>
+    <includes>
+      <item>text/html</item>
+      <item>text/plain</item>
+      <item>text/xml</item>
+      <item>text/csv</item>
+      <item>text/comma-separated-values</item>
+      <item>text/json</item>
+      <item>application/html</item>
+      <item>application/xml</item>
+      <item>application/xml-dtd</item>
+      <item>application/xml-external-parsed-entity</item>
+    </includes>
+  </content_type_filter>
+
+  <request_excludes>
+
+    <help_link_domains>
+      <item>www.kaspersky-help.com</item>
+      <item>securelist.social-kaspersky.com</item>
+      <item>support.kaspersky.com</item>
+      <item>support.kaspersky.ru</item>
+      <item>securelist.com</item>
+      <item>securelist.ru</item>
+      <item>www.securelist.com</item>
+      <item>www.securelist.ru</item>
+    </help_link_domains>
+
+    <filenames>
+      <item>wpad.dat</item>
+    </filenames>
+
+    <extensions>
+      <item>jpg</item>
+      <item>png</item>
+      <item>gif</item>
+      <item>swf</item>
+      <item>js</item>
+      <item>svg</item>
+      <item>css</item>
+      <item>eot</item>
+      <item>woff</item>
+      <item>ttf</item>
+      <item>otf</item>
+      <item>cer</item>
+      <item>cab</item>
+      <item>ico</item>
+    </extensions>
+
+    <allowed_post_content_types>
+      <item>application/x-www-form-urlencoded</item>
+      <item></item>
+    </allowed_post_content_types>
+
+    <x_requested_with>
+      <item>xmlhttprequest</item>
+    </x_requested_with>
+
+    <accept_type_excludes>
+      <!-- Different browsers fill Accept field with different values. 
+        In order to test new values one should check at least following scnerios:
+         - opening web page by url
+         - loading content from iframe
+         - sending POST form
+         - launching browser with url in command line
+        These requests should not be excluded.
+        For example, Safari uses */* for sending POST forms which makes it incorrect to filter out such requests.
+      -->
+      <browser type="Chrome">
+        <exclude>*/*</exclude>
+      </browser>
+      <browser type="Firefox">
+        <exclude>*/*</exclude>
+      </browser>
+      <!--
+      Launching IE with url in command line causes it to send */* in Accept field on Win8+
+      <browser type="InternetExplorer">
+        <exclude>*/*</exclude>
+      </browser>-->
+      <browser type="EdgeChromium">
+        <exclude>*/*</exclude>
+      </browser>
+      <browser type="YandexBrowser">
+        <exclude>*/*</exclude>
+      </browser>
+      <browser type="Opera">
+        <exclude>*/*</exclude>
+      </browser>
+    </accept_type_excludes>
+  </request_excludes>
+
+
+  <!-- базовые настройки задачи -->
+  <task_settings>
+    <useVulnerabilityScanner value = "1"/>
+    <useCertificateCheck value = "1"/>
+    <useCertificateWarmer value = "0"/>
+    <useSafeBankingContainer value = "1"/>
+    <useVirtualKeyBoard value = "1"/>
+    <useClipboardProtection value = "1"/>
+    <!-- флаг о необходимости кешировать ресурсы для шаблон в памяти -->
+    <useResourceCache value = "1"/>
+    <checkContentFormatBeforeStartSafeBrowser value = "1"/>
+    <ignoreHypervisorStateForSafeBrowserFrame value = "1"/>    
+    <usecommonintermediatestub value ="1"/>
+  </task_settings>
+
+  <!-- исключения неподдерживаемых запросов для некоторых плагинов -->
+  <!-- DEPRECATED: not used since 3.5 -->
+  <plugins_excludes>
+    <!--
+			browserType:
+				Default = 1,
+				InternetExplorer = 2,
+				FireFox = 3,
+				Chrome = 4
+
+			requestMethod: 
+				"post" - POST 
+				"get" - GET
+			default - POST
+			
+			item: 
+				"body" - POST body
+				"cookie" - Request cookie field
+				"domain" - Request domain
+				"url" - Request URL
+				
+			<filter> regular expression </filter>
+		-->
+
+    <exclude browserType="4" requestMethod="post">
+      <filter item="body">BEGIN\+SIGNATURE</filter>
+    </exclude>
+
+  </plugins_excludes>
+
+  <!-- DEPRECATED: not used since 3.5 -->
+  <browser_profiles>
+    <profile browserType="3" version="0-">
+      <item>extensions.sqlite</item>
+      <item>prefs.js</item>
+    </profile>
+    <profile browserType="4" version="0-23">
+    </profile>
+    <profile browserType="4" version="24">
+    </profile>
+    <profile browserType="4" version="25-">
+      <item>Default/Extensions</item>
+      <item>Default/Preferences</item>
+      <item>First Run</item>
+    </profile>
+  </browser_profiles>
+
+  <cert_checker_settings>
+    <TTL value = "86400"/> <!-- seconds -->
+    <cacheTTL value = "300"/> <!-- seconds -->
+  </cert_checker_settings>
+
+  <common_browser_modules>
+    <!--Common Wow64-specific modules-->
+    <module>%systemdir%\apisetschema.dll</module>
+    <module>%systemdir%\ntdll.dll</module>
+    <module>%systemdir%\wow64.dll</module>
+    <module>%systemdir%\wow64cpu.dll</module>
+    <module>%systemdir%\wow64win.dll</module>
+
+    <!--Common x86 modules-->
+    <module>%systemx86dir%\advapi32.dll</module>
+    <module>%systemx86dir%\api-ms-win-downlevel-advapi32-l1-1-0.dll</module>
+    <module>%systemx86dir%\api-ms-win-downlevel-normaliz-l1-1-0.dll</module>
+    <module>%systemx86dir%\api-ms-win-downlevel-shlwapi-l1-1-0.dll</module>
+    <module>%systemx86dir%\api-ms-win-downlevel-user32-l1-1-0.dll</module>
+    <module>%systemx86dir%\api-ms-win-downlevel-version-l1-1-0.dll</module>
+    <module>%systemx86dir%\apphelp.dll</module>
+    <module>%systemx86dir%\audioses.dll</module>
+    <module>%systemx86dir%\bcrypt.dll</module>
+    <module>%systemx86dir%\bcryptprimitives.dll</module>
+    <module>%systemx86dir%\cfgmgr32.dll</module>
+    <module>%systemx86dir%\clbcatq.dll</module>
+    <module>%systemx86dir%\comdlg32.dll</module>
+    <module>%systemx86dir%\credssp.dll</module>
+    <module>%systemx86dir%\crypt32.dll</module>
+    <module>%systemx86dir%\cryptbase.dll</module>
+    <module>%systemx86dir%\cryptnet.dll</module>
+    <module>%systemx86dir%\cryptsp.dll</module>
+    <module>%systemdir%\dbghelp.dll</module>
+    <module>%systemx86dir%\dbghelp.dll</module>
+    <module>%systemx86dir%\devobj.dll</module>
+    <module>%systemx86dir%\dhcpcsvc.dll</module>
+    <module>%systemx86dir%\dhcpcsvc6.dll</module>
+    <module>%systemx86dir%\dnsapi.dll</module>
+    <module>%systemx86dir%\dui70.dll</module>
+    <module>%systemx86dir%\duser.dll</module>
+    <module>%systemx86dir%\dwmapi.dll</module>
+    <module>%systemx86dir%\explorerframe.dll</module>
+    <module>%systemx86dir%\fwpuclnt.dll</module>
+    <module>%systemx86dir%\gdi32.dll</module>
+    <module>%systemx86dir%\gpapi.dll</module>
+    <module>%systemx86dir%\iertutil.dll</module>
+    <module>%systemx86dir%\imm32.dll</module>
+    <module>%systemx86dir%\iphlpapi.dll</module>
+    <module>%systemx86dir%\kernel32.dll</module>
+    <module>%systemx86dir%\kernelbase.dll</module>
+    <module>%systemx86dir%\lpk.dll</module>
+    <module>%systemx86dir%\mmdevapi.dll</module>
+    <module>%systemx86dir%\msasn1.dll</module>
+    <module>%systemx86dir%\mscms.dll</module>
+    <module>%systemx86dir%\msctf.dll</module>
+    <module>%systemx86dir%\msimg32.dll</module>
+    <module>%systemx86dir%\msvcrt.dll</module>
+    <module>%systemx86dir%\mswsock.dll</module>
+    <module>%systemx86dir%\ncrypt.dll</module>
+    <module>%systemx86dir%\nlaapi.dll</module>
+    <module>%systemx86dir%\normaliz.dll</module>
+    <module>%systemx86dir%\nsi.dll</module>
+    <module>%systemx86dir%\ntdll.dll</module>
+    <module>%systemx86dir%\ntmarta.dll</module>
+    <module>%systemx86dir%\ole32.dll</module>
+    <module>%systemx86dir%\oleacc.dll</module>
+    <module>%systemx86dir%\oleaut32.dll</module>
+    <module>%systemx86dir%\profapi.dll</module>
+    <module>%systemx86dir%\propsys.dll</module>
+    <module>%systemx86dir%\psapi.dll</module>
+    <module>%systemx86dir%\rasadhlp.dll</module>
+    <module>%systemx86dir%\rpcrt4.dll</module>
+    <module>%systemx86dir%\rpcrtremote.dll</module>
+    <module>%systemx86dir%\rsaenh.dll</module>
+    <module>%systemx86dir%\sechost.dll</module>
+    <module>%systemx86dir%\secur32.dll</module>
+    <module>%systemx86dir%\setupapi.dll</module>
+    <module>%systemx86dir%\shell32.dll</module>
+    <module>%systemx86dir%\shlwapi.dll</module>
+    <module>%systemx86dir%\sspicli.dll</module>
+    <module>%systemx86dir%\urlmon.dll</module>
+    <module>%systemx86dir%\user32.dll</module>
+    <module>%systemx86dir%\userenv.dll</module>
+    <module>%systemx86dir%\usp10.dll</module>
+    <module>%systemx86dir%\uxtheme.dll</module>
+    <module>%systemx86dir%\version.dll</module>
+    <module>%systemx86dir%\webio.dll</module>
+    <module>%systemx86dir%\winhttp.dll</module>
+    <module>%systemx86dir%\wininet.dll</module>
+    <module>%systemx86dir%\winmm.dll</module>
+    <module>%systemx86dir%\winnsi.dll</module>
+    <module>%systemdir%\winspool.drv</module>
+    <module>%systemx86dir%\winspool.drv</module>
+    <module>%systemx86dir%\wintrust.dll</module>
+    <module>%systemx86dir%\wldap32.dll</module>
+    <module>%systemx86dir%\ws2_32.dll</module>
+    <module>%systemx86dir%\wship6.dll</module>
+    <module>%systemx86dir%\wshtcpip.dll</module>
+    <module>%systemx86dir%\netutils.dll</module>
+    <!--DirectX-->
+    <module>%systemdir%\d3d*.dll</module>
+    <module>%systemdir%\DXCore.dll</module>
+    <module>%systemdir%\directxdatabasehelper.dll</module>
+    <module>%systemdir%\dxilconv.dll</module>
+    <module>%systemdir%\directml.dll</module>
+    <module>%systemx86dir%\d3d*.dll</module>
+    <module>%systemx86dir%\DXCore.dll</module>
+    <module>%systemx86dir%\directxdatabasehelper.dll</module>
+    <module>%systemx86dir%\dxilconv.dll</module>
+    <module>%systemx86dir%\directml.dll</module>
+    <!--Common-controls-->
+    <!-- Disabled because winsxs contains lots of folders. Enumerating it may take too long.-->
+    <!--<module>%systemroot%\winsxs\*_microsoft.windows.common-controls_*\comctl32.dll</module>-->
+    <!--Macromedia flash-->
+    <module>%systemx86dir%\macromed\flash\*.dll</module>
+    <module>%systemx86dir%\macromed\flash\*.ocx</module>
+    <module>%systemdir%\Macromed\Flash\*.ocx</module>
+
+    <!--firefox specific-->
+    <module>%systemx86dir%\api-ms-win-downlevel-ole32-l1-1-0.dll</module>
+    <module>%systemx86dir%\atidxx32.dll</module>
+    <module>%systemx86dir%\atiuxpag.dll</module>
+    <module>%systemx86dir%\d2d1.dll</module>
+    <module>%systemx86dir%\dinput8.dll</module>
+    <module>%systemx86dir%\dsound.dll</module>
+    <module>%systemx86dir%\dwrite.dll</module>
+    <module>%systemx86dir%\dxgi.dll</module>
+    <module>%systemx86dir%\dxgidebug.dll</module>
+    <module>%systemx86dir%\icm32.dll</module>
+    <module>%systemx86dir%\napinsp.dll</module>
+    <module>%systemx86dir%\netapi32.dll</module>
+    <module>%systemx86dir%\ntdsapi.dll</module>
+    <module>%systemx86dir%\pnrpnsp.dll</module>
+    <module>%systemx86dir%\powrprof.dll</module>
+    <module>%systemx86dir%\samcli.dll</module>
+    <module>%systemx86dir%\srvcli.dll</module>
+    <module>%systemdir%\wbem\fastprox.dll</module>
+    <module>%systemx86dir%\wbem\fastprox.dll</module>
+    <module>%systemdir%\wbem\wbemprox.dll</module>
+    <module>%systemx86dir%\wbem\wbemprox.dll</module>
+    <module>%systemdir%\wbem\wbemsvc.dll</module>
+    <module>%systemx86dir%\wbem\wbemsvc.dll</module>
+    <module>%systemdir%\wbemcomn.dll</module>
+    <module>%systemx86dir%\wbemcomn.dll</module>
+    <module>%systemx86dir%\winrnr.dll</module>
+    <module>%systemx86dir%\wkscli.dll</module>
+    <module>%systemx86dir%\wsock32.dll</module>
+
+    <!--IE8 specific-->
+    <module>%systemx86dir%\atl.dll</module>
+    <module>%systemx86dir%\cabinet.dll</module>
+    <module>%systemx86dir%\cryptdll.dll</module>
+    <module>%systemx86dir%\dciman32.dll</module>
+    <module>%systemx86dir%\ddraw.dll</module>
+    <module>%systemx86dir%\ddrawex.dll</module>
+    <module>%systemx86dir%\devrtl.dll</module>
+    <module>%systemx86dir%\dxtmsft.dll</module>
+    <module>%systemx86dir%\dxtrans.dll</module>
+    <module>%systemx86dir%\ieframe.dll</module>
+    <module>%systemx86dir%\iepeers.dll</module>
+    <module>%systemx86dir%\ieui.dll</module>
+    <module>%systemx86dir%\imgutil.dll</module>
+    <module>%systemx86dir%\jscript.dll</module>
+    <module>%systemx86dir%\jsproxy.dll</module>
+    <module>%systemx86dir%\mlang.dll</module>
+    <module>%systemx86dir%\msfeeds.dll</module>
+    <module>%systemx86dir%\mshtml.dll</module>
+    <module>%systemx86dir%\msimtf.dll</module>
+    <module>%systemx86dir%\msls31.dll</module>
+    <module>%systemx86dir%\msv1_0.dll</module>
+    <module>%systemx86dir%\msxml3.dll</module>
+    <module>%systemx86dir%\napinsp.dll</module>
+    <module>%systemx86dir%\naturallanguage6.dll</module>
+    <module>%systemx86dir%\nlsdata0009.dll</module>
+    <module>%systemx86dir%\nlslexicons0009.dll</module>
+    <module>%systemx86dir%\pngfilt.dll</module>
+    <module>%systemx86dir%\pnrpnsp.dll</module>
+    <module>%systemx86dir%\rasapi32.dll</module>
+    <module>%systemx86dir%\rasman.dll</module>
+    <module>%systemx86dir%\rtutils.dll</module>
+    <module>%systemx86dir%\samcli.dll</module>
+    <module>%systemx86dir%\samlib.dll</module>
+    <module>%systemx86dir%\schannel.dll</module>
+    <module>%systemx86dir%\security.dll</module>
+    <module>%systemx86dir%\sensapi.dll</module>
+    <module>%systemx86dir%\sxs.dll</module>
+    <module>%systemx86dir%\vm3dum.dll</module>
+    <module>%systemx86dir%\wevtapi.dll</module>
+    <module>%systemx86dir%\winrnr.dll</module>
+    <module>%systemx86dir%\wpc.dll</module>
+    <module>%systemx86dir%\xmllite.dll</module>
+
+    <!-- Chrome Specific-->
+    <module>%systemx86dir%\actxprxy.dll</module>
+    <module>%systemx86dir%\atiu9pag.dll</module>
+    <module>%systemx86dir%\atiumdag.dll</module>
+    <module>%systemx86dir%\atiumdva.dll</module>
+    <module>%systemx86dir%\avrt.dll</module>
+    <module>%systemx86dir%\credui.dll</module>
+    <module>%systemx86dir%\cryptdll.dll</module>
+    <module>%systemx86dir%\cscapi.dll</module>
+    <module>%systemx86dir%\devenum.dll</module>
+    <module>%systemx86dir%\kerberos.dll</module>
+    <module>%systemx86dir%\linkinfo.dll</module>
+    <module>%systemx86dir%\logoncli.dll</module>
+    <module>%systemx86dir%\msdmo.dll</module>
+    <module>%systemx86dir%\mssprxy.dll</module>
+    <module>%systemx86dir%\msv1_0.dll</module>
+    <module>%systemx86dir%\netapi32.dll</module>
+    <module>%systemx86dir%\ntdsapi.dll</module>
+    <module>%systemx86dir%\ntshrui.dll</module>
+    <module>%systemx86dir%\samcli.dll</module>
+    <module>%systemx86dir%\samlib.dll</module>
+    <module>%systemx86dir%\slc.dll</module>
+    <module>%systemx86dir%\srvcli.dll</module>
+    <module>%systemx86dir%\wevtapi.dll</module>
+    <module>%systemx86dir%\winsta.dll</module>
+    <module>%systemx86dir%\wkscli.dll</module>
+    <module>%systemx86dir%\wpc.dll</module>
+    <module>%systemx86dir%\wtsapi32.dll</module>
+    <module>%systemdir%\AcLayers.dll</module>
+    <module>%systemdir%\ucrtbase.dll</module>
+    <module>%systemx86dir%\ucrtbase.dll</module>
+    <module>%systemdir%\msvcp_win.dll</module>
+    <module>%systemx86dir%\msvcp_win.dll</module>
+    <module>%systemdir%\win32u.dll</module>
+    <module>%systemx86dir%\win32u.dll</module>
+    <module>%systemdir%\gdi32full.dll</module>
+    <module>%systemx86dir%\gdi32full.dll</module>
+    <module>%systemdir%\umpdc.dll</module>
+    <module>%systemdir%\nlansp_c.dll</module>
+    <module>%systemdir%\TextInputFramework.dll</module>
+    <module>%systemdir%\omadmapi.dll</module>
+    <module>%systemdir%\dsreg.dll</module>
+    <module>%systemdir%\ResourcePolicyClient.dll</module>
+    <module>%systemdir%\mf.dll</module>
+    <module>%systemdir%\mfplat.dll</module>
+    <module>%systemdir%\wpnapps.dll</module>
+    <module>%systemdir%\amsi.dll</module>
+    <module>%systemx86dir%\amsi.dll</module>
+    <module>%systemdir%\Windows.StateRepositoryCore.dll</module>
+    <module>%systemdir%\OneCoreUAPCommonProxyStub.dll</module>
+    <module>%systemdir%\Windows.Media.dll</module>
+    <module>%systemdir%\wlanapi.dll</module>
+    <module>%systemdir%\mobilenetworking.dll</module>
+    <module>%systemdir%\pdh.dll</module>
+    <module>%systemdir%\Windows.FileExplorer.Common.dll</module>
+    <module>%systemdir%\perfos.dll</module>
+    <module>%systemdir%\pfclient.dll</module>
+    <module>%systemdir%\Windows.System.Launcher.dll</module>
+    <module>%systemdir%\CryptoWinRT.dll</module>
+    <module>%systemdir%\cryptngc.dll</module>
+    <module>%systemdir%\ngcksp.dll</module>
+    <module>%systemdir%\PCPKsp.dll</module>
+    <module>%systemdir%\ncryptprov.dll</module>
+
+    <!--IE11 Specific-->
+    <module>%systemdir%\kernel32.dll</module>
+    <module>%systemdir%\user32.dll</module>
+    <module>%systemdir%\ntdll.dll</module>
+    <module>%systemdir%\normaliz.dll</module>
+    <module>%systemdir%\oleacc.dll</module>
+    <module>%systemdir%\ieui.dll</module>
+    <module>%systemdir%\jscript.dll</module>
+    <module>%systemdir%\NaturalLanguage6.dll</module>
+    <module>%systemdir%\mlang.dll</module>
+    <module>%systemdir%\api-ms-win-downlevel-shlwapi-l2-1-0.dll</module>
+    <module>%systemdir%\ieframe.dll</module>
+    <module>%systemdir%\ExplorerFrame.dll</module>
+    <module>%systemdir%\api-ms-win-downlevel-shell32-l1-1-0.dll</module>
+    <module>%systemdir%\dxgi.dll</module>
+    <module>%systemdir%\mssprxy.dll</module>
+    <module>%systemdir%\dxgidebug.dll</module>
+    <module>%systemdir%\api-ms-win-downlevel-advapi32-l2-1-0.dll</module>
+    <module>%systemdir%\SensApi.dll</module>
+    <module>%systemdir%\msxml6.dll</module>
+    <module>%systemdir%\netprofm.dll</module>
+    <module>%systemdir%\jsproxy.dll</module>
+    <module>%systemdir%\npmproxy.dll</module>
+    <module>%systemdir%\cryptnet.dll</module>
+    <module>%systemdir%\msimg32.dll</module>
+    <module>%systemdir%\rasadhlp.dll</module>
+    <module>%systemdir%\WindowsCodecs.dll</module>
+    <module>%systemdir%\dwmapi.dll</module>
+    <module>%systemdir%\dhcpcsvc.dll</module>
+    <module>%systemdir%\dhcpcsvc6.dll</module>
+    <module>%systemdir%\FWPUCLNT.dll</module>
+    <module>%systemdir%\winnsi.dll</module>
+    <module>%systemdir%\IPHLPAPI.dll</module>
+    <module>%systemdir%\nlaapi.dll</module>
+    <module>%systemdir%\ntmarta.dll</module>
+    <module>%systemdir%\propsys.dll</module>
+    <module>%systemdir%\duser.dll</module>
+    <module>%systemdir%\dui70.dll</module>
+    <module>%systemdir%\uxtheme.dll</module>
+    <module>%systemdir%\version.dll</module>
+    <module>%systemdir%\WSHTCPIP.dll</module>
+    <module>%systemdir%\gpapi.dll</module>
+    <module>%systemdir%\userenv.dll</module>
+    <module>%systemdir%\credssp.dll</module>
+    <module>%systemdir%\bcryptprimitives.dll</module>
+    <module>%systemdir%\rsaenh.dll</module>
+    <module>%systemdir%\schannel.dll</module>
+    <module>%systemdir%\dnsapi.dll</module>
+    <module>%systemdir%\wship6.dll</module>
+    <module>%systemdir%\mswsock.dll</module>
+    <module>%systemdir%\cryptsp.dll</module>
+    <module>%systemdir%\bcrypt.dll</module>
+    <module>%systemdir%\ncrypt.dll</module>
+    <module>%systemdir%\secur32.dll</module>
+    <module>%systemdir%\sspicli.dll</module>
+    <module>%systemdir%\apphelp.dll</module>
+    <module>%systemdir%\cryptbase.dll</module>
+    <module>%systemdir%\RpcRtRemote.dll</module>
+    <module>%systemdir%\profapi.dll</module>
+    <module>%systemdir%\msasn1.dll</module>
+    <module>%systemdir%\crypt32.dll</module>
+    <module>%systemdir%\devobj.dll</module>
+    <module>%systemdir%\KernelBase.dll</module>
+    <module>%systemdir%\api-ms-win-downlevel-user32-l1-1-0.dll</module>
+    <module>%systemdir%\api-ms-win-downlevel-advapi32-l1-1-0.dll</module>
+    <module>%systemdir%\wintrust.dll</module>
+    <module>%systemdir%\api-ms-win-downlevel-normaliz-l1-1-0.dll</module>
+    <module>%systemdir%\api-ms-win-downlevel-version-l1-1-0.dll</module>
+    <module>%systemdir%\api-ms-win-downlevel-ole32-l1-1-0.dll</module>
+    <module>%systemdir%\cfgmgr32.dll</module>
+    <module>%systemdir%\api-ms-win-downlevel-shlwapi-l1-1-0.dll</module>
+    <module>%systemdir%\wininet.dll</module>
+    <module>%systemdir%\usp10.dll</module>
+    <module>%systemdir%\msctf.dll</module>
+    <module>%systemdir%\imm32.dll</module>
+    <module>%systemdir%\setupapi.dll</module>
+    <module>%systemdir%\msvcrt.dll</module>
+    <module>%systemdir%\oleaut32.dll</module>
+    <module>%systemdir%\lpk.dll</module>
+    <module>%systemdir%\Wldap32.dll</module>
+    <module>%systemdir%\gdi32.dll</module>
+    <module>%systemdir%\iertutil.dll</module>
+    <module>%systemdir%\shell32.dll</module>
+    <module>%systemdir%\shlwapi.dll</module>
+    <module>%systemdir%\comdlg32.dll</module>
+    <module>%systemdir%\nsi.dll</module>
+    <module>%systemdir%\ole32.dll</module>
+    <module>%systemdir%\sechost.dll</module>
+    <module>%systemdir%\advapi32.dll</module>
+    <module>%systemdir%\rpcrt4.dll</module>
+    <module>%systemdir%\urlmon.dll</module>
+    <module>%systemdir%\clbcatq.dll</module>
+    <module>%systemdir%\ws2_32.dll</module>
+    <module>%systemdir%\mshtml.dll</module>
+    <module>%systemdir%\netapi32.dll</module>
+    <module>%systemdir%\netutils.dll</module>
+    <module>%systemdir%\wkscli.dll</module>
+	<module>%systemdir%\winhttp.dll</module>
+	<module>%systemdir%\webio.dll</module>
+	<module>%systemdir%\xmllite.dll</module>
+	<module>%systemdir%\wkscli.dll</module>
+	
+	<module>%systemx86dir%\api-ms-win-downlevel-shell32-l1-1-0.dll</module>
+	<module>%systemx86dir%\api-ms-win-downlevel-shlwapi-l2-1-0.dll</module>
+	<module>%systemx86dir%\api-ms-win-downlevel-advapi32-l2-1-0.dll</module>
+		
+
+    <!--WinXp specific-->
+    <module>%systemx86dir%\comctl32.dll</module>
+    <module>%systemx86dir%\cscdll.dll</module>
+    <module>%systemx86dir%\cscui.dll</module>
+    <module>%systemx86dir%\dssenh.dll</module>
+    <module>%systemx86dir%\imagehlp.dll</module>
+    <module>%systemx86dir%\ws2help.dll</module>
+    <module>%systemx86dir%\wmp.dll</module>
+    <module>%systemx86dir%\msvfw32.dll</module>
+    <module>%systemx86dir%\wmploc.dll</module>
+    
+    <!-- Plugins specific-->
+    <module>%ProductRoot%\plugins-setup.exe</module>
+    <module>%ProductRoot%\IEExt\ie_plugin.dll</module>
+    <module>%ProductRoot%\x64\IEExt\ie_plugin.dll</module>
+
+    <module>%ProductRoot%\x64\inproc_agent.dll</module>
+    <module>%ProductRoot%\inproc_agent.dll</module>
+    <module>%ProductRoot%\x64\plugins_meta.dll</module>
+    <module>%ProductRoot%\plugins_meta.dll</module>
+    <module>%ProductRoot%\x64\product_info.dll</module>
+    <module>%ProductRoot%\product_info.dll</module>
+    <module>%ProductRoot%\x64\prremote.dll</module>
+    <module>%ProductRoot%\prremote.dll</module>
+    <module>%ProductRoot%\x64\remote_eka_prague_loader.dll</module>
+    <module>%ProductRoot%\remote_eka_prague_loader.dll</module>
+    <module>%ProductRoot%\x64\com_antivirus.dll</module>
+    <module>%ProductRoot%\com_antivirus.dll</module>
+    <module>%BaseFolder%\klsihk64.dll</module>
+
+    <!-- Edge specific-->
+    <module>%systemdir%\wtsapi32.dll</module>
+    <module>%systemdir%\d2d1.dll</module>
+    <module>%systemdir%\ACPBackgroundManagerPolicy.dll</module>
+    <module>%systemdir%\actxprxy.dll</module>
+    <module>%systemdir%\AppContracts.dll</module>
+    <module>%systemdir%\AppxAllUserStore.dll</module>
+    <module>%systemdir%\aticfx64.dll</module>
+    <module>%systemdir%\atidxx64.dll</module>
+    <module>%systemdir%\atiuxp64.dll</module>
+    <module>%systemdir%\atlthunk.dll</module>
+    <module>%systemdir%\AudioSes.dll</module>
+    <module>%systemdir%\AuthBroker.dll</module>
+    <module>%systemdir%\BackgroundMediaPolicy.dll</module>
+    <module>%systemdir%\BCP47Langs.dll</module>
+    <module>%systemdir%\bi.dll</module>
+    <module>%systemdir%\bisrv.dll</module>
+    <module>%systemdir%\biwinrt.dll</module>
+    <module>%systemdir%\BrokerLib.dll</module>
+    <module>%systemdir%\browser_broker.exe</module>
+    <module>%systemdir%\browserbroker.dll</module>
+    <module>%systemdir%\cabinet.dll</module>
+    <module>%systemdir%\capauthz.dll</module>
+    <module>%systemdir%\Chakra.dll</module>
+    <module>%systemdir%\combase.dll</module>
+    <module>%systemx86dir%\combase.dll</module>
+    <module>%systemdir%\coml2.dll</module>
+    <module>%systemdir%\CoreMessaging.dll</module>
+    <module>%systemdir%\CoreUIComponents.dll</module>
+    <module>%systemdir%\cryptdll.dll</module>
+    <module>%systemdir%\dab.dll</module>
+    <module>%systemdir%\DataExchange.dll</module>
+    <module>%systemdir%\dcomp.dll</module>
+    <module>%systemdir%\deviceaccess.dll</module>
+    <module>%systemdir%\deviceassociation.dll</module>
+    <module>%systemdir%\dinput8.dll</module>
+    <module>%systemdir%\directmanipulation.dll</module>
+    <module>%systemdir%\dmcmnutils.dll</module>
+    <module>%systemdir%\dpapi.dll</module>
+    <module>%systemdir%\dsound.dll</module>
+    <module>%systemdir%\dui70.dll</module>
+    <module>%systemdir%\Dwrite.dll</module>
+    <module>%systemdir%\edgehtml.dll</module>
+    <module>%systemdir%\edputil.dll</module>
+    <module>%systemdir%\efswrt.dll</module>
+    <module>%systemdir%\esent.dll</module>
+    <module>%systemdir%\EventAggregation.dll</module>
+    <module>%systemdir%\ExecModelClient.dll</module>
+    <module>%systemdir%\execmodelproxy.dll</module>
+    <module>%systemdir%\FirewallAPI.dll</module>
+    <module>%systemdir%\fontgroupsoverride.dll</module>
+    <module>%systemdir%\fwbase.dll</module>
+    <module>%systemdir%\InputHost.dll</module>
+    <module>%systemdir%\globinputhost.dll</module>
+    <module>%systemdir%\hid.dll</module>
+    <module>%systemdir%\icm32.dll</module>
+    <module>%systemdir%\IDStore.dll</module>
+    <module>%systemdir%\ieapfltr.dll</module>
+    <module>%systemdir%\ieproxy.dll</module>
+    <module>%systemdir%\IPHLPAPI.DLL</module>
+    <module>%systemdir%\joinutil.dll</module>
+    <module>%systemdir%\kernel.appcore.dll</module>
+    <module>%systemx86dir%\kernel.appcore.dll</module>
+    <module>%systemdir%\LicenseManagerApi.dll</module>
+    <module>%systemdir%\linkinfo.dll</module>
+    <module>%systemdir%\LocationFrameworkInternalPS.dll</module>
+    <module>%systemdir%\LocationFrameworkPS.dll</module>
+    <module>%systemdir%\logoncli.dll</module>
+    <module>%systemdir%\lsm.dll</module>
+    <module>%systemdir%\mapi32.dll</module>
+    <module>%systemdir%\mdmregistration.dll</module>
+    <module>%systemdir%\mlang.dll</module>
+    <module>%systemdir%\MMDevAPI.dll</module>
+    <module>%systemdir%\mpr.dll</module>
+    <module>%systemdir%\MrmCoreR.dll</module>
+    <module>%systemdir%\msauserext.dll</module>
+    <module>%systemdir%\mscms.dll</module>
+    <module>%systemdir%\msftedit.dll</module>
+    <module>%systemdir%\msimtf.dll</module>
+    <module>%systemdir%\mskeyprotect.dll</module>
+    <module>%systemdir%\mssvp.dll</module>
+    <module>%systemdir%\msv1_0.dll</module>
+    <module>%systemdir%\msvcp110_win.dll</module>
+    <module>%systemdir%\MSWB7.dll</module>
+    <module>%systemdir%\ncrypt.dll</module>
+    <module>%systemdir%\ncryptsslp.dll</module>
+    <module>%systemdir%\netjoin.dll</module>
+    <module>%systemdir%\netprofm.dll</module>
+    <module>%systemdir%\ninput.dll</module>
+    <module>%systemdir%\npmproxy.dll</module>
+    <module>%systemdir%\nsi.dll</module>
+    <module>%systemdir%\ntasn1.dll</module>
+    <module>%systemdir%\NtlmShared.dll</module>
+    <module>%systemdir%\Ntoskrnl.exe</module>
+    <module>%systemdir%\OnDemandConnRouteHelper.dll</module>
+    <module>%systemdir%\PhotoMetadataHandler.dll</module>
+    <module>%systemdir%\policymanager.dll</module>
+    <module>%systemdir%\powrprof.dll</module>
+    <module>%systemdir%\profext.dll</module>
+    <module>%systemdir%\propsys.dll</module>
+    <module>%systemdir%\PsmServiceExtHost.dll</module>
+    <module>%systemdir%\psmsrv.dll</module>
+    <module>%systemdir%\rasadhlp.dll</module>
+    <module>%systemdir%\rmclient.dll</module>
+    <module>%systemdir%\samlib.dll</module>
+    <module>%systemdir%\Schannel.dll</module>
+    <module>%systemdir%\SebBackgroundManagerPolicy.dll</module>
+    <module>%systemdir%\sechost.dll</module>
+    <module>%systemdir%\secur32.dll</module>
+    <module>%systemdir%\SHCore.dll</module>
+    <module>%systemx86dir%\SHCore.dll</module>
+    <module>%systemdir%\shell32.dll</module>
+    <module>%systemdir%\shfolder.dll</module>
+    <module>%systemdir%\shlwapi.dll</module>
+    <module>%systemdir%\slc.dll</module>
+    <module>%systemdir%\sppc.dll</module>
+    <module>%systemdir%\srpapi.dll</module>
+    <module>%systemdir%\srumapi.dll</module>
+    <module>%systemdir%\StateRepository.Core.dll</module>
+    <module>%systemdir%\StructuredQuery.dll</module>
+    <module>%systemdir%\sxs.dll</module>
+    <module>%systemdir%\sysntfy.dll</module>
+    <module>%systemdir%\SystemEventsBrokerServer.dll</module>
+    <module>%systemdir%\tbs.dll</module>
+    <module>%systemdir%\tdh.dll</module>
+    <module>%systemdir%\threadpoolwinrt.dll</module>
+    <module>%systemdir%\thumbcache.dll</module>
+    <module>%systemdir%\tokenbinding.dll</module>
+    <module>%systemdir%\TokenBroker.dll</module>
+    <module>%systemdir%\tquery.dll</module>
+    <module>%systemdir%\twinapi.appcore.dll</module>
+    <module>%systemdir%\twinapi.dll</module>
+    <module>%systemdir%\twinui.dll</module>
+    <module>%systemdir%\UIAnimation.dll</module>
+    <module>%systemdir%\UIAutomationCore.dll</module>
+    <module>%systemdir%\umpo.dll</module>
+    <module>%systemdir%\umpoext.dll</module>
+    <module>%systemdir%\usermgrcli.dll</module>
+    <module>%systemdir%\UserMgrProxy.dll</module>
+    <module>%systemdir%\uxtheme.dll</module>
+    <module>%systemdir%\vaultcli.dll</module>
+    <module>%systemdir%\version.dll</module>
+    <module>%systemdir%\wincorlib.dll</module>
+    <module>%systemdir%\Windows.ApplicationModel.Core.dll</module>
+    <module>%systemdir%\Windows.ApplicationModel.dll</module>
+    <module>%systemdir%\Windows.Cortana.OneCore.dll</module>
+    <module>%systemdir%\Windows.Cortana.ProxyStub.dll</module>
+    <module>%systemdir%\Windows.Devices.Enumeration.dll</module>
+    <module>%systemdir%\Windows.Globalization.dll</module>
+    <module>%systemdir%\Windows.Globalization.Fontgroups.dll</module>
+    <module>%systemdir%\Windows.Graphics.dll</module>
+    <module>%systemdir%\Windows.Internal.Shell.Broker.dll</module>
+    <module>%systemdir%\Windows.Networking.BackgroundTransfer.BackgroundManagerPolicy.dll</module>
+    <module>%systemdir%\Windows.Security.Authentication.OnlineId.dll</module>
+    <module>%systemdir%\Windows.Shell.ServiceHostBuilder.dll</module>
+    <module>%systemdir%\Windows.StateRepository.dll</module>
+    <module>%systemdir%\Windows.Storage.ApplicationData.dll</module>
+    <module>%systemdir%\windows.storage.dll</module>
+    <module>%systemx86dir%\windows.storage.dll</module>
+    <module>%systemdir%\Windows.Storage.Search.dll</module>
+    <module>%systemdir%\Windows.System.Profile.PlatformDiagnosticsAndUsageDataSettings.dll</module>
+    <module>%systemdir%\Windows.System.Profile.RetailInfo.dll</module>
+    <module>%systemdir%\Windows.UI.dll</module>
+    <module>%systemdir%\Windows.UI.Immersive.dll</module>
+    <module>%systemdir%\Windows.UI.Xaml.dll</module>
+    <module>%systemdir%\windowscodecs.dll</module>
+    <module>%systemdir%\WindowsCodecsExt.dll</module>
+    <module>%systemdir%\winhttp.dll</module>
+    <module>%systemdir%\wininet.dll</module>
+    <module>%systemdir%\winmm.dll</module>
+    <module>%systemdir%\winmmbase.dll</module>
+    <module>%systemdir%\winsta.dll</module>
+    <module>%systemdir%\wintrust.dll</module>
+    <module>%systemdir%\WinTypes.dll</module>
+    <module>%systemx86dir%\WinTypes.dll</module>
+    <module>%systemdir%\wkscli.dll</module>
+    <module>%systemdir%\wlidres.dll</module>
+    <module>%systemdir%\xmllite.dll</module>
+
+    <module>%SystemRoot%\SystemApps\Microsoft.MicrosoftEdge_8wekyb3d8bbwe\eData.dll</module>
+    <module>%SystemRoot%\SystemApps\Microsoft.MicrosoftEdge_8wekyb3d8bbwe\eModel.dll</module>
+    <module>%SystemRoot%\SystemApps\Microsoft.MicrosoftEdge_8wekyb3d8bbwe\eShims.dll</module>
+    <module>%SystemRoot%\SystemApps\Microsoft.MicrosoftEdge_8wekyb3d8bbwe\MicrosoftEdge.exe</module>
+    <module>%SystemRoot%\SystemApps\Microsoft.MicrosoftEdge_8wekyb3d8bbwe\MicrosoftEdgeCP.exe</module>
+  </common_browser_modules>
+
+  <browser_tab_url_search_rules>
+    <BrowsersTabUrlSearchRules unique_id="3496492794">
+
+      <!--
+      eka::variant_t value_type:
+        2  - vtBool
+        5  - vtInt32
+        15 - vtString16
+      
+      safe_banking_ui::ConditionsMergeType mergeType:
+        0 - And
+        1 - Or
+        
+      safe_banking_ui::AccessibilityDataSearchType searchType:
+        0 - FindFirst
+        1 - FindDirectChilds
+        2 - FindFirstDirectChildWithCondition
+        3 - FindDirectChildsWithCondition
+        
+      safe_banking::BrowserType browserType:
+        2  - InternetExplorer
+        3  - Firefox
+        4  - Chrome
+        7  - Edge
+        8  - YandexBrowser
+        9  - Opera
+        10 - EdgeChromium
+      -->
+
+      <settings>
+        <item_0000 unique_id="1277997097" browserType="4">
+          <knownHierarchies>
+            <item_0000 unique_id="3927540078">
+              <searchRules>
+                <item_0000 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30005" value_type="15" value="Google Chrome" />
+                </item_0000>
+                <item_0001 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50033" />
+                </item_0001>
+                <item_0002 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50033" />
+                </item_0002>
+                <item_0003 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50033" />
+                </item_0003>
+                <item_0004 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30095" value_type="5" value="20" />
+                </item_0004>
+                <item_0005 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50004" />
+                </item_0005>
+              </searchRules>
+            </item_0000>
+            <item_0001 unique_id="3927540078">
+              <searchRules>
+                <item_0000 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30005" value_type="15" value="Google Chrome" />
+                </item_0000>
+                <item_0001 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50033" />
+                </item_0001>
+                <item_0002 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50033" />
+                </item_0002>
+                <item_0003 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50033" />
+                </item_0003>
+                <item_0004 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50004" />
+                </item_0004>
+              </searchRules>
+            </item_0001>
+            <item_0002 unique_id="3927540078">
+              <searchRules>
+                <item_0000 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30005" value_type="15" value="Google Chrome" />
+                </item_0000>
+                <item_0001 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30095" value_type="5" value="10" />
+                </item_0001>
+                <item_0002 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30095" value_type="5" value="10" />
+                </item_0002>
+                <item_0003 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30095" value_type="5" value="10" />
+                </item_0003>
+                <item_0004 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30095" value_type="5" value="20" />
+                </item_0004>
+                <item_0005 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50004" />
+                </item_0005>
+              </searchRules>
+            </item_0002>
+            <item_0003 unique_id="3927540078">
+              <searchRules>
+                <item_0000 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30005" value_type="15" value="Google Chrome" />
+                </item_0000>
+                <item_0001 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30095" value_type="5" value="10" />
+                </item_0001>
+                <item_0002 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30095" value_type="5" value="10" />
+                </item_0002>
+                <item_0003 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30095" value_type="5" value="10" />
+                </item_0003>
+                <item_0004 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50004" />
+                </item_0004>
+              </searchRules>
+            </item_0003>
+            <item_0004 unique_id="3927540078">
+              <searchRules>
+                <item_0000 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30005" value_type="15" value="Google Chrome" />
+                </item_0000>
+                <item_0001 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30095" value_type="5" value="10" />
+                </item_0001>
+                <item_0002 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30095" value_type="5" value="10" />
+                </item_0002>
+                <item_0003 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50021" />
+                </item_0003>
+                <item_0004 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30095" value_type="5" value="20" />
+                </item_0004>
+                <item_0005 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50004" />
+                </item_0005>
+              </searchRules>
+            </item_0004>
+            <item_0005 unique_id="3927540078">
+              <searchRules>
+                <item_0000 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30005" value_type="15" value="Google Chrome" />
+                </item_0000>
+                <item_0001 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30095" value_type="5" value="10" />
+                </item_0001>
+                <item_0002 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30095" value_type="5" value="10" />
+                </item_0002>
+                <item_0003 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50021" />
+                </item_0003>
+                <item_0004 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50004" />
+                </item_0004>
+              </searchRules>
+            </item_0005>
+          </knownHierarchies>
+        </item_0000>
+        <item_0001 unique_id="1277997097" browserType="3">
+          <knownHierarchies>
+            <item_0000 unique_id="3927540078">
+              <searchRules>
+                <item_0000 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50021" />
+                </item_0000>
+                <item_0001 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50003" />
+                </item_0001>
+                <item_0002 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50004" />
+                </item_0002>
+              </searchRules>
+            </item_0000>
+            <item_0001 unique_id="3927540078">
+              <searchRules>
+                <item_0000 unique_id="3289087816" searchType="0">
+                  <searchCondition unique_id="2127854916" mergeType="1">
+                    <conditions>
+                      <item_0000 unique_id="1785432408" propertyId="30095" value_type="5" value="20" /> <!-- UIA_LegacyIAccessibleRolePropertyId: ROLE_SYSTEM_GROUPING -->
+                      <item_0001 unique_id="1785432408" propertyId="30003" value_type="5" value="50026" /> <!-- UIA_ControlTypePropertyId: UIA_GroupControlTypeId -->
+                    </conditions>
+                  </searchCondition>
+                </item_0000>
+                <item_0001 unique_id="3289087816" searchType="1">
+                  <searchCondition unique_id="2127854916" mergeType="1">
+                    <conditions />
+                  </searchCondition>
+                </item_0001>
+                <item_0002 unique_id="3289087816" searchType="1">
+                  <searchCondition unique_id="2127854916" mergeType="1">
+                    <conditions />
+                  </searchCondition>
+                </item_0002>
+                <item_0003 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="2127854916" mergeType="0">
+                    <conditions>
+                      <item_0000 unique_id="2127854916" mergeType="1">
+                        <conditions>
+                          <item_0000 unique_id="1785432408" propertyId="30003" value_type="5" value="50030" /> <!-- UIA_ControlTypePropertyId: UIA_DocumentControlTypeId -->
+                          <item_0001 unique_id="1785432408" propertyId="30003" value_type="5" value="50032" /> <!-- UIA_ControlTypePropertyId: UIA_WindowControlTypeId -->
+                        </conditions>
+                      </item_0000>
+                      <item_0001 unique_id="1785432408" propertyId="30022" value_type="2" value="0" /> <!-- UIA_IsOffscreenPropertyId: false -->
+                    </conditions>
+                  </searchCondition>
+                </item_0003>
+              </searchRules>
+            </item_0001>
+          </knownHierarchies>
+        </item_0001>
+        <item_0002 unique_id="1277997097" browserType="2">
+          <knownHierarchies>
+            <item_0000 unique_id="3927540078">
+              <searchRules>
+                <item_0000 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30012" value_type="15" value="Frame Tab" /> <!-- UIA_ClassNamePropertyId -->
+                </item_0000>
+                <item_0001 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30012" value_type="15" value="TabWindowClass" /> <!-- UIA_ClassNamePropertyId -->
+                </item_0001>
+                <item_0002 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30012" value_type="15" value="Shell DocObject View" /> <!-- UIA_ClassNamePropertyId -->
+                </item_0002>
+                <item_0003 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30012" value_type="15" value="Internet Explorer_Server" /> <!-- UIA_ClassNamePropertyId -->
+                </item_0003>
+              </searchRules>
+            </item_0000>
+          </knownHierarchies>
+        </item_0002>
+        <item_0003 unique_id="1277997097" browserType="7">
+          <knownHierarchies>
+            <item_0000 unique_id="3927540078">
+              <searchRules>
+                <item_0000 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50033" /> <!-- UIA_ControlTypePropertyId: UIA_PaneControlTypeId -->
+                </item_0000>
+                <item_0001 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50033" /> <!-- UIA_ControlTypePropertyId: UIA_PaneControlTypeId -->
+                </item_0001>
+                <item_0002 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="2127854916" mergeType="0">
+                    <conditions>
+                      <item_0000 unique_id="2127854916" mergeType="1">
+                        <conditions>
+                          <item_0000 unique_id="1785432408" propertyId="30012" value_type="15" value="NewTabPage" /> <!-- UIA_ClassNamePropertyId -->
+                          <item_0001 unique_id="1785432408" propertyId="30012" value_type="15" value="TabWindowClass" /> <!-- UIA_ClassNamePropertyId -->
+                        </conditions>
+                      </item_0000>
+                      <item_0001 unique_id="1785432408" propertyId="30003" value_type="5" value="50033" /> <!-- UIA_ControlTypePropertyId: UIA_PaneControlTypeId -->
+                    </conditions>
+                  </searchCondition>
+                </item_0002>
+                <item_0003 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30012" value_type="15" value="Internet Explorer_Server" /> <!-- UIA_ClassNamePropertyId -->
+                </item_0003>
+              </searchRules>
+            </item_0000>
+          </knownHierarchies>
+        </item_0003>
+        <item_0004 unique_id="1277997097" browserType="8">
+          <knownHierarchies>
+            <item_0000 unique_id="3927540078">
+              <searchRules>
+                <item_0000 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50032" />
+                </item_0000>
+                <item_0001 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30095" value_type="5" value="10" />
+                </item_0001>
+                <item_0002 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50021" />
+                </item_0002>
+                <item_0003 unique_id="3289087816" searchType="3">
+                  <searchCondition unique_id="1785432408" propertyId="30095" value_type="5" value="10" />
+                </item_0003>
+                <item_0004 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30003" value_type="5" value="50004" />
+                </item_0004>
+              </searchRules>
+            </item_0000>
+          </knownHierarchies>
+        </item_0004>
+        <item_0005 unique_id="1277997097" browserType="9">
+          <knownHierarchies>
+            <item_0000 unique_id="3927540078">
+              <searchRules>
+                <item_0000 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="2127854916" mergeType="0">
+                    <conditions>
+                      <item_0000 unique_id="1785432408" propertyId="30003" value_type="5" value="50030" />
+                      <item_0001 unique_id="1785432408" propertyId="30012" value_type="15" value="Chrome_RenderWidgetHostHWND" />
+                    </conditions>
+                  </searchCondition>
+                </item_0000>
+              </searchRules>
+            </item_0000>
+          </knownHierarchies>
+        </item_0005>
+        <item_0006 unique_id="1277997097" browserType="10">
+          <knownHierarchies>
+            <item_0000 unique_id="3927540078">
+              <searchRules>
+                <item_0000 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30012" value_type="15" value="BrowserRootView" />
+                </item_0000>
+                <item_0001 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30012" value_type="15" value="NonClientView" />
+                </item_0001>
+                <item_0002 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30012" value_type="15" value="BrowserView" />
+                </item_0002>
+                <item_0003 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30012" value_type="15" value="TopContainerView" />
+                </item_0003>
+                <item_0004 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30011" value_type="15" value="view_1000" />
+                </item_0004>
+                <item_0005 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30012" value_type="15" value="LocationBarView" />
+                </item_0005>
+                <item_0006 unique_id="3289087816" searchType="2">
+                  <searchCondition unique_id="1785432408" propertyId="30011" value_type="15" value="view_1017" />
+                </item_0006>
+              </searchRules>
+            </item_0000>
+          </knownHierarchies>
+        </item_0006>
+      </settings>
+    </BrowsersTabUrlSearchRules>
+  </browser_tab_url_search_rules>
+
+  <browser_parameters_search_rules>
+    <browser_rules>
+      <browser type="Firefox">
+        <parameter name="RegistryHive">
+          <source plain_value="1">HKEY_CURRENT_USER</source>
+          <source plain_value="1">HKEY_LOCAL_MACHINE</source>
+        </parameter>
+        <parameter name="StandartVersion">
+          <source reg_value_name="CurrentVersion">%RegistryHive%\SOFTWARE\Mozilla\Mozilla Firefox</source>
+        </parameter>
+        <parameter name="ESRVersion">
+          <source>%RegistryHive%\SOFTWARE\Mozilla\Mozilla Firefox ESR</source>
+        </parameter>
+        <parameter name="DeveloperVersion">
+          <source reg_value_name="CurrentVersion">%RegistryHive%\SOFTWARE\Mozilla\Firefox Developer Edition</source>
+        </parameter>
+        <parameter name="NightlyVersion">
+          <source reg_value_name="CurrentVersion">%RegistryHive%\SOFTWARE\Mozilla\Nightly</source>
+        </parameter>
+        <parameter name="Version">
+          <source plain_value="1">%StandartVersion%</source>
+          <source plain_value="1">%ESRVersion%</source>
+          <source plain_value="1">%DeveloperVersion%</source>
+          <source plain_value="1">%NightlyVersion%</source>
+        </parameter>
+        <parameter name="BinaryPath">
+          <source reg_value_name="PathToExe">%RegistryHive%\SOFTWARE\Mozilla\Mozilla Firefox\%StandartVersion%\Main</source>
+          <source reg_value_name="PathToExe">%RegistryHive%\SOFTWARE\Mozilla\Mozilla Firefox %ESRVersion% ESR\bin</source>
+          <source reg_value_name="PathToExe">%RegistryHive%\SOFTWARE\Mozilla\Firefox Developer Edition\%DeveloperVersion%\Main</source>
+          <source reg_value_name="PathToExe">%RegistryHive%\SOFTWARE\Mozilla\Nightly\%NightlyVersion%\Main</source>
+        </parameter>
+        <parameter name="PendingUpdateFiles">
+          <!-- Ths file contains info about downloaded and not yet installed update.
+              JFYI: fill it with string "failed: 9" to indicate that UAC Consent has failed. This will force firefox to postpone installation untill next launch
+          -->
+          <source plain_value="1">%LocalAppData%\Mozilla\updates\308046B0AF4A39CB\updates\0\update.status</source>
+		  <source plain_value="1">%ProgramData%\Mozilla\updates\308046B0AF4A39CB\updates\0\update.status</source>
+        </parameter>
+        <parameter name="OverridesFileName">
+          <source plain_value="1">overrides.ini</source>
+        </parameter>
+        <parameter name="EnvironmentBlockPatch">
+          <source plain_value="1">SSLKEYLOGFILE=</source>
+		  <!-- When overrides.ini is activated, firefox can save fake version into profile. This will render profile unusable by "lower" versions of firefox.
+				Set this parameter to allow firefox to gracefully downgrade from fake version 
+				Ideally we should not mess with firefox version.
+			-->
+		  <source plain_value="1">MOZ_ALLOW_DOWNGRADE=1</source>
+        </parameter>
+        <!-- Replaced by ProfilePathV2 because KAVKIS 2020 Patch B and lower doesn't support multiple paths here -->
+        <parameter name="ProfilePath">
+          <source path_mask="1">%APPDATA%\Mozilla\Firefox\Profiles\*.default</source>
+        </parameter>
+        <parameter name="ProfilePathV2">
+          <source path_mask="1">%APPDATA%\Mozilla\Firefox\Profiles\*.default-release*</source>
+          <source path_mask="1">%APPDATA%\Mozilla\Firefox\Profiles\*.default-esr*</source>
+          <source path_mask="1">%APPDATA%\Mozilla\Firefox\Profiles\*.dev-edition-default*</source>
+          <source path_mask="1">%APPDATA%\Mozilla\Firefox\Profiles\*.default-nightly*</source>
+          <source path_mask="1">%APPDATA%\Mozilla\Firefox\Profiles\*.default-beta*</source>
+          <source path_mask="1">%APPDATA%\Mozilla\Firefox\Profiles\*.default</source>
+        </parameter>
+        <parameter name="WindowClassPattern">
+          <source plain_value="1">MozillaWindowClass</source>
+        </parameter>
+      </browser>
+      <browser type="InternetExplorer">
+        <parameter name="Version">
+          <source reg_value_name="svcVersion">HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Internet Explorer</source>
+          <source reg_value_name="Version">HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Internet Explorer</source>
+        </parameter>
+        <parameter name="BinaryPath">
+          <source plain_value="1">%ProgramW6432%\Internet Explorer\iexplore.exe</source>
+          <source>HKEY_CLASSES_ROOT\Applications\iexplore.exe\shell\open\command</source>
+          <source>HKEY_CURRENT_USER\Software\Classes\Applications\iexplore.exe\shell\open\command</source>
+        </parameter>
+        <parameter name="EnvironmentBlockPatch">
+        </parameter>
+        <parameter name="WindowClassPattern">
+          <source plain_value="1">IEFrame</source>
+        </parameter>
+      </browser>
+      <browser type="Chrome">
+        <parameter name="RegistryHive">
+          <source plain_value="1">HKEY_CURRENT_USER</source>
+          <source plain_value="1">HKEY_LOCAL_MACHINE</source>
+        </parameter>
+        <parameter name="PolicyProfilePath">
+          <source reg_value_name="UserDataDir">%RegistryHive%\Software\Policies\Google\Chrome</source>
+        </parameter>
+        <parameter name="BinaryPath">
+          <source>HKEY_CLASSES_ROOT\ChromeHTML\shell\open\command</source>
+          <source>HKEY_CURRENT_USER\Software\Classes\ChromeHTML\shell\open\command</source>
+          <source>HKEY_CLASSES_ROOT\Applications\chrome.exe\shell\open\command</source>
+          <source>HKEY_CURRENT_USER\Software\Classes\Applications\chrome.exe\shell\open\command</source>
+          <source reg_value_name="LastInstallerSuccessLaunchCmdLine">HKEY_LOCAL_MACHINE\SOFTWARE\Google\Update</source>
+          <source reg_value_name="LastInstallerSuccessLaunchCmdLine">HKEY_LOCAL_MACHINE\SOFTWARE\Chromium</source>
+          <source>HKEY_CLASSES_ROOT\Software\Microsoft\Windows\CurrentVersion\App Paths\chrome.exe</source>
+          <source>HKEY_CURRENT_USER\Software\Classes\Software\Microsoft\Windows\CurrentVersion\App Paths\chrome.exe</source>
+          <source>HKEY_CLASSES_ROOT\ChromeBHTML\shell\open\command</source>
+          <source>HKEY_CURRENT_USER\Software\Classes\ChromeBHTML\shell\open\command</source>
+          <source>HKEY_CLASSES_ROOT\ChromeDHTML\shell\open\command</source>
+          <source>HKEY_CURRENT_USER\Software\Classes\ChromeDHTML\shell\open\command</source>
+          <source plain_value="1">%ProgramFiles%\Google\Chrome\Application\chrome.exe</source>
+          <source plain_value="1">%ProgramFiles(x86)%\Google\Chrome\Application\chrome.exe</source>
+          <source plain_value="1">%LOCALAPPDATA%\Google\Chrome\Application\chrome.exe</source>
+        </parameter>
+        <parameter name="EnvironmentBlockPatch">
+          <source plain_value="1">SSLKEYLOGFILE=</source>
+        </parameter>
+        <!-- Replaced by ProfilePathV2 because KAVKIS 2020 Patch B and lower doesn't support multiple paths here -->
+        <parameter name="ProfilePath">
+          <source plain_value="1">%LOCALAPPDATA%\Google\Chrome\User Data</source>
+        </parameter>
+        <parameter name="ProfilePathV2">
+          <source plain_value="1">%LOCALAPPDATA%\Google\Chrome\User Data</source>
+        </parameter>
+        <parameter name="WindowClassPattern">
+          <source plain_value="1">Chrome_WidgetWin_[0-9]{1,2}</source>
+        </parameter>
+      </browser>
+      <browser type="YandexBrowser">
+        <parameter name="BinaryPath">
+          <source>HKEY_CLASSES_ROOT\yabrowser\shell\open\command</source>
+          <source>HKEY_CURRENT_USER\Software\Classes\yabrowser\shell\open\command</source>
+          <source reg_value_name="LastInstallerSuccessLaunchCmdLine">HKEY_LOCAL_MACHINE\SOFTWARE\Yandex\YandexBrowser</source>
+        </parameter>
+        <parameter name="EnvironmentBlockPatch">
+          <source plain_value="1">SSLKEYLOGFILE=</source>
+        </parameter>
+        <!-- Replaced by ProfilePathV2 because KAVKIS 2020 Patch B and lower doesn't support multiple paths here -->
+        <parameter name="ProfilePath">
+          <source plain_value="1">%LOCALAPPDATA%\Yandex\YandexBrowser\User Data</source>
+        </parameter>
+        <parameter name="ProfilePathV2">
+          <source plain_value="1">%LOCALAPPDATA%\Yandex\YandexBrowser\User Data</source>
+        </parameter>
+        <parameter name="LastUsedProfileFileName">
+          <source plain_value="1">Local State</source> <!-- Empty value disables multiprofile feature-->
+        </parameter>
+        <parameter name="LastUsedProfileJsonPath">
+          <source plain_value="1">/profile/last_used</source>
+        </parameter>
+        <parameter name="WindowClassPattern">
+          <source plain_value="1">Chrome_Yandex_WidgetWin_[0-9]{1,2}</source>
+          <source plain_value="1">YandexBrowser_WidgetWin_[0-9]{1,2}</source>
+        </parameter>
+      </browser>
+      <browser type="EdgeChromium">
+        <parameter name="BinaryPath">
+          <source>HKEY_CLASSES_ROOT\MSEdgeHTML\shell\open\command</source>
+          <source>HKEY_CLASSES_ROOT\MSEdgeBHTML\shell\open\command</source>
+          <source plain_value="1">%ProgramFiles%\Microsoft\Edge\Application\msedge.exe</source>
+          <source plain_value="1">%ProgramFiles(x86)%\Microsoft\Edge\Application\msedge.exe</source>
+        </parameter>
+        <parameter name="EnvironmentBlockPatch">
+          <source plain_value="1">SSLKEYLOGFILE=</source>
+        </parameter>
+        <parameter name="ProfilePathV2">
+          <source path_mask="1">%LOCALAPPDATA%\Microsoft\Edge\User Data</source>
+          <source path_mask="1">%LOCALAPPDATA%\Microsoft\Edge Beta\User Data</source>
+        </parameter>
+        <parameter name="WindowClassPattern">
+          <source plain_value="1">Chrome_WidgetWin_[0-9]{1,2}</source>
+        </parameter>
+      </browser>
+      <browser type="Opera">
+        <parameter name="BinaryPath">
+          <source>HKEY_CLASSES_ROOT\OperaStable\shell\open\command</source>
+          <source plain_value="1">%LOCALAPPDATA%\Programs\Opera\Opera.exe</source>
+        </parameter>
+        <parameter name="EnvironmentBlockPatch">
+          <source plain_value="1">SSLKEYLOGFILE=</source>
+        </parameter>
+        <parameter name="ProfilePathV2">
+          <source path_mask="1">%APPDATA%\Opera Software\Opera Stable</source>
+        </parameter>
+        <parameter name="WindowClassPattern">
+          <source plain_value="1">Chrome_WidgetWin_[0-9]{1,2}</source>
+        </parameter>
+      </browser>
+    </browser_rules>
+    <common_rules>
+      <parameter name="HttpHandlerId">
+        <source reg_value_name="Progid">HKEY_CURRENT_USER\Software\Microsoft\Windows\Shell\Associations\UrlAssociations\http\UserChoiceLatest\ProgId</source>
+        <source reg_value_name="Progid">HKEY_CURRENT_USER\Software\Microsoft\Windows\Shell\Associations\UrlAssociations\http\UserChoice</source>
+        <source plain_value="1">http</source>
+      </parameter>
+      <parameter name="DefaultBrowser">
+        <source>HKEY_CLASSES_ROOT\%HttpHandlerId%\shell\open\command</source>
+        <source>HKEY_CURRENT_USER\Software\Classes\%HttpHandlerId%\shell\open\command</source>
+      </parameter>
+    </common_rules>
+  </browser_parameters_search_rules>
+
+  <browser_profile_preparation_info>
+    <browser type="YandexBrowser">
+      <file path="/Default/Preferences" firstLaunchOnly="1" data='{"session":{"restore_on_startup":5},"ya":{"banking":{"mode_dialog_shown":3}}}'/>
+    </browser>
+    <browser type="Firefox">
+      <file path="overrides.ini" firstLaunchOnly="1" data='[App]
+Version=1024.0.0'/>
+    </browser>
+  </browser_profile_preparation_info>
+
+  <!-- New browsers must be added to browser_profile_preparation_info_v3 -->
+  <browser_profile_preparation_info_v2 copy_operation_thread_count="4">
+    <browser type="Chrome">
+      <first_time>
+        <try_do_all>
+          <!-- Saved passwords database -->
+          <copy path="/Default/Login Data" />
+          <copy path="/Default/Login Data-journal" />
+
+          <!-- Autofill and account data -->
+          <copy path="/Default/Web Data" />
+          <copy path="/Default/Web Data-journal" />
+
+          <copy_plugins path="/Default/Extensions" integrity_check_masks="*.*" />
+
+          <!-- Extensions may store their data in any of these places -->
+          <copy path="/Default/Local Storage" />
+          <copy path="/Default/Local Extension Settings" />
+          <copy path="/Default/Managed Extension Settings" />
+          <copy path="/Default/Sync Extension Settings" />
+          <copy path="/Default/DNR Extension Rules" />
+
+          <!-- account avatar logo -->
+          <copy path="/Default/Google Profile Picture.png"/>
+
+          <!-- customized spell check words  -->
+          <copy path="/Default/Custom Dictionary.txt"/>
+
+          <copy path="/Default/Bookmarks" />
+
+          <!--
+            Most preferences in Chrome are stored in two files: Preferences for not-very-important settings
+            and Secure Preferences for everything that can compromise system security if altered by malware.
+            Settings marked "secure" are protected by message authentication codes (MACs), which are salted
+            hashes of those config parts converted to JSON string in unambiguos way (keys are lexicographically
+            non-decreasing, there is no whitespace etc.). But when Chrome is run in enterprise environment,
+            all the settings are stored only in Preferences and MACs are not checked (but they are still
+            calculated). This is a crutch that preserves compatibility with some legacy administrative
+            tools that can directly modify Chrome settings. We have to support Chrome running both in ordinary
+            and enterprise environment in our profile transfer rules, so we try to transfer those "secure"
+            settings both in Preferences and in Secure Preferences.
+          -->
+
+          <patched_operation root_problem="Wrong JSON type for empty node">
+            <json_file path="/Default/Preferences">
+              <!-- Some data about Google account -->
+              <copy_json_data json_path="/account_info" />
+              <copy_json_data json_path="/sync" />
+              <copy_json_data json_path="/google" />
+
+              <!-- To keep syncronization enabled -->
+              <copy_json_data json_path="/signin" />
+            </json_file>
+          </patched_operation>
+
+          <json_file path="/Default/Preferences">
+            <!-- Data about extensions -->
+            <copy_json_data json_path="/extensions" />
+
+            <!-- Font settings -->
+            <copy_json_data json_path="/webkit/webprefs/default_fixed_font_size" />
+            <copy_json_data json_path="/webkit/webprefs/default_font_size" />
+            <copy_json_data json_path="/webkit/webprefs/fonts" />
+            <copy_json_data json_path="/webkit/webprefs/minimum_font_size" />
+
+            <!-- Default search engine -->
+            <copy_json_data json_path="/default_search_provider_data" />
+
+            <!-- File download settings -->
+            <copy_json_data json_path="/download" />
+            <copy_json_data json_path="/savefile" />
+
+            <!-- Web page languages and spell check settings -->
+            <copy_json_data json_path="/intl" />
+            <copy_json_data json_path="/spellcheck" />
+
+            <!-- Need to show bookmark bar or not -->
+            <copy_json_data json_path="/bookmark_bar" />
+
+            <!-- Message authentication codes -->
+            <copy_json_data json_path="/protection" />
+          </json_file>
+
+          <json_file path="/Default/Secure Preferences">
+            <!-- Some data about Google account -->
+            <copy_json_data json_path="/google" />
+
+            <!-- Data about extensions -->
+            <copy_json_data json_path="/extensions" />
+
+            <!-- Default search engine -->
+            <copy_json_data json_path="/default_search_provider_data" />
+
+            <!-- Message authentication codes -->
+            <copy_json_data json_path="/protection" />
+          </json_file>
+
+          <json_file path="/Local State">
+            <!-- Browser language -->
+            <copy_json_data json_path="/intl" />
+
+            <!--
+              These are all needed to copy the field trials status. Field trials make different users have different
+              experimental features enabled (choosen pseudorandomly), and usage statistics are collected and analyzed.
+            -->
+            <copy_json_data json_path="/variations_compressed_seed" />
+            <copy_json_data json_path="/variations_safe_compressed_seed" />
+            <copy_json_data json_path="/variations_safe_seed_signature" />
+            <copy_json_data json_path="/variations_seed_signature" />
+            <copy_json_data json_path="/user_experience_metrics/low_entropy_source3" />
+
+            <!-- Key required for decrypting other settings (namely, stored passwords) -->
+            <copy_json_data json_path="/os_crypt/encrypted_key"/>
+
+            <!-- Disable background mode (when browser shows a tray icon and continues to work even after being closed) -->
+            <write_json_data json_path="/background_mode/enabled" data='false'/>
+
+            <!-- Hardware acceleration settings -->
+            <copy_json_data json_path="/hardware_acceleration_mode" />
+          </json_file>
+        </try_do_all>
+      </first_time>
+      <every_time>
+          <json_file path="/Local State">
+            <!-- Disable background mode (when browser shows a tray icon and continues to work even after being closed) -->
+            <write_json_data json_path="/background_mode/enabled" data='false'/>
+          </json_file>	  
+      </every_time>
+    </browser>
+    <browser type="YandexBrowser">
+      <first_time>
+        <try_do_all>
+          <!-- Saved passwords database -->
+          <copy path="/Default/Ya Login Data" />
+          <copy path="/Default/Ya Login Data-journal" />
+          <copy path="/Default/Ya Passman Data" />
+          <copy path="/Default/Ya Passman Data-journal" />
+
+          <!-- Autofill and account data -->
+          <copy path="/Default/Web Data" />
+          <copy path="/Default/Web Data-journal" />
+
+          <!-- Autofill data specific for Yandex Browser -->
+          <copy path="/Default/Ya Autofill Data" />
+          <copy path="/Default/Ya Autofill Data-journal" />
+
+          <!-- Stored credit cards -->
+          <copy path="/Default/Ya Credit Cards" />
+          <copy path="/Default/Ya Credit Cards-journal" />
+
+          <copy_plugins path="/Default/Extensions" integrity_check_masks="*.*" />
+
+          <!-- Extensions may store their data in any of these places -->
+          <copy path="/Default/Local Storage" />
+          <copy path="/Default/Local Extension Settings" />
+          <copy path="/Default/Managed Extension Settings" />
+          <copy path="/Default/Sync Extension Settings" />
+          <copy path="/Default/DNR Extension Rules" />
+
+          <!-- customized spell check words  -->
+          <copy path="/Default/Custom Dictionary.txt"/>
+
+          <copy path="/Default/Bookmarks" />
+
+          <!-- See description for Chrome -->
+          <json_file path="/Default/Preferences">
+            <!-- Some data about Yandex account (YB developers did non rename keys in the config) -->
+            <copy_json_data json_path="/account_info" />
+            <copy_json_data json_path="/sync" />
+            <copy_json_data json_path="/google" />
+
+            <!-- Data about extensions -->
+            <copy_json_data json_path="/extensions" />
+
+            <!-- Font settings -->
+            <copy_json_data json_path="/webkit/webprefs/default_fixed_font_size" />
+            <copy_json_data json_path="/webkit/webprefs/default_font_size" />
+            <copy_json_data json_path="/webkit/webprefs/fonts" />
+            <copy_json_data json_path="/webkit/webprefs/minimum_font_size" />
+
+            <!-- Default search engine -->
+            <copy_json_data json_path="/default_search_provider_data" />
+
+            <!-- File download settings -->
+            <copy_json_data json_path="/download" />
+            <copy_json_data json_path="/savefile" />
+
+            <!-- Web page languages and spell check settings -->
+            <copy_json_data json_path="/intl" />
+            <copy_json_data json_path="/spellcheck" />
+
+            <!-- Need to show bookmark bar or not -->
+            <copy_json_data json_path="/bookmark_bar" />
+
+            <!-- Do not show welcome page on first run -->
+            <copy_json_data json_path="/ya/last_welcome_page_version" />
+
+            <!-- Message authentication codes -->
+            <copy_json_data json_path="/protection" />
+
+            <!-- Do not restore open tabs on startup -->
+            <write_json_data json_path="/session/restore_on_startup" data='5'/>
+
+            <!-- Do not show the notification about protected mode -->
+            <write_json_data json_path="/ya/banking/mode_dialog_shown" data='3'/>
+          </json_file>
+
+          <json_file path="/Default/Secure Preferences">
+            <!-- Some data about Yandex account (YB developers did non rename keys in the config) -->
+            <copy_json_data json_path="/google" />
+
+            <!-- Data about extensions -->
+            <copy_json_data json_path="/extensions" />
+
+            <!-- Default search engine -->
+            <copy_json_data json_path="/default_search_provider_data" />
+
+            <!-- Message authentication codes -->
+            <copy_json_data json_path="/protection" />
+          </json_file>
+
+          <json_file path="/Local State">
+            <!-- Browser language -->
+            <copy_json_data json_path="/intl" />
+
+            <!--
+              YB checks the value of /ya/master_preferences_migrator/last_modified
+              and resets Local State if it's missing or incorrect
+            -->
+            <copy_json_data json_path="/ya/master_preferences_migrator" />
+
+            <!-- Country selected in 'Language and region settings' -->
+            <copy_json_data json_path="/ya/country_id" />
+            <copy_json_data json_path="/ya/country_id_changed" />
+            <copy_json_data json_path="/ya/country_id_next" />
+            <copy_json_data json_path="/ya/last_runned_version" />  <!-- Without this country settings above are ignored -->
+
+            <!-- Needed for correct working of both credit card and personal data saving -->
+            <copy_json_data json_path="/autofill/cardman_local_feature_state" />
+
+            <!--
+              These are all needed to copy the field trials status. Field trials make different users have different
+              experimental features enabled (choosen pseudorandomly), and usage statistics are collected and analyzed.
+              
+              In YB this has directly affected a feature that is important for us (different databases could be chosen
+              to store user's saved autofill data: Web Data or Ya Autofill Data).
+            -->
+            <copy_json_data json_path="/variations_compressed_seed" />
+            <copy_json_data json_path="/variations_safe_compressed_seed" />
+            <copy_json_data json_path="/variations_safe_seed_signature" />
+            <copy_json_data json_path="/variations_seed_signature" />
+            <copy_json_data json_path="/user_experience_metrics/low_entropy_source3" />
+
+            <!-- Key required for decrypting other settings (namely, stored passwords) -->
+            <copy_json_data json_path="/os_crypt/encrypted_key"/>
+			
+            <!-- Disable background mode (when browser shows a tray icon and continues to work even after being closed) -->
+            <write_json_data json_path="/background_mode/enabled" data='false'/>
+            <write_json_data json_path="/background_mode/launch_on_startup" data='false'/>
+            <write_json_data json_path="/browser/background_update/allowed" data='false'/>
+            <write_json_data json_path="/ya/light_background_mode/enabled" data='false'/>
+
+            <!-- Hardware acceleration settings -->
+            <copy_json_data json_path="/hardware_acceleration_mode" />
+          </json_file>
+        </try_do_all>
+      </first_time>
+      <every_time>
+          <json_file path="/Local State">
+            <!-- Disable background mode (when browser shows a tray icon and continues to work even after being closed) -->
+            <write_json_data json_path="/background_mode/enabled" data='false'/>
+            <write_json_data json_path="/background_mode/launch_on_startup" data='false'/>
+            <write_json_data json_path="/browser/background_update/allowed" data='false'/>
+            <write_json_data json_path="/ya/light_background_mode/enabled" data='false'/>
+          </json_file>
+      </every_time>
+    </browser>
+    <browser type="Firefox">
+      <first_time>
+        <try_do_all>
+          <!-- Saved passwords database. -->
+          <copy path="/logins.json" />
+          <copy path="/key4.db" />
+          <copy path="/key3.db" />
+
+          <!-- Mozilla account -->
+          <copy path="/signedInUser.json" />
+
+          <!-- Autofill data -->
+          <copy path="/autofill-profiles.json" />
+          <copy path="/formhistory.sqlite" />
+
+          <!-- Search engine settings -->
+          <copy path="/search.json.mozlz4" />
+
+          <!-- Bookmarks, history etc. -->
+          <copy path="/places.sqlite" />
+        </try_do_all>
+
+        <try_do_all>
+          <copy_plugins path="/extensions" integrity_check_masks="*.*" />
+          <copy path="/browser-extension-data" />
+          <copy path="/storage" />
+          <copy path="/addonStartup.json.lz4" />
+          <copy path="/extensions.json" />
+          <copy path="/extension-preferences.json" />
+        </try_do_all>
+
+        <text_config path="/prefs.js">
+          <write_line data='user_pref("browser.shell.checkDefaultBrowser", false);' />
+          <write_line data='user_pref("trailhead.firstrun.didSeeAboutWelcome", true);' />
+          <copy_lines regex='^user_pref\("services\.sync\.' />
+          <copy_lines regex='^user_pref\("network\.proxy\.' />
+          <copy_lines regex='^user_pref\("extensions\.formautofill\.available"' />
+          <copy_lines regex='^user_pref\("extensions\.formautofill\.creditCards\.available"' />
+          <copy_lines regex='^user_pref\("extensions\.formautofill\.creditCards\.supportedCountries"' />
+          <copy_lines regex='^user_pref\("extensions\.formautofill\.addresses\.supportedCountries"' />
+          <copy_lines regex='^user_pref\("extensions\.webextensions\.uuids"' />
+          <copy_lines regex='^user_pref\("font\.' />
+          <copy_lines regex='^user_pref\("browser\.urlbar\.placeholderName"' />
+          <copy_lines regex='^user_pref\("browser\.download\.' />
+          <copy_lines regex='^user_pref\("layout\.spellcheckDefault"' />
+          <copy_lines regex='^user_pref\("intl\.accept_languages"' />
+          <copy_lines regex='^user_pref\("intl\.locale\.requested"' />
+          <copy_lines regex='^user_pref\("privacy\.trackingprotection' />
+          <copy_lines regex='^user_pref\("browser\.contentblocking\.category"' />
+          <copy_lines regex='^user_pref\("print\.tab_modal\.enabled"' />
+        </text_config>
+      </first_time>
+      <every_time>
+        <!-- Used to disable auto-update of Firefox -->
+        <create_file path="overrides.ini" data='[App]
+Version=1024.0.0'/>
+      </every_time>
+    </browser>
+  </browser_profile_preparation_info_v2>
+  
+  <!--
+    If you want to use expandable paths for some browser use browser_profile_preparation_info_v4.
+    Rules from browser_profile_preparation_info_v4 override those from browser_profile_preparation_info_v3.
+    New browser types may be added to browser_profile_preparation_info_v4 as well.
+  -->
+  <browser_profile_preparation_info_v3 copy_operation_thread_count="4">
+    <browser type="EdgeChromium">
+      <first_time>
+        <try_do_all>
+          <!-- Saved passwords database -->
+          <copy path="/Default/Login Data" />
+          <copy path="/Default/Login Data-journal" />
+
+          <!-- Autofill and account data -->
+          <copy path="/Default/Web Data" />
+          <copy path="/Default/Web Data-journal" />
+
+          <copy_plugins path="/Default/Extensions" integrity_check_masks="*.*" />
+
+          <!-- Extensions may store their data in any of these places -->
+          <copy path="/Default/Local Storage" />
+          <copy path="/Default/Local Extension Settings" />
+          <copy path="/Default/Managed Extension Settings" />
+          <copy path="/Default/Sync Extension Settings" />
+          <copy path="/Default/DNR Extension Rules" />
+
+          <!-- account avatar logo (TODO: check if really needed) -->
+          <copy path="/Default/Edge Profile.ico"/>
+
+          <!-- customized spell check words  -->
+          <copy path="/Default/Custom Dictionary.txt"/>
+
+          <copy path="/Default/Bookmarks" />
+
+          <!-- See description for Chrome -->
+          <json_file path="/Default/Preferences">
+            <!-- Some data about Microsoft account (there are still some settings stored in /google) -->
+            <copy_json_data json_path="/account_info" />
+            <copy_json_data json_path="/sync" />
+            <copy_json_data json_path="/google" />
+            <copy_json_data json_path="/edge" />
+
+            <!-- Data about extensions -->
+            <copy_json_data json_path="/extensions" />
+
+            <!-- Font settings -->
+            <copy_json_data json_path="/webkit/webprefs/default_fixed_font_size" />
+            <copy_json_data json_path="/webkit/webprefs/default_font_size" />
+            <copy_json_data json_path="/webkit/webprefs/fonts" />
+            <copy_json_data json_path="/webkit/webprefs/minimum_font_size" />
+
+            <!-- Default search engine -->
+            <copy_json_data json_path="/default_search_provider_data" />
+
+            <!-- File download settings -->
+            <copy_json_data json_path="/download" />
+            <copy_json_data json_path="/savefile" />
+
+            <!-- Web page languages and spell check settings -->
+            <copy_json_data json_path="/intl" />
+            <copy_json_data json_path="/spellcheck" />
+
+            <!-- Need to show bookmark bar or not -->
+            <copy_json_data json_path="/bookmark_bar" />
+
+            <!-- Message authentication codes -->
+            <copy_json_data json_path="/protection" />
+          </json_file>
+
+          <json_file path="/Default/Secure Preferences">
+            <!-- Some data about Microsoft account (there are still some settings stored in /google) -->
+            <copy_json_data json_path="/google" />
+
+            <!-- Data about extensions -->
+            <copy_json_data json_path="/extensions" />
+
+            <!-- Default search engine -->
+            <copy_json_data json_path="/default_search_provider_data" />
+
+            <!-- Message authentication codes -->
+            <copy_json_data json_path="/protection" />
+          </json_file>
+
+          <json_file path="/Local State">
+            <!-- Browser language -->
+            <copy_json_data json_path="/intl" />
+
+            <!--
+              These are all needed to copy the field trials status. Field trials make different users have different
+              experimental features enabled (choosen pseudorandomly), and usage statistics are collected and analyzed.
+            -->
+            <copy_json_data json_path="/variations_compressed_seed" />
+            <copy_json_data json_path="/variations_safe_compressed_seed" />
+            <copy_json_data json_path="/variations_safe_seed_signature" />
+            <copy_json_data json_path="/variations_seed_signature" />
+            <copy_json_data json_path="/user_experience_metrics/low_entropy_source3" />
+
+            <!-- Key required for decrypting other settings (namely, stored passwords) -->
+            <copy_json_data json_path="/os_crypt/encrypted_key"/>
+			
+            <!-- Disable background mode (when browser shows a tray icon and continues to work even after being closed) -->
+            <write_json_data json_path="/background_mode/enabled" data='false'/>
+
+            <!-- Disable startup boost to prevent SafeBrowser tree duplication -->
+            <write_json_data json_path="/startup_boost/enabled" data='false'/>
+
+            <!-- Hardware acceleration settings -->
+            <copy_json_data json_path="/hardware_acceleration_mode" />
+          </json_file>
+        </try_do_all>
+      </first_time>
+      <every_time>
+          <json_file path="/Local State">
+            <!-- Disable background mode (when browser shows a tray icon and continues to work even after being closed) -->
+            <write_json_data json_path="/background_mode/enabled" data='false'/>
+
+            <!-- Disable startup boost to prevent SafeBrowser tree duplication -->
+            <write_json_data json_path="/startup_boost/enabled" data='false'/>
+          </json_file>
+      </every_time>
+    </browser>
+    <browser type="Opera">
+      <first_time>
+        <try_do_all>
+          <!-- Saved passwords database -->
+          <copy path="/Default/Login Data" />
+          <copy path="/Default/Login Data-journal" />
+
+          <!-- Autofill and account data -->
+          <copy path="/Default/Web Data" />
+          <copy path="/Default/Web Data-journal" />
+
+          <copy_plugins path="/Default/Extensions" integrity_check_masks="*.*" />
+
+          <!-- Extensions may store their data in any of these places -->
+          <copy path="/Default/Local Storage" />
+          <copy path="/Default/Local Extension Settings" />
+          <copy path="/Default/Managed Extension Settings" />
+          <copy path="/Default/Sync Extension Settings" />
+          <copy path="/Default/DNR Extension Rules" />
+
+          <!-- customized spell check words  -->
+          <copy path="/Default/Custom Dictionary.txt"/>
+
+          <copy path="/Default/Bookmarks" />
+
+          <!-- To keep syncronization enabled copy whole files as it's not obvious what sections are needed -->
+          <copy path="/Default/Preferences"/>
+          <copy path="/Local State"/>
+
+          <json_file path="/Default/Secure Preferences">
+            <!-- Some data about Microsoft account (there are still some settings stored in /google) -->
+            <copy_json_data json_path="/google" />
+
+            <!-- Data about extensions -->
+            <copy_json_data json_path="/extensions" />
+
+            <!-- Default search engine -->
+            <copy_json_data json_path="/default_search_provider_data" />
+
+            <!-- Message authentication codes -->
+            <copy_json_data json_path="/protection" />
+          </json_file>
+        </try_do_all>
+      </first_time>
+      <every_time>
+        <try_do_all>
+          <json_file path="/Default/Preferences">
+            <!-- Disable run at startup -->
+            <write_json_data json_path="/run_at_startup" data='false'/>
+          </json_file>
+          <json_file path="/Local State">
+            <!-- Disable background mode (when browser shows a tray icon and continues to work even after being closed) -->
+            <write_json_data json_path="/background_mode/enabled" data='false'/>
+
+            <!-- Disable startup boost to prevent SafeBrowser tree duplication -->
+            <write_json_data json_path="/startup_boost/enabled" data='false'/>
+          </json_file>
+        </try_do_all>
+      </every_time>
+    </browser>
+  </browser_profile_preparation_info_v3>
+
+  <!-- 
+    Rules that support expandable paths, f.e. %ProfileDirectory% will be expanded to browser's current profile
+  -->
+  <browser_profile_preparation_info_v4 copy_operation_thread_count="4">
+    <browser type="YandexBrowser">
+      <first_time>
+        <try_do_all>
+          <!-- Saved passwords database -->
+          <copy path="/%ProfileDirectory%/Ya Login Data" />
+          <copy path="/%ProfileDirectory%/Ya Login Data-journal" />
+          <copy path="/%ProfileDirectory%/Ya Passman Data" />
+          <copy path="/%ProfileDirectory%/Ya Passman Data-journal" />
+
+          <!-- Autofill and account data -->
+          <copy path="/%ProfileDirectory%/Web Data" />
+          <copy path="/%ProfileDirectory%/Web Data-journal" />
+
+          <!-- Autofill data specific for Yandex Browser -->
+          <copy path="/%ProfileDirectory%/Ya Autofill Data" />
+          <copy path="/%ProfileDirectory%/Ya Autofill Data-journal" />
+
+          <!-- Stored credit cards -->
+          <copy path="/%ProfileDirectory%/Ya Credit Cards" />
+          <copy path="/%ProfileDirectory%/Ya Credit Cards-journal" />
+
+          <copy_plugins path="/%ProfileDirectory%/Extensions" integrity_check_masks="*.*" />
+
+          <!-- Extensions may store their data in any of these places -->
+          <copy path="/%ProfileDirectory%/Local Storage" />
+          <copy path="/%ProfileDirectory%/Local Extension Settings" />
+          <copy path="/%ProfileDirectory%/Managed Extension Settings" />
+          <copy path="/%ProfileDirectory%/Sync Extension Settings" />
+          <copy path="/%ProfileDirectory%/DNR Extension Rules" />
+
+          <!-- customized spell check words  -->
+          <copy path="/%ProfileDirectory%/Custom Dictionary.txt"/>
+
+          <copy path="/%ProfileDirectory%/Bookmarks" />
+
+          <!-- See description for Chrome -->
+          <json_file path="/%ProfileDirectory%/Preferences">
+            <!-- Some data about Yandex account (YB developers did non rename keys in the config) -->
+            <copy_json_data json_path="/account_info" />
+            <copy_json_data json_path="/sync" />
+            <copy_json_data json_path="/google" />
+
+            <!-- Data about extensions -->
+            <copy_json_data json_path="/extensions" />
+
+            <!-- Font settings -->
+            <copy_json_data json_path="/webkit/webprefs/default_fixed_font_size" />
+            <copy_json_data json_path="/webkit/webprefs/default_font_size" />
+            <copy_json_data json_path="/webkit/webprefs/fonts" />
+            <copy_json_data json_path="/webkit/webprefs/minimum_font_size" />
+
+            <!-- Default search engine -->
+            <copy_json_data json_path="/default_search_provider_data" />
+
+            <!-- File download settings -->
+            <copy_json_data json_path="/download" />
+            <copy_json_data json_path="/savefile" />
+
+            <!-- Web page languages and spell check settings -->
+            <copy_json_data json_path="/intl" />
+            <copy_json_data json_path="/spellcheck" />
+
+            <!-- Need to show bookmark bar or not -->
+            <copy_json_data json_path="/bookmark_bar" />
+
+            <!-- Do not show welcome page on first run -->
+            <copy_json_data json_path="/ya/last_welcome_page_version" />
+
+            <!-- Message authentication codes -->
+            <copy_json_data json_path="/protection" />
+
+            <!-- Do not restore open tabs on startup -->
+            <write_json_data json_path="/session/restore_on_startup" data='5'/>
+
+            <!-- Do not show the notification about protected mode -->
+            <write_json_data json_path="/ya/banking/mode_dialog_shown" data='3'/>
+          </json_file>
+
+          <json_file path="/%ProfileDirectory%/Secure Preferences">
+            <!-- Some data about Yandex account (YB developers did non rename keys in the config) -->
+            <copy_json_data json_path="/google" />
+
+            <!-- Data about extensions -->
+            <copy_json_data json_path="/extensions" />
+
+            <!-- Default search engine -->
+            <copy_json_data json_path="/default_search_provider_data" />
+
+            <!-- Message authentication codes -->
+            <copy_json_data json_path="/protection" />
+          </json_file>
+
+          <json_file path="/Local State">
+            <!-- Browser language -->
+            <copy_json_data json_path="/intl" />
+
+            <!--
+              YB checks the value of /ya/master_preferences_migrator/last_modified
+              and resets Local State if it's missing or incorrect
+            -->
+            <copy_json_data json_path="/ya/master_preferences_migrator" />
+
+            <!-- Country selected in 'Language and region settings' -->
+            <copy_json_data json_path="/ya/country_id" />
+            <copy_json_data json_path="/ya/country_id_changed" />
+            <copy_json_data json_path="/ya/country_id_next" />
+            <copy_json_data json_path="/ya/last_runned_version" />  <!-- Without this country settings above are ignored -->
+
+            <!-- Needed for correct working of both credit card and personal data saving -->
+            <copy_json_data json_path="/autofill/cardman_local_feature_state" />
+
+            <!--
+              These are all needed to copy the field trials status. Field trials make different users have different
+              experimental features enabled (choosen pseudorandomly), and usage statistics are collected and analyzed.
+              
+              In YB this has directly affected a feature that is important for us (different databases could be chosen
+              to store user's saved autofill data: Web Data or Ya Autofill Data).
+            -->
+            <copy_json_data json_path="/variations_compressed_seed" />
+            <copy_json_data json_path="/variations_safe_compressed_seed" />
+            <copy_json_data json_path="/variations_safe_seed_signature" />
+            <copy_json_data json_path="/variations_seed_signature" />
+            <copy_json_data json_path="/user_experience_metrics/low_entropy_source3" />
+
+            <!-- Key required for decrypting other settings (namely, stored passwords) -->
+            <copy_json_data json_path="/os_crypt/encrypted_key"/>
+			
+            <!-- Disable background mode (when browser shows a tray icon and continues to work even after being closed) -->
+            <write_json_data json_path="/background_mode/enabled" data='false'/>
+            <write_json_data json_path="/background_mode/launch_on_startup" data='false'/>
+            <write_json_data json_path="/browser/background_update/allowed" data='false'/>
+            <write_json_data json_path="/ya/light_background_mode/enabled" data='false'/>
+
+            <!-- Hardware acceleration settings -->
+            <copy_json_data json_path="/hardware_acceleration_mode" />
+          </json_file>
+        </try_do_all>
+      </first_time>
+      <every_time>
+          <json_file path="/Local State">
+            <!-- Disable background mode (when browser shows a tray icon and continues to work even after being closed) -->
+            <write_json_data json_path="/background_mode/enabled" data='false'/>
+            <write_json_data json_path="/background_mode/launch_on_startup" data='false'/>
+            <write_json_data json_path="/browser/background_update/allowed" data='false'/>
+            <write_json_data json_path="/ya/light_background_mode/enabled" data='false'/>
+          </json_file>
+      </every_time>
+    </browser>
+  </browser_profile_preparation_info_v4>
+  
+  <fix_referer_service_settings>
+    <includes>
+      <item>payments.chronopay.com</item>
+      <item>payment-system.kfp-test.avp.ru</item>
+    </includes>
+  </fix_referer_service_settings>
+
+  <request_redirect_actions_settings>
+    <perform>
+      <item>banking.ing.de</item>
+      <item>banking.ing-diba.de/app/login</item>
+    </perform>
+  </request_redirect_actions_settings>
+
+  <!-- DEPRECATED, USE filters_v3 AT THE BEGINNING OF THIS FILE -->
+  <!-- CANNOT JUST REMOVE THIS SECTION BECAUSE 16.0 USES IT -->
+  <filters_v2>
+    <!-- Особые элементы исключения.
+			 Тут размещаем ресурсы, с которыми мы заведомо не можем корректно работать.
+		-->
+    <excludes>
+      <!--Yandex-money embeddable form. No need to open safe browser for it-->
+      <item>money.yandex.ru/embed/</item>
+      <!--TF1890701: Embeddable widget on yandex main page -->
+      <item>money.yandex.ru/get/widget/*</item>
+
+      <item>*.kasperskystore.jp</item>
+      <item>swdlp.apple.com</item>
+
+      <!-- Japanese excludes ext. -->
+      <item>nissen.co.jp</item>
+      <item>north2.eplus.jp</item>
+      <item>atom.eplus.jp</item>
+      <item>joshinweb.jp</item>
+      <item>www.amazon.co.jp</item>
+      <item>www.rakuten.co.jp</item>
+      <item>login.yahoo.co.jp</item>
+      <item>order.yodobashi.com</item>
+      <item>grp02.id.rakuten.co.jp</item>
+      <item>www.janpara.co.jp</item>
+      <item>www.ark-pc.co.jp</item>
+      <item>www.murauchi.com</item>
+      <item>www.bidders.co.jp</item>
+      <item>www.oisix.com</item>
+      <item>www.ioplaza.jp</item>
+      <item>shopping-charm.jp</item>
+      <item>www.sunhoseki.co.jp</item>
+      <item>www1.pcdepot.co.jp</item>
+      <item>www.yazuya.com</item>
+      <item>www.idrugstore.com</item>
+      <item>jp.misumi-ec.com</item>
+      <item>www.aeonshop.com</item>
+      <item>www.jbook.co.jp</item>
+      <item>www.chara-ani.com</item>
+      <item>my.orico.co.jp</item>
+      <item>www.lemoir.com</item>
+      <item>www.soukai.com</item>
+      <item>www.faith-go.co.jp</item>
+      <item>www.happinetonline.com</item>
+      <item>www.kaunet.com</item>
+      <item>www.sskamo.co.jp</item>
+      <item>www.strapya.com</item>
+      <item>www.llbean.co.jp</item>
+      <item>www.famima.com</item>
+      <item>www.cuoca.com</item>
+      <item>www.takashimaya.co.jp</item>
+      <item>store.wacoal.jp</item>
+      <item>www.ka-nabell.com</item>
+      <item>cart0.shopserve.jp</item>
+      <item>www.shinseido.co.jp</item>
+      <item>www.twotop.co.jp</item>
+      <item>www.pen-house.net</item>
+      <item>www.cotta.jp</item>
+      <item>shop.akachan.jp</item>
+      <item>komehyo.jp</item>
+      <item>www.dogudoraku.com</item>
+      <item>www.sunstar-tuhan.com</item>
+      <item>www.jetsetrecords.net</item>
+      <item>dl.rakuten.co.jp</item>
+      <item>www.akibakan.com</item>
+      <item>www.ibeautystore.com</item>
+      <item>www.at-mac.com</item>
+      <item>www.oliospec.com</item>
+      <item>www.sycom.co.jp</item>
+      <item>www.4860.jp</item>
+      <item>www.godiva.co.jp</item>
+      <item>www.bandainamcoid.com</item>
+      <item>www.cycly.co.jp</item>
+      <item>www.otaiweb.com</item>
+      <item>www.g-t.co.jp</item>
+      <item>www.sokamocka.com</item>
+      <item>www.yumegazai.com</item>
+      <item>www.ebest.co.jp</item>
+      <item>www.blister.jp</item>
+      <item>www.shopmaker.jp</item>
+      <item>www.i879.com</item>
+      <item>disposablelens.jp</item>
+      <item>www.chara-net.com</item>
+      <item>www.visavis.jp</item>
+      <item>www.cabling-ol.net</item>
+      <item>shop.shirt.co.jp</item>
+      <item>www.riceforce.com</item>
+      <item>www.contactlens.co.jp</item>
+      <item>www.forest.co.jp</item>
+      <item>www.bigsize.co.jp</item>
+      <item>www.ms-plus.com</item>
+      <item>www.ringbell.co.jp</item>
+      <item>www.partsclub.jp</item>
+      <item>www.e87.com</item>
+      <item>www.beadsfactory.co.jp</item>
+      <item>www.kilat.jp</item>
+      <item>www.wa-gunnet.co.jp</item>
+      <item>www.eflora.co.jp</item>
+      <item>shaddy.jp</item>
+      <item>www.angeliebe.co.jp</item>
+      <item>login.pentax.jp</item>
+      <item>www.stormst.com</item>
+      <item>garage.plus.co.jp</item>
+      <item>www.ec-life.co.jp</item>
+      <item>www.matusou.co.jp</item>
+      <item>www.engei.net</item>
+      <item>www.tomizawa.co.jp</item>
+      <item>www.binchoutan.com</item>
+      <item>www.rebass.jp</item>
+      <item>www.tcgakki.com</item>
+      <item>ebten.jp</item>
+      <item>www.chuya-online.com</item>
+      <item>www.sunrefre.jp</item>
+      <item>www.winkdigital.com</item>
+      <item>www.666-666.jp</item>
+      <item>www.denzaido.com</item>
+      <item>ec1.kenko-web.jp</item>
+      <item>www.wakasa-marukai.co.jp</item>
+      <item>www.rabbittail.com</item>
+      <item>ozio.jp</item>
+      <item>www.itohkyuemon.co.jp</item>
+      <item>www.007s-contact.com</item>
+      <item>www.ogisaku.com</item>
+      <item>www.shopmaker.jp</item>
+      <item>www.toysrus.co.jp</item>
+      <item>www.gift-land.com</item>
+      <item>www.jizake.com</item>
+      <item>www.pg-direct.jp</item>
+      <item>www.officedepot.co.jp</item>
+      <item>www.tsukuro.com</item>
+      <item>www.phiten-store.com</item>
+      <item>www.snowpeak.co.jp</item>
+      <item>www.tonya.co.jp</item>
+      <item>www.fuji-group.biz</item>
+      <item>www.topcubans.com</item>
+      <item>www.gakufu.ne.jp</item>
+      <item>www.takugekiya.com</item>
+      <item>www.jigsaw.jp</item>
+      <item>www.dmr.co.jp</item>
+      <item>www.popondetta.jp</item>
+      <item>direct.eizo.co.jp</item>
+      <item>www.qbei.jp</item>
+      <item>www.metamorphose.gr.jp</item>
+      <item>www.garageland.jp</item>
+      <item>radical.co.jp</item>
+      <item>www.ogurasansou.co.jp</item>
+      <item>www.frenchdrop.com</item>
+      <item>www.brilliance.co.jp</item>
+      <item>www.i-piazza.co.jp</item>
+      <item>www.green-piercing.com</item>
+      <item>www.order-cheese.com</item>
+      <item>www.green-dog.com</item>
+      <item>www.pasoden.com</item>
+      <item>www.pcwrap.com</item>
+      <item>www.78san.com</item>
+      <item>www.tirakita.com</item>
+      <item>www.netyokocho.jp</item>
+      <item>www.si-g.jp</item>
+      <item>store.sharp.co.jp</item>
+      <item>www.technique.co.jp</item>
+      <item>www.kyusai.co.jp</item>
+      <item>my.fujifilm.jp</item>
+      <item>www.imon.co.jp</item>
+
+      <!-- Cookies problem excludes. Master bug in TFS: 945072-->
+      <item>*.rakuten.co.jp</item>
+      <item>*.uniqlo.com</item>
+      <item>*.muji.net</item>
+      <item>*.jwell.com</item>
+      <item>*.biccamera.com</item>
+      <item>*.yahoo.co.jp</item>
+      <item>*.gallupstrengthscenter.com</item>
+
+      <!-- Paypal statistics urls-->
+      <item>c.paypal.com</item>
+      <item>*.stats.paypal.com</item>
+
+      <!-- TF1091303: amazon internal prefetch urls. Loaded into invisible frame 
+			Example: <iframe name="checkoutPrefetch;" src="https://www.amazon.de/gp/buy/prefetch/pipeline-assets.html" style="width: 0px; height: 0px; display: none; position: absolute;"> -->
+      <item>*.amazon.*/gp/buy/prefetch/*</item>
+
+      <!-- TF1101616: wirecard internal processing url. It is used for internal POST requests made by script.-->
+      <!-- Capital letter S is replaces with asterisk because UrlExcludes did not process capital letters in urls correctly before 16.0.0 -->
+      <item>checkout.wirecard.com/seamless/data*torage/store</item>
+
+      <!-- TF1302140, 1847611: taobao login form is displayed inside small frame -->
+      <item>https://login.taobao.com/*style=wbfast*</item>
+      <item>https://login.taobao.com/*style=miniall*</item>
+      <item>https://login.taobao.com/*redirectURL=*</item>
+
+      <!-- TF1591696: this url contains payment selection frame for injection into web-sites. It is shown before entering credit card info-->
+      <item>https://www.paypal.com/paymentwall/payment-selection</item>
+
+      <!-- TF1591696: Hidden internal frame in ecomm.sella.it-->
+      <item>https://ecomm.sella.it/*/hiddenIframe.aspx</item>
+
+      <!-- stripe.com resource urls that are injected into other websites via invisible frames. Example:  https://secure.karelia.com/buy_now/ -->
+      <item>https://js.stripe.com</item>
+      <item>https://api.stripe.com</item>
+      <!-- stripe.com websites that are incapable of running outside of special frame. examples: shodan.io, mozio.com-->
+      <item>https://checkout.stripe.com</item>
+
+      <!--  TF2587903: payzen has similar to stripe.com solution. They inject invisible urls into webpages. -->
+      <!-- iframe url is: https://secure.payzen.eu/static/js/krypton-client/V3.1/checkout/checkout.html?assets=9520#%7B%22awareId%22%3A%22aware1%22%2C%22wsApi%22%3A%22V3.1%22%2C%22parentDomain%22%3A%22https%3A%2F%2Fedge.purebilling.io%22%7D-->
+      <!-- Demo integration: https://edge.purebilling.io/minimalEmbeddedForm.kps.php -->
+      <!-- This system requires tight integration of child frames with parents. So exclude it entirely-->
+      <item>https://secure.payzen.eu</item>
+
+      <!-- TF1558441: Multiple instances of frame is inserted into other web-sites. They are managed from the web-site container. -->
+      <item>https://checkout.wirecard.com</item>
+      <item>https://api.wirecard.com</item>
+      <item>https://api-test.wirecard.com</item>
+
+      <!-- TF2315451: World Pay asked to add these urls to excludes. They are related to embeddable payment API. -->
+      <item>https://payments.worldpay.com</item>
+      <item>https://test.worldpay.com</item>
+      <item>https://cdn.worldpay.com</item>
+      <item>https://cdn-test.worldpay.com</item>
+
+      <!-- TF1599960: GET request that cannot be retried is sent to this url: -->
+      <!-- the request contains session ids and the response contains cookie data that SHOULD be processed by the client. The initial request is invalid after it has been processed by server -->
+      <item>https://cashier*.alipay.com/login/trust_login.do*</item>
+
+      <!-- TF1628837: tiny frames from these domains are inserted into different web-sites.-->
+      <!-- most common urls: https://assets.braintreegateway.com/hosted-fields/<version>/hosted-fields-frame.html,  https://assets.braintreegateway.com/dropin/<version>/inline-frame.html -->
+      <item>https://assets.braintreegateway.com</item>
+      <item>https://api.braintreegateway.com</item>
+
+      <!-- TF1628837: context-transfer does not work for this url. Example: jane.com, use paypal payment method.-->
+      <item>https://*.paypal.com/*/braintree-frame.html*</item>
+
+      <!-- TF1656722: small frame is inserted into http web-page. It does not requre safe money protection-->
+      <item>https://ok.sberbank.ru/ok/feedback.nsf/index.html*</item>
+
+      <!-- TF1661102, 1757559: XHR is sent to these urls -->
+      <item>https://secure*.store.apple.com/shop/sentryx/sign_in</item>
+      <item>https://secure*.store.apple.com/*/shop/sentryx/sign_in</item>
+      <item>https://api.tinkoff.ru</item>
+
+      <!-- TF 1784772: Important hidden iframe that does automatic POST-request-->
+      <item>https://ecomm.sella.it/Pagam/hiddenIframe.aspx*</item>
+
+      <!-- TF 1821492: small login frame from this page is displayed inside http-webpage -->
+      <item>https://valido.credem.it/ValidoFrontend/loginShortNewC.xhtml*</item>
+
+      <!-- TF 1798934: internal api. POST requests are sent there by script -->
+      <item>https://webpayment.payline.com/webpayment/getToken</item>
+
+      <!-- TF 1697728: Finland banking authorization services. TUPAS authorization uses governmental proxy web-site -->
+      <!-- to identify Finland citizens on many Finnish web sites, using their online bank account. So the request context is not passed in single request, -->
+      <!-- and we can't carry context through this navigation chain: site -> gov. proxy -> bank -> gov. proxy -> site -->
+      <item>https://tupas.nordea.fi</item>
+      <item>https://tupas.handelsbanken.fi</item>
+      <item>https://tupas.poppankki.fi</item>
+      <item>https://tupas.saastopankki.fi</item>
+      <item>https://tupas.omasp.fi</item>
+      <item>https://auth.aktia.fi/tupas</item>
+      <item>https://verkkopankki.danskebank.fi/SP/tupaha/TupahaApp</item>
+    </excludes>
+
+    <!-- особые элементы включения -->
+    <!-- DEPRECATED: not used since 3.5 -->
+    <includes>
+      <item force_https="1">www.itau.com.br</item>
+      <item force_https="1">*.laiki.com</item>
+      <item force_https="1">*.santander.com.br</item>
+      <item force_https="1">*.citibank.co.in</item>
+    </includes>
+  </filters_v2>
+  
+</sbank_base>

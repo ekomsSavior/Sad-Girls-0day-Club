@@ -1,0 +1,48 @@
+<settings>
+  <version>20.3.5.0</version>
+  <component id="kernel" version="[6.2,)">
+    <component id="klhk" version="[20.3.61.0,)">
+      <key name="System\CurrentControlSet\services\klhk\Parameters" root="HKLM">
+        <dword name="UseHvm">1</dword>
+      </key>
+    </component>
+  </component>
+  <component id="kernel" version="[6.2,)">
+    <component id="klhk" version="[20.2.120.0,20.3.61.0)">
+      <key name="System\CurrentControlSet\services\klhk\Parameters" root="HKLM">
+        <dword name="UseHvm">0</dword>
+      </key>
+    </component>
+  </component>
+  <component id="kernel" version="[10.0,)">
+    <component id="klif" version="[15.1.87.0]">
+      <key name="System\CurrentControlSet\services\%klif%\Parameters" root="HKLM">
+        <delete name="MaxSupportedWinBuild" />
+      </key>
+    </component>
+    <component id="klif" version="[15.1.110.0]">
+      <key name="System\CurrentControlSet\services\%klif%\Parameters" root="HKLM">
+        <delete name="MaxSupportedWinBuild" />
+      </key>
+    </component>
+    <component id="klif" version="[15.1.115.0]">
+      <key name="System\CurrentControlSet\services\%klif%\Parameters" root="HKLM">
+        <delete name="MaxSupportedWinBuild" />
+      </key>
+    </component>
+    <component id="klhk" version="[20.0.44]">
+      <key name="System\CurrentControlSet\services\klhk\Parameters" root="HKLM">
+        <delete name="MaxSupportedWinBuild" />
+        <delete name="Win32Blob10.12.x64" />
+        <delete name="Win32Blob10.12.x86" />
+      </key>
+    </component>
+    <component id="klhk" version="[20.0.68]">
+      <key name="System\CurrentControlSet\services\klhk\Parameters" root="HKLM">
+        <delete name="MaxSupportedWinBuild" />
+        <delete name="Win32Blob10.12.x64" />
+        <delete name="Win32Blob10.12.x86" />
+      </key>
+    </component>
+  </component>
+</settings>

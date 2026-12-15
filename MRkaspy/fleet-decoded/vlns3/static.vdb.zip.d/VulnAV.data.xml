@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VulnAVs>
+	<VulnAV>
+		<VulnID>60902</VulnID>
+		<Flag>0</Flag>
+		<ID>108</ID>
+		<NameS></NameS>
+	</VulnAV>
+</VulnAVs>

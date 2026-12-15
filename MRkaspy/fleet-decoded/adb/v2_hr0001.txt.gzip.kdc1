@@ -1,0 +1,7 @@
+blic.rs#?#.iframe-widget[src*=popularno]:style(max-height: 250px !important)
+filmitv.rs#?##mvp-site-main:style(margin-top: 0 !important)
+niskevesti.rs#?#.tie-col-md-8:style(width: 100% !important)
+oslobodjenje.ba#?#.se-group-horizontal-ads-top:style(min-height:unset!important;width:0!important)
+story.hr#?#.pg-story-page div.c-wallpaper-ad-wrapper:style(display: none!important)
+story.hr#?#.pg-story-page div.wallpaper-help-wrapper:style(top: 60px !important)
+tportal.hr#?#.gpElementAdvertising:style(display: none !important)

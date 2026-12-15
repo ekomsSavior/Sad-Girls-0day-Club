@@ -1,0 +1,2107 @@
+! KL ADB processed on 2026-08-24 11:26 build 20260824.2
+! Homepage: http://adguard.com/filters.html#turkish
+! License: http://creativecommons.org/licenses/by-sa/3.0/
+!
+!---------------------------------------------------------------------------!
+!-------------- General JS API ---------------------------------------------!
+!---------------------------------------------------------------------------!
+! JS API START
+!
+! AG_removeCookie
+! Examples: AG_removeCookie('/REGEX/') or AG_removeCookie('part of the cookie name')
+!
+!
+! AG_defineProperty
+! See https://github.com/AdguardTeam/deep-override
+!
+!
+! AG_abortOnPropertyWrite(property, debug)
+! Aborts execution of a script when it attempts to write the specified property.
+! Based on AG_defineProperty (https://github.com/AdguardTeam/deep-override)
+!
+! Examples:
+! AG_abortOnPropertyWrite('String.fromCharCode');
+!
+! @param property property or properties chain
+! @param debug optional, if true - we will print warning when script is aborted.
+!
+!
+! AG_abortOnPropertyRead(property, debug)
+! Aborts execution of a script when it attempts to read the specified property.
+! Based on AG_defineProperty (https://github.com/AdguardTeam/deep-override)
+!
+! Examples:
+! AG_abortOnPropertyRead('String.fromCharCode');
+!
+! @param property property or properties chain
+! @param debug optional, if true - we will print warning when script is aborted.
+!
+!
+! AG_abortInlineScript(regex, property, debug)
+! Aborts execution of an inline script when it attempts to access the specified property
+! AND content of the <script> element matches specified regular expression.
+! Based on AG_defineProperty (https://github.com/AdguardTeam/deep-override)
+!
+! Examples:
+! AG_abortInlineScript(/zfgloadedpopup|zfgloadedpushopt/, 'String.fromCharCode');
+!
+! @param regex regular expression that the inline script contents must match
+! @param property property or properties chain
+! @param debug optional, if true - we will print warning when script is aborted.
+!
+!
+! AG_setConstant('property.chain', 'true') // defines boolean (true), same for false;
+! AG_setConstant('property.chain', '123') // defines Number 123;
+! AG_setConstant('property.chain', 'noopFunc') // defines function(){};
+! AG_setConstant('property.chain', 'trueFunc') // defines function(){return true};
+! AG_setConstant('property.chain', 'falseFunc') // defines function(){return false};
+!
+! JS API FINISH
+!---------------------------------------------------------------------------!
+!-------------- Advertising networks ---------------------------------------!
+!---------------------------------------------------------------------------!
+!
+||tidint.pro^$third-party
+||kralseo.info^$third-party
+||finema.net^$third-party
+||finema-net.cdn.ampproject.org^$third-party
+||basvformu*.xyz^$third-party
+||yfzbn.com^$third-party
+||adhouse.cubecdn.net^$third-party
+||frknseo.info^$third-party
+||yx-ads6.com^$third-party
+||jeoldkhy.com^$third-party
+||asdqweq.com^$third-party
+||adtarget.com.tr^$third-party
+||admoxi.com^$third-party
+||adbetnetwork.com^$third-party
+||areabet.net^$third-party
+||smrtbnr.info^
+||gndrglsn.com^$third-party
+||adreda.com^$third-party
+||theadx.com^$third-party
+||franecki.net^$third-party
+||bwtsrv.com^$third-party
+||bumbook.xyz^$third-party
+||app.gelirartisi.com^$third-party
+||vvhatsappsohbetim.site^
+||bformu12.tk^$third-party
+||cdn.sportlabs.online^$third-party
+||nativendo.com^$third-party
+||kingads.mobi^$third-party
+||adon.io^$third-party
+||bambarmedia.com^$third-party
+||threedrive.su^$third-party
+||adreman.pro^$third-party
+||adrequests.com^$third-party
+||cdnmerkezi.ninja^
+||smrtbnr.net^
+||smrtbnr.space^
+||adnamo.net^$third-party
+||dogus-ads-cdn.dygdigital.com^$third-party
+||adimage.media^$third-party
+||adnatro.com^$third-party
+||betkanyon100.com^$third-party
+||performancenative.com^$third-party
+||git.emarketing724.com^$third-party
+||smrtbnr.top^$third-party
+||binaryad.com^$third-party
+||bcvcrdr.xyz^$third-party
+||bilink.xyz^$third-party
+||adbreak.cubecdn.net^$third-party
+||adl.mynetreklam.com^
+||erotiksfilmizle.com^$third-party
+||smrtbnr.org^
+||turngrind.com^$third-party
+||tr.bannersdf.com^$third-party
+||adbetnet.com^$third-party
+||vegabet.net^$third-party
+||chaicdn.tk^$third-party
+||noblemagnition.com^$third-party
+||ariyayin.com^$third-party
+||nativespot.com^$third-party
+||ucretsiz-indirin.online^$third-party
+||smrtcdn.club^
+||whatsapp-chat.xyz^
+||whatsappsohbetet.com^
+||installads.org^$third-party
+||betwinnerpromo.com^$third-party
+||jigolobasvuru.xyz^$third-party
+||smrtbnr.xyz^
+||adsupp.network^$third-party
+||an.yandex.ru^
+||whatsappsohbetim.net^$third-party
+||permato.com^$third-party
+||veracdn.xyz^$third-party
+||xmtrk.com^$third-party
+||smrtbnr.club^
+||adnimo.com^$third-party
+||smopy.com^$third-party
+||adbreak.net^
+||smrtbnr.com^
+||1686607364.rsc.cdn77.org^
+||mediapeartree.com^$third-party
+||adgain-publisher.com^
+||bornobid.com^$third-party
+||ayandns.com^
+||ads.dogusdigital.com^
+||static-ads.akamaized.net^
+||ivr.com.tr^$third-party
+||xpornoizlee.com^$third-party
+||adzbaba.com^$third-party
+||adeko.mobi^$third-party
+||numarabiz.com/scr^$third-party
+||hev2ev.com^$third-party
+||yebadu.com^$third-party
+||nutga.com^$third-party
+||coderturk.com^$third-party
+||tutkazan1.com^$third-party
+||adsblok.com^$third-party
+||ad.reklamport.com^$third-party
+||kalitereklam.com^$third-party
+||bilgibahis.com^$third-party
+||bahisciler.co^$third-party
+||reklamcdn.com^$third-party
+||wlgtaffiliates.eacdn.com^$third-party
+||ads.usa-media.net^$third-party
+||rek.hepaffiliates.com^$third-party
+||sunucu9.com/js/$third-party
+||genelajans.com^$third-party
+||d1d8vn0fpluuz7.cloudfront.net^
+||ad.setrowid.com^
+||savoybettingcustomer.com^$third-party
+||adserver.tutkusunucu.com^
+||ad.eglenced.com^
+||cdn.klasseo.com^$third-party
+||ad.reyazilim.com^
+||advancenative.com^$third-party
+||b6roqgi.com^$third-party
+||partners.betbooaffiliates.com^
+||partner.superbahisaffiliates248.com^
+||ad.bilgin.pro^
+||noxaffiliates.com^$third-party
+||betzeplinreklam.com^$third-party
+||piaads.com^$third-party
+||refbanners.website^$third-party
+||refpa.top^$third-party
+||usa-media.net^$third-party
+||paykasasitesi.com^$third-party
+://r.reklam*.com^$third-party
+://say.ac^$third-party
+||0638.info^$third-party
+||88.150.149.92/~cosiker/$third-party
+||aadserving.com^$third-party
+||ad*.tmgrup.com.tr^$third-party
+||ad.arklm.com^$third-party
+||ad.bestsportstream.com^$third-party
+||ad.donanimhaber.com^
+||ad.emlakeki.com^
+||ad.reklam.xyz^$third-party
+||adasist.com^$third-party
+||adbuzz.com.tr^$third-party
+||adcater.com^$third-party
+||add.f5haber.com^$third-party
+||adfox.ru^$third-party
+||adhood.com^$third-party
+||admatic.com.tr^$third-party
+||adnexio.com^$third-party
+||adnimo.com^$third-party
+||adpozitif.com^$third-party
+||adrazzi.com^$third-party
+||adroll.com^$third-party
+||adrttt.com^$third-party
+||advoly.com^$third-party
+||adwods.com^$third-party
+||affiliateserver.hangikredi.com^$third-party
+||afyonturkreklam.com^$third-party
+||amazonaws.com/ad-maven-public-cdn/$third-party
+||api.adintext.net^$third-party
+||artemisaffiliates.com^$third-party
+||axbet20.com^$third-party
+||axbetb.com^$third-party
+||axbetb2.com^$third-party
+||bambar.net^$third-party
+||bcvc.mobi^$third-party
+||betburdaaffiliates.com^$third-party
+||betendads.com^$third-party
+||block.s2block.com^$third-party
+||bo.facesbet.com^$third-party
+||buzzreklam.com^$third-party
+||cdn.marjmedya.com^
+||cdn.smartclick.io^$third-party
+||citireklam.com^$third-party
+||clickmerkez.com^$third-party
+||clinicsofturkey.com/attachment/$third-party
+||cmsbetconstruct.com^$third-party
+||cntadvertising.com^$third-party
+||contema.ru^$third-party
+||content.acc-hd.de^$third-party
+||cpatrendreklam.com^$third-party
+||ctru.net/adv_hash
+||danmeneldur.com^$third-party
+||derya.com^$script,third-party
+||dosya.host/banners/
+||downads.com^$third-party
+||engageya.com^$third-party
+||fcdn.webme.com/selfpromotion.php
+||fvbaffiliate.com^$third-party
+||go.spaceshipads.com/afu.php?zoneid
+||gorselcdn.com^$third-party
+||gorselpanel.com^$third-party
+||hizlipop.com^$third-party
+||htpanel.com^$third-party
+||hyprshr.com^$third-party
+||ifddigital.com^$third-party
+||imwarwi.ru^$third-party
+||indirads.org^$third-party
+||indirads.work^$third-party
+||indirdirek.org^$third-party
+||indisancal.com^$third-party
+||inrool.com^$third-party
+||installads.net^$third-party
+||installads2.com^$third-party
+||iyisayfa.net^$third-party
+||kurulum.xyz^$third-party
+||load.sumome.com^$third-party
+||makroads.net^$third-party
+||metrics34.com^$third-party
+||minireklam.com^$third-party
+||mkazanc.com^$third-party
+||mobilpop.com^$third-party
+||mobilup.com^$third-party
+||mobilure.com^$third-party
+||mobon.com^$third-party
+||mynativeads.com^$third-party
+||networkad.net^$third-party
+||numarapaneli.com^$third-party
+||perabetads.com^$third-party
+||pixenka.com^$third-party
+||pmelon.com^$third-party
+||pornoizle-hd.com^$third-party
+||pradma.com^$third-party
+||promoviral.com^$third-party
+||redsurf.ru/bn/$third-party
+||rek.mobi^$third-party
+||reklam7.com^$third-party
+||reklamaction.com^$third-party
+||reklamagaci.com^$third-party
+||reklambanner.net^$third-party
+||reklamfit.com^$third-party
+||reklamnative.com^$third-party
+||reklamooz.com^$third-party
+||reklampazar.com^$third-party
+||reklampiksel.com^$third-party
+||reklamstore.com^$third-party
+||reklamstore.cubecdn.net^
+||reklamtrk.com^$third-party
+||reviveservers.com^$third-party
+||revotas.com^$third-party
+||savoy.storage.cubecdn.net^
+||segmentify.com^$third-party
+||sohbetpaneli.xyz^$third-party
+||sw1block.com^$third-party
+||tagon.co^$third-party
+||tempobanners.com^$third-party
+||tracking.redirect.pub^$third-party
+||trackocean.com^$third-party
+||uzmanreklam.com^$third-party
+||vicepra.org/banner/$third-party
+||videoustu.com^$third-party
+||visilabs.com^$third-party
+||visilabs.net^$third-party
+||winaffiliates.com^$third-party
+||xpornoizlex.net^$third-party
+||xyztanitim.com^$third-party
+!
+! Section contains the list of advertising networks, which are hosted on non advertising sites as subdomains
+!
+||ttauri.livescience.com^
+||adn.bursadabugun.com^
+||ads-wordego.azureedge.net^
+||adserver.a24.com.tr^
+||sam.setimedia.com^
+||ioi.seldos.com.tr^$third-party
+||zafrc.5780.site^$third-party
+||campaign.nmobs.com^
+||bultenler.klscdn.com^$third-party
+||kos.interseek.si^$third-party
+||tagsadvancenative-glb8iionio2cozc.netdna-ssl.com^
+||ad.logro.com.tr^
+||ad.ntvmsnbc.com^
+||ad.webservis.gen.tr^
+||ad.yemeksepeti.com^
+||ads.gercekgundem.com^
+||ads.modabetaff.com^
+||ads.nexage.com^
+||ads.o-networkaffiliates.com^
+||ads.oyungemisi.com^
+||ads.sabah.com.tr^
+||ads.skorfikstur.com^
+||ads.sondakika.com^
+||ads5.sabah.com.tr^
+||adserve.donanimhaber.com^
+||adsim.sabah.com.tr^
+||adsp.ciner.com.tr^
+||adsp.haberturk.com^
+||androidads23.adcolony.com^
+||banner.kanald.com.tr^
+||banner.setrowid.com^
+||banners.tempobet.com^
+||edgead.woomedya.com^
+||partnerad.l.google.com^
+||reklam.arabul.com^
+||reklam.arabul.com^
+||reklam.bahisanaliz.com^
+||reklam.emlakkulisi.com^
+||reklam.memurlar.net^
+||reklam.milliyet.com.tr^
+||reklam.misli.com^
+||reklam.mynet.com^
+||reklam.softreklam.com^
+||reklam.star.com.tr^
+||reklam.vogel.com.tr^
+||reklam.yonlendir.com^
+||ad.sacitaslan.com^
+||cdn.hiperadverts.com^
+||savoy.cubecdn.net^
+!---------------------------------------------------------------------------!
+!-------------- Anti-adblock rules -----------------------------------------!
+!---------------------------------------------------------------------------!
+!
+! These rules are against all kinds of ad blocking reinjection/circumvention scripts
+!
+! https://github.com/AdguardTeam/AdguardFilters/issues/59367
+!#if (adguard_ext_safari || adguard_app_ios || adguard_ext_android_cb)
+@@||iskandinavya.com^$generichide
+@@||contextual.media.net/dmedianet.js$domain=iskandinavya.com
+@@||google-analytics.com/analytics.js$domain=iskandinavya.com
+@@||iskandinavya.com/wp-content/plugins/ad-inserter-pro/images/ads.png$domain=iskandinavya.com
+@@||iskandinavya.com/wp-content/uploads/ad-inserter/*/*.js$domain=iskandinavya.com
+!#endif
+! https://github.com/AdguardTeam/AdguardFilters/issues/60172
+@@||mt2dosyalar.com/templates/*/js/advertise.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/59898
+@@||cdn.witchhut.com/network-js/witch-afg/ima3.js$domain=barbioyunu.com.tr
+! https://github.com/AdguardTeam/AdguardFilters/issues/59364
+@@||iddaaorantahmin.com/cm-site/tema/iddaa/js/adsby.js
+iddaaorantahmin.com#@#.adsbygoogle
+! https://github.com/AdguardTeam/AdguardFilters/issues/59021
+hepgezelim.com#@##adcontent
+! https://github.com/AdguardTeam/AdguardFilters/issues/57642
+urfakalesi.com#@##adcontent
+! https://github.com/AdguardTeam/AdguardFilters/issues/56429
+@@||turkrock.com/js/*/crossdomainads.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/56425
+! https://github.com/AdguardTeam/AdguardFilters/issues/56394
+! https://github.com/AdguardTeam/AdguardFilters/issues/52970
+dovizborsa.com#@#.adBanner
+! https://github.com/AdguardTeam/AdguardFilters/issues/52934
+@@||tr.link/cloud_thema/ads.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/52533
+@@||isminiunuttum.com/statistics/adsbygoogle.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/52501
+! https://github.com/AdguardTeam/AdguardFilters/issues/51563
+nadidetarifler.com###koddostu-com-adblocker-engelleme
+! https://github.com/AdguardTeam/AdguardFilters/issues/51561
+! https://github.com/AdguardTeam/AdguardFilters/issues/51152
+@@||oyungibi.com/wp-content/*/adblock-detector/advertisement.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/50946
+@@||unisinav.com/wp-content/*/js/advertisement-*.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/50893
+@@||osxinfo.net/js/*/lifelockad.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/49271
+! https://github.com/AdguardTeam/AdguardFilters/issues/49089
+adtarget.com.tr#@##ad-container
+! https://github.com/AdguardTeam/AdguardFilters/issues/48825
+!#if (adguard_ext_safari || adguard_app_ios || adguard_ext_android_cb)
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=tekniknot.com
+@@||pagead2.googlesyndication.com/pagead/js/r*/show_ads_impl_*.js$domain=tekniknot.com
+!#endif
+! https://github.com/AdguardTeam/AdguardFilters/issues/48473
+||yoneticihane.com/*/blossomfeaturebox.$script,stylesheet
+! https://github.com/AdguardTeam/AdguardFilters/issues/48252
+kastamonutasarim.com#@#.adsbygoogle
+! https://github.com/AdguardTeam/AdguardFilters/issues/15571
+simulationmods.com##div[id^="ai-adb-"]
+! https://github.com/AdguardTeam/AdguardFilters/issues/47230
+gecbunlari.com#@##adcontent
+! https://github.com/AdguardTeam/AdguardFilters/issues/47117
+sonaktuel.com#@##adcontent
+! https://github.com/AdguardTeam/AdguardFilters/issues/47119
+muglaweather.com#@##adcontent
+! https://github.com/AdguardTeam/AdguardFilters/issues/47159
+!+ PLATFORM(ios, ext_android_cb)
+@@||filmyuvam.com^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/47184
+@@||veterinerhekimleri.com/wp-content/plugins/*/includes/adblock-detector/advertisement.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/47109
+oyunlarskor.com##.wgAdBlockMessage
+@@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=oyunlarskor.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/47116
+oyuncukuru.org#@##adcontent
+! https://github.com/AdguardTeam/AdguardFilters/issues/47107
+fontyukle.net#@#.reklam
+!+ PLATFORM(ios, ext_android_cb)
+@@||pagead2.googlesyndication.com/pagead/show_ads.js$domain=fontyukle.net
+! https://github.com/AdguardTeam/AdguardFilters/issues/47115
+@@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=tokoyun.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/47098
+||mordefter.com/ad_killer/handler.js
+!+ PLATFORM(windows, mac, android, ext_chromium, ext_ff, ext_opera)
+!+ NOT_PLATFORM(windows, mac, android, ext_chromium, ext_ff, ext_opera)
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=mordefter.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/47101
+! https://github.com/AdguardTeam/AdguardFilters/issues/47103
+1ahaber.com##body > div[id^="ai-adb-"][style^="position: fixed; top:"][style*="z-index: 9999"]
+! https://github.com/AdguardTeam/AdguardFilters/issues/47084
+isgfrm.com##.wutime-adblock
+@@||isgfrm.com/js/wutime_adblock/ads.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/47087
+@@||klavyeanaliz.org/*/adblock.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/46778
+turkeycrack.com##body > div[id^="ai-adb-"][style^="position: fixed; top:"][style*="z-index: 9999"]
+! https://github.com/AdguardTeam/AdguardFilters/issues/46317
+!+ PLATFORM(ios, ext_android_cb)
+@@||cadcamsektoru.com^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/45840
+tr.petitchef.com#@#.adBanner
+!+ NOT_PLATFORM(windows, mac, android)
+!+ PLATFORM(windows, mac, android)
+! https://github.com/AdguardTeam/AdguardFilters/issues/45655
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=myjest.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/44479
+@@||cdnjs.cloudflare.com/ajax/libs/fuckadblock/3.2.1/fuckadblock.min.js$domain=turkanime.net
+!#if (adguard_app_windows || adguard_app_mac || adguard_app_android)
+! turkanime.net#%#AG_onLoad(function(){setInterval(function(){if(-1!=document.cookie.indexOf("adblock"))for(var b=document.cookie.split(";"),a=0;a<b.length;a++){var c=b[a].split("=")[0],d=b[a].split("=")[1];"adblock"===c&&"0"===d&&(AG_removeCookie("adblock"),document.cookie="adblock=1; path=/")}},1000)});
+!#endif
+!#if (!adguard_app_windows && !adguard_app_mac && !adguard_app_android)
+!#endif
+@@||turkanime.net^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/45302
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=bunuokusana.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/45303
+@@||cdn.webeyo.com/*/showads.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/44025
+!+ NOT_PLATFORM(windows, mac, android)
+!+ PLATFORM(windows, mac, android)
+vidtekno.com#%#ag_abortonpropertyread('adblockmesaj');
+!+ PLATFORM(ios, ext_android_cb, ext_safari)
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=vidtekno.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/44024
+!+ PLATFORM(windows, mac, android, ext_chromium, ext_ff, ext_opera)
+!+ NOT_PLATFORM(windows, mac, android, ext_chromium, ext_ff, ext_opera)
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=kanalmaras.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/43734
+! https://github.com/AdguardTeam/AdguardFilters/issues/43703
+sosyofo.com,filmonerileri.org#@##adcontent
+! https://github.com/AdguardTeam/AdguardFilters/issues/47519
+! https://github.com/AdguardTeam/AdguardFilters/issues/43123
+@@||osxinfo.net/js/*/ad*.js
+!+ PLATFORM(ios, ext_android_cb, ext_safari)
+@@||osxinfo.net^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/41730
+hknkr.com#@##adcontent
+! https://github.com/AdguardTeam/AdguardFilters/issues/39216
+wblogy.com#@##adcontent
+! https://github.com/AdguardTeam/AdguardFilters/issues/38801
+@@||videonuz.ensonhaber.com/player/ads.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/39278
+! https://github.com/AdguardTeam/AdguardFilters/issues/38792
+ipbdestek.com#%#ag_abortonpropertywrite('ipsdebug');
+! https://github.com/AdguardTeam/AdguardFilters/issues/38538
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+@@||res-simler.blogspot.com^$generichide
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+@@.png#$domain=res-simler.blogspot.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/55436
+guncelkaynak.com##body > div[id^="ai-adb-"][style^="position: fixed; top:"][style*="z-index: 9999"]
+! https://github.com/AdguardTeam/AdguardFilters/issues/37668
+@@||altyazilifilm.live/adsbygoogle.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/37609
+@@||kentormani.com/advertisement.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/37623
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+@@||yuklesene.org^$generichide
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+@@||yuklesene.org/img/*.png#
+! https://github.com/AdguardTeam/AdguardFilters/issues/37620
+!+ PLATFORM(ios, ext_android_cb, ext_safari, ext_ff, ext_opera)
+@@||oyunceviri.net^$generichide
+!+ PLATFORM(ios, ext_android_cb, ext_safari, ext_ff, ext_opera)
+@@||oyunceviri.net/wp-content/uploads/*.png#
+! https://github.com/AdguardTeam/AdguardFilters/issues/33143
+1excelbet365.com#@#.adsbygoogle
+! https://github.com/AdguardTeam/AdguardFilters/issues/36583
+huawei-turkiye.com##.XGT-AdBlock-Govde
+! https://github.com/AdguardTeam/AdguardFilters/issues/35627
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+@@||fulltorrentindir.club^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/34999
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+@@||dreamfancy.org^$generichide
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+@@.png#$domain=dreamfancy.org
+! https://github.com/AdguardTeam/AdguardFilters/issues/34807
+memoryhackers.org#%#ag_abortonpropertywrite('adregain_wall');
+!+ PLATFORM(ext_opera)
+!+ PLATFORM(ios, ext_android_cb, ext_safari, ext_ublock)
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=memoryhackers.org
+!+ PLATFORM(ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+@@||memoryhackers.org^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/34140
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+@@||xbox360torrent.com^$generichide
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+@@||xbox360torrent.com/*.jpg#
+! https://github.com/AdguardTeam/AdguardFilters/issues/33627
+@@||tmgrup.com.tr/videojs/adblockdetect.js$domain=atv.com.tr
+! https://github.com/AdguardTeam/AdguardFilters/issues/33340
+!+ PLATFORM(ios, ext_android_cb, ext_safari)
+blogkafem.net#@#.adsbygoogle
+! https://github.com/AdguardTeam/AdguardFilters/issues/33282
+galaxydestek.com#@##adcontent
+! https://github.com/AdguardTeam/AdguardFilters/issues/33221
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+@@||siberyazilimci.net^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/30049
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+@@||m.pes24.com^$generichide
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=m.pes24.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/31327
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+@@||doluoyun.com^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/31271
+kadioglublog.com#@##adcontent
+! https://github.com/AdguardTeam/AdguardFilters/issues/30686
+@@||static.ercdn.net/js/ads.js$domain=foxplay.com.tr
+! https://github.com/AdguardTeam/AdguardFilters/issues/30734
+!+ PLATFORM(ios, ext_android_cb, ext_safari)
+@@||gsmturkey.net^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/30647
+konuneydi.com#@##adcontent
+! https://github.com/AdguardTeam/AdguardFilters/issues/30329
+@@||cdnjs.cloudflare.com/ajax/libs/fuckadblock/3.2.1/fuckadblock.min.js$domain=kodvizit.com
+!+ PLATFORM(ios, ext_android_cb, ext_safari)
+@@||kodvizit.com^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/30209
+intekno.net#@##adcontent
+! https://github.com/AdguardTeam/AdguardFilters/issues/29470
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+@@||masonlar.org^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/27606
+teknobalta.com#@#.an-advert-banner
+teknobalta.com#@##adsense
+teknobalta.com#@#.an-sponsored
+! https://github.com/AdguardTeam/AdguardFilters/issues/26355
+!+ PLATFORM(ios, ext_android_cb)
+@@||forum.miuiturkiye.net^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/26254
+@@||gezenbilir.com/js/siropu/am/ads.min.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/24213
+androidatesi.com##.XGT-AdBlock-Govde
+! https://github.com/AdguardTeam/AdguardFilters/issues/23907
+ogznet.com#@##banner_ad
+! https://github.com/AdguardTeam/AdguardFilters/issues/23581
+@@||my-debrid.net^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/23559
+@@||gta-gorevleri.com/js/ads-*-*.js|$~third-party
+! https://github.com/AdguardTeam/AdguardFilters/issues/22919
+@@||simulasyonturk.com/wp-content/plugins/ad-inserter/js/ads.js
+@@||simulasyonturk.com/wp-content/plugins/ad-inserter/js/sponsors.js
+!+ PLATFORM(ios, ext_android_cb)
+@@||simulasyonturk.com^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/22687
+@@||haberturk.com/scripts/ads.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/22259
+wowturkey.com#@#.adsbox
+wowturkey.com#@#.adsBox
+! https://github.com/AdguardTeam/AdguardFilters/issues/21867
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+@@||tercihiniyap.net^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/21485
+bursverenkurumlar.com#@##adsense
+bursverenkurumlar.com#@#.an-sponsored
+bursverenkurumlar.com#@#.an-advert-banner
+! https://github.com/AdguardTeam/AdguardFilters/issues/21016
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_ublock)
+@@||mertcangokgoz.com^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/20401
+dijitalteknoloji.net#@#.an-advert-banner
+dijitalteknoloji.net#@##adsense
+dijitalteknoloji.net#@#.an-sponsored
+! https://github.com/AdguardTeam/AdguardFilters/issues/19960
+@@||bolgegundem.com/s/advertisement.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/19872
+fmhikayeleri.com#@##adsense
+fmhikayeleri.com#@#.an-sponsored
+fmhikayeleri.com#@#.an-advert-banner
+! https://github.com/AdguardTeam/AdguardFilters/issues/19581
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_ublock)
+@@||hdturk.de^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/19428
+@@||forum.miuiturkiye.net/js/*advertising
+! https://github.com/AdguardTeam/AdguardFilters/issues/19029
+@@||ekstrembilgi.com^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/19082
+listegaleri.com#@#.adsbygoogle
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=listegaleri.com
+@@||pagead2.googlesyndication.com/pagead/js/*/show_ads_impl.js$domain=listegaleri.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/17247
+maasi.org###adblock_screen
+! https://github.com/AdguardTeam/AdguardFilters/issues/17095
+!+ PLATFORM(ios, ext_android_cb)
+@@||muhendisimaaslari.com^$generichide
+! https://forum.adguard.com/index.php?threads/resolved-https-altin-in.28770
+altin.in#@#.reklam
+altin.in#@#.adsbygoogle
+altin.in#@#.reklam728x90
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=altin.in
+@@||pagead2.googlesyndication.com/pagead/js/*/show_ads_impl.js$domain=altin.in
+! https://github.com/AdguardTeam/AdguardFilters/issues/16036
+galpool.com#@#.adsbygoogle
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=galpool.com
+@@||pagead2.googlesyndication.com/pagead/js/*/show_ads_impl.js$domain=galpool.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/15397
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_ublock)
+@@||wanaliz.com^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/15570
+simulasyonturk.com#@##adsense
+simulasyonturk.com#@#.an-sponsored
+simulasyonturk.com#@#.an-advert-banner
+! https://github.com/AdguardTeam/AdguardFilters/issues/15267
+!+ PLATFORM(ios, ext_android_cb)
+@@||androidmakale.com^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/13775
+@@||cdnjs.cloudflare.com/ajax/libs/fuckadblock/3.2.1/fuckadblock.min.js$domain=guzelresimler.info
+!+ PLATFORM(ios, ext_android_cb)
+@@||guzelresimler.info^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/13080
+!+ PLATFORM(ios, ext_android_cb)
+@@||unikampus.net^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/11971
+kasvekuvvet.net##body > div[id][class][style*="z-index: 9999"] + div[class][style*="z-index: 9999"]
+kasvekuvvet.net##body > div[id][class][style*="z-index: 9999"]
+! https://github.com/AdguardTeam/AdguardFilters/issues/12040
+@@||excelbet365.com/uploads/set_resources_*_adframe.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/12039
+!+ PLATFORM(ios, ext_android_cb)
+@@||e-webmasters.com^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/10684
+@@||live.ntvradyo.com.tr/advertisement.js
+! https://forum.adguard.com/index.php?threads/resolved-https-www-trgala-com.27916/
+@@||trgala.com/wp-content/themes/jannah/js/advertisement.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/8748
+!+ PLATFORM(ios, ext_android_cb)
+baho.com.tr#@#.adsbygoogle
+!+ PLATFORM(ios, ext_android_cb)
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=baho.com.tr
+!+ PLATFORM(ios, ext_android_cb)
+@@||pagead2.googlesyndication.com/pagead/js/r*/show_ads_impl.js$domain=baho.com.tr
+! https://forum.adguard.com/index.php?threads/http-www-bodytr-com.27150/
+bodytr.com#@##adsense
+! https://forum.adguard.com/index.php?threads/https-webellek-com.27228/
+webellek.com#@##adsense
+! https://forum.adguard.com/index.php?threads/27255/
+!+ PLATFORM(ios, ext_android_cb)
+@@||saglamindir.net^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/7738
+!+ PLATFORM(ios, ext_android_cb)
+@@||globalklavye.com^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/7777
+@@||kamudestek.com/wp-content/themes/jannah/js/advertisement.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/7775
+@@||ggmyfriend.com^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/31618
+! https://forum.adguard.com/index.php?threads/27088/
+programinadresi.com#@#.adBanner
+@@||programinadresi.com/templates/topskript2col/js/advertise.js
+! https://github.com/AdguardTeam/AdguardFilters/issues/7554
+@@||aofsoru.com^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/7350
+||metin2bot.net/kontrol/adb.js
+! https://forum.adguard.com/index.php?threads/24945/
+@@||serial69.com^$generichide
+! https://forum.adguard.com/index.php?threads/https-www-gulmeklazim-com-adblock.24197/
+!+ PLATFORM(ios, ext_android_cb)
+gulmeklazim.com#@#.adsbygoogle
+!+ PLATFORM(ios, ext_android_cb)
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=gulmeklazim.com
+!+ PLATFORM(ios, ext_android_cb)
+@@||pagead2.googlesyndication.com/pagead/js/r*/show_ads_impl.js$domain=gulmeklazim.com
+! https://forum.adguard.com/index.php?threads/https-guvenlilink-blogspot-com-adblock.24055/
+guvenlilink.blogspot.com#@##ad
+guvenlilink.blogspot.com#@##adsense
+! https://forum.adguard.com/index.php?threads/23730/
+@@||ensonhaber.com/resimler/assets/v2/scripts/ads.js
+! https://forum.adguard.com/index.php?threads/23199/
+@@||lolskinlistgenerator.com/*/js/ads.js
+! https://forum.adguard.com/index.php?threads/22913/
+||simulasyonturk.com/wp-content/uploads/*/*.js?ver=
+! https://forum.adguard.com/index.php?threads/matematikcifatih-com-antiadblock.22878/
+@@||matematikcifatih.com/modules/mod_jpayday/js/advertisement.js
+! https://forum.adguard.com/index.php?threads/sarkisozlugu-com-antiadblock.22566/
+sarkisozlugu.com#@#.an-advert-banner
+sarkisozlugu.com#@#.an-sponsored
+sarkisozlugu.com#@##adsense
+! https://forum.adguard.com/index.php?threads/komplohaber-com-antiadblock.22570/
+@@||imasdk.googleapis.com/js/sdkloader/ima3.js^$domain=komplohaber.com
+! https://forum.adguard.com/index.php?threads/blogspot-com-tr-adblock-alert.22447/
+!+ PLATFORM(ios, ext_ff, ext_ublock, ext_android_cb)
+@@||murat-fan.blogspot.com.tr^$generichide
+! https://forum.adguard.com/index.php?threads/22117/
+! http://forum.adguard.com/showthread.php?7046
+! https://github.com/AdguardTeam/AdguardFilters/issues/25243
+! https://github.com/AdguardTeam/AdguardFilters/issues/4146
+!+ PLATFORM(ios, ext_android_cb)
+@@||turkanime.tv^$generichide
+! https://github.com/AdguardTeam/AdguardFilters/issues/31032
+! https://forum.adguard.com/index.php?threads/fox-com-tr-adblock-detection.19654/
+@@||foxtv-static2.ercdn.net/js/webplayer/*/ads.js$domain=fox.com.tr
+@@/js/adblockdetectorwithga.js$domain=fox.com.tr
+! https://forum.adguard.com/index.php?threads/http-www-ozbeceriksizler-com.18329/
+@@||ozbeceriksizler.com/images/*.png#
+@@||ozbeceriksizler.com^$generichide
+! https://forum.adguard.com/index.php?threads/17911/
+@@||m.softgames.de/advertisement.js
+! https://forum.adguard.com/index.php?threads/18211/
+@@||videomatik.co/vm/showads.js
+! https://forum.adguard.com/index.php?threads/16725/
+animusprojesi.com#@##adsense
+! https://forum.adguard.com/index.php?threads/15107/
+@@||filmiseyret.tk/*ad$script
+! https://forum.adguard.com/index.php?threads/karikaturname-com-antiadblock.15104/
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js^$domain=karikaturname.com
+! https://forum.adguard.com/index.php?threads/formatatmak-com-antiadblock.15103/
+@@||formatatmak.com^$generichide
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=formatatmak.com
+@@||pagead2.googlesyndication.com/pagead/js/*/show_ads_impl.js$domain=formatatmak.com
+@@.png#$domain=formatatmak.com
+! https://forum.adguard.com/index.php?threads/15110/
+mahluklar.org##body > div.modal-bg
+! https://forum.adguard.com/index.php?threads/13662/
+@@||ifsabox.com^$generichide
+! https://forum.adguard.com/index.php?threads/13811/
+@@||e-mete.com/js/ads-*.js
+! https://forum.adguard.com/index.php?threads/13113/
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=turkanime.tv
+! https://forum.adguard.com/index.php?threads/12964/
+@@||teknobolge.com/ads.js
+! https://forum.adguard.com/index.php?threads/12772/
+@@||turkcetarih.com^$generichide
+! https://forum.adguard.com/index.php?threads/12226/
+@@||ligtv.com.tr^$generichide
+! https://forum.adguard.com/index.php?threads/12086/
+@@||static.origins.web.tv/scripts/ads.js
+! https://forum.adguard.com/index.php?threads/12087/
+@@||e-mete.com/js/ads.js
+! https://forum.adguard.com/index.php?threads/11960/
+fox.com.tr###lbads
+@@||fox.com.tr^$generichide
+! https://forum.adguard.com/index.php?threads/11922/
+@@||limitsizoyun.com^$generichide
+! http://forum.adguard.com/showthread.php?10436
+@@||sozcu.com.tr/*/assets/js/ads.js
+! http://forum.adguard.com/showthread.php?9225
+@@||merlininkazani.com/js/ads.js
+! http://forum.adguard.com/showthread.php?9185
+@@||cdn.oyungezer.com.tr/templates/oyungezer/js/adv.js
+!
+!
+! START: Yandex
+!
+! Yandex.Mail
+!+ NOT_PLATFORM(windows, mac, android)
+@@||mail.yandex.$generichide
+!+ NOT_PLATFORM(windows, mac, android)
+@@||an.yandex.ru/system/context.js$domain=mail.yandex.com.tr
+!+ NOT_PLATFORM(windows, mac, android)
+@@||an.yandex.ru/partner-code-bundles/*.js$domain=mail.yandex.com.tr
+!+ NOT_PLATFORM(windows, mac, android)
+@@||an.yandex.ru/mapuid/tnscounter/?redir-setuniq=1&from=yan_oo-rtb-direct$domain=mail.yandex.com.tr
+!+ NOT_PLATFORM(windows, mac, android)
+@@||an.yandex.ru/mapuid/tnscounter/?from=yan_oo-rtb-direct$domain=mail.yandex.com.tr
+!
+! END: Yandex
+!
+!
+!---------------------------------------------------------------------------!
+!-------------- Extended CSS rules -----------------------------------------!
+!---------------------------------------------------------------------------!
+!
+! Extended CSS rules
+!
+!
+appleyardim.org###sidebar > li[-ext-has='span.blocktitle:contains(Reklamlar)']
+cimri.com###__next > div div[class] > div[class] > div[class] > section[class][-ext-has='div[id^="google_ads_iframe"]']
+cimri.com##table > tbody > tr[class^="sc-"][-ext-has='a[width="728"][height="90"]']
+turkuvazradyolar.com##.col-right-sticky > .row > .col-12[-ext-has='.adControl']
+yenifullfilmizle.com###sidebar > .sidebarborder[-ext-has='a[href]:not(a[href*="yenifullfilmizle.com"])']
+hdegedizi1.com###right-container .sidebarWidget[-ext-has='a[rel="noopener"][target="_blank"]']
+forum.miuiturkiye.net###uix_wrapper .funbox[-ext-has='ins.adsbygoogle']
+medyaindir1.com##.news-text > div > b > span[style^="font-size:"][-ext-has='span:contains(Premium Üyelik)']
+gidagundemi.com##div[class^="grid"] > div[class^="grid"] > div[class^="haber300"][-ext-has='a[target="_blank"]:not([href*="gidagundemi.com"])']
+gidagundemi.com##div[class^="grid"] > div[class^="grid"] > div[class^="haber300"][-ext-has='ins.adsbygoogle']
+fotogaleri.haberler.com##.galeri-grup > .galeriler > li[-ext-has='div[id^="ENGAGEYA_WIDGET"]']
+justintv-izle.tv###solside > .solside[-ext-has='a[href^="https://goo.gl"]']
+teknolojice.com###sag > .bilesen[-ext-has='.adsbygoogle']
+teknolojice.com###sol > div[-ext-has='.adsbygoogle']
+borsanasiloynanir.co##.theiaStickySidebar > .widget > .widget-container[-ext-has='>.textwidget > a[href][target="_blank"][rel="nofollow"]']
+listelist.com###sidebar-wrapper > ul > .sidebar-widget[-ext-has='[id^="sas_"]']
+iddaanet.com##.sidebar_list > .widget-sidebar[-ext-has=">.textwidget > p:empty"]
+gununbankosu7.com##.post > .clearfix > h3[-ext-has='a[href*=".adsrv.eacdn.com/"]']
+hdhergundizi.com###right-container > aside > .sidebarWidget[-ext-has=">.heading > h3:contains(Sponsor Reklam)"]
+zaytung.com###sidebar1 > div[style^="border-bottom:"][-ext-has='a[href="http://store.zaytung.com"]']
+sabah.com.tr##.row-flex > .col-flex[-ext-has='a[href^="https://bit.ly"]']
+btnet.com.tr##.sidebar_widget > .widget_text[-ext-has=">.textwidget > p > .adsbygoogle"]
+tvaktuel.com##.sidebar-widget > .textwidget[-ext-has='>a[href="https://www.avsavip.com/"][target="_blank"]']
+iddaanet.com##.sidebar_list > li.widget.widget-sidebar[-ext-has=">h3:contains(REKLAM)"]
+bilgicik.com##table > tbody > tr[-ext-has='> td[width="173"][height="267"] .adsbygoogle']
+haydifilmizle.com###sidebar > .sidebarborder[-ext-has="> .sidebar-right > .textwidget > p"]
+sondakika.com##.news-row > .news-item[-ext-has='> .wrapper > a[rel="nofollow"][href^="https://ads.sondakika.com/redir.asp?"]']
+fragman-tv.com##.dizi_video > .dizi_video[-ext-has=">br + .adsbygoogle"]
+fragman-tv.com##.blok1yap > .blokyap[-ext-has=">center > .adsbygoogle"]
+fragman-tv.com##.bilgiler > center[-ext-has=">.adsbygoogle"]
+altyazilidizi.co##.wmpci-popup-wrp[-ext-has=">.wmpci-popup-body"]
+seyirlikfilm.org###sidebar > .sidebarborder > .sidebar-right[-ext-has="h2:contains(REKLAM)"]
+fragman-tv.com##.dizi_haber > ul > li[-ext-has="> center > .adsbygoogle"]
+apkindir.mobi##.rfs > .div[-ext-has='a[href^="http://track.bcvc.mobi/earn.php"]']
+felsefe.gen.tr###table1 > tbody > tr > td.info[-ext-has='> center > script[src*="pagead2.googlesyndication.com"]']
+t24.com.tr##.editorial-selection > .three-column > .column.left[-ext-has='[id^="div-gpt-ad-"]']
+finikeakdeniz.com.tr##tbody > tr > td[width="307"][valign="top"][bgcolor="#FFFFFF"] > table[width="100%"][cellpadding="8"][-ext-has='iframe[name="BIKADV"]']
+ingilizcenotlar.com##.theiaStickySidebar > div.widget_text[-ext-has="> div.widget-container > div.textwidget .adsbygoogle"]
+sabah.com.tr##.container > div[class="row section"]+div[class="row row-flex section"][-ext-has='> div.col-flex > figure.multiple > a[href="http://tinyurl.com/yawtosx4"]']
+sozcu.com.tr##.browse-content > div.browse-content-inner[-ext-has='> div.news-box > a[href^="http://bit.ly/"]']
+limitsizamca.org###left-sidebar > div.side-block[-ext-has='div[class="block-title poll-title"]:contains(Sponsor)']
+filmarenasi.org##.sidebarborder[-ext-has='img[height="250"][width="220"]']
+bodrumgundem.com###panels > section.sidebarWidget[-ext-has='div[class^="huge_it_slideshow"]']
+limitsizamca.org###right-sidebar .side-block[-ext-has='*>h3:contains(SPONSOR)']
+filmarenasi.org###sidebar > .sidebarborder[-ext-has='a > img[src^="http://i.hizliresim.com"]']
+eneger.com###sidebar > .widget > h3[-ext-contains="Sponsor"]
+eksisozluk.com###topic > ul#entry-list[-ext-has='a[class="entry-author"][href="/biri/reklam"]']
+hesaplama.net##.hesaplama_sonuclari > ol li[-ext-has='a[href^="http://ad."]']
+tasit.com##.hp-showcase-item[-ext-contains="GA_googleFillSlot"]
+milliyet.com.tr##.ligatusWidget > div.recommendation > ul > li[-ext-has="div.imageContainer:contains(REKLAM)"]
+sozlerisarki.org##.post_inside center[-ext-has='>ins.adsbygoogle']
+androidtr.org##.td-ss-main-sidebar aside.widget.widget_text[-ext-has="span:contains(Reklam)"]
+dagyeligazetesi.com##.tm-sidebar-a div.uk-panel.uk-panel-header[-ext-has="h3:contains(REKLAM)"]
+haber.sol.org.tr##.view-content > .videogallery-thumbnail-fix-height[-ext-has='div.ad-adsense']
+videoseyredin.net##.widget_text[-ext-contains="Reklamları"]
+turkanime.tv##td[valign="top"][style="padding-left:10px; padding-top:10px; padding-right:5px;"] div[-ext-has='span.ui-blok-title:contains(REKLAM)']
+turkanime.tv##td[valign="top"][style="padding-top:10px; padding-left:5px; width:665px;"] div.ui-widget-content[-ext-has="script:contains(cpmstar)"]
+!---------------------------------------------------------------------------!
+!-------------- General element hiding rules -------------------------------!
+!---------------------------------------------------------------------------!
+!
+! https://github.com/AdguardTeam/AdguardFilters/issues/7365
+###main > .wrap.cf > .reklam ~ p[style^="background-color:"]
+###main > .wrap.cf > .reklam ~ #content > .post > p[style^="background-color:"]
+! https://forum.adguard.com/index.php?threads/14597/
+##.rek-ivr
+##.rek-ivr ~ p[style^="background-color:"]
+##.fuck-ivr
+##.fuck-ivr ~ p[style^="background-color:"]
+!
+##ins[id^="rkm-par-"].rkm.par-ad
+###otoreklam
+##.saniyereklam
+##.frontendAd
+###prestitial_banner
+##.rk-300
+###backkapat
+###reklamarkaplan
+##.rek_300x350
+##.ivr > a > img
+##div.koddostu-splash.reklam-s-koddostu#amans
+##a[href*="/earn.php?zone"][target="_blank"] > img
+##a[href*="sporx.com/rdrct.php"][target="_blank"]
+##a[href^="http://sicakarkadas.org"] > img
+###video_player + #after-video
+##a[target="_blank"] > img[alt^="banner"][src*=".gif"]
+##a[href*="dotabet"][href*=".com"] > img
+##a[href*="//track.bcvc.mobi/earn.php"]
+##.rkads
+##div[id^="floatLayer"]
+##div[class^="ad-1000x"]
+##img[alt="jigolo"]
+##a[href*="megabatorturkiyebay"] > img
+##a[href*="seriouslove.club"] > img
+##a[href*="penisbuyutucu"] > img
+##a[href*="canlisexsohbeti.org"] > img
+##a[href^="http://partneriste.net/"] > img
+##img[alt="seks shop"]
+##a[href*="whatsapp-sohbet"] > img
+##.reklam-alani
+##a[href^="tel:00"][style*="color:"][rel="nofollow"]
+##.flash_aciklama
+##.telefon-reklam
+##.hizalanmis > div[class^="box"] > .fra
+##body > #rb_300:not([class])
+##.ivr-reklam
+##.reklam_a
+##a[href^="tel:00"] > img
+##a[href*="realistikmankensatisi"] > img
+##a[href*="penisserumuanabayi"] > img
+##a[href^="http://peniserumbuyutucu"] > img
+##a[href^="http://myjigolo."] > img
+##a[href^="http://realistikmanken"] > img
+##.watch_video > center > a[rel="nofollow"] > img
+##.reklam-alt-sabit
+##.reklam-645x90
+##.reklam-300x250
+###PopWin
+###UstReklam
+###alt_kayan_reklam
+###alt_reklam
+###arkaplanreklam
+###backgroundPopup
+###bannerbuyuk
+###betreklam
+###kayan_reklam
+###kayan_reklam_sol
+###kayan_reklamsag
+###kayan_reklamsol
+###leftreklam1div
+###leftreklam2div
+###reklam
+###reklam300x250
+###reklam300x600
+###reklam_sol
+###reklami
+###reklamikapat
+###ReklamiKapat
+###reklamlar
+###reklamm
+###sagreklam
+###sol_kayan_reklam
+###solreklam
+###sreklam
+###toolbar[style*="opacity: 1"][style*="99999"]
+###top-banner
+###ustReklam
+###ust_ara_reklam
+###ustreklam
+###ustreklamlar
+##.ad-container
+##.adnet
+##.adsVideo
+##.adsindirim
+##.adsortalaindirim
+##.arkaplanreklam
+##.banner300x250
+##.banner_logo_top
+##.banneralan
+##.bannerkucuk
+##.detayreklam
+##.dikeyreklam
+##.intbetads-FIX
+##.kanalustureklam
+##.ortaReklam
+##.pmt-ad
+##.reklam1
+##.reklam300
+##.reklam728x90
+##.reklamSag
+##.reklamUst
+##.reklam_300_250
+##.reklam_300x250
+##.reklam_728_90
+##.reklamlar
+##.reklamoynama
+##.reklamyatay
+##.sRightAdSpace
+##.sagReklam300x250
+##.sag_reklam
+##.splash-banner
+##.splash-reklam
+##.tepebanner
+##.trgoolreklam
+##.ustOrtaSolReklam
+##.ustReklam
+##.yediyuzads
+##.yenireklam
+##a.yildiz-pageskin-link
+##a[href*="admost.com/adx/"]
+##a[href*="adsrv.eacdn.com"][rel="nofollow"]
+##a[href*="bbelements.com/please/track/adClick/"]
+##a[href*="downads.com/yeni/roketindir.php"]
+##a[href*="med4ad.com/adv/"]
+##a[href^="http://ad.donanimhaber.com"]
+##a[href^="http://adserv.ontek.com.tr/"]
+##a[href^="http://adserver.advrstcdn.com/getad.php"]
+##a[href^="http://go.ad2up.com/"]
+##a[href^="http://izlenzi.com/campaign/"]
+##a[href^="http://record.commissionlounge.com"]
+##a[href^="https://record.commissionlounge.com/"]
+##a[href^="http://tfp.sapphirum.com/ref?"]
+##a[href^="http://www.installads.net/"]
+##a[href^="http://www.installadz.com/indir.php"]
+##body > #pageskin
+##body > div.pskinRekLam
+##body > div[class="toolbar"][style]
+##body > div[id="toolbar"][style]
+##div[class^="bireklam"]
+##div[class^="gogads"]
+##div[class^="reklam_"]
+##div[class^="sag-reklam"]
+##div[class^="vSagReklam-"]
+##div[id^="b-banner"]
+##div[id^="kayan_reklam"]
+##div[id^="toolbarr"]
+##img[title="similars powered by maxad"]
+##img[src][alt="bazuka"]
+!---------------------------------------------------------------------------!
+!-------------- General javascript, CSS and HTML extensions ----------------!
+!---------------------------------------------------------------------------!
+!--------------------------------------!
+!------- JS rules ---------------------!
+!--------------------------------------!
+!
+!*****
+! START: Clickunders
+! puShown
+! YeniShow
+! isShow
+! initPu
+!
+! MT_CL
+! END: Clickunders
+!
+!
+! https://github.com/AdguardTeam/AdguardFilters/issues/61117
+! https://github.com/AdguardTeam/AdguardFilters/issues/60517
+! https://github.com/AdguardTeam/AdguardFilters/issues/60340
+! https://github.com/AdguardTeam/AdguardFilters/issues/60297
+! https://github.com/AdguardTeam/AdguardFilters/issues/58936
+! https://github.com/AdguardTeam/AdguardFilters/issues/58786
+! https://github.com/AdguardTeam/AdguardFilters/issues/58964
+! https://github.com/AdguardTeam/AdguardFilters/issues/58672
+! https://github.com/AdguardTeam/AdguardFilters/issues/58296
+! https://github.com/AdguardTeam/AdguardFilters/issues/56349
+! https://github.com/AdguardTeam/AdguardFilters/issues/55759
+! https://github.com/AdguardTeam/AdguardFilters/issues/55590
+! https://github.com/AdguardTeam/AdguardFilters/issues/55123
+! https://github.com/AdguardTeam/AdguardFilters/issues/54604
+! https://github.com/AdguardTeam/AdguardFilters/issues/53926
+! https://github.com/AdguardTeam/AdguardFilters/issues/53965
+! https://github.com/AdguardTeam/AdguardFilters/issues/53930
+! https://github.com/AdguardTeam/AdguardFilters/issues/53854
+! https://github.com/AdguardTeam/AdguardFilters/issues/53753
+! https://github.com/AdguardTeam/AdguardFilters/issues/52247
+! https://github.com/AdguardTeam/AdguardFilters/issues/49948#issuecomment-594581327
+! https://github.com/AdguardTeam/AdguardFilters/issues/49451
+! https://github.com/AdguardTeam/AdguardFilters/issues/48892
+! https://github.com/AdguardTeam/AdguardFilters/issues/48476
+! https://github.com/AdguardTeam/AdguardFilters/issues/46893
+! https://github.com/AdguardTeam/AdguardFilters/issues/46540
+!+ NOT_PLATFORM(windows, mac, android)
+!+ PLATFORM(windows, mac, android)
+! https://github.com/AdguardTeam/AdguardFilters/issues/45496
+! https://github.com/AdguardTeam/AdguardFilters/issues/44026
+!+ PLATFORM(windows, mac, android)
+!+ NOT_PLATFORM(windows, mac, android)
+! https://github.com/AdguardTeam/AdguardFilters/issues/43976
+! https://github.com/AdguardTeam/AdguardFilters/issues/43030
+! https://github.com/AdguardTeam/AdguardFilters/issues/42274
+crackerteam.com#%#ag_abortonpropertyread('ov1');
+! https://github.com/AdguardTeam/AdguardFilters/issues/39485
+! https://github.com/AdguardTeam/AdguardFilters/issues/39339
+! https://github.com/AdguardTeam/AdguardFilters/issues/39349
+! https://github.com/AdguardTeam/AdguardFilters/issues/39338
+! https://github.com/AdguardTeam/AdguardFilters/issues/39241
+! https://github.com/AdguardTeam/AdguardFilters/issues/39371
+! https://github.com/AdguardTeam/AdguardFilters/issues/39354
+! https://github.com/AdguardTeam/AdguardFilters/issues/39332
+! https://github.com/AdguardTeam/AdguardFilters/issues/39289
+! https://github.com/AdguardTeam/AdguardFilters/issues/39275
+! https://github.com/AdguardTeam/AdguardFilters/issues/39231
+! https://github.com/AdguardTeam/AdguardFilters/issues/38836
+! https://github.com/AdguardTeam/AdguardFilters/issues/37498
+! https://github.com/AdguardTeam/AdguardFilters/issues/37392
+! https://github.com/AdguardTeam/AdguardFilters/issues/36715
+! https://github.com/AdguardTeam/AdguardFilters/issues/36484
+! https://github.com/AdguardTeam/AdguardFilters/issues/35267
+! https://github.com/AdguardTeam/AdguardFilters/issues/34999
+! https://github.com/AdguardTeam/AdguardFilters/issues/34554
+4kfilmizle.org#%#ag_abortonpropertyread('checkcount');
+! https://github.com/AdguardTeam/AdguardFilters/issues/34560
+! https://github.com/AdguardTeam/AdguardFilters/issues/34548
+! https://github.com/AdguardTeam/AdguardFilters/issues/32443
+! https://github.com/AdguardTeam/AdguardFilters/issues/29866
+! https://github.com/AdguardTeam/AdguardFilters/issues/25270
+! https://github.com/AdguardTeam/AdguardFilters/issues/25173
+! https://github.com/AdguardTeam/AdguardFilters/issues/24543
+! https://github.com/AdguardTeam/AdguardFilters/issues/24138
+! https://github.com/AdguardTeam/AdguardFilters/issues/22913
+! https://github.com/AdguardTeam/AdguardFilters/issues/19528
+! https://github.com/AdguardTeam/AdguardFilters/issues/18946
+! https://github.com/AdguardTeam/AdguardFilters/issues/16236
+! https://github.com/AdguardTeam/AdguardFilters/issues/17759
+! https://github.com/AdguardTeam/AdguardFilters/issues/17192
+! https://github.com/AdguardTeam/AdguardFilters/issues/16695
+! https://github.com/AdguardTeam/AdguardFilters/issues/16473
+! https://github.com/AdguardTeam/AdguardFilters/issues/16066
+! https://github.com/AdguardTeam/AdguardFilters/issues/15889
+! https://github.com/AdguardTeam/AdguardFilters/issues/15689
+! https://github.com/AdguardTeam/AdguardFilters/issues/14806
+! https://github.com/AdguardTeam/AdguardFilters/issues/14805
+! https://github.com/AdguardTeam/AdguardFilters/issues/13959
+! https://github.com/AdguardTeam/AdguardFilters/issues/11430
+! https://github.com/AdguardTeam/AdguardFilters/issues/12881
+! https://github.com/AdguardTeam/AdguardFilters/issues/12512
+! https://github.com/AdguardTeam/AdguardFilters/issues/12067
+! https://github.com/AdguardTeam/AdguardFilters/issues/11798
+! https://github.com/AdguardTeam/AdguardFilters/issues/11039
+! https://github.com/AdguardTeam/AdguardFilters/issues/10975
+! https://github.com/AdguardTeam/AdguardFilters/issues/9804
+! https://github.com/AdguardTeam/AdguardFilters/issues/8848
+! https://github.com/AdguardTeam/AdguardFilters/issues/8159
+! https://github.com/AdguardTeam/AdguardFilters/issues/7837
+! https://forum.adguard.com/index.php?threads/26529/
+! https://forum.adguard.com/index.php?threads/resolved-t24-com-tr.26365/
+! https://forum.adguard.com/index.php?threads/ekonomihaber-com.26326/
+! https://forum.adguard.com/index.php?threads/5-missed-ads-8.24577/
+! https://github.com/AdguardTeam/AdguardFilters/issues/5970
+! https://forum.adguard.com/index.php?threads/bolugazetesi-com-tr.23636/
+! https://github.com/AdguardTeam/AdguardFilters/issues/5775
+! https://forum.adguard.com/index.php?threads/yenisafak-com.22134/
+! https://forum.adguard.com/index.php?threads/21613/
+! https://forum.adguard.com/index.php?threads/akgazete-com-tr.20391/#post-131661
+! https://forum.adguard.com/index.php?threads/11258/
+! https://forum.adguard.com/index.php?threads/9745/
+! http://forum.adguard.com/showthread.php?9653
+! http://forum.adguard.com/showthread.php?9303
+!
+!### [START] Skip ad before the video ###
+!
+! #%#AG_onLoad(function(){var el = document.getElementsByClassName('ads-skip')[0]; el && el.click && el.click();});
+!
+!### [END] Skip ad before the video ###
+!
+! https://forum.adguard.com/index.php?threads/25635/
+! https://forum.adguard.com/index.php?threads/24149/
+! https://forum.adguard.com/index.php?threads/21052/
+!
+! http://forum.adguard.com/showthread.php?7046
+!--------------------------------------!
+!------- CSS fixes --------------------!
+!--------------------------------------!
+!
+! https://github.com/AdguardTeam/AdguardFilters/issues/61099
+! https://github.com/AdguardTeam/AdguardFilters/issues/61220
+! https://github.com/AdguardTeam/AdguardFilters/issues/60813
+! https://github.com/AdguardTeam/AdguardFilters/issues/60718
+! https://github.com/AdguardTeam/AdguardFilters/issues/60517
+! https://github.com/AdguardTeam/AdguardFilters/issues/58782
+! https://github.com/AdguardTeam/AdguardFilters/issues/58291
+! https://github.com/AdguardTeam/AdguardFilters/issues/57270
+! https://github.com/AdguardTeam/AdguardFilters/issues/56249
+! https://github.com/AdguardTeam/AdguardFilters/issues/56147
+! https://github.com/AdguardTeam/AdguardFilters/issues/55512
+! https://github.com/AdguardTeam/AdguardFilters/issues/55504
+! https://github.com/AdguardTeam/AdguardFilters/issues/54898
+! https://github.com/AdguardTeam/AdguardFilters/issues/54602
+! https://github.com/AdguardTeam/AdguardFilters/issues/54614
+! https://github.com/AdguardTeam/AdguardFilters/issues/54604
+! https://github.com/AdguardTeam/AdguardFilters/issues/53647
+! https://github.com/AdguardTeam/AdguardFilters/issues/53965
+! https://github.com/AdguardTeam/AdguardFilters/issues/53940
+! https://github.com/AdguardTeam/AdguardFilters/issues/53039
+! https://github.com/AdguardTeam/AdguardFilters/issues/52934
+! https://github.com/AdguardTeam/AdguardFilters/issues/52282
+! https://github.com/AdguardTeam/AdguardFilters/issues/52285
+! https://github.com/AdguardTeam/AdguardFilters/issues/52247
+! https://github.com/AdguardTeam/AdguardFilters/issues/50929
+! https://github.com/AdguardTeam/AdguardFilters/issues/50920
+! https://github.com/AdguardTeam/AdguardFilters/issues/50653#event-3093536575
+! https://github.com/AdguardTeam/AdguardFilters/issues/50206
+! https://github.com/AdguardTeam/AdguardFilters/issues/50205
+! https://github.com/AdguardTeam/AdguardFilters/issues/50203
+! https://github.com/AdguardTeam/AdguardFilters/issues/49008
+! https://github.com/AdguardTeam/AdguardFilters/issues/47586
+! https://github.com/AdguardTeam/AdguardFilters/issues/48340
+! https://github.com/AdguardTeam/AdguardFilters/issues/13775
+! https://github.com/AdguardTeam/AdguardFilters/issues/34250
+! https://github.com/AdguardTeam/AdguardFilters/issues/44484
+! https://github.com/AdguardTeam/AdguardFilters/issues/43976
+! https://github.com/AdguardTeam/AdguardFilters/issues/43846
+! https://github.com/AdguardTeam/AdguardFilters/issues/43170
+! https://github.com/AdguardTeam/AdguardFilters/issues/43962
+! https://github.com/AdguardTeam/AdguardFilters/issues/43174
+! https://github.com/AdguardTeam/AdguardFilters/issues/42920
+! https://github.com/AdguardTeam/AdguardFilters/issues/42902
+! https://github.com/AdguardTeam/AdguardFilters/issues/39106
+! https://github.com/AdguardTeam/AdguardFilters/issues/41231
+! https://github.com/AdguardTeam/AdguardFilters/issues/41014
+! https://github.com/AdguardTeam/AdguardFilters/issues/39701
+! https://github.com/AdguardTeam/AdguardFilters/issues/37503#issuecomment-525967363
+! https://github.com/AdguardTeam/AdguardFilters/issues/39339
+! https://github.com/AdguardTeam/AdguardFilters/issues/39481
+! https://github.com/AdguardTeam/AdguardFilters/issues/39486
+! https://github.com/AdguardTeam/AdguardFilters/issues/39387
+! https://github.com/AdguardTeam/AdguardFilters/issues/39482
+! https://github.com/AdguardTeam/AdguardFilters/issues/39359
+! https://github.com/AdguardTeam/AdguardFilters/issues/39360
+! https://github.com/AdguardTeam/AdguardFilters/issues/39355
+! https://github.com/AdguardTeam/AdguardFilters/issues/39349
+! https://github.com/AdguardTeam/AdguardFilters/issues/39327
+! https://github.com/AdguardTeam/AdguardFilters/issues/39363
+! https://github.com/AdguardTeam/AdguardFilters/issues/39366
+! https://github.com/AdguardTeam/AdguardFilters/issues/39345
+! https://github.com/AdguardTeam/AdguardFilters/issues/39334
+! https://github.com/AdguardTeam/AdguardFilters/issues/39347
+! https://github.com/AdguardTeam/AdguardFilters/issues/39278
+! https://github.com/AdguardTeam/AdguardFilters/issues/39242
+! https://github.com/AdguardTeam/AdguardFilters/issues/39371
+! https://github.com/AdguardTeam/AdguardFilters/issues/39331
+! https://github.com/AdguardTeam/AdguardFilters/issues/39144
+! https://github.com/AdguardTeam/AdguardFilters/issues/39473
+! https://github.com/AdguardTeam/AdguardFilters/issues/39244
+! https://github.com/AdguardTeam/AdguardFilters/issues/39245
+! https://github.com/AdguardTeam/AdguardFilters/issues/38608
+! https://github.com/AdguardTeam/AdguardFilters/issues/38262
+! https://github.com/AdguardTeam/AdguardFilters/issues/37882
+! https://github.com/AdguardTeam/AdguardFilters/issues/37546
+! https://github.com/AdguardTeam/AdguardFilters/issues/37554
+! https://github.com/AdguardTeam/AdguardFilters/issues/36729
+! https://github.com/AdguardTeam/AdguardFilters/issues/36651
+! https://github.com/AdguardTeam/AdguardFilters/issues/35746
+! https://github.com/AdguardTeam/AdguardFilters/issues/35463
+! https://github.com/AdguardTeam/AdguardFilters/issues/34970
+! https://github.com/AdguardTeam/AdguardFilters/issues/34557
+! https://github.com/AdguardTeam/AdguardFilters/issues/33335
+! https://github.com/AdguardTeam/AdguardFilters/issues/33188
+! https://github.com/AdguardTeam/AdguardFilters/issues/32919
+! https://github.com/AdguardTeam/AdguardFilters/issues/32443
+! https://forum.adguard.com/index.php?threads/indirin-co.31008/
+! https://github.com/AdguardTeam/AdguardFilters/issues/30967
+! https://github.com/AdguardTeam/AdguardFilters/issues/37080
+! https://github.com/AdguardTeam/AdguardFilters/issues/29866
+! https://github.com/AdguardTeam/AdguardFilters/issues/28568
+! https://github.com/AdguardTeam/AdguardFilters/issues/26441
+! https://github.com/AdguardTeam/AdguardFilters/issues/26090
+! https://github.com/AdguardTeam/AdguardFilters/issues/23100
+! https://github.com/AdguardTeam/AdguardFilters/issues/23071
+! https://github.com/AdguardTeam/AdguardFilters/issues/21307
+! https://github.com/AdguardTeam/AdguardFilters/issues/20640
+! https://github.com/AdguardTeam/AdguardFilters/issues/18097
+! https://github.com/AdguardTeam/AdguardFilters/issues/16817
+! https://github.com/AdguardTeam/AdguardFilters/issues/16817
+! https://forum.adguard.com/index.php?threads/resolved-https-altin-in.28770
+! https://github.com/AdguardTeam/AdguardFilters/issues/16742
+! https://github.com/AdguardTeam/AdguardFilters/issues/43119
+! https://github.com/AdguardTeam/AdguardFilters/issues/10644
+! https://github.com/AdguardTeam/AdguardFilters/issues/8950
+! https://github.com/AdguardTeam/AdguardFilters/issues/10493
+! https://github.com/AdguardTeam/AdguardFilters/issues/9753
+! https://forum.adguard.com/index.php?threads/https-www-turkmmo-com.27186/
+! https://forum.adguard.com/index.php?threads/27278/
+! https://forum.adguard.com/index.php?threads/koroglugazetesi-com.26742/
+! https://github.com/AdguardTeam/AdguardFilters/issues/7308
+! https://forum.adguard.com/index.php?threads/memohaber-com.26566/
+! https://forum.adguard.com/index.php?threads/25635/
+! https://forum.adguard.com/index.php?threads/5-missed-ads-14.24892/
+! https://forum.adguard.com/index.php?threads/5-missed-ads-3.24471/
+! https://github.com/AdguardTeam/AdguardFilters/issues/5775
+! https://forum.adguard.com/index.php?threads/21613/
+! https://forum.adguard.com/index.php?threads/20712/
+! https://forum.adguard.com/index.php?threads/18341/
+!
+! Unhide the player while ads timeout
+!
+!
+! Removing branded background
+!
+!
+!
+!--------------------------------------!
+!------- Content filtering rules ------!
+!--------------------------------------!
+!
+! https://forum.adguard.com/index.php?threads/dunya-com-ad-network.20159/
+!---------------------------------------------------------------------------!
+!-------------- General URL blocking rules ---------------------------------!
+!---------------------------------------------------------------------------!
+/wp-content/uploads/*/hareketli.gif
+/thumb.php?src=*/images/banner/*
+/melbet728.gif
+/melbetvideo.mp4
+/melbet.mp4$domain=~filmmodu.org
+/escort.jpg
+/mankennn.gif
+/realistik-manken.gif
+/penimed.gif
+/sohbethat.gif
+/kiztavlama.gif
+/antalya.gif
+/arasana.gif
+/sohbet^$image,~third-party
+/pnsbyk.gif
+/pnsbyk2.gif
+/yenibyk.gif
+/yenibyk2.gif
+/sekssohbet.png
+/mankens.gif
+/selcuk.jpg
+/aysunweb.gif
+/popoz.php|$~third-party
+/gogo.php|$~third-party
+/splash.php|
+/numaras.js
+/sexsohbet.png
+/ban1.gif
+/ban2.gif
+/ban3.gif
+/ban4.gif
+/728.gif
+/yenisp.php
+/numarakayan.js
+/albet.
+^wp-content/uploads*/betpas
+.com/bannerlar/
+.tr/ads/
+.tr/adserver/
+.tr/images/banners/
+/_js/adnet_
+/adaff.
+/adaff/*
+/adnet_async.
+/adnetset.
+/banner/*.gif
+/banners/sponsored
+/cdn-cgi/pe/bag2?r[]=*ifddigital.com
+/d/banner/*
+/ebulten/ebulten_
+/escort.php$script,third-party
+/escort300x*.php$script,third-party
+/escort372x*.php$script,third-party
+/incereklam.
+/leftreklam1.
+/leftreklam2.
+/rek.swf.html
+/reklam-$domain=~avansas.com
+/reklam.swf
+/reklam_
+/reklambelirteci.
+/reklamci/*
+/reklamlar.
+/reklamlar/*
+/reklamm.js
+/reklamsol.
+/reklamsplash.
+/reklamver.
+/rombahis-*.
+/servad.
+/supertotobet*.mp4
+/Thumbs/A_dvertisement/
+/wp-content/uploads/*_reklam.
+||media.*.com/renderimage.aspx?pid=$third-party
+||wingobet10.com/banner/$third-party
+!---------------------------------------------------------------------------!
+!-------------- Rules for specific websites --------------------------------!
+!---------------------------------------------------------------------------!
+!
+! Images hosting. Used for advertising on many sites
+!+ NOT_OPTIMIZED
+://i.hizliresim.com^$domain=websporizle.com|unyenethaber.com|tekparthd.net|technopat.net|sozlerisozu.com|sonfullhdfilm.com|sinemapol.org|sinefilm.net|sezonlukdizi.net|seyirlikfilm.org|sendeizlesene.net|radardizi.com|pembefilm.com|onlineanimeizle.com|macizlesene.tv|limitsizfilmizle.net|ispor.net|iddaanet.com|hizlifullfilmizle.com|hintfilmi.net|higshoes.com|hdizletekpart.net|hdfilmizlemelisin.com|hdfilmekani.com|hdfilmakinasi.com|hddiziizlez.com|haber32.com.tr|gameinsano.com|fullhdizle720p.com|fullhdfilmtekpart.com|fullhdfilm.gen.tr|fullfilmihdizlesene.com|fulldiziizleyin.org|fulldizi7.com|filmmom.org|filmkeyif.com|filmizle.movie|fiilmizleyeni.com|fanfilmizle.com|ertehaber.com|duzcetv.com|dizison.pw|dizison.com|dizipas.net|dizilla.com|diziizleyin.org|canlimaclar.co|buyuktorbali.com|bifilmizlesene.net|bedavamacizle.tv|ajans32.com
+!+ NOT_OPTIMIZED
+://i.resimyukle.xyz^$domain=unyenethaber.com|rexfilmizle.com
+!
+!+ NOT_OPTIMIZED
+evrensel.net##.haber-sidebar-banner
+!+ PLATFORM(ios, ext_android_cb, ext_safari)
+.com/ads/$domain=wikizero.com
+!+ NOT_OPTIMIZED
+saglamindir.net##.text-center.visible-lg > a[class="download"][rel="nofollow"]
+! https://github.com/AdguardTeam/AdguardFilters/issues/37555
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+merlininkazani.com##div[id^="div-gpt-ad"]
+! https://github.com/AdguardTeam/AdguardFilters/issues/32414
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+tercihiniyap.net##.adsbygoogle
+! https://github.com/AdguardTeam/AdguardFilters/issues/30049
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari, ext_ublock)
+m.pes24.com##.adsbygoogle
+! https://github.com/AdguardTeam/AdguardFilters/issues/27590
+!+ PLATFORM(ios, ext_android_cb, ext_safari)
+gazetedamga.com.tr##.reklam
+!+ PLATFORM(ios, ext_android_cb, ext_safari)
+gazetedamga.com.tr##.adsbygoogle
+! https://github.com/AdguardTeam/AdguardFilters/issues/20501
+!+ PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_ublock)
+merlininkazani.com##.adsbygoogle
+! https://github.com/AdguardTeam/AdguardFilters/issues/41925
+!+ PLATFORM(ios, ext_android_cb)
+dizibox.pw##.container > a[rel="nofollow"][target="_blank"] > img
+!+ PLATFORM(ios, ext_android_cb)
+computerworld.com.tr##a[href="http://www.ifsworld.com/tr/"]
+! https://github.com/AdguardTeam/AdguardFilters/issues/13933
+!+ NOT_PLATFORM(windows, mac, android)
+driverdestek.com##.adsbygoogle
+! https://github.com/AdguardTeam/AdguardFilters/issues/5969
+/images/banner/*$domain=yalovagazetesi.com|tercihiniyap.net|superyenihaber.net|karamangundem.com|haberinadresi.com|haberabd.com|haber46.com.tr|diyarinsesi.org|cukurovaexpres.com|ciddigazete.com|adanahaber.net|46haber.com
+!
+! Telephone number ads
+myshagun.com###video > p[style^="background-color:"][style*="font-weight: bold;"]
+deger.info##.container > p[style^="background-color:"][style*="font-weight: bold;"]
+torba.info##.main > p[style^="background-color:"][style*="font-weight: bold;"]
+incirli.info###content > p[style*="text-align: center;"]
+kolye.info##.entry-content > p[style*="text-align: center;"]
+rutubet.info,etkili.info##.holder > p[style^="background-color:"][style*="font-weight: bold;"]
+izlefutbol.com##body > #page > p[align="center"]
+!
+! common names
+! ##.advert
+yuksekovahaber.com.tr,yenikapihaber.com,yeniduzen.com,yenicaggazetesi.com.tr,yeniasir.com.tr,wanhaber.com,virahaber.com,ulusalpost.com,ulkucumedya.com,turkiyeegitim.com,teknolojic.com,tasova.net,takvim.com.tr,sosyalmanset.com,siyasetcafe.com,sivasbulteni.com,siirtliler.net,sariyermanset.com,sanalkurs.net,sakaryahaber.com,saglikaktuel.com,sabah.com.tr,risalehaber.com,pusulahaber.com.tr,pazar53.com,ozgurkocaeli.com.tr,optimushaber.com,olay.com.tr,nutuk.com.tr,ngazete.com,nazillihavadis.com,mymemur.com.tr,merhabahaber.com,mepanews.com,memurpostasi.com,memleket.com.tr,medyatrabzon.com,medyaege.com.tr,marastanhaber.com.tr,marasgundem.com.tr,malatyaguncel.com,magazinkolik.com,lojiport.com,liderhaber.org,koylerim.com,konyaninsesi.com.tr,kibris724.com,karsmanset.com,kargohaber.com,karamanhabercisi.com,kamuhabermerkezi.com,istanbulhaber.com.tr,isilanlarikariyer.com,ilgazetesi.com.tr,hakkariobjektifhaber.com,hakkarihabertv.com,haberine.com,haberay.com.tr,haberartiturk.com,gunboyugazetesi.com.tr,golbasisongaste.com,gazeteguncel.com,ereglimetro.com.tr,enerjigunlugu.net,elazighaber.com,ekrangazetesi.com,dokuzsutun.com.tr,diyarinsesi.org,detaykibris.com,denizhaber.net,dengegazetesi.com.tr,buyukkocaeli.com.tr,bolgegundem.com,bilecikhaber.com.tr,banazguncelhaber.com,bafra55.net,aydinhedef.com.tr,aydin24haber.com,atv.com.tr,aspor.com.tr,analizmerkezi.com,aktuelpsikoloji.com,ajansbesiktas.com,ajans32.com,ahaber.com.tr,agrisoz.com,agazete.com.tr,afyonanahaber.com.tr,61trabzonhaber.com##.advert
+! ##.banner
+yesiligdir.com,yeniakit.com.tr,yarimadagazetesi.com,wanhaber.com,virahaber.com,vandahaber.com,ulastirmadunyasi.com,tgrthaber.com.tr,televole.com,sinematuru.com,sadecehaber.com,sacintarzin.com,sabah.com.tr,pudra.com,polatbuyukarslan.com,perakende.org,ozgurkocaeli.com.tr,oyungemisi.com,netgazete.com,neoldu.com,marasgundem.com.tr,magazinkolik.com,lojiport.com,labmedya.com,kocaeligazetesi.com.tr,karamanhabercisi.com,hdfilmizle3.com,hakkariobjektifhaber.com,hakkarihabertv.com,gecce.com.tr,fullhdfilmdeposu.com,fotospor.com,filmifullizle.tv,fanatik.com.tr,expsex.com,ertehaber.com,erasmusu.com,enerjigunlugu.net,dizilab.pw,coin-turk.com,buyukkocaeli.com.tr,bolugundem.com,beyazgazete.com,bafra55.net,aofsoru.com,antalyaburada.com,airporthaber.com,61trabzonhaber.com##.banner
+! ##.ads
+zobakit.com,yozgatses.com,yenimeram.com.tr,webtekno.com,webhakim.com,webhakim.co,vivaldimagazin.com,uyumhaber.com,ulakci.com,turkulus.com,topraklagelen.com.tr,thebrandage.com,tafdi.org,selcukhaber.com,memuruz.net,memurhaber.com,medyafaresi.com,kmarashaber.com,internethaber.com,indir.com,ibrala.com,hatayzafer.com.tr,haberyum.com,haber7.com,gzt.com,gercekgundem.com,gamer.com.tr,forumotomobil.com,emlakeki.com,direkizleyin.com,bursadabugun.com,bodrumolay.com,bjk.com.tr,akvaryum.com,1cubukadam.com##.ads
+! ##.footer-sticky
+sportsregg.com,sineturk1.com,sineturk.pw,sinemapol.org,sinefilm.net,sendeizlesene.net,rexfilmizle.com,moodfilmizle.com,indirmedenfilmizle1.com,indirmedenfilmizle.pw,hizlifullfilmizle.com,hdhergundizi.com,hdfilmizle.life,hdfilmizle.fun,hdciyiz.com,hdcehennem.com,fullizlefilmizle.com,fullhizlifilmizlesen.com,fullhdiziizle.com,fullfilmizle.pw,filmzal.com,filmmodu.co,filmizlevip.org,filmizleve.com,filmizlefilmsitesi.com,filmizle.us,filmihdizlet.com,film-dizi.com,fanfilmizle.com,dolufilmizle.com,diziizlevv.com,dizifilmix.org,cilekfilm.com,altyazilifilmizle.tv,altyazilifilm.live,720pizleme.com,1080pfilmizle.net##.footer-sticky
+! ##.rkm
+yesilgiresun.com.tr,yenidevir.com.tr,yenialanya.com,vanhavadis.com,turkiyemtv.com.tr,turkiyehaberi.com,tanisgazetesi.com.tr,t54.com.tr,spor46.com,seskocaeli.com,sesgazetesi.com.tr,sakaryadanhaber.com,safihaber.com,pamukovahalk.com,ozgurkocaeli.com.tr,okuhaber.com,netgaste.com,nazilliadalet.com,milligazete.com.tr,mihraphaber.com,mercekhabergazetesi.com,medyabar.com,mansetaydin.com,lidergazetesi.com,kpsscafe.com.tr,kocaelizirve.com,kocaeligazetesi.com.tr,kartepegazetesi.com.tr,istekocaeli.com,ispartamhaber.com,hbrma.com,habertakvimi.com,haberso.com,haberlerankara.com,haberhurriyeti.com,haberaydin.com,haber28.com,haber266.com,gurbettekierzurum.com.tr,guncelkocaeli.com,golcukgundem.com,gaziantepinhabercisi.com,forapost.com,erzurumhaber.com.tr,enkocaeli.com,elbistanolay.com,elbistankaynarca.com,cthaber.com,cagdaskocaeli.com.tr,buyukkocaeli.com.tr,bugunkocaeli.com.tr,bizimyaka.com,bgazete.com.tr,aydinyenihaber.com,aydingazetesi.com,akyazi.net,akdeniztelgraf.com,ajanscaldiran.com##.rkm
+! ##.ad
+rumma.org,ranini.tv,oggito.com,macizlee3.com,macizlee1.com,macizlee.ne,kocaeligazetesi.com.tr,kitaptansanattan.com,internethaber.com,gercekgundem.com,gecmisgazete.com,gayrimenkulhaber.com,ensonhaber.com,dunyaatlasi.com,cinemadran.com,cevapla.tv,aydindenge.com.tr##.ad
+!
+!+ NOT_PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_ublock)
+||yeniasya.com.tr/sites/yeniasya/static/*-kampanya
+!
+teknolojioku.com##.row > div.justify-content-center.d-flex.align-items-center[style*="px"]:not([id])
+webaslan.com##div[style="float:right; margin-right:4px; width:300px;"] div[style="min-height: 255px;"]
+bursa.com##.bg--gri[style="padding: 10px 0;"]
+efelerhaber.com###tam-ekran-reklam
+efelerhaber.com##a[href^="tel:"]
+efelerhaber.com##.blok-reklam
+selcukhaber.com###tepereklam
+||selcukhaber.com/rklm/
+youtubeizleindir.org###sc-splash
+||fast-redirecting.com^$domain=youtubeizleindir.org
+||coin-turk.com/wp-content/uploads/*-ads.
+aksam.com.tr##div[style="width:980px;height:260px;"]
+||dizigang.com/p2p.js
+||virgul.net/banner.png
+radyodinle.one##.ad-right-area
+||rsc.cdn77.org/js/sweet.js$domain=ay.link
+oyun.mynet.com##a[href="https://apps.facebook.com/canakokey/"]
+mynotlar.com###gogRek
+mynotlar.com##.gogRekS
+webteizle.vip###sol > .ui > a[href][target="_blank"][rel="nofollow"]
+||mp3major.com/ucyukle/
+||mp3kulisi.com/js/jquery.toast.js
+ceptenmuzikindir.me##.contentbox > center > div > a[rel="nofollow"]
+mp3indirme1.com##iframe + center > div > a[rel="nofollow"]
+oyun.mynet.com###popupCampaign
+oyun.mynet.com###popupCampaign ~ div#dynamicDarkScreenDiv
+oyun.mynet.com##a[href^="https://app.adjust.com/1hy437i"]
+||balkonak.com^$domain=emlakdanismanlari.com
+emlaktuel.com##.adv-wrapper
+yenicagri.com,onlarnediyo.com,medyaayvalik.com,kumlucaweb.com,koroglugazetesi.com,imarhaber.com,businesschannel.com.tr,bozuyukhaberajansi.com,bolupostasi.com##.splash-popup
+bodrumhaber.com##a[target="\"_blank\""]:not([href^="https://bodrumhaber.com/"]) > [data-placeholder-resp]
+||insaatnoktasi.com/ads.js
+||i.emlaktasondakika.com/files/banners/
+||emlakhaberajansi.com/wp-content/uploads/*banner.jpg
+||emlakhaberajansi.com/wp-content/uploads/2020/04/tam.jpg
+emlakdergisi.net##div[class^="code-block code-block-"]
+||emlakmagazin.net/wp-content/uploads/cekmekoy-umraniye-sancaktepe-satilik-daireler.jpg
+-970x250-$domain=emlakmanset.com|emlakhaberajansi.com
+emlakmanset.com##div[id^="nuifm-"]
+tvdizix.com##.tpaw0
+antalyahakkinda.com##.addss
+antalyahakkinda.com##.splashAds
+filmmodu.org##iframe[src^="/468x60/"][src$=".html"]
+filmmodu.org##iframe[src^="/1000x50/"][src$=".html"]
+||filmmodu.org/1000x50/*.html$subdocument
+||buyukantalya.com/banner/
+||koroglugazetesi.com/wp-content/uploads/*/*-reklam-*.jpg
+||hdfilmcehennemi.io/wp-content/uploads/pageskin2.jpg
+corumtime.com##div[itemprop="articleBody"] > div[style^="margin-right: 10px; float: left;"] > a[target="_blank"] > img
+corumtime.com##div[style$="height: auto; margin: 20px auto 0px auto; display: block; text-align: center; overflow: hidden; position: relative;"] > a > img
+corumtime.com###siteSag > div[style^="width: 370px; height: auto; overflow: hidden;"] > div > a > img
+||frmtr.com/images/yo*.gif
+muzmp3indir.com##a[href^="https://kingads.mobi/"]
+kalmp3indir.com##a[href^="https://str1.indirdepo.mobi/"]
+mp3indir.rocks###adv
+shunfajinta.com##.widget-content > div[style$=";text-align:center;width:100%;z-index:999999"]
+flowcdn.nl##body > div[style^="z-index:"][style*="position: fixed;"]
+||xxxhostxxx.website/oldstreaming/2.js
+||xxxhostxxx.website/oldstreaming/gel.js
+||xxxhostxxx.website/oldstreaming/liste.html
+/toast/js/toast.js$domain=muzikmp3indir.com|mp3yukleindir.com
+karadenizgazete.com.tr##.left-ads-area
+iddaakulubu.com##div[id^="sol_reklam"]
+iddaakulubu.com##a[href="/?sayfa=reklam"] > img
+iddaakulubu.com##div[style="width: 1290px; "] > a[href][rel="external"][target="_blank"] > img
+||iddaakulubu.com/images/sol_yan_reklam.
+||iddaakulubu.com/images/reklam*300x250.png
+||cdn.r10.net/p_e_p_sol.gif
+||filmlane.com/wp-content/uploads/*/933x90_tb.gif
+somaaktuel.com##.reklammenualti
+||imdbfilmizle.com/gel.js
+||imdbfilmizle.com/wp-content/uploads/*.mp4
+||hdfilmcehennemi.online/v*/pop-tr.js
+||full1080pfilmizle.com/wp-content/uploads/*/*x*-akbet.gif
+r10.net##.text-center.dblck
+fullhdfilmsitesi.live##.yanbar
+||fullhdfilmsitesi.live/cloudflare/loader/
+cimri.com##section > div[id*="_300X250_"][style^="background-color:"]
+yenicaggazetesi.com.tr##iframe[src^="https://web-node-cdn.foreks.com/"]
+||hdfilmcehennemi2.pw/wp-content/uploads/*.mp4
+ozgurgundemtrakya.com##.sgpb-popup-dialog-main-div-wrapper
+ozgurgundemtrakya.com##.sgpb-popup-overlay
+ozgurgundemtrakya.com##.spu-bg
+ozgurgundemtrakya.com##.spu-box
+/uploads/*reklam$domain=ozgurgundemtrakya.com
+bodrumageldik.com##.new-ad
+somaaktuel.com##.sinresimalti
+somaaktuel.com##.sinyazisonu1orta
+gazetepoyraz.com##.site-modal
+shortz.club##center > a[href][rel="nofollow "] > img
+turkce-brosurler.com##.top-banner
+turkce-brosurler.com##.advertisements
+turkce-brosurler.com##html > body [class^="container-banner-"]
+kriptoarena.com###sidebarbanner
+||kriptoarena.com/banner/ced.jpg
+||omeglatv.com/728reklam.gif
+sosyalhalisaha.com##.banner
+akillitarife.com###block-agrippa-faturaodetumurunlersonucbilisim-area
+pasada.com.tr##img[width="160"][height="600"]
+pasada.com.tr##.bc_random_banner
+aykutozdemir.com.tr##.hdr-reklam
+aykutozdemir.com.tr##.widget-list-ads
+aykutozdemir.com.tr##.theiaStickySidebar > #text-4
+aykutozdemir.com.tr##.theiaStickySidebar > #text-5
+aykutozdemir.com.tr##.theiaStickySidebar > #text-10
+7deniz.net###lock > div[style] > a[href][target="_blank"] > img
+uludagsozluk.com,kofdizi.com###overlay
+uludagsozluk.com##.popup
+uludagsozluk.com##.sag_in > div[class*="300x250"][style*="width: 300px"]
+uludagsozluk.com##a[class^="rklm"]
+uludagsozluk.com##iframe[src^="\\theme\\resy\\v2\\"][src$="\\web\\index.html"]
+uludagsozluk.com,ubnaija.com,shunfajinta.com,pasada.com.tr,kanalfinans.com,jamesmeade.net,hdfilmkamyonu.com,hdfilmcehennemi2.pw,hdfilmcehennemi.online,ghiygmg.com,filmkovani.com,enerjigazetesi.ist,diziwatch.net,dizipub.net,dizimom.net,dizigang.com##a[href^="https://bit.ly/"]
+||uludagsozluk.com/theme/*/v*/video-rkl/
+||uludagsozluk.com/theme/resy/v2/*/web/index.html
+||uludagsozluk.com/*/widget/sponsor*.php
+||uludagsozluk.com/zlib/*/grivideo.mp4
+||uludagsozluk.com/rs/css/video_reklam.css
+||uludagsozluk.com/theme/*/widget/sponsor.php
+||uludagsozluk.com/theme/resy/elidor^
+||uludagsozluk.com/theme/resy/kibris_amerikan/
+||7deniz.net/resimler/7_deniz_*_kapak_tek-banner_*.gif
+cepmuzikindir.pro##a[href^="https://kingads.mobi/"]
+milliyet.com.tr##.gallery-banner
+bolugazetesi.com.tr##.slayt-reklam
+bthaber.com##li[id^="grand_news_custom_ads-"]
+teknodestek.com.tr##div[class^="td-visible-"] > a[href^="https://teknodestek.com.tr/"][href*=".html?utm_source="][target="_blank"] > img
+yeniakit.com.tr###stickyBanner
+||sosyoturk.com^$image,domain=maksatbilgi.com
+gazeteler.de##li.ad
+/images/bnrs/*$domain=biomedya.com
+oyunhabertr.com##body > div[align="center"] > a[href][target="_blank"] > img
+||cdn.eksiup.com/api/sticky-footer.js?siteid=
+sinemagecesi.com##.betvigotop
+||cdn2static.com/images-js/tipobet.gif
+||filmkorku.net/sans2.mp4
+webteizle.vip##.message > a[href][target="_blank"]
+||onlinedizi.pw/images/footer.js
+filmizleten.com##a[href^="https://partnerx.bethub.io/"]
+||diziwatch.net/uploads/vyr.$media
+||diziwatch.net/uploads/bysansli.$media
+diziwatch.net##.desktop-only
+yabancidizi.vip,sinefy.com,diziwatch.net###rek-container
+||filmkovasi.net/wp-content/sponsorlar/$image
+||filmkovasi.net/integration/like-ajax.php
+||bbnhaber.com/js/jquery.magnific-popup.min.js
+internethaber.com##.news-detail_advertorial
+hdfilmizlehd.com##.altreklam
+itemci.com###manset
+yeminlisozluk.com##.fullpopup
+turkhackteam.org##.reklam-row > .rro-col > .rro-bg > a[href][target="_blank"] > img
+labmedya.com##a[href^="bc.php?"][rel="nofollow"]
+veryansintv.com##header > .logo-banner .pull-right a[href][target="_blank"] > img
+mc-tr.com##.reklam-sidebar
+mc-tr.com##.reklam-yatay-yeni-footer2
+basarisiralamalari.com##a[title="reklam"][target="_blank"]
+diziizle.top##.reklam-orta-728-90
+antalyagecegunduz.com##td[height="250"][bgcolor="#CCCCCC"]
+||antalyagecegunduz.com/banner/
+||haberyum.com/advers/
+||bursahakimiyet.com.tr/ad-zones.js
+dijiasist.com##.st-ad-region
+dijiasist.com##a[href^="https://www.sahibinden.com/"]
+||guvenlifilmizle.net/guvenlinet1111.js
+kadikoylife.com##a[target="_blank"][rel="noopener"] > img.aligncenter
+||kocaeliseffaf.com/img/rek/
+gazeteulus.com##.reklammain
+egetelgraf.com##.adace-after-paragraph
+golcukvizyongazetesi.com##.header-promo
+golcukvizyongazetesi.com##div[class$="reklamalanı"]
+egetelgraf.com##.g1-injected-unit
+||tunaydingazetesi.com/.reklam/
+kobiyasam.com.tr##.widget_media_image > a:not([href*="kobiyasam"]) > img
+||kulturlimited.files.wordpress.com/2020/07/cif_gif_5.gif
+1excelbet365.com##img[alt="advertisement_alt"]
+hurdusun.com##a[href^="https://www.hostg.xyz/aff_c"]
+olayrize.com##.advert > p
+gazetesok.com##div[class$="-kule-ad "]
+||donanimarsivi.com/amd_radeonrx_banner.jpg
+||donanimarsivi.com/itopya.png
+reklamlariengelleme.com###rek_fixed
+burakyeni.com##center > a[href] > img
+||burakyeni.com/dlive.jpg
+||burakyeni.com/wp-content/uploads/*/mehmet-reklam.jpg
+wmaraci.com##a[href][rel="sponsored"][target="_blank"] > img
+||fullhdfilmizledayi.com/wp-content/themes/filmcidayi/assets/js/assetssx.js
+||enerjiportali.com/wp-content/uploads/*/kontrolmatik-banner-*final.gif
+enerjiportali.com##img[src^="https://www.enerjiportali.com/wp-content/uploads/2020/07/Kontrolmatik-banner-"]
+gazetevatan.com###_bottom_content_bottom a[href^="https://ykl.co/"][target="_blank"] > img
+||gazetevatan.com/d/i/yenibirisbanner_*.jpg
+nereye.com.tr##.adcontainer
+dunyaatlasi.com##aside[class="td_block_template_1 widget widget_text"]
+kenthayat.com##.homepage-widgetarea > div#media_gallery-3
+kenthayat.com##.homepage-widgetarea > div#media_gallery-6
+||hdfreefilm.com/sw*.js
+||kulturservisi.com/wp-content/uploads/*/nisan-ceviri-hizmetleri_.gif
+filmkovasi.net##body > div[class]:not([id]):first-child
+||resimag.com^$image,domain=fullhdfilmizlenir.com
+||bro.trhaber.cf/zfr/valtisol.js
+hwp.com.tr##a[href^="https://bitly.com/"]
+mynet.com##.adv-height250
+mynet.com###maxAdContainer
+||720pizleme.com/rek/
+720pizleme.com##.reklink
+fullhdfilmizledayi.com###filmcidayidesktop
+fullhdfilmizledayi.com##video[onclick^="playAndAd("]
+fullhdfilmizledayi.com###adStarter
+||turkiyegunlugu.net/uploads/blocks/
+||dunya.com/widget/sigorta-reklam
+dunya.com##iframe[src="https://www.dunya.com/widget/sigorta-reklam"]
+||ajandakolik.com/wp-content/uploads/*/ajandakolik-min.gif
+bumudur.com##.bu-ad
+1001oyun.com##div[class*="advertisement-"]
+pendiklitv.com##.header-banner
+pendiklitv.com###sidebar-right > #custom_html-20
+||fullhdfilmcehennemi.live/lazyload/script/pageskin.jpg
+filmwatch.net##.footerFixReklam
+filmakinesi.net##.adbetnetwork
+filmakinesi.net##.pageskin-click-header
+onlinedizi.pw##.headerbnr
+||onlinedizi.pw/images/*-banner.gif
+3dkonut.com##.row .bannerRow
+3dkonut.com##.kopa-header-top .bannerRow
+3dkonut.com##.bannerRow .banner-link:not([href^="https://3dkonut.com/"])
+||tourismexclusive.com/images/yan-banner/
+issuu.com##div[class^="DocumentPage__adSkyscraperContainer-"]
+issuu.com##div[class^="Sellwild_"]
+issuu.com##.fullscreen-ad-placement
+||iskuruyorum.com/r/$image
+iskuruyorum.com##div[class$="-rek"]
+||millihakimiyet.com/d/other/reklammm.jpg
+malatyaak.com##div[class^="yatayReklam"]
+acipayamgazetesi.com##div[id^="stnz_topBanner"]
+acipayamgazetesi.com##.stnz_reklam_blok
+acipayamgazetesi.com###stnz_middleContent > div[style="text-align: center;"] > pre + div
+on5yirmi5.com##.onreklam
+filmkovasi.net##body > a[href="#"][target="_blank"]:empty
+ebrosur.com##div[id^="selectedBroshuresAd"]
+millihakimiyet.com,detaykibris.com##.wide_banner
+||detaykibris.com/d/other/*-reklam.
+||mp3indirelim.com/sw*.js
+basketdergisi.com##.haber-reklam
+egedeizmir.com##div[class$="reklam"]
+calisaniz.com##.bootstrap-dialog
+calisaniz.com##.modal-backdrop
+||bilgicik.com/iframe/ari_sm/index.html
+||bilgicik.com/wp-content/uploads/*/super-altili.png
+bilgicik.com##iframe[src="https://www.bilgicik.com/iframe/ari_sm/index.html"]
+kizlarsoruyor.com##div[id^="lounge-"]
+olimpikspor.com###stnz_topBannerStatic
+olimpikspor.com##.stnz_reklam_blok
+1907.org##.c-banner__element
+1907.org##.u-flex-justify-center div.l-grid__col a > img
+/uploads/ad/*$domain=yozgathavadis.com|sonkursungazetesi.net|caytvhaber.com|bozkirpostasi.com
+avrupaturkgazetesi.com##img[alt="Ad"]
+/\/(orka-hotels-sentido|Werken-Bij-300x250|corendon-banner-reclame)\.(gif|jpg)/$domain=avrupaturkgazetesi.com
+||hdfilmcehennemi.io/wp-content/uploads/*.mp4
+hdfilmcehennemi.io##[width="728"][height="90"]
+dizipub.net,dizilla.com,720pizle.org###footerFixedDiv
+||oley.com/asist-analiz/*-piyango$third-party
+||oley.com/asist-analiz/$domain=asistanaliz.com
+||asistanaliz.com/static/images/oley-
+||memurlar.net/common/widget-image/est/970x250-
+betakam.com##.background-cover
+betakam.com##div[id^="onerilen"]
+betakam.com##[width="300"][height="250"]
+hatayyasam.com##div[class^="k_reklam"]
+hatayyasam.com###text-21
+myinstants.com##div[style^="text-align:center;"] > div[style^="margin:"][class^="hide-on-"]
+myinstants.com##div[style="margin:0 auto 20px; height:280px;"]
+urfakalesi.com##img[width="1024"][height="128"]
+yozgatgazetesi.com##.container > div[class="row mb-2"] > img
+yozgatgazetesi.com##.mainsliderads
+yozgatgazetesi.com##div[class^="ads-"]
+yozgatgazetesi.com##div[class*="_ads_"]
+yozgatgazetesi.com##.main_cats_bottom_1 > img
+yerkoyhabergazetesi.com##.sagrek
+forum.turkmmo.com##.special-days
+tunceliemek.com.tr##.icReklamOrta
+tunceliemek.com.tr##.reklam-body-left1
+tunceliemek.com.tr##.container > .intitation > div[style^="background-image:"]
+kandiragundem.com##div.hbrad
+||bp.blogspot.com^$domain=selcuksportshd24.live
+selcuksportshd24.live##.arkaplan
+fullhdfilmizlebaba.com##.sidebar-content a[href][target="_blank"] > img
+||fullhdfilmizlebaba.com/rek2/
+tekpartizlefullhd.org##.sidebar-right a[href][target="_blank"] > img
+1080hdfilmizle.com##div[align="center"] > a[href][target="_blank"] > img
+dafflix.com##body > div[data-type="pgskin"]
+dafflix.com##.right.floated > div[data-gets] > a[href][target="_blank"] > img
+||dafflix.com/akk.gif
+||dafflix.com/2rek.webp
+||bayfilmizle.com/*.mp4
+dizimex1.com##div[style="text-align:center;"] > a[href][target="_blank"]:not([href*="dizimex1.com/"]) > img
+||realfilmizle.net/wp-content/uploads/betvanos1000x50.gif
+||filmwatch.net/wp-content/uploads/*.mp4$domain=filmilla.com
+enfilmler.com###filmoncereklam > iframe
+enfilmler.com,dizister.com###headerReklam
+filmkovasi.net###content > div[class]:not(.leftC) a[href][target="_blank"][rel="nofollow"][class] > img
+||filmkovasi.net/analytics/analytics.php
+||canli-betboo-pw.cdn.ampproject.org/i/s/canli.betboo.pw/rek/
+izlemac31.net##.text-center > a[href][target="_blank"] > img
+izlemac31.net##body > div[style*="z-index:99"][style*="position:absolute"][style*="text-align:center"]
+hdfilmcehennemi.io###sidebar > .textwidget2 > a[href][target="_blank"]
+||hdmoviehell.com^$domain=hdfilmcehennemi.io
+tekirdagodak.com##.last-sidebar-right > img[alt="Reklam"]
+tekirdagodak.com##.last-sidebar-right > img[width="100%"][height="70%"]
+tekirdagodak.com##.currency-backed > .currency-left > img[data-src$="/ünal.gif"]
+||tekirdagodak.com/wp-content/uploads/*/%c3%bcnal.gif
+||tekirdagodak.com/wp-content/uploads/*/final-okulu.png
+||tekirdagodak.com/wp-content/uploads/*/received_2040871602637973.gif
+duzcedamla.com###IcerikReklam
+||duzcedamla.com/son-dakika/*reklam*.html
+||duzcedamla.com/html/icbaglantilar/reklamkontrol.asp
+playerbros.com###mvp-side-wrap > section.mvp-side-widget > .textwidget > a[href="javascript:window.open(window.clickTag)"]
+||playerbros.com/thy/400x400.js
+||playerbros.com/thy/images/b400d.jpg
+/\/[uy][0-9]?\.gif/$domain=frmtr.com
+mangawt.com##.adsbygoogle
+/\/(ikiler-gif|karpol-poliuretan)\.gif/$domain=egeyonhaber.com
+||aksarayhaber68.com/resimler/*/95302851355703.jpg
+haber61.net##a[href^="https://www.haber61.net/banner.php"]
+||haber61.net/thumb.php?src=https://resim.haber61.net/banner/
+haberler.com##div[id="300x600_"]
+antalyam.com##.adv-wrapper
+antalyam.com##.zozo_ads_widget
+antalyam.com##.newser-artical-bottom-ads
+dizidepom.com###banner
+dizidepom.com###sidebartop > #HTML1
+filmloverss.com###masthead a[href][target="_blank"] > img
+||filmloverss.com/rklm.js
+||api.mlab.com/api/*/databases/filmloverss-rklm/collections/rklm?$domain=filmloverss.com
+diziyo8.net##iframe[src^="https://www.diziyo8.net/reklam/"]
+||vipfilmlerizleme.com/otobus.js
+belge.com.tr##.haberdetayReklam
+insaattrendy.com###header-inner .container > .navbar-header + a[href][target="_blank"] > img
+insaattrendy.com##.block-content-inner > .row > #body_div_diger > a[href][target="_blank"] > img
+||insaattrendy.com/upload/sponsor-reklam-alan*.jpg
+||resimupload.org/images/*/reklam
+mimarizm.com##div[class^="sol_banner"]
+||mimarizm.com/themes/images/banner_bottom.png
+||adql*.yapi.com.tr/zone/view?zoneid=$domain=mimarizm.com
+mavikocaeli.com.tr##.left > div > a[href="https://www.toyotakocaelikaya.com.tr/"]
+||mavikocaeli.com.tr/wp-content/uploads/*/*/970-120.gif
+batiakdeniztv.com##.dikey > p > a[href][target="_blank"]
+batiakdeniztv.com##.theiaStickySidebar > .tb-block > a[href][target="_blank"] > img
+batiakdeniztv.com##.theiaStickySidebar > .tb-block > a[href="https://www.VitaminDuragim.com/"]
+haberkasaba.com##div[class$="-adva text-center"]
+||kibrispostasi.com/imagecache/banner_
+kibrispostasi.com##.banner-row
+kibrispostasi.com##img[alt="banner"]
+kibrispostasi.com##.banner
+kibrispostasi.com##.news-banner-container
+kibrispostasi.com##img[data-src^="https://www.kibrispostasi.com/imagecache/banner_"]
+kocaelidenge.com###modal-ads
+kocaelidenge.com###modal-ads.in ~ .modal-backdrop
+||altyazi.net/wp-content/uploads/*/aygaz-mini_*.jpg
+||fullhdfilmcehennemi.live/rklm/
+||fullhdfilmcehennemi.live/lazyload/script/*.html
+||fullhdfilmcehennemi.live/lazyload/script/*.mp4
+webteizle.vip##iframe[src^="https://wlearnlounge.adsrv.eacdn.com/"]
+forum.gamer.com.tr##a[href^="https://axitrbilisim.com/"]
+||forum.gamer.com.tr/970x250-worldofwarships-mayis2020-min.png
+||technopat.net/wp-content/uploads/*/apex5-siteskin-satin-al.jpg
+karamandan.com###sag2_bg
+karamandan.com##.haber_detay_sag_sutun_reklam1
+sozcu.com.tr##.masthead
+||cdn.r10.net/pep*.gif
+720pizle.org###malker_sagtablo
+ibrala.com##img[width="510"][height="150"]
+thegeyik.com##.mastheadx
+||storagemw.s*.amazonaws.com/gravity/doganfooter.js
+sakaryayenigun.com.tr##.SolBlok > div[style="margin-bottom:10px;"] > p > img
+sakaryayenigun.com.tr##.SolBlok > div[style="margin-bottom:10px;"] > p > a[target="_blank"] > img
+sakaryayenigun.com.tr##.SagBlok > div[style="margin-bottom:10px;"] > p > a[target="_blank"] > img
+||720pizleme.com/sw.js
+||hdmoviehell.com/uploads/*.mp4$domain=hdfilmcehennemi.com
+duzcetv.com##.reklamayar
+turkayhaber.com##img[width="211"][height="211"]
+turkayhaber.com##img[width="319"][height="191"]
+turkayhaber.com##img[width="519"][height="628"]
+arifiyehaber.net##.yazi_1_r_ma
+arifiyehaber.net##.mobil-r-mb15
+arifiyehaber.net##.blok-ust-r-ma
+||adapostasi.com/upload/images/senplic_ramazan_970x120px
+||dizist-net.cdn.ampproject.org/*/dizist.net/$image
+||diziwatch.com/uploads/vyr.
+akyazihaber.com##.notifyModal
+emlakdream.com###avrupakonutlari
+||emlakdream.com/avrupakonutlari/
+sokeekspres.com###reklamp
+osmancikgazetesi.net##div[id*="_fullpageadv"]
+gamer.com.tr##.ad-placement-header-footer
+||dizizle.xyz/rekor1.mp4
+dizimex.net##.sag > a[rel="nofollow"]
+||11haber.com/wp-content/uploads/2020/04/02490564-01ea-4421-afb3-48e329c276eb.jpg
+11haber.com##div[id^="custom_html-"]
+hwp.com.tr##a[href^="https://serve.for.com.tr/server/redirect.php"] > img
+||malkaram.com/images/thumbs/editor/*-sefim-et-son.jpeg
+bursa.com##.menualtireklam
+fullhdfilmizlebaba.com##.reklink
+||fullhdfilmizlebaba.com/rek/
+||fullhdfilmizlebaba.com/sw.js
+||dizilla.com/wp-content/plugins/wpsa-manager/assets/js/script.min.js
+||720pizle.org/oneri.js
+||dizimag2.org/wp-content/plugins/wpsa-manager/assets/js/script.min.js
+harikadizi.online##div[class^="arkaplan"]
+||harikadizi.online/hd_p.js
+||harikadizi.online/harikadizi5/r/mb_pg.jpg
+dizimodu.com###playex > a[href][target="_blank"] > img
+dizimodu.com###dt_contenedor > a[href][target="_blank"][style]
+||dizimodu.com/rk/
+||dizimodu.com/sw.js
+r10.net##.r10-left-p > .r10-left-fixed > a[href][rel="nofollow"][target="_blank"] > img
+r10.net##.container > div[class^="rc"] > div[class^="rd"] > a[href][rel="nofollow"][target="_blank"] > img
+||cdn.r10.net/peple/pephr.gif
+||cdn.r10.net/my/ticimaxson.gif
+marastahaber.com##.yapisikreklam2
+||marastahaber.com/wp-content/uploads/*/*/*reklam.webm
+onceokuloncesi.com##.ASD
+onceokuloncesi.com##div[id*="soldasabitdesktop"]
+||altporno.xyz/w.js
+||istanbul.net.in/yenipop.js
+karadenizgazete.com.tr##.right-ads-area
+fullhdfilmizledayi.com##a[href] > img[src^="/rek/"]
+||fullhdfilmizledayi.com/rek/
+||fullhdfilmizledayi.com/sw2.js
+||fullhdfilmizledayi.com/wp-content/themes/dayi/assets/js/assetss.js
+sosyalbilimler.org##body > a[href][target="_blank"][rel="noopener"] > img
+||sosyalbilimler.org/wp-content/uploads/*/*/*-reklam-v2.png
+||sosyalbilimler.org/wp-content/uploads/*/*/*_banner.gif
+vandahaber.com##div[class$="sabitbanner"]
+||bbnhaber.com/images/banners/
+||bbnhaber.com/img/enerya.gif
+trakyaanaliz.com##iframe[src="https://sncwebtr.com/arslanzade-970-250/"]
+trakyaanaliz.com##.sa_hover_container > a[href*="&utm_campaign=trakyaanaliz_banner"][target="_blank"] > img
+||sncwebtr.com/arslanzade-970-250/
+||trakyaanaliz.com/wp-content/uploads/*/odenay.jpg
+||beyazgazete.com/cinc/ads/
+hdfilmcehennemi2.pw###footerfixedreklam
+||hgd0.com/popr.php
+sportsregg.com##.twocolumsadv
+milasonder.com##.adsbig
+||rehberlikservisi.net/wp-content/uploads/perakademireklam1.png
+4kfullhdfilmizle.net##.reklink
+||4kfullhdfilmizle.net/rek/
+filmwatch.net##.myBack
+||fullhdfilmsitesi.pw/cloudflare/loader/
+31vaktimx.xyz###advid > iframe[src] + div[style]
+||i.ibb.co/h7k9jym/arican2.jpg
+subaruturkiyeforum.com##center > a[rel="nofollow"] > img
+bakbutrend.com##.ashe-preloader-wrap
+upslut.com###content > div.post > center
+fiatlinea.org###wrapper > header + div.container > div[id="content_section"] > div.container
+||golftutkusu.com/uploads/gif/emr-gif.gif
+focusclubtr.com###ipsLayout_mainArea > div.cWidgetContainer[data-widgetarea="header"] + div[class]
+||seatclubturkey.com/images/banners/
+||seatclubturkey.com/ecupro.gif
+seatclubturkey.com##.body_wrapper > div[id="pagetitle"] + div[id="news_mod-block"]
+renaultfanclub.com###ad_global_below_navbar
+||toyotaclubtr.com/*/ufukrkl.gif
+kiaclubtr.com,hyundaiclubtr.com##.pageContent br + table[style="width:100%"]
+tofasteam.com##.wrapper > div[id="prostats_table"] + table.tborder
+||filmlane.com/sw2.js
+||amatorlig.net^*banner/
+||netfilmtvizle.com/sw.js
+birlikhabergazetesi.com##.uc-ads
+birlikhabergazetesi.com##.fulladsd
+birlikhabergazetesi.com##.kapla > .icerik > p > img[src$="enerya.png"]
+||birlikhabergazetesi.com/wp-content/uploads/*/enerya.png
+sektorel.com##div[class^="ad-space-"]
+uzmancoin.com##body > .ai-close.ai-track
+||buzfilmizle.com/baysansli/1-pageskin-mix-min.jpg
+filmbil.com##.video-content > center > p[style^="background-color:"]
+||filmzal.com/wp-content/uploads/*/pumabet*.jpg
+filmzal.com##.bey-video-reklam
+||filmizleplay.com/wp-content/themes/keremiya/images/win-yeni.gif
+filmizleplay.com##.pagebanner
+dizigen4.com##.tv-ads
+dizigen4.com##.fix-ads
+haberglobal.com.tr##.related-news-container
+casinokazan.net##.ustbar
+casinokazan.net##.onerilenler
+izlenti.net###popup-reklam
+dafflix.com##.rek-wrap > *:not(b)
+r10.net##li[id^="sponsorReklam"]
+kirkbir.com##div[id="sol_rek"]
+kirkbir.com##div[id="sag_rek"]
+jetdiziizle1.com###footer > div[id^="header_"]
+diziwatch.com##div[id="pageskin"]
+diziwatch.com##.rek-holder
+diziwatch.com##.ads-header-bottom
+diziwatch.com##.bolumcontent > div[class] > a[target="_blank"][rel="nofollow"]
+||cdn.diziwatch.com/video/vy-r.
+||cdn.diziwatch.com/video/hd-r.
+||cdn.diziwatch.com/video/baysansli.mp4
+fullhdfilmizlebaba.com,evrenselfilmlerim.net###adStarter
+dizilove.com###videos > a[target="_blank"] > img
+roketdizi1.com,ranzhuai.top,dizirun.com,dizimov.net,dizigang.com##.rek-wrap
+ultrayerlifilmizle.com##.ad > a[href][target="_blank"]
+||mazdagaraj.com/data/banner/
+iyinet.com##.p-body-inner > center > a[target="_blank"]:not([href^="https://iyinet.com/"]) > img
+||paraborsa.net/r/b/$image
+||foreks.com^$third-party
+paraborsa.net##iframe[src^="https://gedik-cdn.foreks.com/"]
+belgeselizlesene.com##.other-ads-container
+ahaber.com.tr##div[id="id_d_970x250"]
+||adql2.yapi.com.tr/script?publisherid=
+sinefy.com##.wm-pgskn
+sinefy.com##div[class^="av"][class*="rek"]
+yapi.com.tr##div[class*="-banner-"]
+||teamdoblo.com/styles/sponsor/$image
+||dizigang.com/bang.js
+motosiklet.net##.haberorta
+motosiklet.net##.habersag
+motosiklet.net##.mansetaltisol
+motosiklet.net##.bannerhaberalt
+motosiklet.net##.footerrek
+forum.grandepuntotr.com,bakimliyiz.com###ad_global_below_navbar
+||frmtr.com/images/ardream*.gif
+||frmtr.com/images/sexyko.gif
+ultrayerlifilmizle.com##.player-ustu-metin > a[href][target="_blank"]
+dizitime.pw##.prevideo
+lafmacun.net##.content-in-ads
+r10.net##.threadList > div.head + form[action] > div.announcements ~ div[class][data-type]
+gazeteyenigun.com.tr###header-advertise
+yabancidizi.vip##div[data-type="pgskin"]
+yesiligdir.com##.asd
+||kent51.net/images/userfileman/pchospital.gif
+||ekoyapidergisi.org/banner/
+||roketdizi1.com/wp-content/plugins/wpsa-manager/assets/js/script.min.js
+film-dizi.com##.videoad
+film-dizi.com###sidebar a[href][target="_blank"] > img
+magazin.com.tr##div[class^="googlead_"]
+realfilmizle.com##.videoaltustr > a[href][target="_blank"] > img
+wfilmizle.net##.videoust > .player-ustu-metin
+goster.immat.org##a[href^="tel:"]
+mersinhaber.com##div[class^="banner_"]
+||mersinhaber.com/depo/banner/
+||memurlar.net/common/widget-image/yayla/*x*/index.html
+hibya.com##iframe[src="https://hibya.com/banner.htm"]
+||bultenat.com/banner$domain=hibya.com
+filmindirhd.org##.fullstory > div[id="fstory-film"] + center
+filmindirhd.org##.fstory-content > div.clearfix + br + div
+filmindirhd.org##.swal-overlay
+||vipfilmlerizleme.com/anadolubackground.webp
+||evrenselfilmlerim.net/yenireklam-2.mp4
+||evrenselfilmlerim.net/pop*.js
+||bayfilmizle.com/baysansli/*-pageskin-mix-min.jpg
+||fullhd720pizle3.com/rklm/
+fullhdfilmmodu.com,fullhd720pizle3.com##.sidebarreklam
+||fullhdfilmmodu.com/*/redwin-youtube.mp4
+favorifilm.com##body > p[align="center"] > a[target="_blank"] > img
+hdfilmcehennemi2.pw##img[alt="header bnnr"]
+dizimag1.org##body > div[style] + iframe[rel="nofollow"]
+dizimag1.org###body-wrapper > div.clearfix + center > a[target="_blank"] > img
+upslut.com##center > a[rel="nofollow"] > img
+||medimagazin.com.tr/templates/default/banners/tk_da/medimagazinreklam_hype_generated_script.js
+||perakende.org/storage/banners/
+medimagazin.com.tr##div#medimagazinreklam_hype_container
+drtus.com###page-body > div[id="p"][class^="clearfix"]
+||buyuktorbali.com/wp-content/uploads/2020/03/bhnewrek.jpg
+||youtube.com/embed/*qbyk2apq5uw$domain=buyuktorbali.com
+buyuktorbali.com###siteSol > div[style="margin-bottom: 10px;"] > div.embed-container
+||sportmods.net/wp-content/uploads/2019/09/pageskin.jpg
+modahayatimda.com##.widget_no_ad
+modahayatimda.com##.wpb_wrapper > div[data-ride="vc_carousel"]
+marastanhaber.com.tr##img[width="150"][height="600"]
+batmangapgazetesi.com##.sidebar > div.koseyazarlari + div.widget
+rayhaber.com##img[width="330"][height="60"]
+rayhaber.com##img[style="width: 678px; height: 60px;"]
+rayhaber.com##img[width="678"][height="90"]
+trakyagundem.net##.sol_reklam
+trakyagundem.net##.fixed_banner
+bahiskilavuzu.com##img[width="468"][height="58"]
+habertr81.com##.reklam-blok
+ensoneregli.com##.ad970
+sk-ip.tech##a[href^="https://minutjana.ga/"]
+sariyergazetesi.com##.ss-outer-wrap
+||sariyergazetesi.com/wp-content/plugins/splash-screen/css/splash-screen-content.css
+||sariyergazetesi.com/wp-content/plugins/splash-screen/css/splash-screen.css
+kizlarsoruyor.com##div.best-of-best
+kartal24.com##.ccp-top
+dizilla.com,720pizle.org##body > iframe[style*="position: relative;"][style*="z-index: 0;"]
+720pizle.org###malker_videoalti > a[href][target="_blank"] > img
+||sigortacigazetesi.com.tr/wp-content/uploads/*-banner.
+||sigortacigazetesi.com.tr/wp-content/uploads/*-banner-
+||guvenlifilmizle.com/header.gif
+halklailiskiler.com.tr,beefandfish.com###leader-wrapper
+/\/images\/uploads\/ad\d+/$domain=halklailiskiler.com.tr
+guvenlifilmizle.com###floating_ads_bottom_textcss_container
+hdfilmcehennemi2.pw,hdfilmcehennemi.io,hdfilmcehennemi.com##div[class^="player-"][class$="-metin"]
+hdfilmcehennemi.io,hdfilmcehennemi.com##.textwidget2 > a[href][target="_blank"] > img
+hdfilmcehennemi.io,hdfilmcehennemi.com##div[style^="text-align:center;"] > a[href][target="_blank"] > img
+ufukgazetesi.net##.sagyan_reklam
+ufukgazetesi.net##.icerik_detay > div[style^="float:left;"] > a > img
+ufukgazetesi.net##.ic_alt_reklam
+||kimkimdir.net.tr/wp-content/uploads/*/background-ads-
+kimkimdir.net.tr##.back-ads
+kimkimdir.net.tr###board-ads
+kimkimdir.net.tr##.single-kablonet
+||realizle.site/betmatik2.mp4
+||realizle.site/*.mp4$domain=realfilmizle.com
+netfilmtvizle.com##center > a[href][target="_blank"] > img[alt="poker oyna"]
+||film-dizi.com/wp-content/uploads/*.mp4
+dizirun.com,dizigang.com##.rek-0
+||dizirun.com/meritads/
+sirketlerligi.com##.bannerzone
+||hdfilmcehennem.com/reklams/
+dizimex1.com,dizimex.net,buzfilmizle.com,bayfilmizle.com##center > a[href][target="_blank"] > video
+8gunhaber.com##img[width="336"][height="196"]
+8gunhaber.com##img[width="330"][height="466"]
+avrupayakasi.com.tr##.solsabit
+avrupayakasi.com.tr##.sagsabit
+avrupayakasi.com.tr##.reklamalani-1
+mynet.com##.rklm-box
+||jetfilmizle.live/vidrek.php
+tuzgolugazetesi.com,konhaber.com,belge.com.tr,anadoludabugun.com.tr###acilisreklam
+||sinefy.com/mofy/img/175x600
+||merge.com.tr/*.bnr;zone=$domain=numberone.com.tr
+||filmzal.com/video_reklam/
+excel.web.tr##.p-body-sidebar > a[href="https://www.elitnet.com/"] > img
+bilecik11.com##.sagyan_reklam
+indirgo.club##.singleContent [class^="btnads"]
+internetcafeciler.net##body > div.pages > div[style*="width: 300px;height: 100%;"]
+||internetcafeciler.net/cafe-bg.jpg
+londragazete.com##.stream-item-mag
+||bolununsesi.com/koyunlu-reklam-1.mp4
+bolununsesi.com##video[src*="reklam"]
+bolununsesi.com##.buyu-rek
+bolununsesi.com##div[style*="margin-bottom:20px"][style*="padding:5px"]
+bolugazetesi.com.tr##.haberText > div[style*="float: left"] > div.sil + div > a[target="_blank"] > img
+mayonez.net##.lcol.bforum > center > a[href]:not([href*="mayonez.net"]) > img
+fosforludusunceler.com##.ad-single
+gidahatti.com##.afc_popup
+dizimag.cc##.removiframe
+||dizimag.cc/rek/
+||setfilmizle.vip/ads/
+||setfilmizle.vip/video_onu_yeni.php

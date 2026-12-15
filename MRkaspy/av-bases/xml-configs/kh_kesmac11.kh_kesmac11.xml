@@ -1,0 +1,87 @@
+<root unique_id="28781853">
+
+  <items>
+		<!-- Misc statistics, listed in alphabetical order -->
+	<item_0000 unique_id="4116561639" id="0x139ed45f" name="LIN"			probability="100" amount="0"	time="0" checkKsn="1" service="S" osInfo="1"/>
+	<item_0001 unique_id="4116561639" id="0x16445daf" name="KSNQ_2"			probability="100" amount="0"	time="0" checkKsn="1" service="S" usersPercent="100"/>
+	<item_0002 unique_id="4116561639" id="0xd1f52f69" name="PCFSD"			probability="100" amount="0"	time="0" checkKsn="1" service="S"/>
+		
+		<!-- Antiphishing statistics -->	
+	<item_0010 unique_id="4116561639" id="0x47f80d36" name="AP"				probability="100" amount="200"	time="1" checkKsn="1" service="S"/>
+	<item_0011 unique_id="4116561639" id="0x676df55e" name="APCLOUD"		probability="100" amount="200"	time="1" checkKsn="1" service="S"/>
+	<item_0012 unique_id="4116561639" id="0xc9875459" name="APHTTP"			probability="100" amount="0"	time="0" checkKsn="1" service="S"/>
+
+		<!-- Statistics about updates -->
+	<item_0020 unique_id="4116561639" id="0x4c2be98f" name="SUPD"			probability="10"  amount="10"   time="24" checkKsn="1" service="S"/>
+	<item_0021 unique_id="4116561639" id="0xa7778f0b" name="SUPDR"			probability="10"  amount="10"   time="24" checkKsn="1" service="S"/>
+	
+		<!-- Statistics about detects -->	
+	<item_0030 unique_id="4116561639" id="0x9062ce1a" name="IDS"			probability="100" amount="200"	time="1" checkKsn="1" service="S"/>
+	<item_0031 unique_id="4116561639" id="0xa774e39a" name="OAS"			probability="100" amount="200"	time="1" checkKsn="1" service="S"/>
+	<item_0032 unique_id="4116561639" id="0x3fd7948a" name="ODS"			probability="100" amount="200"	time="1" checkKsn="1" service="S"/>
+	<item_0033 unique_id="4116561639" id="0x38273a6f" name="WAV"			probability="100" amount="200"	time="1" checkKsn="1" service="S"/>
+	
+		<!-- Other statistics used by AMR -->	
+	<item_0040 unique_id="4116561639" id="0x90dbe9b1" name="KSNFA"			probability="100" amount="200"	time="1" checkKsn="1" service="S"/>
+	
+		<!-- Statistics about executable objects -->
+		<!-- FLP and WOC -->
+	<item_0050 unique_id="4116561639" id="0xb0b0137d" name="FLP"			probability="100" amount="0"	time="0" checkKsn="1" service="S" params="ResendPeriod=14400 FileMaxCount=512"/>
+	
+		<!-- DNL etc. -->
+	<item_0060 unique_id="4116561639" id="DNL-Common"	name="DNL-Common"	probability="100" amount="0"	time="0" checkKsn="1" service="S" streamId="DnlStream"/>
+	<item_0061 unique_id="4116561639" id="DNL-1"	    name="DNL-1"		probability="10"  amount="0"	time="0" checkKsn="1" service="S" streamId="DnlStream"/>
+	<item_0062 unique_id="4116561639" id="DNL-2"	    name="DNL-2"		probability="100" amount="0"	time="0" checkKsn="1" service="S" streamId="DnlStream"/>
+	<item_0063 unique_id="4116561639" id="DNL-3"	    name="DNL-3"		probability="100" amount="0"	time="0" checkKsn="1" service="S" streamId="DnlStream"/>
+	<item_0064 unique_id="4116561639" id="DNL-4"	    name="DNL-4"		probability="100" amount="0"	time="0" checkKsn="1" service="S" streamId="DnlStream"/>
+	<item_0065 unique_id="4116561639" id="P2PStorSend"	name=""				probability="100" amount="0"	time="0" checkKsn="1" service="S" params="200 10"/>
+   
+   		<!-- VHO&VHS statistics -->
+	<item_0070 unique_id="4116561639" id="0xc344dec2"	name="VHODetect"	probability="100" amount="0" time="0" checkKsn="1" service="S" osInfo="1"/>
+	<item_0071 unique_id="4116561639" id="0xa241cf3d"	name="VHOFalse"	  	probability="100" amount="0" time="0" checkKsn="1" service="S" osInfo="1"/>
+	<item_0072 unique_id="4116561639" id="0xce5d68f4"	name="VHOPreDetect"	probability="100" amount="0" time="0" checkKsn="1" service="S" osInfo="1"/>
+	<item_0073 unique_id="4116561639" id="0x23ac7640"	name="VHS"			probability="100" amount="0" time="0" checkKsn="1" service="S"/>
+
+		<!-- News statistics in KES Mac 10 SP1 -->
+	<item_0200 unique_id="4116561639" id="UFE-Common"	name="UFE-Common"	probability="50"  amount="0"	time="0" checkKsn="1" service="S" params=""			streamId="UfeStream"/>
+	<item_0201 unique_id="4116561639" id="UFE-1"	    name="UFE-1"		probability="0"   amount="20"	time="1" checkKsn="1" service="S" params="2592000"  streamId="UfeStream"/>
+	<item_0202 unique_id="4116561639" id="UFE-2"	    name="UFE-2"		probability="50"  amount="20"	time="1" checkKsn="1" service="S" params="2592000"  streamId="UfeStream"/>
+	<item_0203 unique_id="4116561639" id="UFE-3"	    name="UFE-3"		probability="50"  amount="20"	time="1" checkKsn="1" service="S" params="2592000"  streamId="UfeStream"/>
+	<item_0204 unique_id="4116561639" id="UFE-4"	    name="UFE-4"		probability="1"   probabilityDenominator="2" amount="20"	time="1" checkKsn="1" service="S" params="2592000" streamId="UfeStream"/>
+	<item_0205 unique_id="4116561639" id="UFE-5"	    name="UFE-5"		probability="100" amount="20"	time="1" checkKsn="1" service="S" params="2592000"  streamId="UfeStream"/>
+	<item_0206 unique_id="4116561639" id="0x45807187"	name="RawData"		probability="100" amount="200"	time="1" checkKsn="1" service="S" params="10 20 2"/>
+	<item_0207 unique_id="4116561639" id="0xaf6f1d57_oas_sfa"	name="SFA"	probability="1"   amount="0"  	time="0" checkKsn="1" service="S" params="7200 64 100 1209600"/>
+
+		<!-- NOT statistics, record for enabling or disabling SHA256 mode, currently disabled -->	
+	<item_0210 unique_id="4116561639" id="SHA256-MODE-CONTROL"	name="SHA256-MODE-CONTROL"		 probability="0"   amount="0"	time="0" checkKsn="1" service="FR" params="0" usersPercent="100000"/>
+	
+		<!-- Fake stats, CR 2338125 -->
+	<item_0400 unique_id="4116561639" id="DUPLICATE-CONTROL" name="DUPLICATE-CONTROL" 		 probability="100" amount="0"	time="0" checkKsn="1" service="S" params="180"/>
+
+		<!-- NOT statistics, records for KSN SERVICES (for GDPR); service="S" parameter is ignored here -->
+	<item_0300 unique_id="4116561639" id="S"			name="S"			probability="100" amount="0"	time="0" checkKsn="1" service="S"/>
+	<item_0301 unique_id="4116561639" id="Z"			name="Z"			probability="100" amount="0"	time="0" checkKsn="0" service="S"/>
+	<item_0302 unique_id="4116561639" id="V"			name="V"			probability="100" amount="0"	time="0" checkKsn="1" service="S"/>
+	<item_0303 unique_id="4116561639" id="U"			name="U"			probability="100" amount="0"	time="0" checkKsn="1" service="S"/>
+	<item_0304 unique_id="4116561639" id="P2P"			name="P2P"			probability="100" amount="0"	time="0" checkKsn="1" service="S"/>
+	<item_0305 unique_id="4116561639" id="FR"			name="FR"			probability="100" amount="0"	time="0" checkKsn="1" service="S"/>
+	
+  </items>
+  
+  <streamItems>
+		<!-- Persistent statistics, listed in alphabetical order -->
+	<!-- DNL -->
+		<item_0000 unique_id="684473791" id="DnlStream"	 sizeLimit="128"	overflowPolicy="0" service="S" checkKsn="1"/>			
+	<!-- FilePopularity -->
+		<item_0001 unique_id="684473791" id="0xb0b0137d" sizeLimit="100"	overflowPolicy="0" service="S" checkKsn="1"/>
+	<!-- KSNQ_2 -->
+		<item_0002 unique_id="684473791" id="0x16445daf" sizeLimit="10"		overflowPolicy="0" service="S" checkKsn="1"/>	
+	<!-- LIN -->
+		<item_0003 unique_id="684473791" id="0x139ed45f" sizeLimit="10"		overflowPolicy="0" service="S" checkKsn="1"/>
+	<!-- Raw -->
+		<item_0004 unique_id="684473791" id="0x45807187" sizeLimit="100"	overflowPolicy="0" service="S" checkKsn="1"/>		
+	<!-- UFE -->
+		<item_0005 unique_id="684473791" id="UfeStream"	 sizeLimit="128"	overflowPolicy="0" service="S" checkKsn="1"/>				
+  </streamItems>
+  
+</root>

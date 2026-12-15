@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root unique_id="2760905732">
+    <cllTable>
+        <item>
+            <versionNumber>19042</versionNumber> 
+            <apiNumber>0x4b</apiNumber>
+        </item>
+        <item>
+            <versionNumber>19043</versionNumber> 
+            <apiNumber>0x4b</apiNumber>
+        </item>
+        <item>
+            <versionNumber>19044</versionNumber> 
+            <apiNumber>0x4b</apiNumber>
+        </item>
+        <item>
+            <versionNumber>21277</versionNumber> 
+            <apiNumber>0x4b</apiNumber>
+        </item>
+        <item>
+            <versionNumber>26100</versionNumber> 
+            <apiNumber>0x4b</apiNumber>
+        </item>
+    </cllTable>
+    <uiExcludes>
+        <item>%ProgramFiles%\*\tiptsf.dll</item>
+        <item>%ProgramFiles%\*\penimc*</item>
+        <item>%ProgramData%\*\penimc*</item>
+    </uiExcludes>
+    <filteredUiExcludes>
+        <item>%ProgramFiles%\*\tiptsf.dll</item>
+        <item>%ProgramFiles%\*\penimc*</item>
+        <item>%ProgramData%\*\penimc*</item>
+    </filteredUiExcludes>
+    <lastKnownUser32Version>10.0.26100.4061</lastKnownUser32Version>
+</root>

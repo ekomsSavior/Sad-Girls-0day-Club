@@ -1,0 +1,135 @@
+# Rules for S7comm, stack type 3
+
+device_type_detects:
+    - device_type_detect:
+        id: S7Comm_WarmRestartPlc_SenderIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_WarmRestartPlc
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: S7Comm_ColdRestartPlc_SenderIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_ColdRestartPlc
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: S7Comm_HotRestartPlc_SenderIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_HotRestartPlc
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: S7Comm_IncorrectPassword_ReceiverIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_IncorrectPassword
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: S7Comm_PlcEraseBlock_SenderIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_PlcEraseBlock
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: S7Comm_PlcInsertBlock_SenderIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_PlcInsertBlock
+        target: sender
+        confidence: 100
+        
+    - device_type_detect:
+        id: S7Comm_PlcSetDateAndTime_SenderIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_PlcSetDateAndTime
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: S7Comm_GetPlcPasswordLevel_SenderIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_GetPlcPasswordLevel
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: S7Comm_PlcPasswordNotSet_ReceiverIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_PlcPasswordNotSet
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: S7Comm_PlcPasswordLevel_SenderIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_PlcPasswordLevel
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: S7Comm_FirmwareRequestDownload_SenderIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_FirmwareRequestDownload
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: S7Comm_FirmwareRequestDownloadSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_FirmwareRequestDownloadSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: S7Comm_FirmwareRequestDownloadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_FirmwareRequestDownloadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: S7Comm_FirmwareDownloadBlock_SenderIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_FirmwareDownloadBlock
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: S7Comm_FirmwareDownloadBlockSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_FirmwareDownloadBlockSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: S7Comm_FirmwareDownloadBlockFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_FirmwareDownloadBlockFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: S7Comm_S7CommSysCommand_FirmwareDownloadBlockEnd_SenderIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_FirmwareDownloadBlockEnd
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: S7Comm_FirmwareDownloadBlockEndSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_FirmwareDownloadBlockEndSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: S7Comm_FirmwareDownloadBlockEndFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: S7CommSysCommand_FirmwareDownloadBlockEndFailed
+        target: receiver
+        confidence: 100

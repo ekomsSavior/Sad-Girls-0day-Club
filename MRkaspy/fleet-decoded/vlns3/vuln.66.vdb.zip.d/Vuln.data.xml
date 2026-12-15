@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Vulns>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2023-05-10</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA49169</UrlS>
+		<KLRating>2</KLRating>
+		<ID>66968</ID>
+		<NameS>KLA49169</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2023-05-11</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in PostgreSQL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA49176</UrlS>
+		<KLRating>2</KLRating>
+		<ID>66969</ID>
+		<NameS>KLA49176</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2023-04-17</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA49223</UrlS>
+		<KLRating>3</KLRating>
+		<ID>66970</ID>
+		<NameS>KLA49223</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2023-05-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Opera</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA49267</UrlS>
+		<KLRating>3</KLRating>
+		<ID>66971</ID>
+		<NameS>KLA49267</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2023-05-18</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA49268</UrlS>
+		<KLRating>3</KLRating>
+		<ID>66972</ID>
+		<NameS>KLA49268</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2023-04-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Apache Tomcat</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA49273</UrlS>
+		<KLRating>1</KLRating>
+		<ID>66973</ID>
+		<NameS>KLA49273</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2023-04-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Apache Tomcat</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA49274</UrlS>
+		<KLRating>1</KLRating>
+		<ID>66974</ID>
+		<NameS>KLA49274</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2023-05-23</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Apple iTunes</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA49284</UrlS>
+		<KLRating>1</KLRating>
+		<ID>66975</ID>
+		<NameS>KLA49284</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2023-05-24</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in LibreOffice</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA49330</UrlS>
+		<KLRating>1</KLRating>
+		<ID>66976</ID>
+		<NameS>KLA49330</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2023-05-30</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA49331</UrlS>
+		<KLRating>2</KLRating>
+		<ID>66977</ID>
+		<NameS>KLA49331</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2023-06-05</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA49376</UrlS>
+		<KLRating>2</KLRating>
+		<ID>66978</ID>
+		<NameS>KLA49376</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2023-06-02</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA49377</UrlS>
+		<KLRating>2</KLRating>
+		<ID>66979</ID>
+		<NameS>KLA49377</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2023-06-06</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA49378</UrlS>
+		<KLRating>2</KLRating>
+		<ID>66980</ID>
+		<NameS>KLA49378</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2023-06-06</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA49379</UrlS>
+		<KLRating>2</KLRating>
+		<ID>66981</ID>
+		<NameS>KLA49379</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2023-06-06</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>DoS vulnerability in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA49380</UrlS>
+		<KLRating>2</KLRating>
+		<ID>66982</ID>
+		<NameS>KLA49380</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2023-06-07</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA50305</UrlS>
+		<KLRating>2</KLRating>
+		<ID>66983</ID>
+		<NameS>KLA50305</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>7680</Flag>
+		<DetectDate>2023-06-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA50315</UrlS>
+		<KLRating>3</KLRating>
+		<ID>66984</ID>
+		<NameS>KLA50315</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>3584</Flag>
+		<DetectDate>2023-06-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Products (ESU)</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA50316</UrlS>
+		<KLRating>3</KLRating>
+		<ID>66985</ID>
+		<NameS>KLA50316</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2023-06-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Developer Tools</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA50317</UrlS>
+		<KLRating>3</KLRating>
+		<ID>66986</ID>
+		<NameS>KLA50317</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2023-06-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA50318</UrlS>
+		<KLRating>3</KLRating>
+		<ID>66987</ID>
+		<NameS>KLA50318</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2023-06-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Server Software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA50319</UrlS>
+		<KLRating>2</KLRating>
+		<ID>66988</ID>
+		<NameS>KLA50319</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2023-06-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Dynamics</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA50320</UrlS>
+		<KLRating>2</KLRating>
+		<ID>66989</ID>
+		<NameS>KLA50320</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2023-06-13</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>OSI vulnerability in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA50321</UrlS>
+		<KLRating>2</KLRating>
+		<ID>66990</ID>
+		<NameS>KLA50321</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2023-06-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA50322</UrlS>
+		<KLRating>2</KLRating>
+		<ID>66991</ID>
+		<NameS>KLA50322</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2023-06-13</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA50323</UrlS>
+		<KLRating>3</KLRating>
+		<ID>66992</ID>
+		<NameS>KLA50323</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2023-06-15</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft SQL Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA50361</UrlS>
+		<KLRating>2</KLRating>
+		<ID>66993</ID>
+		<NameS>KLA50361</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2023-06-15</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA50362</UrlS>
+		<KLRating>3</KLRating>
+		<ID>66994</ID>
+		<NameS>KLA50362</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2023-03-29</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Opera</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA50364</UrlS>
+		<KLRating>2</KLRating>
+		<ID>66995</ID>
+		<NameS>KLA50364</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2023-06-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in LibreOffice</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA50365</UrlS>
+		<KLRating>1</KLRating>
+		<ID>66996</ID>
+		<NameS>KLA50365</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2023-05-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>OSI vulnerability in Apache Tomcat</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA50474</UrlS>
+		<KLRating>1</KLRating>
+		<ID>66997</ID>
+		<NameS>KLA50474</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2023-05-10</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>OSI vulnerability in Apache Tomcat</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA50475</UrlS>
+		<KLRating>1</KLRating>
+		<ID>66998</ID>
+		<NameS>KLA50475</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2023-06-26</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA50500</UrlS>
+		<KLRating>2</KLRating>
+		<ID>66999</ID>
+		<NameS>KLA50500</NameS>
+	</Vuln>
+</Vulns>

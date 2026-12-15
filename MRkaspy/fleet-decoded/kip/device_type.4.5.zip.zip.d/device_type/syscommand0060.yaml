@@ -1,0 +1,86 @@
+# Rules for Valmet, stack type 60
+
+device_type_detects:
+    - device_type_detect:
+        id: Valmet_AddModule_SenderIsEngineering
+        device_type: 22
+        system_command: ValmetSysCommand_AddModule
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Valmet_AddModuleSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ValmetSysCommand_AddModuleSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Valmet_AddModuleFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ValmetSysCommand_AddModuleFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Valmet_RemoveModule_SenderIsEngineering
+        device_type: 22
+        system_command: ValmetSysCommand_RemoveModule
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Valmet_RemoveModuleSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ValmetSysCommand_RemoveModuleSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Valmet_RemoveModuleFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ValmetSysCommand_RemoveModuleFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Valmet_BackupModule_SenderIsEngineering
+        device_type: 22
+        system_command: ValmetSysCommand_BackupModule
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Valmet_BackupModuleSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ValmetSysCommand_BackupModuleSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Valmet_BackupModuleFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ValmetSysCommand_BackupModuleFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Valmet_RestoreModule_SenderIsEngineering
+        device_type: 22
+        system_command: ValmetSysCommand_RestoreModule
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Valmet_RestoreModuleSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: ValmetSysCommand_RestoreModuleSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Valmet_RestoreModuleFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: ValmetSysCommand_RestoreModuleFailed
+        target: receiver
+        confidence: 100

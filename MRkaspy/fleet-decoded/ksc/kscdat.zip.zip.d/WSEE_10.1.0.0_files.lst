@@ -1,0 +1,111 @@
+[https://products.s.kaspersky-labs.com/file_servers/kswinserver10/11.0.1.897/chinese_simplified-0.6.0/3437393237337c44454c7c31/ksws_11.0.1.897_fullbases_zh-Hans.zip]
+LCID=2052
+extract_unsupported=3
+internal_version=10.1.0.0
+kscmode=4
+lang=zh-hans
+platform=2
+product=WSEE
+product_name=Kaspersky Security for Windows Server (简体中文)
+readme=https://support.kaspersky.com/help/KSWS/11.0.1/zh-Hans/147896.htm
+sha256=95b8ed6c7d877ec154bce74dfea1f3d68dc1b32a81c08c7953f5d9b3d582c6e1
+timestamp=2021-08-03 12:17:26
+type=1
+uid=9653b6d5-a0c2-40ff-87b2-e74ab46e8ff8
+version=11.0.1.897
+
+[https://products.s.kaspersky-labs.com/file_servers/kswinserver10/11.0.1.897/chinese_traditional-0.7.0/3437393238317c44454c7c31/ksws_11.0.1.897_fullbases_zh-Hant.zip]
+LCID=1028
+extract_unsupported=3
+internal_version=10.1.0.0
+kscmode=4
+lang=zh-hant
+platform=2
+product=WSEE
+product_name=Kaspersky Security for Windows Server (繁體中文)
+readme=https://support.kaspersky.com/help/KSWS/11.0.1/zh-Hant/147896.htm
+sha256=f5aa9fc04d37021fde1e1d6d1a70ac4182ef9bec123b58431ced79f33131240c
+timestamp=2021-08-03 12:17:26
+type=1
+uid=b7c700c2-f39b-4313-98fa-d34caba1feb8
+version=11.0.1.897
+
+[https://products.s.kaspersky-labs.com/file_servers/kswinserver10/11.0.1.897/english-0.3.0/3437393234397c44454c7c31/ksws_11.0.1.897_fullbases_en.zip]
+LCID=1033
+extract_unsupported=3
+internal_version=10.1.0.0
+kscmode=4
+lang=en
+platform=2
+product=WSEE
+product_name=Kaspersky Security for Windows Server (English)
+readme=https://support.kaspersky.com/help/KSWS/11.0.1/en-US/147896.htm
+sha256=906d56372f5757bd79ae46a4b8cad804afebbd45e3bb3e4e6c775f80288a65ab
+timestamp=2021-08-03 12:17:26
+type=1
+uid=d1c841bc-c741-4637-bfa6-1e1d189aec59
+version=11.0.1.897
+
+[https://products.s.kaspersky-labs.com/file_servers/kswinserver10/11.0.1.897/french-0.1.1/3437393233337c44454c7c31/ksws_11.0.1.897_fullbases_fr.zip]
+LCID=1036
+extract_unsupported=3
+internal_version=10.1.0.0
+kscmode=4
+lang=fr
+platform=2
+product=WSEE
+product_name=Kaspersky Security for Windows Server (Français (France))
+readme=https://support.kaspersky.com/help/KSWS/11.0.1/fr-Fr/147896.htm
+sha256=cdce3dd5ec78bdad1d5e9e314695017a2547dbf002b43ce9589498e1e90c23d1
+timestamp=2021-08-03 12:17:26
+type=1
+uid=23d9763e-ed3d-4255-9981-1892c49dc6d0
+version=11.0.1.897
+
+[https://products.s.kaspersky-labs.com/file_servers/kswinserver10/11.0.1.897/german-0.2.0/3437393234317c44454c7c31/ksws_11.0.1.897_fullbases_de.zip]
+LCID=1031
+extract_unsupported=3
+internal_version=10.1.0.0
+kscmode=4
+lang=de
+platform=2
+product=WSEE
+product_name=Kaspersky Security for Windows Server (Deutsch)
+readme=https://support.kaspersky.com/help/KSWS/11.0.1/de-DE/147896.htm
+sha256=ef752e6dd3065e48a534c9e0dac0bd46201f36d9a96b9c0c43c8351b61b3e0a0
+timestamp=2021-08-03 12:17:26
+type=1
+uid=b0f7ae5f-5bb0-40c3-9bcf-5b5d745042f6
+version=11.0.1.897
+
+[https://products.s.kaspersky-labs.com/file_servers/kswinserver10/11.0.1.897/japanese-0.5.0/3437393236357c44454c7c31/ksws_11.0.1.897_fullbases_ja.zip]
+LCID=1041
+extract_unsupported=3
+internal_version=10.1.0.0
+kscmode=4
+lang=ja
+platform=2
+product=WSEE
+product_name=Kaspersky Security for Windows Server (日本語)
+readme=https://support.kaspersky.com/help/KSWS/11.0.1/ja-JP/147896.htm
+sha256=db712a055df373e60589d22722df4047eaa5a54f18ba8d658825167208d67d9c
+timestamp=2021-08-03 12:17:26
+type=1
+uid=53ef239b-911f-4b71-ab3d-bf370fe1e0d0
+version=11.0.1.897
+
+[https://products.s.kaspersky-labs.com/file_servers/kswinserver10/11.0.1.897/russian-0.4.0/3437393235377c44454c7c31/ksws_11.0.1.897_fullbases_ru.zip]
+LCID=1049
+extract_unsupported=3
+internal_version=10.1.0.0
+kscmode=4
+lang=ru
+platform=2
+product=WSEE
+product_name=Kaspersky Security for Windows Server (Русский)
+readme=https://support.kaspersky.com/help/KSWS/11.0.1/ru-RU/147896.htm
+sha256=08e490719b3ead7dfa741192293abca92193f6b71639087d6c50073b484e1b0e
+timestamp=2021-08-03 12:17:26
+type=1
+uid=c0a95d38-2e15-4294-b02f-d2f18a604c65
+version=11.0.1.897

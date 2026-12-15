@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadURLs>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>16044</DownloadLinkID>
+		<Flag>2</Flag>
+		<UrlS>https://s3.update.2gis.com/ver3/download/2GISShell-3.16.3.0.msi</UrlS>
+		<SHA256>4326c69639ecd0ec6b708c572c46de10a9fa88c7139f00e295ed68b431e004fe</SHA256>
+		<ID>15989</ID>
+		<Size>51032064</Size>
+	</DownloadURL>
+</DownloadURLs>

@@ -1,0 +1,1455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Vulns>
+	<Vuln>
+		<GlobalID>60873</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2011-08-09</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Critical vulnerabilities in Adobe Flash Media Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10031</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60873</ID>
+		<NameS>KLA10031</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60874</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2007-01-09</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Acrobat &amp; Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10032</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60874</ID>
+		<NameS>KLA10032</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60875</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2009-06-09</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple ACE vulnerabilities in Adobe Acrobat &amp; Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10033</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60875</ID>
+		<NameS>KLA10033</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60876</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2011-09-30</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Critical Vulnerabilities in Adobe Photoshop Elements</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10034</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60876</ID>
+		<NameS>KLA10034</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60877</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2013-12-10</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple ACE vulnerabilities in Adobe Shockwave Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10035</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60877</ID>
+		<NameS>KLA10035</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60878</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2014-07-08</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Adobe Flash and Adobe AIR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10036</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60878</ID>
+		<NameS>KLA10036</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60879</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2010-10-18</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Adobe InDesign</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10037</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60879</ID>
+		<NameS>KLA10037</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60880</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2012-08-05</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple ACE vulnerabilities in Adobe Illustrator</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10038</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60880</ID>
+		<NameS>KLA10038</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60881</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-01-22</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Adobe Digital Editions security advisory</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10039</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60881</ID>
+		<NameS>KLA10039</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60882</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2006-09-05</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>RCE vulnerability in Adobe Download Manager</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10040</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60882</ID>
+		<NameS>KLA10040</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60883</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2012-06-25</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Adobe Flash</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10041</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60883</ID>
+		<NameS>KLA10041</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60884</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2010-02-25</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Critical vulnerability in Adobe Download Manager</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10042</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60884</ID>
+		<NameS>KLA10042</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60885</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2010-11-10</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>LPE vulnerability in 010 Editor</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10043</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60885</ID>
+		<NameS>KLA10043</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60886</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2010-05-24</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in 2BrightSparks SyncBack</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10044</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60886</ID>
+		<NameS>KLA10044</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60887</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2012-12-17</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Media Player Classic</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10045</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60887</ID>
+		<NameS>KLA10045</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60888</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2012-03-13</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in ACDSee PRO</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10046</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60888</ID>
+		<NameS>KLA10046</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60889</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2011-07-07</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in ALZip</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10059</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60889</ID>
+		<NameS>KLA10059</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60890</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2007-09-27</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in AOL AIM</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10047</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60890</ID>
+		<NameS>KLA10047</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60891</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2005-06-09</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in AOL AIM</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10048</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60891</ID>
+		<NameS>KLA10048</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60892</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2011-12-07</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>CI vulnerability in APC PowerChute</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10049</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60892</ID>
+		<NameS>KLA10049</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60893</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2009-05-22</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>SB vulnerability in AVG</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10050</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60893</ID>
+		<NameS>KLA10050</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60894</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2009-01-26</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Axis Camera Control</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10051</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60894</ID>
+		<NameS>KLA10051</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60895</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2003-12-31</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Abyss Web Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10052</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60895</ID>
+		<NameS>KLA10052</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60896</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2004-12-31</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in ActivePerl</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10053</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60896</ID>
+		<NameS>KLA10053</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60897</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2008-06-04</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Akamai Download Manager</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10054</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60897</ID>
+		<NameS>KLA10054</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60898</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2010-09-23</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE &amp; DoS vulnerability in OmniVista 4760</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10055</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60898</ID>
+		<NameS>KLA10055</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60899</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2011-03-08</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>RLF vulnerability in Alcatel-Lucent OmniVista 4760</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10056</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60899</ID>
+		<NameS>KLA10056</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60900</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2007-06-21</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Servant Salamander</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10057</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60900</ID>
+		<NameS>KLA10057</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60901</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2011-03-07</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>WLF vulnerability in Altiris Notification Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10058</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60901</ID>
+		<NameS>KLA10058</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60902</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2007-10-04</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Kazaa &amp; Grokster</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10060</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60902</ID>
+		<NameS>KLA10060</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60903</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2004-12-31</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Kazaa &amp; Grokster</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10061</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60903</ID>
+		<NameS>KLA10061</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60904</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2012-02-22</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>LPE vulnerability in ALFtp</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10062</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60904</ID>
+		<NameS>KLA10062</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60905</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2008-09-28</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Avira</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10063</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60905</ID>
+		<NameS>KLA10063</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60906</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2009-03-14</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in SlySoft</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10064</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60906</ID>
+		<NameS>KLA10064</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60911</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2014-08-07</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Apache Subversion</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10071</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60911</ID>
+		<NameS>KLA10071</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60912</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2013-07-12</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Apache Subversion</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10069</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60912</ID>
+		<NameS>KLA10069</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60913</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-05-31</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>RLF vulnerability in Apache Tomcat</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10070</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60913</ID>
+		<NameS>KLA10070</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60914</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2014-03-30</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Apache Tomcat</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10072</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60914</ID>
+		<NameS>KLA10072</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60915</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2010-01-05</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>SB vulnerability in Apple AirPort</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10073</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60915</ID>
+		<NameS>KLA10073</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60916</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2008-09-10</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Apple Bonjour</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10074</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60916</ID>
+		<NameS>KLA10074</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60917</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2012-07-25</DetectDate>
+		<SolutionS>5.1.7 became latest version for windows, still containing this vulnerabilities. You can choose another browser to use.</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Apple Safari</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10075</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60917</ID>
+		<NameS>KLA10075</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60918</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2013-05-22</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Apple iTunes</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10076</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60918</ID>
+		<NameS>KLA10076</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60919</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-05-18</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>WLF vulnerability in Apple iTunes</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10077</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60919</ID>
+		<NameS>KLA10077</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60920</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2013-08-09</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in B-e-soft Artweaver</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10078</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60920</ID>
+		<NameS>KLA10078</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60921</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2008-02-07</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Aurigma Image Uploader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10079</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60921</ID>
+		<NameS>KLA10079</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60922</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-04-16</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>OSI vulnerability in AusweisApp</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10080</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60922</ID>
+		<NameS>KLA10080</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60923</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2013-07-18</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Autodesk</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10081</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60923</ID>
+		<NameS>KLA10081</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60924</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2014-02-22</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>LPE vulnerabilities in AutoCAD</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10082</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60924</ID>
+		<NameS>KLA10082</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60925</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2005-09-08</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in AutoMate</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10083</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60925</ID>
+		<NameS>KLA10083</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60926</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2012-12-18</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Siemens ALM</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10084</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60926</ID>
+		<NameS>KLA10084</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60927</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2009-08-28</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>SUI vulnerability in Avant</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10085</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60927</ID>
+		<NameS>KLA10085</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60928</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2006-04-26</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>CI vulnerability in Avant Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10086</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60928</ID>
+		<NameS>KLA10086</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60929</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2008-04-28</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in BadBlue</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10087</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60929</ID>
+		<NameS>KLA10087</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60930</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2006-01-20</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in BitComet</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10088</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60930</ID>
+		<NameS>KLA10088</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60931</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2008-10-03</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Torrent</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10089</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60931</ID>
+		<NameS>KLA10089</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60932</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2009-03-11</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>RCE vulnerability in BlackBerry Desktop Manager</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10090</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60932</ID>
+		<NameS>KLA10090</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60933</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2010-09-09</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>RCE vulnerability in BlackBerry Desktop Manager</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10091</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60933</ID>
+		<NameS>KLA10091</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60934</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2003-04-11</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>LPE vulnerability in Borland Interbase</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10092</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60934</ID>
+		<NameS>KLA10092</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60935</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2007-03-20</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in CA software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10093</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60935</ID>
+		<NameS>KLA10093</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60936</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2009-11-09</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerabilities in CA products</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10094</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60936</ID>
+		<NameS>KLA10094</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60937</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2006-08-04</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Vulnerability in CA Antivirus WebScan</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10095</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60937</ID>
+		<NameS>KLA10095</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60938</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2006-05-09</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in CAM UnZip</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10096</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60938</ID>
+		<NameS>KLA10096</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60939</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2008-09-30</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>WLF vulnerability in CDBurnerXP</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10097</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60939</ID>
+		<NameS>KLA10097</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60940</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-08-08</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Vulnerability in CVSNT</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10098</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60940</ID>
+		<NameS>KLA10098</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60941</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2012-09-07</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>LPE vulnerability in Camtasia Studio</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10099</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60941</ID>
+		<NameS>KLA10099</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60942</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2007-10-04</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in CenterTools DriveLock</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10100</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60942</ID>
+		<NameS>KLA10100</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60943</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2012-04-10</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>SB vulnerabilities in Cerberus FTP Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10101</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60943</ID>
+		<NameS>KLA10101</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60944</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2013-05-27</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>OSI vulnerability in Cerberus FTP Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10102</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60944</ID>
+		<NameS>KLA10102</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60945</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2013-04-11</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>LPE vulnerability in Cisco AnyConnect</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10103</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60945</ID>
+		<NameS>KLA10103</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60946</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2013-01-31</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>CI vulnerability in Cisco NAC Appliance</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10104</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60946</ID>
+		<NameS>KLA10104</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60947</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2012-09-24</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in CISCO Secure Desktop</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10105</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60947</ID>
+		<NameS>KLA10105</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60948</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2010-04-15</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Cisco Secure Desktop</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10106</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60948</ID>
+		<NameS>KLA10106</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60949</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2007-12-14</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Cisco Security Agent</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10107</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60949</ID>
+		<NameS>KLA10107</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60950</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2009-11-30</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Cisco VPN client</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10108</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60950</ID>
+		<NameS>KLA10108</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60951</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2008-06-16</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in CitectSCADA</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10109</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60951</ID>
+		<NameS>KLA10109</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60952</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2010-08-11</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Citrix</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10110</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60952</ID>
+		<NameS>KLA10110</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60953</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2001-12-13</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Citrix ICA Client</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10111</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60953</ID>
+		<NameS>KLA10111</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60954</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2008-11-17</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>OSI vulnerability in Citrix</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10112</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60954</ID>
+		<NameS>KLA10112</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60955</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2011-11-04</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Citrix Program Neighborhood</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10113</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60955</ID>
+		<NameS>KLA10113</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60956</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2009-06-17</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Citrix Secure Gateway</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10114</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60956</ID>
+		<NameS>KLA10114</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60957</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2008-10-24</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>SB vulnerability in Citrix Web Interface</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10115</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60957</ID>
+		<NameS>KLA10115</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60958</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2011-06-23</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Citrix</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10116</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60958</ID>
+		<NameS>KLA10116</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60959</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2010-08-02</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Citrix XenApp Online plug-in</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10117</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60959</ID>
+		<NameS>KLA10117</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60960</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2007-05-14</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Clam Anti-virus</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10118</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60960</ID>
+		<NameS>KLA10118</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60962</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2014-03-18</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10120</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60962</ID>
+		<NameS>KLA10120</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60963</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-04-30</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>SUI vulnerability in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10121</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60963</ID>
+		<NameS>KLA10121</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60964</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2007-03-07</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>SB vulnerability in Comodo Firewall Pro</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10122</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60964</ID>
+		<NameS>KLA10122</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60965</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2012-08-25</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>SB vulnerability in Comodo Internet Security</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10123</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60965</ID>
+		<NameS>KLA10123</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60966</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2001-03-12</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Compaq</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10124</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60966</ID>
+		<NameS>KLA10124</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60967</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2006-09-05</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Compression Plus</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10125</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60967</ID>
+		<NameS>KLA10125</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60968</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2011-12-05</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Connected Backup</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10126</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60968</ID>
+		<NameS>KLA10126</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60969</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2009-08-25</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in CoolPreviews</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10127</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60969</ID>
+		<NameS>KLA10127</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60970</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2014-06-25</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Core FTP</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10128</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60970</ID>
+		<NameS>KLA10128</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60971</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2014-04-04</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Core FTP</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10129</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60971</ID>
+		<NameS>KLA10129</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60972</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2003-12-31</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in CuteFTP</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10130</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60972</ID>
+		<NameS>KLA10130</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60973</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2009-09-30</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in CuteFTP</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10131</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60973</ID>
+		<NameS>KLA10131</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60974</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2008-08-08</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Cyberlink PowerDVD</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10132</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60974</ID>
+		<NameS>KLA10132</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60975</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2005-12-31</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerabilities in IBM DB2</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10133</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60975</ID>
+		<NameS>KLA10133</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60976</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2005-11-16</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in IBM DB2</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10134</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60976</ID>
+		<NameS>KLA10134</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60977</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2005-05-02</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>LPE vulnerability in DameWare</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10135</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60977</ID>
+		<NameS>KLA10135</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60978</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2006-08-16</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>OSI vulnerability in DeviceLock</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10136</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60978</ID>
+		<NameS>KLA10136</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60979</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2009-04-16</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in DivX Web Player</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10137</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60979</ID>
+		<NameS>KLA10137</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60980</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2012-09-19</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in DjVu Browser Plug-in</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10138</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60980</ID>
+		<NameS>KLA10138</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60981</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2012-03-07</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Vulnerability in Dolphin Browser HD</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10139</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60981</ID>
+		<NameS>KLA10139</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60982</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2008-07-15</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Download Accelerator Plus</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10140</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60982</ID>
+		<NameS>KLA10140</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60983</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2008-12-12</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>SB vulnerability in Anti-Virus software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10141</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60983</ID>
+		<NameS>KLA10141</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60984</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2011-08-19</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>OSI vulnerability in Dropbox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10142</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60984</ID>
+		<NameS>KLA10142</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60985</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2007-01-10</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in EF Commander</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10143</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60985</ID>
+		<NameS>KLA10143</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60986</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2006-04-11</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Secure FTP</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10144</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60986</ID>
+		<NameS>KLA10144</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60987</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2013-11-06</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>CI vulnerability in Documentum eRoom</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10145</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60987</ID>
+		<NameS>KLA10145</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60988</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2013-07-31</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>OSI vulnerability in EMC NetWorker</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10146</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60988</ID>
+		<NameS>KLA10146</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60989</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2006-05-03</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerabilities in EMC Retrospect</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10147</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60989</ID>
+		<NameS>KLA10147</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60990</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2010-03-03</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Quiksoft Easymail Objects</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10148</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60990</ID>
+		<NameS>KLA10148</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60991</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2014-06-04</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Ericom</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10149</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60991</ID>
+		<NameS>KLA10149</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60992</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2008-10-23</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Exceed</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10150</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60992</ID>
+		<NameS>KLA10150</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60993</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2008-07-21</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in F-Prot antivirus</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10151</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60993</ID>
+		<NameS>KLA10151</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60995</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2003-01-30</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in FAR manager</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10153</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60995</ID>
+		<NameS>KLA10153</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60996</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2010-11-03</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>WLF vulnerability in FTP Voyager</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10154</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60996</ID>
+		<NameS>KLA10154</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60997</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2012-06-15</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>CI vulnerability in FeedDemon</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10155</UrlS>
+		<KLRating>1</KLRating>
+		<ID>60997</ID>
+		<NameS>KLA10155</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60998</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2013-06-10</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in FileMaker</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10156</UrlS>
+		<KLRating>2</KLRating>
+		<ID>60998</ID>
+		<NameS>KLA10156</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>60999</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2011-12-24</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Final Draft</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA10157</UrlS>
+		<KLRating>3</KLRating>
+		<ID>60999</ID>
+		<NameS>KLA10157</NameS>
+	</Vuln>
+</Vulns>

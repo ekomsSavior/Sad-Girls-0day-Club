@@ -1,0 +1,4 @@
+!kl_scriptletV2:blogfa.com##+js(set.js,disableselect,true)
+!kl_scriptletV2:blogfa.com##+js(set.js,showbanner,noopFunc)
+blogfa.com#@#+js(abort-on-property-read.js,document.createElement)
+!kl_scriptletV2:soft98.ir##+js(set.js,Object.prototype.checkAdBlocker,noopFunc)

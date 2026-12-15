@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OsMasks>
+	<OsMask>
+		<ShortDescrS>WinXP</ShortDescrS>
+		<Mask>2</Mask>
+		<ID>1</ID>
+		<LongDescrS>Windows XP</LongDescrS>
+	</OsMask>
+	<OsMask>
+		<ShortDescrS>Vista</ShortDescrS>
+		<Mask>4</Mask>
+		<ID>2</ID>
+		<LongDescrS>Windows Vista</LongDescrS>
+	</OsMask>
+	<OsMask>
+		<ShortDescrS>Win7</ShortDescrS>
+		<Mask>8</Mask>
+		<ID>3</ID>
+		<LongDescrS>Windows 7</LongDescrS>
+	</OsMask>
+	<OsMask>
+		<ShortDescrS>32</ShortDescrS>
+		<Mask>16</Mask>
+		<ID>4</ID>
+		<LongDescrS>Windows32</LongDescrS>
+	</OsMask>
+	<OsMask>
+		<ShortDescrS>64</ShortDescrS>
+		<Mask>32</Mask>
+		<ID>5</ID>
+		<LongDescrS>Windows64</LongDescrS>
+	</OsMask>
+	<OsMask>
+		<ShortDescrS>Win8</ShortDescrS>
+		<Mask>64</Mask>
+		<ID>6</ID>
+		<LongDescrS>Windows8</LongDescrS>
+	</OsMask>
+	<OsMask>
+		<ShortDescrS>Win8_1</ShortDescrS>
+		<Mask>128</Mask>
+		<ID>7</ID>
+		<LongDescrS>Windows 8.1</LongDescrS>
+	</OsMask>
+	<OsMask>
+		<ShortDescrS>Win10</ShortDescrS>
+		<Mask>256</Mask>
+		<ID>8</ID>
+		<LongDescrS>Windows 10</LongDescrS>
+	</OsMask>
+	<OsMask>
+		<ShortDescrS>AnyWin</ShortDescrS>
+		<Mask>1</Mask>
+		<ID>9</ID>
+		<LongDescrS>Any Windows</LongDescrS>
+	</OsMask>
+	<OsMask>
+		<ShortDescrS>Win11</ShortDescrS>
+		<Mask>512</Mask>
+		<ID>12</ID>
+		<LongDescrS>Windows 11</LongDescrS>
+	</OsMask>
+	<OsMask>
+		<ShortDescrS>ARM</ShortDescrS>
+		<Mask>1024</Mask>
+		<ID>13</ID>
+		<LongDescrS>Windows ARM</LongDescrS>
+	</OsMask>
+</OsMasks>

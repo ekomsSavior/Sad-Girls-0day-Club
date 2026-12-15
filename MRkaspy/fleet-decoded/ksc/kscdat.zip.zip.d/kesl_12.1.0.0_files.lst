@@ -1,0 +1,27 @@
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.1.0.1508/multilanguage-12.1.0.1508/3931313530337c44454c7c4e554c4c/kesl-klever-12.1.0.1508.zip]
+LCID=1031,1033,1036,1041,1049,2052
+extract_unsupported=3
+internal_version=12.1.0.0
+kscmode=4
+lang=de,en,fr,ja,ru,zh-hans
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 12.1 for Linux
+product_name_1031=Kaspersky Endpoint Security 12.1 für Linux (Deutsch)
+product_name_1033=Kaspersky Endpoint Security 12.1 for Linux (English)
+product_name_1036=Kaspersky Endpoint Security 12.1 for Linux (Français (France))
+product_name_1041=Kaspersky Endpoint Security 12.1 for Linux (日本語)
+product_name_1049=Kaspersky Endpoint Security 12.1 для Linux (Русский)
+product_name_2052=Kaspersky Endpoint Security 12.1 for Linux (简体中文)
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.1.0.1508/english-20241021_095139/3931313531337c44454c7c4e554c4c/release_notes_KESL_12.1_en.txt
+readme_1031=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.1.0.1508/german-20241021_095139/3931313530397c44454c7c4e554c4c/release_notes_KESL_12.1_de.txt
+readme_1033=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.1.0.1508/english-20241021_095139/3931313531337c44454c7c4e554c4c/release_notes_KESL_12.1_en.txt
+readme_1036=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.1.0.1508/french-20241021_095139/3931313531377c44454c7c4e554c4c/release_notes_KESL_12.1_fr.txt
+readme_1041=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.1.0.1508/japanese-20241021_095139/3931313532317c44454c7c4e554c4c/release_notes_KESL_12.1_ja.txt
+readme_1049=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.1.0.1508/russian-20241021_095139/3931313532357c44454c7c4e554c4c/release_notes_KESL_12.1_ru.txt
+readme_2052=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.1.0.1508/chinese_simplified-20241021_095139/3931313532387c44454c7c4e554c4c/release_notes_KESL_12.1_zh-hans.txt
+sha256=1947184c7b7b8a5dfb63814b50159cd9f6e97371bd28108df605b22d20983913
+timestamp=2024-10-31 10:55:45
+type=1
+uid=ad920a57-e40b-466d-8b3f-b593780ce330
+version=12.1.0.1508

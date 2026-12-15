@@ -1,0 +1,17 @@
+<root>
+    <component 
+          name="vapm_engine.VapmEngineImpl"
+          clsid="0x9c6f93ca" 
+          construct_iface_id="0xd5ea0af9" 
+          settings_type_id="0x2e7f0144" 
+          service_key="0x9c6f93ca" 
+          module="vapm" 
+          module_category="MPM" 
+          bases_category="MPM" 
+          category="MPM"
+          flags="0x80000080">
+        <interface iid="0x93f8b001" name="vapm_engine.IVapmEngine" />
+    </component>
+</root>
+
+<!--2019-04-09 14:04:46-->

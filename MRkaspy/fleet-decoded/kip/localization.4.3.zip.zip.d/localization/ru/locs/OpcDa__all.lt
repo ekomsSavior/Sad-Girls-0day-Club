@@ -1,0 +1,48 @@
+st_ValueType_Bool = 'bool'
+st_ValueType_Int8 = 'int8'
+st_ValueType_Uint8 = 'unsigned int8'
+st_ValueType_Int16 = 'int16'
+st_ValueType_Uint16 = 'unsigned int16'
+st_ValueType_Int32 = 'int32'
+st_ValueType_Uint32 = 'unsigned int32'
+st_ValueType_Int64 = 'int64'
+st_ValueType_Uint64 = 'unsigned int64'
+st_ValueType_Float = 'float'
+st_ValueType_Double = 'double'
+st_ValueType_String = 'string'
+st_ValueType_DateTime = 'datetime'
+
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+col_dev_address = $ip + ':' + $port
+col_tag_address = $identifier
+col_tag_type = $type
+col_tag_value = $value
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+
+addr_lab_ip = 'IP-адрес'
+addr_descr_ip = 'IP-адрес контроллера'
+addr_lab_port = 'TCP-порт'
+addr_descr_port = 'TCP-порт сетевого сервиса'
+
+tag_lab_datatype = 'Тип данных'
+tag_descr_datatype = 'Тип данных значения тега'
+tag_lab_identifier = 'Идентификатор OPC DA'
+tag_descr_identifier = 'Идентификатор тега на сервере OPC DA'
+
+tag_val_datatype_Bool = 'bool'
+tag_val_datatype_Int8 = 'int8'
+tag_val_datatype_Uint8 = 'unsigned int8'
+tag_val_datatype_Int16 = 'int16'
+tag_val_datatype_Uint16 = 'unsigned int16'
+tag_val_datatype_Int32 = 'int32'
+tag_val_datatype_Uint32 = 'unsigned int32'
+tag_val_datatype_Int64 = 'int64'
+tag_val_datatype_Uint64 = 'unsigned int64'
+tag_val_datatype_Float = 'float'
+tag_val_datatype_Double = 'double'
+tag_val_datatype_String = 'string'
+tag_val_datatype_DateTime = 'datetime'

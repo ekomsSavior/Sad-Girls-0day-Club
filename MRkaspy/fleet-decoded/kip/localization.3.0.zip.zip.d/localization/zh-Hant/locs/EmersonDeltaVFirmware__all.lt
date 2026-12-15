@@ -1,0 +1,6 @@
+addr_lab_ip = 'IP 地址'
+addr_descr_ip = '控制器 IP 地址'
+addr_lab_port = 'TCP 端口'
+addr_descr_port = '网络服务 TCP 端口'
+
+col_dev_address = $ip + ':' + $port

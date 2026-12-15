@@ -1,0 +1,48 @@
+<root unique_id="28781853">
+
+	<items>
+	
+		<!-- Misc statistics, listed in alphabetical order -->
+	<item_0000 unique_id="4116561639" id="0x2df11a09" name="KAS"		probability="100" amount="0"	time="0"	 service="S"/> 	
+	
+		<!-- Statistics about detects -->	
+	<item_0010 unique_id="4116561639" id="0xb67ffa93" name="MAV"		probability="100" amount="200"	time="1"	 service="S"/>
+	<item_0011 unique_id="4116561639" id="0x3fd7948a" name="ODS"		probability="100" amount="500"	time="1"	 service="S"/>
+	
+		<!-- Antiphishing statistics -->	
+	<item_0020 unique_id="4116561639" id="0x47f80d36" name="AP"			probability="100" amount="200"	time="1"	 service="S"/>
+	<item_0021 unique_id="4116561639" id="0x676df55e" name="APCLOUD"	probability="100" amount="200"	time="1"	 service="S"/>
+	<item_0022 unique_id="4116561639" id="0xa707dad4" name="APMAIL"		probability="100" amount="0"	time="0"	 service="S"/> 
+	
+		<!-- Other statistics used by AMR -->	
+	<item_0030 unique_id="4116561639" id="0x90dbe9b1" name="KSNFA"		probability="100" amount="500"	time="1"	 service="S"/>
+	<item_0031 unique_id="4116561639" id="0x45807187" name="RawData"	probability="100" amount="200"	time="1"	 service="S" params="10 20 2"/> 
+	
+		<!-- Statistics about updates -->
+	<item_0040 unique_id="4116561639" id="0x4c2be98f" name="SUPD"		probability="10"  amount="10"	time="24"	 service="S"/>
+	<item_0041 unique_id="4116561639" id="0xa7778f0b" name="SUPDR"		probability="10"  amount="10"	time="24"	 service="S"/>   
+	<item_0042 unique_id="4116561639" id="0xa909627a" name="ZeroUpdateFailureLightStatistics" probability="100"  amount="50000"  time="1"  service="S"/>
+
+		<!-- NOT statistics, filtering records for KSN SERVICES; service="S" parameter is ignored here -->
+		<item_0100 unique_id="4116561639" id="FR"			name="FR"			 probability="100" amount="0"	time="0" service="S"/>
+		<item_0101 unique_id="4116561639" id="S"			name="S"			 probability="100" amount="0"	time="0" service="S"/>
+		<item_0102 unique_id="4116561639" id="V"			name="V"			 probability="100" amount="0"	time="0" service="S"/>
+		<item_0103 unique_id="4116561639" id="U"			name="U"			 probability="100" amount="0"	time="0" service="S"/>
+		<item_0104 unique_id="4116561639" id="kas"		name="kas"		 probability="100" amount="0"	time="0" service="S"/>
+		<item_0105 unique_id="4116561639" id="P2P"		name="P2P"		 probability="100" amount="0"	time="0" service="S"/>
+
+		<!-- New statistics 4199096 -->
+		<item_0120 unique_id="4116561639" id="0xa913d145" name="SC"			probability="100" amount="200"		time="1" service="S"/>
+		<item_0121 unique_id="4116561639" id="0x23ac7640" name="VHS"			probability="100"	  amount="0" 	time="0" service="S"/>
+		<item_0130 unique_id="4116561639" id="0xc344dec2" name="VHODetect"		probability="100" amount="0"  time="0" service="S" osInfo="1"/>
+		<item_0131 unique_id="4116561639" id="0xa241cf3d" name="VHOFalse"		  probability="100" amount="0"  time="0" service="S" osInfo="1"/>
+		<item_0132 unique_id="4116561639" id="0xce5d68f4" name="VHOPreDetect"	probability="100" amount="0"  time="0" service="S" osInfo="1"/>
+		
+	</items>
+
+	<streamItems>
+		<!-- Raw -->
+		<item_0000 unique_id="684473791" id="0x45807187" sizeLimit="100"	overflowPolicy="0" service="S" />
+	</streamItems>
+
+	</root>

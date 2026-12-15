@@ -1,0 +1,57 @@
+st_ValueType_Bool = 'bool'
+st_ValueType_Int16 = 'int16'
+st_ValueType_Uint16 = 'unsigned int16'
+st_ValueType_Int32 = 'int32'
+st_ValueType_Uint32 = 'unsigned int32'
+st_ValueType_Float = 'float'
+st_ValueType_String = 'string'
+
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+col_dev_address = $ip + ':' + $port
+col_tag_address = '%' + $area + $address
+col_tag_address_Bool = '%' + $area + $address + '.' + $bit
+col_tag_address_Bank = '%' + $area + $bank + ':' + $address
+col_tag_address_BankBool = '%' + $area + $bank + ':' + $address + '.' + $bit
+col_tag_type = $type
+col_tag_value = $value
+
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+
+addr_lab_ip = 'IP-адрес'
+addr_descr_ip = 'IP-адрес контроллера'
+addr_lab_port = 'TCP-порт'
+addr_descr_port = 'TCP-порт сетевого сервиса'
+
+tag_lab_datatype = 'Тип данных'
+tag_descr_datatype = 'Тип данных значения тега'
+tag_lab_address = 'Адрес'
+tag_descr_address = 'Адрес тега'
+tag_lab_area = 'Область памяти'
+tag_descr_area = 'Область памяти тега'
+tag_lab_bank = 'Номер банка памяти'
+tag_descr_bank = 'Номер банка памяти тега'
+tag_lab_bit = 'Номер бита'
+tag_descr_bit = 'Номер бита тега'
+tag_lab_strlen = 'Длина строки'
+tag_descr_strlen = 'Длина строкового типа данных тега'
+
+tag_val_datatype_Bool = 'bool'
+tag_val_datatype_Int16 = 'int16'
+tag_val_datatype_Uint16 = 'unsigned int16'
+tag_val_datatype_Int32 = 'int32'
+tag_val_datatype_Uint32 = 'unsigned int32'
+tag_val_datatype_Float = 'float'
+tag_val_datatype_String = 'string'
+
+tag_val_area_A = 'A'
+tag_val_area_CIO = 'CIO'
+tag_val_area_D = 'D'
+tag_val_area_DR = 'DR'
+tag_val_area_E = 'E'
+tag_val_area_H = 'H'
+tag_val_area_IR = 'IR'
+tag_val_area_W = 'W'

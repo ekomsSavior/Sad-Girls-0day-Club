@@ -1,0 +1,5 @@
+addr_lab_mac = 'MAC 地址'
+addr_descr_mac = '控制器 MAC 地址'
+
+col_dev_address = $mac
+

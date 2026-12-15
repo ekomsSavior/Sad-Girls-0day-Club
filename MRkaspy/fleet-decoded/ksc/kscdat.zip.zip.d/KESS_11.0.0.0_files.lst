@@ -1,0 +1,143 @@
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/chinese_simplified-INT-21.23.8.637.0.108.0/deb374d162976daf60b70da1b9c8091c/ess_win_fullbase_4.0.0.637_zh-Hans.zip]
+LCID=2052
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=4
+lang=zh-hans
+platform=2
+product=KESS
+product_name=Kaspersky Embedded Systems Security 4.0.0 (简体中文)
+readme=https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/chinese_simplified-INT-21.23.8.637.0.108.0/19e3efbc81d4a71ade31f0b4dcb1f8e6/Release_notes_kess_zh-Hans.txt
+sha256=bd3024704bd17e2442f9d0c54dbe2b93eecb2b213d15c7fe15616c02e1b2cd09
+timestamp=2025-11-18 10:25:35
+type=1
+uid=deb374d1-6297-6daf-60b7-0da1b9c8091c
+version=4.0.0.637
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/chinese_traditional-INT-21.23.8.637.0.109.0/5152c622443797bd75b15ea2dffc7bb5/ess_win_fullbase_4.0.0.637_zh-Hant.zip]
+LCID=1028
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=4
+lang=zh-hant
+platform=2
+product=KESS
+product_name=Kaspersky Embedded Systems Security 4.0.0 (繁體中文)
+readme=https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/chinese_traditional-INT-21.23.8.637.0.109.0/e160ba011e727188c532718adfcb17f0/Release_notes_kess_zh-Hant.txt
+sha256=9f1a41edbdb841bac8ed9c46a1a58edf7ec3103e397754b9ed2f5e05628dfcb7
+timestamp=2025-11-18 10:25:35
+type=1
+uid=5152c622-4437-97bd-75b1-5ea2dffc7bb5
+version=4.0.0.637
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/english-INT-21.23.8.637.0.103.0/32ebe046677b9c8e8c482f64f2fea380/ess_win_fullbase_4.0.0.637_en.zip]
+LCID=1033
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=4
+lang=en
+platform=2
+product=KESS
+product_name=Kaspersky Embedded Systems Security 4.0.0 (English)
+readme=https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/english-INT-21.23.8.637.0.103.0/a6e8019450ea0941ad46199bef6961bb/Release_notes_kess_en.txt
+sha256=cdd1ee50295454bb5d9d5627176471bbf931ce846d51cde85ecc578383098517
+timestamp=2025-11-18 10:25:35
+type=1
+uid=32ebe046-677b-9c8e-8c48-2f64f2fea380
+version=4.0.0.637
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/french-INT-21.23.8.637.0.105.0/9c5d60a56688b60df27a8f83a0e08370/ess_win_fullbase_4.0.0.637_fr.zip]
+LCID=1036
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=4
+lang=fr
+platform=2
+product=KESS
+product_name=Kaspersky Embedded Systems Security 4.0.0 (Français (France))
+readme=https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/french-INT-21.23.8.637.0.105.0/4e0297a94145eccb5ed467e668a21795/Release_notes_kess_fr.txt
+sha256=69b98edea4a687b8a9fa9629b8423842f4704b0cff2c9fb01e075f12c347d4c6
+timestamp=2025-11-18 10:25:35
+type=1
+uid=9c5d60a5-6688-b60d-f27a-8f83a0e08370
+version=4.0.0.637
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/german-INT-21.23.8.637.0.102.0/593d93a236404bcc44d9b9c64a84b184/ess_win_fullbase_4.0.0.637_de.zip]
+LCID=1031
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=4
+lang=de
+platform=2
+product=KESS
+product_name=Kaspersky Embedded Systems Security 4.0.0 (Deutsch)
+readme=https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/german-INT-21.23.8.637.0.102.0/1392a6b4d11fff23ceb7bbcc95aea56a/Release_notes_kess_de.txt
+sha256=70680c57f340450d7e2ce22ef2f7a8ecbc7f08ba22dc98a2f604b9a8c383e446
+timestamp=2025-11-18 10:25:35
+type=1
+uid=593d93a2-3640-4bcc-44d9-b9c64a84b184
+version=4.0.0.637
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/japanese-INT-21.23.8.637.0.106.0/06969738a0d83bb8c139342ff5cbca18/ess_win_fullbase_4.0.0.637_ja.zip]
+LCID=1041
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=4
+lang=ja
+platform=2
+product=KESS
+product_name=Kaspersky Embedded Systems Security 4.0.0 (日本語)
+readme=https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/japanese-INT-21.23.8.637.0.106.0/43ea2857e8483557b4960f5ede01b582/Release_notes_kess_ja.txt
+sha256=438c8b5346a30928de9a8d6e1d1141534480bbe23481d296137a668b4a91631e
+timestamp=2025-11-18 10:25:35
+type=1
+uid=06969738-a0d8-3bb8-c139-342ff5cbca18
+version=4.0.0.637
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/portuguese-BR-21.23.8.637.0.107.0/e74a6bd9ad8cb4f9ce1dbb04e9d50ef9/ess_win_fullbase_4.0.0.637_pt-BR.zip]
+LCID=1046
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=4
+lang=pt-br
+platform=2
+product=KESS
+product_name=Kaspersky Embedded Systems Security 4.0.0 (Português (Brasil))
+readme=https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/portuguese-BR-21.23.8.637.0.107.0/06056a02c55eb1998abe7f01488680bb/Release_notes_kess_pt-BR.txt
+sha256=5b5b7d2cbc1303b1fc0e63c519ba09739d10a960ec78f95219a5b7e134cf67da
+timestamp=2025-11-18 10:25:35
+type=1
+uid=e74a6bd9-ad8c-b4f9-ce1d-bb04e9d50ef9
+version=4.0.0.637
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/russian-INT-21.23.8.637.0.100.0/84547efd550adcfe02274a55674f092b/ess_win_fullbase_4.0.0.637_ru.zip]
+LCID=1049
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=4
+lang=ru
+platform=2
+product=KESS
+product_name=Kaspersky Embedded Systems Security 4.0.0 (Русский)
+readme=https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/russian-INT-21.23.8.637.0.100.0/49d0567a5a63afe55bea10a53a0cba52/Release_notes_kess_ru.txt
+sha256=a74cb6b8c5a6665dbad85d6a4a4f31c913018eb7d2cb53962e1da57c7684348c
+timestamp=2025-11-18 10:25:35
+type=1
+uid=84547efd-550a-dcfe-0227-4a55674f092b
+version=4.0.0.637
+
+[https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/spanish-MX-21.23.8.637.0.104.0/8db45d6d139e75e469594de77ae80c8e/ess_win_fullbase_4.0.0.637_es-MX.zip]
+LCID=2058
+extract_unsupported=3
+internal_version=11.0.0.0
+kscmode=4
+lang=es-mx
+platform=2
+product=KESS
+product_name=Kaspersky Embedded Systems Security 4.0.0 (Español (Mexico))
+readme=https://products.s.kaspersky-labs.com/workstations/kess2.0/4.0.0.637/spanish-MX-21.23.8.637.0.104.0/6a3b84f06e6884ca7ed0b250f039576a/Release_notes_kess_es-MX.txt
+sha256=31f9ecf527733378613bd374a20788e683fb10cd7969f8ba7b8f1d2a166ec966
+timestamp=2025-11-18 10:25:35
+type=1
+uid=8db45d6d-139e-75e4-6959-4de77ae80c8e
+version=4.0.0.637

@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EULAs>
+	<EULA>
+		<EulaGroupID>200</EulaGroupID>
+		<IntNameS>Apple iCloud EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.apple.com/ca/legal/internet-services/icloud/en/terms.html</URLS>
+		<ID>200</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>202</EulaGroupID>
+		<IntNameS>Inkscape EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://inkscape.org/about/license/</URLS>
+		<ID>201</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>203</EulaGroupID>
+		<IntNameS>TeraCopy Eula</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.codesector.com/terms</URLS>
+		<ID>202</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>204</EulaGroupID>
+		<IntNameS>Registry Repair EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.glarysoft.com/inf/eula/</URLS>
+		<ID>203</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>205</EulaGroupID>
+		<IntNameS>Glary Tracks Eraser EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.glarysoft.com/inf/eula/</URLS>
+		<ID>204</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>206</EulaGroupID>
+		<IntNameS>Glary Duplicate Cleaner EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.glarysoft.com/inf/eula/</URLS>
+		<ID>205</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>207</EulaGroupID>
+		<IntNameS>Glary Disk Cleaner EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.glarysoft.com/inf/eula/</URLS>
+		<ID>206</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>208</EulaGroupID>
+		<IntNameS>Disk SpeedUp EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.glarysoft.com/inf/eula/</URLS>
+		<ID>207</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>209</EulaGroupID>
+		<IntNameS>Glary Undelete EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.glarysoft.com/inf/eula/</URLS>
+		<ID>208</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>210</EulaGroupID>
+		<IntNameS>Absolute Uninstaller EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.glarysoft.com/inf/eula/</URLS>
+		<ID>209</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>211</EulaGroupID>
+		<IntNameS>Quick Startup EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.glarysoft.com/inf/eula/</URLS>
+		<ID>210</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>212</EulaGroupID>
+		<IntNameS>Quick Search EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.glarysoft.com/inf/eula/</URLS>
+		<ID>211</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>213</EulaGroupID>
+		<IntNameS>Glary Disk Explorer EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.glarysoft.com/inf/eula/</URLS>
+		<ID>212</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>214</EulaGroupID>
+		<IntNameS>Software Update EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.glarysoft.com/inf/eula/</URLS>
+		<ID>213</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>215</EulaGroupID>
+		<IntNameS>Glary Utilities EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.glarysoft.com/inf/eula/</URLS>
+		<ID>214</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>216</EulaGroupID>
+		<IntNameS>WhatsApp EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.whatsapp.com/legal/</URLS>
+		<ID>215</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>217</EulaGroupID>
+		<IntNameS>Exodus EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://github.com/intoli/exodus/blob/master/LICENSE.md</URLS>
+		<ID>216</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>218</EulaGroupID>
+		<IntNameS>ZOOM EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://zoom.us/terms</URLS>
+		<ID>217</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>219</EulaGroupID>
+		<IntNameS>Logitech EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.logitech.com/en-us/tos/software-license-agreement.html</URLS>
+		<ID>218</ID>
+		<DataS>				 
+		</DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>220</EulaGroupID>
+		<IntNameS>PDF24 EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.pdf24.org/en/terms-of-use</URLS>
+		<ID>219</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>221</EulaGroupID>
+		<IntNameS>Signal EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://signal.org/legal/</URLS>
+		<ID>220</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>222</EulaGroupID>
+		<IntNameS>PDFsam Visual</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>10</Flag>
+		<URLS>https://pdfsam.org/pdfsam-visual/eula/</URLS>
+		<ID>221</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>223</EulaGroupID>
+		<IntNameS>Cisco EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.cisco.com/c/en/us/about/legal/cloud-and-software/end_user_license_agreement.html</URLS>
+		<ID>222</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>224</EulaGroupID>
+		<IntNameS>Iperius EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.iperiusbackup.com/eula.aspx?lang=en</URLS>
+		<ID>223</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>225</EulaGroupID>
+		<IntNameS>WRIKE EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>2</Flag>
+		<URLS>https://www.wrike.com/security/terms/</URLS>
+		<ID>224</ID>
+		<DataS> </DataS>
+	</EULA>
+</EULAs>

@@ -1,0 +1,300 @@
+[
+  {
+    "segment": "global",
+    "segmentLink": "https://ds.kaspersky.com:443",
+    "notify": false,
+    "serviceBindings": [
+      {
+        "certificates": [
+          {
+            "data": "MIICUjCCAbSgAwIBAgIQFGnEabbVTpBNa4IBTv+SkTAKBggqhkjOPQQDAzA+MQswCQYDVQQGEwJSVTESMBAGA1UEChMJS2FzcGVyc2t5MRswGQYDVQQDExJLU04gR2xvYmFsIFJvb3QgQ0EwHhcNMjAwNjEyMDk1MjM2WhcNMzUwNjEyMTAwMjM1WjA+MQswCQYDVQQGEwJSVTESMBAGA1UEChMJS2FzcGVyc2t5MRswGQYDVQQDExJLU04gR2xvYmFsIFJvb3QgQ0EwgZswEAYHKoZIzj0CAQYFK4EEACMDgYYABACobUHA+DeovYTLxlLi0QckBTV3YFt+qsn+2gc4T7ewoF/Rp5acBePD3FBjumPZAA0KrkwMkKSedxHGi3/MuVHWRgEdItNnQegL7sfWqs26e5MCqZP9jG5+pgTXkit3n6vNDYPDLl6a1DqfchbzLKQkm2Zl2y0tBslFfxkBCGiup5hLn6NRME8wCwYDVR0PBAQDAgGGMA8GA1UdEwEB/wQFMAMBAf8wHQYDVR0OBBYEFEUxxSF7nMy7jf9zbROUM1EhPIvcMBAGCSsGAQQBgjcVAQQDAgEAMAoGCCqGSM49BAMDA4GLADCBhwJCAMIoQUBTAL0Clz6UQZmucONRAEwTPf3DWFq6VPhfgpwsocYFbGGfqUk6E4bbostl3Afx6rsAGHAp8kOl/chUc1PNAkF1QtsIotqqjOyTM78CbLDqzYiSOjcuajBG1SsUqpOd+AUKAzxA6IE/r2Z/Z5Zl5GzDiTC63UVDFoSfsnIxI/rWgA=="
+          },
+          {
+            "data": "MIIDMjCCApOgAwIBAgITEwAAAAJhuO7EBtQWugAAAAAAAjAKBggqhkjOPQQDAzA+MQswCQYDVQQGEwJSVTESMBAGA1UEChMJS2FzcGVyc2t5MRswGQYDVQQDExJLU04gR2xvYmFsIFJvb3QgQ0EwHhcNMjAwNjEyMTEzMjQzWhcNMzUwNjEyMTAwMjM1WjBAMQswCQYDVQQGEwJSVTESMBAGA1UEChMJS2FzcGVyc2t5MR0wGwYDVQQDExRLU04gR2xvYmFsIElzc3VlciBDQTCBmzAQBgcqhkjOPQIBBgUrgQQAIwOBhgAEAYdnhe3PShol1oVucxBAq+a+nwqetkcdOpz+gQcd9P08bM9ImKPyPczxSG/LOJ+6GrgjPU2eqdasWdx2Jl8nvNahAPK5aGCq5J5FzD7lCtV1dV9bfafl5LbiO2mtlir/vEVBlzZ3NfL2ccRXQCkxpzvKq7NZrojr5LJ5qN6xRfZi1y4no4IBKTCCASUwEAYJKwYBBAGCNxUBBAMCAQAwHQYDVR0OBBYEFAtq/V2qEhynG3WVthkF8A6psaURMBkGCSsGAQQBgjcUAgQMHgoAUwB1AGIAQwBBMAsGA1UdDwQEAwIBhjASBgNVHRMBAf8ECDAGAQH/AgEAMB8GA1UdIwQYMBaAFEUxxSF7nMy7jf9zbROUM1EhPIvcMEQGA1UdHwQ9MDswOaA3oDWGM2h0dHA6Ly9jcmwua2FzcGVyc2t5LmNvbS9jZHAvS1NOR2xvYmFsUm9vdENBRUNDLmNybDBPBggrBgEFBQcBAQRDMEEwPwYIKwYBBQUHMAKGM2h0dHA6Ly9jcmwua2FzcGVyc2t5LmNvbS9haWEvS1NOR2xvYmFsUm9vdENBRUNDLmNydDAKBggqhkjOPQQDAwOBjAAwgYgCQgGM6LNe+tU3nTwMHWmFOfpEdrhIT4f4l6dx2AdvYoZqpP3OTAnhVkGgoATP0tINxmnv94Q90f7mIjAcA65ID7XF6AJCALn1QDmd+nJJ04F9GJ8hGs87M51/Pbr312+TJjTcHztzSn7Z66CfHfvbqD0eZsKRhyARd7DpkhRJvlUmqvE3zR7b"
+          }
+        ],
+        "ksnPublicKey": {
+          "data": "BgIAAACkAABSU0ExAAgAAAEAAQC/ikA2fi8DYzCZ2UFO9KWZI7diIYLmAPfCpg4FUedlPasxdJ+5DJvM/oB+C29OjoLYVXodxkPJL00MOnNfYXa4zWmajyA8MU9JeByNRPfppiouZX7E4tnqE0DJdHROaWWbVWHRgulUZ44wKLsa/Yd3NcaKPbWxFVtyWnX+hSpsrcq9IYoAr5hbirVed1ZEvyz2dqsdctQy8CzVW4ScEdzaol0bqDzbvg+GlESiypsfGzMGtYlUJO/OMFTkTj+2I07kShekH0sxTbL0/sTmtmfTeZiUkhLg35LHt5F7V6K2ltrivdp7TJczw229KYFQ2dky1jGg3besGv6IL8rsq7+7",
+          "keyId": 37,
+          "validTo": "2027-11-17T10:50:18+00:00",
+          "validFrom": "2026-05-18T10:50:18+00:00"
+        }
+      }
+    ],
+    "networkConfig": {
+      "dns": {
+        "maxResolveTtl": 86400,
+        "minResolveTtl": 60
+      },
+      "services": [
+        {
+          "routes": [
+            {
+              "port": 443,
+              "address": "ksn-stat-geo.kaspersky-labs.com",
+              "protocol": "ksn"
+            },
+            {
+              "port": 443,
+              "address": "dc1-st.ksn.kaspersky-labs.com",
+              "protocol": "http"
+            }
+          ],
+          "useKsn1": 0.0,
+          "serviceId": "S",
+          "categories": [
+            3
+          ],
+          "maxPacketSize": 4096,
+          "responseTimeout": 10000,
+          "connectingTimeout": 10000,
+          "packetProcessingTimeout": 20000
+        },
+        {
+          "routes": [
+            {
+              "port": 443,
+              "address": "ksn-file-geo.kaspersky-labs.com",
+              "protocol": "ksn"
+            },
+            {
+              "port": 443,
+              "address": "dc1-file.ksn.kaspersky-labs.com",
+              "protocol": "http"
+            }
+          ],
+          "useKsn1": 0.0,
+          "serviceId": "FR",
+          "categories": [
+            1
+          ],
+          "maxPacketSize": 30720,
+          "responseTimeout": 10000,
+          "connectingTimeout": 10000,
+          "packetProcessingTimeout": 20000
+        },
+        {
+          "routes": [
+            {
+              "port": 443,
+              "address": "ksn-pp.kaspersky-labs.com",
+              "protocol": "ksn"
+            },
+            {
+              "port": 443,
+              "address": "dc1-pp.ksn.kaspersky-labs.com",
+              "protocol": "http"
+            }
+          ],
+          "useKsn1": 0.0,
+          "serviceId": "P2P",
+          "categories": [
+            1,
+            3
+          ],
+          "maxPacketSize": 4096,
+          "responseTimeout": 10000,
+          "connectingTimeout": 10000,
+          "packetProcessingTimeout": 20000
+        },
+        {
+          "routes": [
+            {
+              "port": 443,
+              "address": "ksn-verdict-geo.kaspersky-labs.com",
+              "protocol": "ksn"
+            },
+            {
+              "port": 443,
+              "address": "dc1.ksn.kaspersky-labs.com",
+              "protocol": "http"
+            }
+          ],
+          "useKsn1": 0.0,
+          "serviceId": "V",
+          "categories": [
+            1
+          ],
+          "maxPacketSize": 4096,
+          "responseTimeout": 10000,
+          "connectingTimeout": 10000,
+          "packetProcessingTimeout": 20000
+        },
+        {
+          "routes": [
+            {
+              "port": 443,
+              "address": "ksn-url-geo.kaspersky-labs.com",
+              "protocol": "ksn"
+            },
+            {
+              "port": 443,
+              "address": "dc1.ksn.kaspersky-labs.com",
+              "protocol": "http"
+            }
+          ],
+          "useKsn1": 0.0,
+          "serviceId": "U",
+          "categories": [
+            2
+          ],
+          "maxPacketSize": 4096,
+          "responseTimeout": 10000,
+          "connectingTimeout": 10000,
+          "packetProcessingTimeout": 20000
+        }
+      ],
+      "connectionPool": {
+        "maximumConnections": 10,
+        "connectionIdleTimeout": 20
+      }
+    },
+    "statistics": {
+      "items": [
+        {
+          "id": "0x16445daf",
+          "name": "KSNQ_2",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0,
+          "usersPercent": 0.033
+        },
+        {
+          "id": "0xcaa50378",
+          "name": "KSS2",
+          "time": 1,
+          "amount": 5,
+          "params": "",
+          "probability": 100.0
+        },
+        {
+          "id": "0x139ed45f",
+          "name": "LIN",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0,
+          "additionalInfo": [
+            "0xbd8f6221"
+          ]
+        },
+        {
+          "id": "0x3fd7948a",
+          "name": "ODS",
+          "time": 1,
+          "amount": 500,
+          "probability": 100.0,
+          "additionalInfo": [
+            "0xbd8f6221"
+          ]
+        },
+        {
+          "id": "0x90dbe9b1",
+          "name": "KSNFA",
+          "time": 1,
+          "amount": 500,
+          "probability": 100.0,
+          "additionalInfo": [
+            "0xbd8f6221"
+          ]
+        },
+        {
+          "id": "0x45807187",
+          "name": "RawData",
+          "time": 1,
+          "amount": 200,
+          "params": "10 20 2",
+          "probability": 100.0
+        },
+        {
+          "id": "0x23ac7640",
+          "name": "VHS",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "0xc344dec2",
+          "name": "VHODetect",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0,
+          "additionalInfo": [
+            "0xbd8f6221"
+          ]
+        },
+        {
+          "id": "0xa241cf3d",
+          "name": "VHOFalse",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0,
+          "additionalInfo": [
+            "0xbd8f6221"
+          ]
+        },
+        {
+          "id": "0xce5d68f4",
+          "name": "VHOPreDetect",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0,
+          "additionalInfo": [
+            "0xbd8f6221"
+          ]
+        },
+        {
+          "id": "S",
+          "name": "S",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "V",
+          "name": "V",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "U",
+          "name": "U",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "P2P",
+          "name": "P2P",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        },
+        {
+          "id": "FR",
+          "name": "FR",
+          "time": 0,
+          "amount": 0,
+          "probability": 100.0
+        }
+      ],
+      "streamItems": [
+        {
+          "id": "0x16445daf",
+          "sizeLimit": 100,
+          "overflowPolicy": 0
+        },
+        {
+          "id": "0x45807187",
+          "sizeLimit": 100,
+          "overflowPolicy": 0
+        },
+        {
+          "id": "0x139ed45f",
+          "sizeLimit": 10,
+          "overflowPolicy": 0
+        }
+      ]
+    }
+  }
+]

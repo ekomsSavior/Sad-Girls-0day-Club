@@ -1,0 +1,23 @@
+# Rules for Beckhoff ADS/AMS over UDP, stack type 29
+
+device_type_detects:
+    - device_type_detect:
+        id: BeckhoffUdp_AttemptToCreateRoute_SenderIsEngineering
+        device_type: 22
+        system_command: BeckhoffUdpSysCommand_AttemptToCreateRoute
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: BeckhoffUdp_AttemptToCreateRouteSucess_ReceiverIsEngineering
+        device_type: 22
+        system_command: BeckhoffUdpSysCommand_AttemptToCreateRouteSucess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: BeckhoffUdp_AttemptToCreateRouteFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: BeckhoffUdpSysCommand_AttemptToCreateRouteFailed
+        target: receiver
+        confidence: 100

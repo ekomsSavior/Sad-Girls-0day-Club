@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ksde>
+	<wifi_protection_config>
+    <!-- 4294967295 = 2 ^ 32 == 100% -->
+		<EnableThresholdValue value="4294967295"/>
+	</wifi_protection_config>
+
+  <anonymous_license_config>
+    <IsAvailable value="1"/>
+  </anonymous_license_config>
+</ksde>

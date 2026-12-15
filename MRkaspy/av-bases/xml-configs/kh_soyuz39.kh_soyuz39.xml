@@ -1,0 +1,33 @@
+<root unique_id="28781853">
+
+	<items>
+
+		  <!-- Misc statistics, listed in alphabetical order -->	
+		<item_0001 unique_id="4116561639" id="0x5a54c8d6" name="SBHLTH"   probability="100"  amount="0"    time="0"   service="S"/>
+		<item_0002 unique_id="4116561639" id="0x45807187" name="RawData"  probability="100"  amount="100000"  time="1"   service="S"  params="10 20 2"  osInfo="1"/>
+		<item_0003 unique_id="4116561639" id="0x1413ab69" name="AGR"      probability="100"  amount="7"    time="24"  service="S"/>
+ 
+		  <!-- NOT statistics, record for enabling or disabling SHA256 mode  -->
+		<item_0150 unique_id="4116561639" id="SHA256-MODE-CONTROL"  name="SHA256-MODE-CONTROL"  probability="0"  amount="0"  time="0"  service="F"  params="0"  usersPercent="100000"/>
+
+		  <!-- NOT statistics, records for KSN SERVICES, parameter service is ignored here --> 
+		<item_0200 unique_id="4116561639" id="S"    name="S"    probability="100"  amount="0"  time="0"  service="S"/>
+		<item_0201 unique_id="4116561639" id="F"    name="F"    probability="100"  amount="0"  time="0"  service="S"/> 
+		<item_0202 unique_id="4116561639" id="MDR"  name="MDR"  probability="100"  amount="0"  time="0"  service="S"/>
+		<item_0203 unique_id="4116561639" id="P2P"  name="P2P"  probability="100"  amount="0"  time="0"  service="S"/>
+
+	</items>
+	
+	<streamItems>
+
+	    <!-- Persistent statistics, listed in alphabetical order -->
+		  <!-- SBHLTH -->
+		<item_0000 unique_id="684473791" id="0x5a54c8d6"  sizeLimit="100"   overflowPolicy="0"  service="S"/>
+		  <!-- Raw -->
+		<item_0001 unique_id="684473791" id="0x45807187"  sizeLimit="30000"  overflowPolicy="0"  service="S"/>
+		  <!-- AGR -->
+		<item_0002 unique_id="684473791" id="0x1413ab69"  sizeLimit="128"   overflowPolicy="0"  service="S"/>
+
+	</streamItems>
+	
+</root>

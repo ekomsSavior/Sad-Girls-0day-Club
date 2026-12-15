@@ -1,0 +1,7 @@
+<root>
+    <component name="network_services.Ip4HostEnumerator" service_key="0xc7ceae07" host="0x00000001" flags="0x0a000008" clsid="0xc7ceae06" module="hostenum" module_category="NHDP">
+        <interface iid="0x52bc8b9a" name="network_services.IIp4HostEnumerator" />
+        <interface iid="0x3fa10bd0" name="network_services.IIp4PassiveDetectionEventsSubscription" />
+		<interface iid="0x8A291E40" name="network_services.IHostEnumeratorVersionInfoProvider" />
+    </component>
+</root>

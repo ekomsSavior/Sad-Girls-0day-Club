@@ -1,0 +1,27 @@
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/multilanguage-11.3.0.7441/3635333239397c44454c7c4e554c4c/kesl-11.3.0.7441.zip]
+LCID=1031,2052,1033,1036,1041,1049
+extract_unsupported=3
+internal_version=11.3.0.0
+kscmode=4
+lang=de,zh-hans,en,fr,ja,ru
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 11.3.0 for Linux
+product_name_1031=Kaspersky Endpoint Security 11.3.0 für Linux (Deutsch)
+product_name_1033=Kaspersky Endpoint Security 11.3.0 for Linux (English)
+product_name_1036=Kaspersky Endpoint Security 11.3.0 for Linux (Français (France))
+product_name_1041=Kaspersky Endpoint Security 11.3.0 for Linux (日本語)
+product_name_1049=Kaspersky Endpoint Security 11.3.0 для Linux (Русский)
+product_name_2052=Kaspersky Endpoint Security 11.3.0 for Linux (简体中文)
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/english-20221115_174432/3635333331347c44454c7c4e554c4c/release_notes_KESL_11.3.0_en.txt
+readme_1031=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/german-20221115_174432/3635333330387c44454c7c4e554c4c/release_notes_KESL_11.3.0_de.txt
+readme_1033=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/english-20221115_174432/3635333331347c44454c7c4e554c4c/release_notes_KESL_11.3.0_en.txt
+readme_1036=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/french-20221115_174432/3635333331377c44454c7c4e554c4c/release_notes_KESL_11.3.0_fr.txt
+readme_1041=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/japanese-20221115_174432/3635333332307c44454c7c4e554c4c/release_notes_KESL_11.3.0_ja.txt
+readme_1049=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/russian-20221115_174432/3635333332337c44454c7c4e554c4c/release_notes_KESL_11.3.0_ru.txt
+readme_2052=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/chinese_simplified-20221115_174432/3635333331317c44454c7c4e554c4c/release_notes_KESL_11.3.0_zh-Hans.txt
+sha256=6c32d9fce11c78d97e3d615cbba69f9eeed375f08d5a13325c6ecebab7da373f
+timestamp=2022-12-20 16:50:23
+type=1
+uid=7192a467-03b4-4121-9b01-c0a9e6dd2de0
+version=11.3.0.7441

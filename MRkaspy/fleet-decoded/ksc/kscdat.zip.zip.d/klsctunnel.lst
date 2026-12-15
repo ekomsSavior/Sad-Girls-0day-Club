@@ -1,0 +1,17 @@
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.0.0.254/english-INT-1600463-en/0ddd104027cb426196d4b580b95d3319/klever_utils.zip]
+LCID=0
+lang=
+not_managed=1
+type=8
+kscmode=7
+platform=-1
+extract_unsupported=2
+product=1093
+internal_version=1.0.0.0
+product_name=klever_utils.zip
+readme=https://support.kaspersky.com/help
+sha256=CCE45FB1A1ACE0C528454BE4ECAF9B8D836B4EC3937793217B025C1C4720C6A5
+uid=77c7767b-8327-46fa-b7e0-e81111f6e6ee
+bundle_id=c1734d5b-d4a9-424e-889c-ff549491ca9e
+timestamp=2025-12-10 01:30:00
+version=16.0.0.254

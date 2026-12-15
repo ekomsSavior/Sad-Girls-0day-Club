@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Products>
+	<Product>
+		<VendorID>6</VendorID>
+		<Flag>2</Flag>
+		<ID>1142</ID>
+		<NameS>Microsoft .NET Framework</NameS>
+	</Product>
+	<Product>
+		<VendorID>7</VendorID>
+		<Flag>66</Flag>
+		<ID>1106</ID>
+		<NameS>Wireshark</NameS>
+	</Product>
+	<Product>
+		<VendorID>9</VendorID>
+		<Flag>106</Flag>
+		<ID>1111</ID>
+		<NameS>Mozilla Firefox</NameS>
+	</Product>
+	<Product>
+		<VendorID>9</VendorID>
+		<Flag>98</Flag>
+		<ID>1138</ID>
+		<NameS>Mozilla Thunderbird</NameS>
+	</Product>
+	<Product>
+		<VendorID>9</VendorID>
+		<Flag>96</Flag>
+		<ID>1286</ID>
+		<NameS>Mozilla SeaMonkey</NameS>
+	</Product>
+	<Product>
+		<VendorID>12</VendorID>
+		<Flag>98</Flag>
+		<ID>1444</ID>
+		<NameS>Sun Java JRE 1.6.x</NameS>
+	</Product>
+	<Product>
+		<VendorID>19</VendorID>
+		<Flag>2</Flag>
+		<ID>1493</ID>
+		<NameS>Apple Bonjour for Windows</NameS>
+	</Product>
+	<Product>
+		<VendorID>19</VendorID>
+		<Flag>2</Flag>
+		<ID>1126</ID>
+		<NameS>Apple iTunes</NameS>
+	</Product>
+	<Product>
+		<VendorID>20</VendorID>
+		<Flag>2</Flag>
+		<ID>1623</ID>
+		<NameS>Apache Tomcat</NameS>
+	</Product>
+	<Product>
+		<VendorID>23</VendorID>
+		<Flag>2</Flag>
+		<ID>1217</ID>
+		<NameS>OpenOffice.org</NameS>
+	</Product>
+	<Product>
+		<VendorID>26</VendorID>
+		<Flag>2</Flag>
+		<ID>1136</ID>
+		<NameS>WinRAR</NameS>
+	</Product>
+	<Product>
+		<VendorID>30</VendorID>
+		<Flag>10</Flag>
+		<ID>1164</ID>
+		<NameS>Google Earth</NameS>
+	</Product>
+	<Product>
+		<VendorID>30</VendorID>
+		<Flag>2</Flag>
+		<ID>1237</ID>
+		<NameS>Google Picasa</NameS>
+	</Product>
+	<Product>
+		<VendorID>30</VendorID>
+		<Flag>72</Flag>
+		<ID>1522</ID>
+		<NameS>Google Chrome</NameS>
+	</Product>
+	<Product>
+		<VendorID>32</VendorID>
+		<Flag>2</Flag>
+		<ID>1158</ID>
+		<NameS>Skype for Windows</NameS>
+	</Product>
+	<Product>
+		<VendorID>38</VendorID>
+		<Flag>2</Flag>
+		<ID>1168</ID>
+		<NameS>WinSCP</NameS>
+	</Product>
+	<Product>
+		<VendorID>59</VendorID>
+		<Flag>2</Flag>
+		<ID>1207</ID>
+		<NameS>7-Zip</NameS>
+	</Product>
+	<Product>
+		<VendorID>66</VendorID>
+		<Flag>2</Flag>
+		<ID>1220</ID>
+		<NameS>Trillian Basic</NameS>
+	</Product>
+	<Product>
+		<VendorID>89</VendorID>
+		<Flag>2</Flag>
+		<ID>1256</ID>
+		<NameS>KeePass Password Safe</NameS>
+	</Product>
+	<Product>
+		<VendorID>97</VendorID>
+		<Flag>2</Flag>
+		<ID>1600</ID>
+		<NameS>Oracle VirtualBox</NameS>
+	</Product>
+	<Product>
+		<VendorID>97</VendorID>
+		<Flag>2</Flag>
+		<ID>1691</ID>
+		<NameS>Oracle Java JDK 1.7.x</NameS>
+	</Product>
+	<Product>
+		<VendorID>113</VendorID>
+		<Flag>66</Flag>
+		<ID>1313</ID>
+		<NameS>VLC media player</NameS>
+	</Product>
+	<Product>
+		<VendorID>114</VendorID>
+		<Flag>2</Flag>
+		<ID>1316</ID>
+		<NameS>PuTTY</NameS>
+	</Product>
+	<Product>
+		<VendorID>121</VendorID>
+		<Flag>2</Flag>
+		<ID>1335</ID>
+		<NameS>TortoiseSVN</NameS>
+	</Product>
+	<Product>
+		<VendorID>136</VendorID>
+		<Flag>2</Flag>
+		<ID>1366</ID>
+		<NameS>Pidgin</NameS>
+	</Product>
+	<Product>
+		<VendorID>139</VendorID>
+		<Flag>66</Flag>
+		<ID>1372</ID>
+		<NameS>TeamViewer</NameS>
+	</Product>
+	<Product>
+		<VendorID>144</VendorID>
+		<Flag>2</Flag>
+		<ID>1377</ID>
+		<NameS>Notepad++</NameS>
+	</Product>
+	<Product>
+		<VendorID>161</VendorID>
+		<Flag>2</Flag>
+		<ID>1405</ID>
+		<NameS>Foxit Reader</NameS>
+	</Product>
+	<Product>
+		<VendorID>211</VendorID>
+		<Flag>262154</Flag>
+		<ID>1483</ID>
+		<NameS>PostgreSQL</NameS>
+	</Product>
+	<Product>
+		<VendorID>244</VendorID>
+		<Flag>2</Flag>
+		<ID>1533</ID>
+		<NameS>UltraISO</NameS>
+	</Product>
+	<Product>
+		<VendorID>311</VendorID>
+		<Flag>2</Flag>
+		<ID>1671</ID>
+		<NameS>LibreOffice</NameS>
+	</Product>
+	<Product>
+		<VendorID>319</VendorID>
+		<Flag>34</Flag>
+		<ID>1683</ID>
+		<NameS>Klassniy Produkt</NameS>
+	</Product>
+</Products>

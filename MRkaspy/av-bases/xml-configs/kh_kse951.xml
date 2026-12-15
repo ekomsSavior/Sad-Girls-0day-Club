@@ -1,0 +1,39 @@
+<root unique_id="28781853">
+
+  <items>
+  
+		<!-- Misc statistics, listed in alphabetical order -->
+	<item_0000 unique_id="4116561639" id="0x2df11a09" name="KAS"		probability="100" amount="0"	time="0"	checkKsn="1" service="S"/> 	
+  
+		<!-- Statistics about detects -->	
+	<item_0010 unique_id="4116561639" id="0xb67ffa93" name="MAV"		probability="100" amount="200"	time="1"	checkKsn="1" service="Z"/>
+	<item_0011 unique_id="4116561639" id="0x3fd7948a" name="ODS"		probability="100" amount="500"	time="1"	checkKsn="1" service="Z"/>
+	
+		<!-- Antiphishing statistics -->	
+	<item_0020 unique_id="4116561639" id="0x47f80d36" name="AP"			probability="100" amount="200"	time="1"	checkKsn="1" service="S"/>
+	<item_0021 unique_id="4116561639" id="0x676df55e" name="APCLOUD"	probability="100" amount="200"	time="1"	checkKsn="1" service="S"/>
+	<item_0022 unique_id="4116561639" id="0xa707dad4" name="APMAIL"		probability="100" amount="0"	time="0"	checkKsn="1" service="S"/> 
+	
+		<!-- Other statistics used by AMR -->	
+	<item_0030 unique_id="4116561639" id="0x90dbe9b1" name="KSNFA"		probability="100" amount="500"	time="1"	checkKsn="1" service="Z"/>
+	<item_0031 unique_id="4116561639" id="0x45807187" name="RawData"	probability="100" amount="200"	time="1"	checkKsn="1" service="S" params="10 20 2"/> 
+	
+		<!-- Statistics about updates -->
+	<item_0040 unique_id="4116561639" id="0x4c2be98f" name="SUPD"		probability="10"  amount="10"	time="24"	checkKsn="1" service="S"/>
+	<item_0041 unique_id="4116561639" id="0xa7778f0b" name="SUPDR"		probability="10"  amount="10"	time="24"	checkKsn="1" service="S"/>   
+	<item_0042 unique_id="4116561639" id="0xa909627a" name="ZeroUpdateFailureLightStatistics" probability="100"  amount="50000"  time="1" checkKsn="1" service="S"/>	
+	
+		<!-- NOT statistics, filtering records for URL Reputation service -->	
+	<item_0100 unique_id="4116561639" id="Uds4UrlSend" name=""			probability="100" amount="0"	time="0"	checkKsn="0" service="U"/>
+	
+		<!-- NOT statistics, filtering records for Fnew (FR) service -->
+	<item_0110 unique_id="4116561639" id="FileRepReq"  name=""			probability="100" amount="0"	time="0"	checkKsn="0" service="FR"/>
+	
+  </items>
+
+  <streamItems>
+    <!-- Raw -->
+		<item_0000 unique_id="684473791" id="0x45807187" sizeLimit="100"	overflowPolicy="0" service="S" checkKsn="1"/>
+  </streamItems>
+
+  </root>

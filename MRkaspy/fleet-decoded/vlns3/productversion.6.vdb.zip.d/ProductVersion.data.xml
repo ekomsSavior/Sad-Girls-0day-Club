@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProductVersions>
+	<ProductVersion>
+		<Probability>0</Probability>
+		<MajorVersionS>9</MajorVersionS>
+		<PlatformS>x64</PlatformS>
+		<BrowserType>0</BrowserType>
+		<LangCnvNameID>NULL</LangCnvNameID>
+		<ID>33053</ID>
+		<OsMask>33</OsMask>
+		<BundleTime>0</BundleTime>
+		<Flag>258</Flag>
+		<UrlS>http://www.7-zip.org/download.html</UrlS>
+		<InstallLocationS>NULL</InstallLocationS>
+		<NextPrVerID>70423</NextPrVerID>
+		<DisplayProductS>7-Zip 9.x x64 MSI installer</DisplayProductS>
+		<Class>0</Class>
+		<ProductID>61214</ProductID>
+	</ProductVersion>
+	<ProductVersion>
+		<Probability>0</Probability>
+		<MajorVersionS>18</MajorVersionS>
+		<PlatformS>NULL</PlatformS>
+		<BrowserType>0</BrowserType>
+		<LangCnvNameID>NULL</LangCnvNameID>
+		<ID>33056</ID>
+		<OsMask>49</OsMask>
+		<BundleTime>0</BundleTime>
+		<Flag>362</Flag>
+		<UrlS>http://www.google.com/chrome/browser/desktop/</UrlS>
+		<InstallLocationS>NULL</InstallLocationS>
+		<NextPrVerID>50066</NextPrVerID>
+		<DisplayProductS>Google Chrome 18.x x32</DisplayProductS>
+		<Class>0</Class>
+		<ProductID>1522</ProductID>
+	</ProductVersion>
+	<ProductVersion>
+		<Probability>0</Probability>
+		<MajorVersionS>1</MajorVersionS>
+		<PlatformS>NULL</PlatformS>
+		<BrowserType>0</BrowserType>
+		<LangCnvNameID>20</LangCnvNameID>
+		<ID>33285</ID>
+		<OsMask>0</OsMask>
+		<BundleTime>0</BundleTime>
+		<Flag>354</Flag>
+		<UrlS>https://www.mozilla.org/en-US/thunderbird/all/</UrlS>
+		<InstallLocationS>NULL</InstallLocationS>
+		<NextPrVerID>18557</NextPrVerID>
+		<DisplayProductS>Mozilla Thunderbird 1.0.x</DisplayProductS>
+		<Class>0</Class>
+		<ProductID>1138</ProductID>
+	</ProductVersion>
+</ProductVersions>

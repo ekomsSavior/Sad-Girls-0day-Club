@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadLinks>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>3690</PatchID>
+		<SigVendorID>15127</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>2GISShell-3.16.3.0.msi</DownloadNameS>
+		<FileNameS>2GISShell-3.16.3.0.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>2GIS 3.x</DescrS>
+		<ID>16044</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+</DownloadLinks>

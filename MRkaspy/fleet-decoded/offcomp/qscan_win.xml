@@ -1,0 +1,1042 @@
+
+<!-- QSCAN for Windows config data -->
+
+<root version="1.0.1.0">
+
+  <qscan_startup_registry>
+  
+    <entry key="*\Software\Microsoft\Windows*\CurrentVersion\Run*" value="*" 
+           tag="8a33297d" 
+           flags="REG_WITH_SUBKEYS,DEL_VALUE" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Winlogon" value="Shell" 
+           tag="39fd5756" 
+           flags="" 
+           area="Logon" 
+           defaultValue="explorer.exe" />
+
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Winlogon" value="ShellInfrastructure" 
+           tag="7b67f44c" 
+           flags="" 
+           area="Logon" 
+           defaultValue="sihost.exe" />
+
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Winlogon" value="UserInit" 
+           tag="cb47b34f" 
+           flags="CUT_DATA" 
+           area="Logon" 
+           defaultValue="%systemdir%\userinit.exe," />
+
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Winlogon" value="Taskman" 
+           tag="44bb37ea" 
+           flags="CUT_DATA" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Winlogon" value="System" 
+           tag="4fe403d6" 
+           flags="CUT_DATA" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Winlogon" value="GinaDLL" 
+           tag="3a853586" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Winlogon" value="UIHost" 
+           tag="fa0c1e92" 
+           flags="CUT_DATA" 
+           area="Logon" />
+           
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Winlogon" value="AppSetup" 
+           tag="073728c5" 
+           flags="DEL_VALUE" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Winlogon" value="VmApplet" 
+           tag="e2e3fb0f" 
+           flags="DEL_VALUE" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Winlogon" value="ServiceControllerStart" 
+           tag="528fb6c7" 
+           flags="DEL_VALUE" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Winlogon" value="SaveDumpStart" 
+           tag="b3d1ce82" 
+           flags="DEL_VALUE" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Winlogon" value="LsaStart" 
+           tag="e23a9515" 
+           flags="DEL_VALUE" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Winlogon\GPExtensions\*" value="DllName" 
+           tag="106f9311" 
+           flags="DEL_KEY,NO_PROCESS" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Winlogon\Notify\*" value="DllName" 
+           tag="bc1fb914" 
+           flags="DEL_KEY,NO_PROCESS" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Windows" value="Load" 
+           tag="8adb3fd2" 
+           flags="DEL_VALUE" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Windows" value="Run" 
+           tag="08ccb07f" 
+           flags="DEL_VALUE" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Winlogon\AlternateShells\AvailableShells" value="*" 
+           tag="70dfee89" 
+           flags="DEL_VALUE" 
+           area="Logon" />
+
+    <entry key="HKLM\Software\Microsoft\Windows NT\CurrentVersion\AEDebug" value="Debugger" 
+           tag="0ed29d13" 
+           flags="DEL_VALUE" 
+           area="Debuggers" />
+
+    <entry key="HKLM\Software\Microsoft\Windows NT\CurrentVersion\Windows" value="AppInit_DLLs" 
+           tag="a78cbff6" 
+           flags="CUT_DATA,NO_PROCESS" 
+           area="Logon" />
+
+    <entry key="HKLM\Software\Microsoft\Windows NT\CurrentVersion\WOW\BOOT" value="*" 
+           tag="09364529" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Logon" />
+
+    <entry key="HKLM\Software\Microsoft\Windows NT\CurrentVersion\Drivers" value="*" 
+           tag="38fe0383" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Logon" />
+
+    <entry key="HKLM\Software\Microsoft\Windows NT\CurrentVersion\Drivers32" value="*" 
+           tag="d2492268" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Logon" />
+
+    <entry key="HKLM\Software\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\*" value="VerifierDlls" 
+           tag="b2365bfc" 
+           flags="CUT_DATA,NO_PROCESS" 
+           area="Debuggers" />
+
+    <entry key="HKLM\Software\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\*" value="Debugger" 
+           tag="4853159a" 
+           flags="DEL_VALUE" 
+           area="Debuggers" />
+
+    <entry key="HKLM\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\InstalledSDB\*" value="DatabasePath" 
+           tag="543a8049" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Logon" />
+
+    <entry key="HKLM\Software\Microsoft\Windows NT\CurrentVersion\AeDebugProtected" value="ProtectedDebugger" 
+           tag="f095b0fb" 
+           flags="DEL_VALUE" 
+           area="Debuggers" />
+
+    <entry key="HKLM\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\TelemetryController\*" value="Command" 
+           tag="4262b6a6" 
+           flags="DEL_KEY" 
+           area="Logon" />
+
+    <entry key="HKLM\Software\Microsoft\Windows NT\CurrentVersion\Accessibility\Utility Manager\*" value="Application path" 
+           tag="a84a609b" 
+           flags="DEL_VALUE,NOT_AUTORUN" 
+           area="Applications" />
+
+    <entry key="HKLM\Software\Microsoft\Windows NT\CurrentVersion\SilentProcessExit\*" value="MonitorProcess" 
+           tag="f6a9e1f3" 
+           flags="DEL_VALUE,NOT_AUTORUN" 
+           area="Logon" />
+
+    <entry key="HKLM\Software\Microsoft\Windows NT\CurrentVersion\Font Drivers" value="*" 
+           tag="95bd9561" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Logon" />
+
+    <entry key="HKLM\Software\Microsoft\Windows NT\CurrentVersion\Windows" value="IconServiceLib" 
+           tag="dce94f42" 
+           flags="NO_PROCESS" 
+           area="Logon" 
+           defaultValue="IconCodecService.dll" />
+
+    <entry key="*\Software\Microsoft\Windows NT\CurrentVersion\Terminal Server\Install\Software\Microsoft\Windows\CurrentVersion\Run*" value="*" 
+           tag="3635075a" 
+           flags="REG_WITH_SUBKEYS,DEL_VALUE" 
+           area="Network" />
+
+    <entry key="HKLM\System\ControlSet???\Services\*\Parameters" value="ServiceDll" 
+           tag="dbfa66ba" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Services" />
+
+    <entry key="HKLM\System\ControlSet???\Services\*" value="ImagePath" 
+           tag="b8f8d983" 
+           flags="DEL_KEY,REG_FILTERS_EXIST,REG_CHECK_AS_SRV_DRV" 
+           area="Services" />
+
+    <entry key="HKLM\System\ControlSet???\Services\*" value="FailureCommand" 
+           tag="d18c58c9" 
+           flags="DEL_VALUE" 
+           area="Services" />
+
+    <entry key="HKLM\System\ControlSet???\Services\VXD\*" value="StaticVxD" 
+           tag="fc2afeab" 
+           flags="DEL_KEY,NO_PROCESS" 
+           area="Drivers" />
+
+    <entry key="HKLM\System\ControlSet???\Services\SharedAccess\Parameters\FirewallPolicy\*\AuthorizedApplications\List" value="*" 
+           tag="38b40db9" 
+           flags="ENUM_VALUES,DEL_VALUE,NOT_AUTORUN" 
+           area="Network" />
+
+    <entry key="HKLM\System\ControlSet???\Services\remoteaccess\routermanagers\ip*" value="DLLPath" 
+           tag="3d11c8a9" 
+           flags="DEFAULT_DONTEXPAND,NO_PROCESS" 
+           area="Network" 
+           defaultValue="%SystemRoot%\System32\iprtrmgr.dll" />
+
+    <entry key="HKLM\System\ControlSet???\Services\remoteaccess\Accounting\Providers" value="*" 
+           tag="d8ac2468" 
+           flags="REG_WITH_SUBKEYS,DEL_VALUE,NO_PROCESS" 
+           area="Network" />
+
+    <entry key="HKLM\System\ControlSet???\Services\remoteaccess\Authentication\Providers" value="*" 
+           tag="c286e8ec" 
+           flags="REG_WITH_SUBKEYS,DEL_VALUE,NO_PROCESS" 
+           area="Network" />
+
+    <entry key="HKLM\System\ControlSet???\Services\remoteaccess\DemandDialManager" value="DllPath" 
+           tag="05eae124" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Network" />
+
+    <entry key="HKLM\System\ControlSet???\Services\W32Time\TimeProviders\*" value="DllName" 
+           tag="f348f8ca" 
+           flags="DEL_KEY,NO_PROCESS" 
+           area="Logon" />
+
+    <entry key="HKLM\System\ControlSet???\Services\WinSock2\Parameters" value="AutodialDLL" 
+           tag="fe76f9a9" 
+           flags="NOT_AUTORUN,NO_PROCESS" 
+           area="Network" 
+           defaultValue="%SystemRoot%\System32\rasadhlp.dll" />
+
+    <entry key="HKLM\System\ControlSet???\Services\Dnscache\Parameters" value="extension" 
+           tag="7e9b4c50" 
+           flags="DEFAULT_DONTEXPAND,NO_PROCESS" 
+           area="Network" 
+           defaultValue="%SystemRoot%\System32\dnsext.dll" />
+
+    <entry key="HKLM\System\ControlSet???\Services\RasMan\PPP" value="*" 
+           tag="322906e4" 
+           flags="REG_WITH_SUBKEYS,DEL_VALUE,NO_PROCESS" 
+           area="Network" />
+
+    <entry key="HKLM\System\ControlSet???\Services\DNS\Parameters" value="ServerLevelPluginDll" 
+           tag="199563f3" 
+           flags="DEL_VALUE,NOT_AUTORUN,NO_PROCESS" 
+           area="Network" />
+
+    <entry key="HKLM\System\ControlSet???\Services\DHCPServer\Parameters" value="CalloutDlls" 
+           tag="bbb77c3b" 
+           flags="CUT_DATA,NO_PROCESS" 
+           area="Network" />
+
+    <entry key="HKLM\System\ControlSet???\Services\RasMan\ThirdParty" value="DllName" 
+           tag="3a842b8c" 
+           flags="NO_PROCESS" 
+           area="Network" 
+           defaultValue="rascustom.dll" />
+
+    <entry key="HKLM\System\ControlSet???\Services\NTDS" value="LsaDbExtPt" 
+           tag="b3e24c69" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Network" />
+
+    <entry key="HKLM\System\ControlSet???\Services\NTDS" value="DirectoryServiceExtPt" 
+           tag="2e89c3d0" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Network" />
+
+    <entry key="HKLM\System\ControlSet???\Control\Session Manager" value="BootExecute" 
+           tag="83a323ae" 
+           flags="CUT_DATA" 
+           area="SessionManager" />
+
+    <entry key="HKLM\System\ControlSet???\Control\Session Manager" value="Execute" 
+           tag="e74deec8" 
+           flags="DEL_VALUE" 
+           area="SessionManager" />
+
+    <entry key="HKLM\System\ControlSet???\Control\Session Manager" value="SetupExecute" 
+           tag="88c2f4ca" 
+           flags="CUT_DATA" 
+           area="SessionManager" />
+
+    <entry key="HKLM\System\ControlSet???\control\Session Manager\AppCertDlls" value="*" 
+           tag="4e116df2" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="SessionManager" />
+
+    <entry key="HKLM\System\ControlSet???\Control\Session Manager\Environment" value="ComSpec" 
+           tag="6e0c8c2a" 
+           flags="DEFAULT_DONTEXPAND" 
+           area="Logon" 
+           defaultValue="%SystemRoot%\system32\cmd.exe" />
+
+    <entry key="HKLM\System\ControlSet???\Control\Session Manager\Environment" value="*PROFILER*" 
+           tag="b7688e11" 
+           flags="DEL_VALUE,NOT_AUTORUN,NO_PROCESS" 
+           area="Debuggers" />
+
+    <entry key="HKLM\System\ControlSet???\Control\Terminal Server\Wds\rdpwd" value="StartupPrograms" 
+           tag="23f2b018" 
+           flags="NOT_AUTORUN" 
+           area="Network" 
+           defaultValue="rdpclip" />
+
+    <entry key="HKLM\System\ControlSet???\Control\Terminal Server\AddIns\TestDVCPlugin" value="Path" 
+           tag="beb6639d" 
+           flags="DEL_VALUE,NOT_AUTORUN,NO_PROCESS" 
+           area="Network" />
+
+    <entry key="HKLM\System\ControlSet???\Control\Terminal Server\WinStations\RDP-Tcp" value="InitialProgram" 
+           tag="cc4bd1ba" 
+           flags="DEL_VALUE" 
+           area="Network" />
+
+    <entry key="HKLM\System\ControlSet???\Control\MPRServices\*" value="DLLName" 
+           tag="a6cecf39" 
+           flags="DEL_KEY,NO_PROCESS" 
+           area="Services" />
+
+    <entry key="HKLM\System\ControlSet???\Control\Lsa" value="*Packages" 
+           tag="d0708cf3" 
+           flags="CUT_DATA,NO_PROCESS" 
+           area="Lsa" />
+
+    <entry key="HKLM\System\ControlSet???\Control\LSA\*" value="AUTH*" 
+           tag="8c45ea1e" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Lsa" />
+
+    <entry key="HKLM\System\ControlSet???\Control\Lsa\OSConfig" value="Security Packages" 
+           tag="e59793a5" 
+           flags="CUT_DATA,NO_PROCESS" 
+           area="Lsa" />
+
+    <entry key="HKLM\System\ControlSet???\Control\LsaExtensionConfig\LsaSrv" value="Extensions" 
+           tag="e505e8a6" 
+           flags="CUT_DATA,NO_PROCESS" 
+           area="Lsa" />
+
+    <entry key="HKLM\System\ControlSet???\Control\LsaExtensionConfig\Interfaces\*" value="Extension" 
+           tag="e2508ad9" 
+           flags="DEL_KEY,NO_PROCESS" 
+           area="Lsa" />
+
+    <entry key="HKLM\System\ControlSet???\Control\LsaExtensionConfig\SspiCli" value="CheckSignatureDll" 
+           tag="273e349d" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Lsa" />
+
+    <entry key="HKLM\System\ControlSet???\Control\WOW" value="cmdline" 
+           tag="099fe83e" 
+           flags="DEFAULT_DONTEXPAND,NOT_AUTORUN" 
+           area="Logon" 
+           defaultValue="%SystemRoot%\system32\ntvdm.exe" />
+
+    <entry key="HKLM\System\ControlSet???\Control\WOW" value="wowcmdline" 
+           tag="ea666fc8" 
+           flags="DEFAULT_DONTEXPAND,NOT_AUTORUN" 
+           area="Logon" 
+           defaultValue="%SystemRoot%\system32\ntvdm.exe -a %SystemRoot%\system32\krnl386" />
+
+    <entry key="HKLM\System\ControlSet???\Control\SafeBoot" value="AlternateShell" 
+           tag="f43e4680" 
+           flags="NOT_AUTORUN" 
+           area="Logon" 
+           defaultValue="cmd.exe" />
+
+    <entry key="HKLM\System\ControlSet???\Control\SecurityProviders" value="SecurityProviders" 
+           tag="39fb856f" 
+           flags="CUT_DATA,NO_PROCESS" 
+           area="Logon" />
+
+    <entry key="HKLM\System\ControlSet???\Control\BootVerificationProgram" value="ImagePath" 
+           tag="7f030154" 
+           flags="DEL_VALUE" 
+           area="Logon" />
+
+    <entry key="HKLM\System\ControlSet???\Control" value="ServiceControlManagerExtension" 
+           tag="3b5d82c4" 
+           flags="DEFAULT_DONTEXPAND,NO_PROCESS" 
+           area="SessionManager" 
+           defaultValue="%SystemRoot%\System32\scext.dll" />
+
+    <entry key="HKLM\System\ControlSet???\Control\CrashControl" value="DumpFilters" 
+           tag="fae9d506" 
+           flags="CUT_DATA,NO_PROCESS" 
+           area="Drivers" />
+
+    <entry key="HKLM\System\ControlSet???\Control\Network\LightweightCallHandlers\*\*\*" value="DllName" 
+           tag="c407497b" 
+           flags="DEL_KEY,NO_PROCESS" 
+           area="Network" />
+
+    <entry key="HKLM\System\ControlSet???\Control\Network\LightweightCallHandlers\*\*\*" value="ExeName" 
+           tag="bc33a0f0" 
+           flags="DEL_KEY" 
+           area="Network" />
+
+    <entry key="HKLM\System\ControlSet???\Control\NetworkProvider\Notifyees" value="*" 
+           tag="90583d82" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Network" />
+
+    <entry key="HKLM\System\ControlSet???\Control\Print\Monitors\*" value="Driver" 
+           tag="6e10a920" 
+           flags="DEL_KEY,NO_PROCESS" 
+           area="Printer" />
+
+    <entry key="HKLM\System\ControlSet???\Control\Print\Providers\Internet Print Provider" value="Name" 
+           tag="3af48338" 
+           flags="NO_PROCESS" 
+           area="Printer" 
+           defaultValue="inetpp.dll" />
+
+    <entry key="HKLM\System\ControlSet???\Control\Print\Providers\LanMan Print Services" value="Name" 
+           tag="87a982f2" 
+           flags="NO_PROCESS" 
+           area="Printer" 
+           defaultValue="win32spl.dll" />
+
+    <entry key="*\Software\Microsoft\Active Setup\Installed Components\*" value="StubPath" 
+           tag="f60c8d35" 
+           flags="DEL_KEY" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Windows\CurrentVersion\ShellServiceObjectDelayLoad" value="*" 
+           tag="6cce34c1" 
+           flags="DEL_VALUE" 
+           area="Shell" />
+
+    <entry key="*\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer\Run" value="*" 
+           tag="86bf6f35" 
+           flags="REG_WITH_SUBKEYS,DEL_VALUE" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Windows\CurrentVersion\Policies\System" value="Shell" 
+           tag="7b1d16ef" 
+           flags="CUT_DATA" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved" value="*" 
+           tag="148b3261" 
+           flags="ENUM_VALUES,DEL_VALUE,NO_PROCESS" 
+           area="Shell" />
+
+    <entry key="*\Software\Microsoft\Windows\CurrentVersion\PreviewHandlers" value="*" 
+           tag="95260412" 
+           flags="DEL_KEY,ENUM_KEYS,NO_PROCESS" 
+           area="Shell" />
+
+    <entry key="*\Software\Microsoft\Internet Explorer\Toolbar" value="*" 
+           tag="a0e91a72" 
+           flags="ENUM_VALUES,DEL_VALUE,NOT_AUTORUN" 
+           area="Browsers" />
+
+    <entry key="*\Software\Microsoft\Internet Explorer\Toolbar\WebBrowser" value="*" 
+           tag="a6db8c4d" 
+           flags="ENUM_VALUES,DEL_VALUE,NOT_AUTORUN" 
+           area="Browsers" />
+
+    <entry key="*\Software\Microsoft\Internet Explorer\Toolbar\ShellBrowser" value="*" 
+           tag="16dcfe32" 
+           flags="ENUM_VALUES,DEL_VALUE,NOT_AUTORUN" 
+           area="Browsers" />
+
+    <entry key="*\Software\Microsoft\Internet Explorer\MenuExt\*" value="" 
+           tag="d97cdb5a" 
+           flags="DEL_KEY,NOT_AUTORUN" 
+           area="Browsers" />
+
+    <entry key="*\Software\Microsoft\Internet Explorer\Explorer Bars" value="*" 
+           tag="dca7c002" 
+           flags="DEL_KEY,ENUM_KEYS,NOT_AUTORUN,NO_PROCESS" 
+           area="Browsers" />
+
+    <entry key="*\Software\Microsoft\Internet Explorer\Plugins\Extension\*" value="Location" 
+           tag="db4f0382" 
+           flags="DEL_KEY,NOT_AUTORUN,NO_PROCESS" 
+           area="Browsers" />
+
+    <entry key="HKCU\Software\Microsoft\Internet Explorer\Desktop\Components\*" value="Source" 
+           tag="8ed41737" 
+           flags="DEL_VALUE,NOT_AUTORUN" 
+           area="Browsers" />
+
+    <entry key="HKCU\Software\Microsoft\Internet Explorer\UrlSearchHooks" value="*" 
+           tag="298dec25" 
+           flags="ENUM_VALUES,DEL_VALUE,NOT_AUTORUN,NO_PROCESS" 
+           area="Browsers" />
+
+    <entry key="HKLM\Software\Microsoft\Internet Explorer\Extension Validation" value="*" 
+           tag="502923db" 
+           flags="DEL_KEY,ENUM_KEYS,NOT_AUTORUN,NO_PROCESS" 
+           area="Browsers" />
+
+    <entry key="HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\FileExts\.exe" value="*" 
+           tag="58ac5f8b" 
+           flags="DEL_KEY,REG_WITH_SUBKEYS" 
+           area="Shell" />
+
+    <entry key="HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\FileExts\.com" value="*" 
+           tag="6f16c241" 
+           flags="DEL_KEY,REG_WITH_SUBKEYS,NOT_AUTORUN" 
+           area="Shell" />
+
+    <entry key="HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\FileExts\.bat" value="*" 
+           tag="994ef8ea" 
+           flags="DEL_KEY,REG_WITH_SUBKEYS,NOT_AUTORUN" 
+           area="Shell" />
+
+    <entry key="HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\FileExts\.pif" value="*" 
+           tag="a4b2a025" 
+           flags="DEL_KEY,REG_WITH_SUBKEYS,NOT_AUTORUN" 
+           area="Shell" />
+
+    <entry key="HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\PostBootReminders\*" value="ShellExecute" 
+           tag="50de1d65" 
+           flags="DEL_VALUE,NOT_AUTORUN,NO_PROCESS" 
+           area="Shell" />
+
+    <entry key="*\Software\Microsoft\Windows\CurrentVersion\Explorer\SharedTaskScheduler" value="*" 
+           tag="f5a0db43" 
+           flags="ENUM_VALUES,DEL_VALUE" 
+           area="Shell" />
+
+    <entry key="*\Software\Microsoft\Windows\CurrentVersion\Explorer\ShellExecuteHooks" value="*" 
+           tag="7351e909" 
+           flags="ENUM_VALUES,DEL_VALUE" 
+           area="Shell" />
+
+    <entry key="*\Software\Microsoft\Windows\CurrentVersion\Explorer\Browser Helper Objects" value="*" 
+           tag="8f27a3f1" 
+           flags="ENUM_KEYS,DEL_VALUE,NOT_AUTORUN,NO_PROCESS" 
+           area="Browsers" />
+
+    <entry key="*\Software\Microsoft\Windows\CurrentVersion\Explorer\RemoteComputer\NameSpace" value="*" 
+           tag="89da599d" 
+           flags="DEL_KEY,ENUM_KEYS,NOT_AUTORUN" 
+           area="Shell" />
+
+    <entry key="*\Software\Microsoft\Windows\CurrentVersion\Explorer\ShellIconOverlayIdentifiers\*" value="" 
+           tag="d427253d" 
+           flags="DEL_KEY,NO_PROCESS" 
+           area="Shell" />
+
+    <entry key="HKLM\Software\Microsoft\Windows\CurrentVersion\Group Policy\State\*\Scripts\Logon\*\*" value="Script" 
+           tag="7dd3aace" 
+           flags="DEL_KEY,REG_POLICY" 
+           area="GroupPolicy" />
+
+    <entry key="HKLM\Software\Microsoft\Windows\CurrentVersion\Group Policy\State\*\Scripts\Logoff\*\*" value="Script" 
+           tag="08da32f1" 
+           flags="DEL_KEY,NOT_AUTORUN,REG_POLICY" 
+           area="GroupPolicy" />
+
+    <entry key="HKLM\Software\Microsoft\Windows\CurrentVersion\Group Policy\State\*\Scripts\Shutdown\*\*" value="Script" 
+           tag="4620eb4b" 
+           flags="DEL_KEY,NOT_AUTORUN,REG_POLICY" 
+           area="GroupPolicy" />
+
+    <entry key="HKLM\Software\Microsoft\Windows\CurrentVersion\Group Policy\State\*\Scripts\Startup\*\*" value="Script" 
+           tag="aba9e1e2" 
+           flags="DEL_KEY,REG_POLICY" 
+           area="GroupPolicy" />
+
+    <entry key="*\Software\Microsoft\Windows\CurrentVersion\Group Policy\Scripts\Logon\*\*" value="Script" 
+           tag="6ffab7a0" 
+           flags="DEL_KEY,REG_POLICY" 
+           area="GroupPolicy" />
+
+    <entry key="*\Software\Microsoft\Windows\CurrentVersion\Group Policy\Scripts\Logoff\*\*" value="Script" 
+           tag="a2c257b3" 
+           flags="DEL_KEY,NOT_AUTORUN,REG_POLICY" 
+           area="GroupPolicy" />
+
+    <entry key="*\Software\Microsoft\Windows\CurrentVersion\Group Policy\Scripts\Shutdown\*\*" value="Script" 
+           tag="b9b7f903" 
+           flags="DEL_KEY,NOT_AUTORUN,REG_POLICY" 
+           area="GroupPolicy" />
+
+    <entry key="*\Software\Microsoft\Windows\CurrentVersion\Group Policy\Scripts\Startup\*\*" value="Script" 
+           tag="33d1d93b" 
+           flags="DEL_KEY,REG_POLICY" 
+           area="GroupPolicy" />
+
+    <entry key="*\Software\Microsoft\Windows\CurrentVersion\Control Panel\Cpls" value="*" 
+           tag="2e0cc90e" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Shell" />
+
+    <entry key="HKLM\Software\Microsoft\Windows\CurrentVersion\Control Panel\Legacy CPL Map\*" value="ShellExecute" 
+           tag="c5339603" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Shell" />
+
+    <entry key="HKLM\Software\Microsoft\Windows\CurrentVersion\BITS" value="IGDSearcherDLL" 
+           tag="e4457a55" 
+           flags="NO_PROCESS" 
+           area="Logon" 
+           defaultValue="bitsigd.dll" />
+
+    <entry key="HKLM\Software\Microsoft\Windows\CurrentVersion\App Paths\*" value="*" 
+           tag="0e1b8781" 
+           flags="DEL_VALUE,NOT_AUTORUN" 
+           area="Applications" />
+
+    <entry key="HKLM\Software\Microsoft\Windows\CurrentVersion\WindowsUpdate\Setup\ServiceStartup\*" value="targetfile" 
+           tag="24af48db" 
+           flags="DEL_KEY,NO_PROCESS" 
+           area="OsUpdates" />
+
+    <entry key="HKLM\Software\Microsoft\Windows\CurrentVersion\Authentication\PLAP Providers" value="*" 
+           tag="a25f6eff" 
+           flags="ENUM_KEYS,DEL_KEY,NO_PROCESS" 
+           area="Logon" />
+
+    <entry key="HKLM\Software\Microsoft\Windows\CurrentVersion\Authentication\Credential Providers" value="*" 
+           tag="385f4996" 
+           flags="ENUM_KEYS,DEL_KEY,NO_PROCESS" 
+           area="Logon" />
+
+    <entry key="HKLM\Software\Microsoft\Windows\CurrentVersion\Authentication\Credential Provider Filters" value="*" 
+           tag="01261eb2" 
+           flags="ENUM_KEYS,DEL_KEY,NO_PROCESS" 
+           area="Logon" />
+
+    <entry key="HKLM\Software\Microsoft\Windows\CurrentVersion\Explorer\AppKey\*" value="ShellExecute" 
+           tag="bd8cf707" 
+           flags="DEL_VALUE,NOT_AUTORUN" 
+           area="Shell" />
+
+    <entry key="HKLM\Software\Microsoft\Windows\CurrentVersion\Explorer\VolumeCaches\*" value="" 
+           tag="bb48877f" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Shell" />
+
+    <entry key="HKLM\Software\Microsoft\Windows\CurrentVersion\Explorer\VolumeCaches\*" value="*CleanupString" 
+           tag="9e4284a6" 
+           flags="DEL_VALUE" 
+           area="Shell" />
+
+    <entry key="HKLM\Software\Microsoft\Windows\CurrentVersion\DriverSearching\Plugin" value="WUSearchLibrary" 
+           tag="984ccab2" 
+           flags="NO_PROCESS" 
+           area="OsUpdates" 
+           defaultValue="chkwudrv.dll" />
+
+    <entry key="HKLM\Software\Microsoft\Code Store Database\Distribution Units\*\Contains\Files" value="*" 
+           tag="22d87987" 
+           flags="ENUM_VALUES,DEL_VALUE,NOT_AUTORUN" 
+           area="Browsers" />
+
+    <entry key="HKLM\Software\Microsoft\Code Store Database\Distribution Units" value="*" 
+           tag="caaf7141" 
+           flags="ENUM_KEYS,DEL_VALUE,NOT_AUTORUN" 
+           area="Browsers" />
+
+    <entry key="HKLM\Software\Microsoft\AMSI\Providers" value="*" 
+           tag="218c90ae" 
+           flags="DEL_KEY,ENUM_KEYS,NOT_AUTORUN,NO_PROCESS" 
+           area="Logon" />
+
+    <entry key="HKLM\Software\Microsoft\VBA\Monitors\*" value="CLSID" 
+           tag="852dae13" 
+           flags="DEL_VALUE,NOT_AUTORUN" 
+           area="Applications" />
+
+    <entry key="HKLM\Software\Microsoft\Terminal Server Client" value="ClxDllPath" 
+           tag="348f5ebb" 
+           flags="DEL_VALUE,NOT_AUTORUN,NO_PROCESS" 
+           area="Network" />
+
+    <entry key="HKLM\Software\Microsoft\NetSh" value="*" 
+           tag="9701af3c" 
+           flags="DEL_VALUE,NOT_AUTORUN,NO_PROCESS" 
+           area="Network" />
+
+    <entry key="HKLM\Software\Microsoft\BidInterface\Loader" value=":Path" 
+           tag="ed6211c4" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Debuggers" />
+
+    <entry key="HKLM\Software\Microsoft\.NETFramework" value="DbgManagedDebugger" 
+           tag="d2d8f63c" 
+           flags="DEL_VALUE" 
+           area="Debuggers" />
+
+    <entry key="HKLM\Software\Microsoft\Jet\*\Engines\*" value="Win32" 
+           tag="8f1ef90a" 
+           flags="DEL_VALUE,NOT_AUTORUN,NO_PROCESS" 
+           area="Office" />
+
+    <entry key="HKLM\Software\Microsoft\Cryptography\Offload" value="ExpoOffload" 
+           tag="45b3c10f" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Cryptography" />
+
+    <entry key="HKLM\Software\Microsoft\Router\CurrentVersion\RouterManagers\Ip*" value="DllPath" 
+           tag="4dc497a4" 
+           flags="DEFAULT_DONTEXPAND,NO_PROCESS" 
+           area="Network" 
+           defaultValue="%SystemRoot%\System32\iprtrmgr.dll" />
+
+    <entry key="HKLM\Software\Microsoft\Router\CurrentVersion\RouterManagers\Ip*" value="ConfigDll" 
+           tag="f0c52aa4" 
+           flags="DEFAULT_DONTEXPAND,NO_PROCESS" 
+           area="Network" 
+           defaultValue="ipadmin.dll" />
+
+    <entry key="HKLM\Software\Microsoft\Router\CurrentVersion\UiConfigDlls" value="*" 
+           tag="8de7ea6d" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Network" />
+
+    <entry key="HKLM\Software\Microsoft\IdentityStore\Providers\*" value="ApPluginDLLPath" 
+           tag="639796a2" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Command Processor" value="AutoRun" 
+           tag="63745c01" 
+           flags="CUT_DATA,NOT_AUTORUN" 
+           area="Logon" />
+
+    <entry key="*\Software\Microsoft\Ctf\LangBarAddin" value="*" 
+           tag="72afc5a1" 
+           flags="DEL_KEY,ENUM_KEYS,NOT_AUTORUN" 
+           area="Shell" />
+
+    <entry key="*\Software\Microsoft\Office test\Special\Perf" value="" 
+           tag="28d92bb3" 
+           flags="DEL_VALUE,NOT_AUTORUN,NO_PROCESS" 
+           area="Office" />
+
+    <entry key="*\Software\Microsoft\Office test\Special\Perf" value="RuntimePerfMeasurement" 
+           tag="fc942428" 
+           flags="DEL_VALUE,NOT_AUTORUN,NO_PROCESS" 
+           area="Office" />
+
+    <entry key="*\Software\Microsoft\Office\*\Addins\*" value="FileName" 
+           tag="46ef8908" 
+           flags="DEL_KEY,NOT_AUTORUN,NO_PROCESS" 
+           area="Office" />
+
+    <entry key="*\Software\Microsoft\Terminal Server Client\Default\Addins\*" value="Name" 
+           tag="90370500" 
+           flags="DEL_VALUE,NOT_AUTORUN,NO_PROCESS" 
+           area="Network" />
+
+    <entry key="*\Software\Microsoft\Terminal Server Client\connection\Addins\*" value="Name" 
+           tag="cf6a0a0d" 
+           flags="DEL_VALUE,NOT_AUTORUN,NO_PROCESS" 
+           area="Network" />
+
+    <entry key="*\Software\Microsoft\Windows\Windows Error Reporting\RuntimeExceptionHelperModules" value="*" 
+           tag="c12f867e" 
+           flags="ENUM_VALUES,DEL_VALUE,NOT_AUTORUN" 
+           area="Debuggers" />
+
+    <entry key="*\Software\Policies\Microsoft\Windows\System\Scripts" value="*" 
+           tag="d3729f37" 
+           flags="REG_WITH_SUBKEYS,DEL_VALUE,REG_POLICY" 
+           area="GroupPolicy" />
+
+    <entry key="*\Software\Policies\Microsoft\Windows NT\Terminal Services" value="InitialProgram" 
+           tag="d97fb835" 
+           flags="DEL_VALUE" 
+           area="Network" />
+
+    <entry key="HKLM\Software\Classes\Filter" value="*" 
+           tag="e9cfb88f" 
+           flags="DEL_KEY,ENUM_KEYS,NOT_AUTORUN" 
+           area="Shell" />
+
+    <entry key="HKLM\Software\Classes\Protocols\Filter\*" value="CLSID" 
+           tag="fd002bb9" 
+           flags="REG_WITH_SUBKEYS,DEL_VALUE,NOT_AUTORUN" 
+           area="Shell" />
+
+    <entry key="HKLM\Software\Classes\Protocols\Handler\*" value="CLSID" 
+           tag="634b7431" 
+           flags="REG_WITH_SUBKEYS,DEL_VALUE,NOT_AUTORUN" 
+           area="Shell" />
+
+    <entry key="*\Software\Classes\ActivatableClasses\Package\*\DebugInformation\*" value="DebugPath" 
+           tag="10c328b2" 
+           flags="DEL_VALUE" 
+           area="Debuggers" />
+
+    <entry key="HKCU\Environment" value="ComSpec" 
+           tag="5e33b15e" 
+           flags="DEFAULT_DONTEXPAND" 
+           area="Logon" 
+           defaultValue="%SystemRoot%\system32\cmd.exe" />
+
+    <entry key="HKCU\Environment" value="UserInitMprLogonScript" 
+           tag="3d4c1174" 
+           flags="DEL_VALUE" 
+           area="Logon" />
+
+    <entry key="HKCU\Environment" value="*PROFILER*" 
+           tag="381e2b2e" 
+           flags="DEL_VALUE,NOT_AUTORUN,NO_PROCESS" 
+           area="Debuggers" />
+
+    <entry key="HKCU\Control Panel\Desktop" value="SCRNSAVE.EXE" 
+           tag="2bc0d493" 
+           flags="NOT_AUTORUN" 
+           area="Shell" 
+           defaultValue="logon.scr" />
+
+    <entry key="HKCU\Software\Mirabilis\ICQ\Agent\Apps" value="*" 
+           tag="9e9790e6" 
+           flags="DEL_VALUE,NOT_AUTORUN" 
+           area="Applications" />
+
+    <entry key="HKLM\System\Setup" value="CmdLine" 
+           tag="afe5606c" 
+           flags="CUT_DATA" 
+           area="Logon" />
+
+    <entry key="HKLM\Software\Microsoft\Cryptography\Providers\Trust\*\*" value="$DLL" 
+           tag="06fe33c3" 
+           flags="DEL_KEY,NO_PROCESS" 
+           area="Cryptography" />
+
+    <entry key="HKLM\Software\Microsoft\Cryptography\OID\EncodingType*\*\*" value="Dll" 
+           tag="6dbe34ac" 
+           flags="DEL_KEY,NO_PROCESS" 
+           area="Cryptography" />
+
+    <entry key="HKLM\Software\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\*Path" value="" 
+           tag="db2433ec" 
+           flags="DEL_VALUE,NOT_AUTORUN" 
+           area="Applications" />
+
+    <entry key="HKLM\System\ControlSet???\Services\iphlpsvc\Teredo" value="AuthProvider" 
+           tag="bdfaf5cd" 
+           flags="DEL_VALUE,NO_PROCESS" 
+           area="Network" />
+
+  </qscan_startup_registry>
+  
+  
+  <qscan_startup_clsid>
+  
+    <entry key="{5839FCA9-774D-42A1-ACDA-D6A79037F57F}\InprocServer32" 
+           tag="0eec2a61" 
+           defaultValue="%SystemRoot%\System32\wbem\fastprox.dll" />
+
+    <entry key="{fbeb8a05-beee-4442-804e-409d6c4515e9}\InprocServer32" 
+           tag="afb0de5d" 
+           defaultValue="%SystemRoot%\System32\shell32.dll" />
+
+    <entry key="{7C857801-7381-11CF-884D-00AA004B2E24}\InprocServer32" 
+           tag="d5670381" 
+           defaultValue="%SystemRoot%\System32\wbem\wbemsvc.dll" />
+
+    <entry key="{a2a9545d-a0c2-42b4-9708-a0b2badd77c8}\InprocServer32" 
+           tag="f700c1f3" 
+           defaultValue="%SystemRoot%\System32\shell32.dll" />
+
+    <entry key="{F3130CDB-AA52-4C3A-AB32-85FFC23AF9C1}\InprocServer32" 
+           tag="6dc849a2" 
+           defaultValue="%SystemRoot%\System32\wbem\wbemess.dll" />
+
+    <entry key="{5D08B586-343A-11D0-AD46-00C04FD8FDFF}\InprocServer32" 
+           tag="b20adb70" 
+           defaultValue="%SystemRoot%\System32\wbem\wbemess.dll" />
+
+    <entry key="{4590F811-1D3A-11D0-891F-00AA004B2E24}\InprocServer32" 
+           tag="678fb0a0" 
+           defaultValue="%SystemRoot%\System32\wbem\wbemprox.dll" />
+
+    <entry key="{4FA18276-912A-11D1-AD9B-00C04FD8FDFF}\InprocServer32" 
+           tag="87c98271" 
+           defaultValue="%SystemRoot%\System32\wbem\wbemcore.dll" />
+
+    <entry key="{CF4CC405-E2C5-4DDD-B3CE-5E7582D8C9FA}\InprocServer32" 
+           tag="0d375ca5" 
+           defaultValue="%SystemRoot%\System32\wbem\wmiutils.dll" />
+
+    <entry key="{42aedc87-2188-41fd-b9a3-0c966feabec1}\InprocServer32" 
+           tag="81f2e8dd" 
+           defaultValue="%SystemRoot%\system32\shdocvw.dll" 
+           osver="2600-3790" />
+
+    <entry key="{42aedc87-2188-41fd-b9a3-0c966feabec1}\InprocServer32" 
+           tag="81f2e8dd" 
+           defaultValue="%SystemRoot%\System32\shell32.dll" 
+           osver="6000-9600" />
+
+    <entry key="{42aedc87-2188-41fd-b9a3-0c966feabec1}\InprocServer32" 
+           tag="81f2e8dd" 
+           defaultValue="%SystemRoot%\System32\windows.storage.dll" 
+           osver="10240-WinMAX" />
+
+    <entry key="{450D8FBA-AD25-11D0-98A8-0800361B1103}\InprocServer32" 
+           tag="8206ce30" 
+           defaultValue="%SystemRoot%\System32\shell32.dll" />
+
+    <entry key="{0AFACED1-E828-11D1-9187-B532F1E9575D}\InprocServer32" 
+           tag="301f10f0" 
+           defaultValue="%SystemRoot%\System32\shell32.dll" />
+
+    <entry key="{2DEA658F-54C1-4227-AF9B-260AB5FC3543}\InprocServer32" 
+           tag="5adde453" 
+           defaultValue="%SystemRoot%\System32\PlaySndSrv.dll" />
+
+    <entry key="{F2102C37-90C3-450C-B3F6-92BE1693BDF2}\InprocServer32" 
+           tag="f63a8482" 
+           defaultValue="%SystemRoot%\System32\wscisvif.dll" 
+           osver="6000-WinMAX" />
+
+    <entry key="{E7EA138E-69F8-11D7-A6EA-00065B84435C}\InprocServer32" 
+           tag="e5104cc8" />
+
+    <entry key="{78A51822-51F4-11D0-8F20-00805F2CD064}\InprocServer32" 
+           tag="75d74384" />
+
+    <entry key="{9BA05972-F6A8-11CF-A442-00A0C90A8F39}\InprocServer32" 
+           tag="8b725eff" />
+
+  </qscan_startup_clsid>
+  
+  
+  <qscan_startup_bat>
+  
+    <entry path="%SystemDrive%\autoexec.bat" 
+           tag="d03ed505" 
+           flags="DEL_VALUE" 
+           area="Logon" />
+
+    <entry path="%SystemDrive%\config.sys" 
+           tag="a94c3fb5" 
+           flags="DEL_VALUE" 
+           area="Logon" />
+
+    <entry path="Winstart.bat" 
+           tag="577e28e4" 
+           flags="DEL_VALUE" 
+           area="Logon" />
+
+  </qscan_startup_bat>
+  
+  
+  <qscan_startup_ini>
+  
+    <entry path="win.ini" section="windows" value="load" 
+           tag="5b845f17" 
+           flags="CUT_DATA" 
+           area="Logon" />
+
+    <entry path="win.ini" section="windows" value="run" 
+           tag="eccb84db" 
+           flags="CUT_DATA" 
+           area="Logon" />
+
+    <entry path="system.ini" section="*" value="shell" 
+           tag="d388c47d" 
+           flags="CUT_DATA" 
+           area="Logon" 
+           defaultValue="explorer.exe" />
+
+    <entry path="system.ini" section="*" value="SCRNSAVE.EXE" 
+           tag="e77f35ad" 
+           flags="CUT_DATA" 
+           area="Logon" />
+
+    <entry path="system.ini" section="boot" value="*" 
+           tag="678eee62" 
+           flags="DEL_VALUE" 
+           area="Logon" />
+
+    <entry path="system.ini" section="drivers" value="*" 
+           tag="eab3a75a" 
+           flags="DEL_VALUE" 
+           area="Logon" />
+
+    <entry path="system.ini" section="drivers32" value="*" 
+           tag="5308e982" 
+           flags="DEL_VALUE" 
+           area="Logon" />
+
+    <entry path="system.ini" section="386Enh" value="device" 
+           tag="0f6aea9a" 
+           flags="DEL_VALUE" 
+           area="Logon" />
+
+    <entry path="*:\autorun.inf" section="autorun*" value="open" 
+           tag="15c62332" 
+           flags="DEL_VALUE" 
+           area="Shell" />
+
+    <entry path="*:\autorun.inf" section="autorun*" value="shellexecute" 
+           tag="06f62c7b" 
+           flags="DEL_VALUE" 
+           area="Shell" />
+
+    <entry path="*:\autorun.inf" section="autorun*" value="shell\*\command" 
+           tag="6e4012eb" 
+           flags="DEL_VALUE" 
+           area="Shell" />
+
+    <entry path="%systemroot%\System32\GroupPolicy\User\Scripts\Scripts.ini" section="*" value="*" 
+           tag="c2a1f093" 
+           flags="CUT_DATA,REG_POLICY" 
+           area="GroupPolicy" />
+
+    <entry path="%systemroot%\System32\GroupPolicy\Machine\Scripts\Scripts.ini" section="*" value="*" 
+           tag="67694dea" 
+           flags="CUT_DATA,REG_POLICY" 
+           area="GroupPolicy" />
+
+    <entry path="%systemroot%\System32\GroupPolicy\User\Scripts\PSScripts.ini" section="*" value="*" 
+           tag="7e28df1c" 
+           flags="CUT_DATA,REG_POLICY" 
+           area="GroupPolicy" />
+
+    <entry path="%systemroot%\System32\GroupPolicy\Machine\Scripts\PSScripts.ini" section="*" value="*" 
+           tag="3505775a" 
+           flags="CUT_DATA,REG_POLICY" 
+           area="GroupPolicy" />
+
+  </qscan_startup_ini>
+  
+  
+  <qscan_custom_settings>
+    <entry ffScanDisabled="0" />
+
+    <entry chromeScanDisabled="0" />
+
+    <entry browserFileExts=".js | .dll | .xpi | .tmp | .gzquar | .xul" />
+
+  </qscan_custom_settings>
+
+</root>
+
+<!--2023-11-27 18:01:32-->

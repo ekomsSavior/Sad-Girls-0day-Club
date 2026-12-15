@@ -1,0 +1,478 @@
+# Rules for Modbus, stack type 1
+
+device_type_detects:
+    - device_type_detect:
+        id: ModbusTcp_WriteSystemParameter_SenderIsEngineering
+        device_type: 22
+        system_command: ModbusSysCommand_WriteSystemParameter
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_WriteSystemPrmAtAddress_SenderIsEngineering
+        device_type: 22
+        system_command: ModbusSysCommand_WriteSystemPrmAtAddress
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_MirrorRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_MirrorRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_MirrorSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_MirrorSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_MirrorFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_MirrorFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_TakePlcReservationRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_TakePlcReservationRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_TakePlcReservationSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_TakePlcReservationSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_TakePlcReservationFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_TakePlcReservationFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_KeepPlcReservationRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_KeepPlcReservationRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_KeepPlcReservationSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_KeepPlcReservationSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_KeepPlcReservationFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_KeepPlcReservationFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_ReleasePlcReservationRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_ReleasePlcReservationRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_ReleasePlcReservationSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_ReleasePlcReservationSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_ReleasePlcReservationFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_ReleasePlcReservationFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_GetPlcInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_GetPlcInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_GetPlcInfoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_GetPlcInfoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_GetPlcInfoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_GetPlcInfoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_GetApplicationInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_GetApplicationInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_GetApplicationInfoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_GetApplicationInfoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_GetApplicationInfoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_GetApplicationInfoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_GetPlcStatusRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_GetPlcStatusRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_GetPlcStatusSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_GetPlcStatusSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_GetPlcStatusFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_GetPlcStatusFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_RunRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_RunRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_RunSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_RunSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_RunFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_RunFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_StopRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_StopRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_StopSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_StopSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_StopFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_StopFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_InitRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_InitRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_InitSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_InitSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_InitFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_InitFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_BeginDownloadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_BeginDownloadRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_BeginDownloadSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_BeginDownloadSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_BeginDownloadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_BeginDownloadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_DownloadPacketRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_DownloadPacketRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_DownloadPacketSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_DownloadPacketSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_DownloadPacketFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_DownloadPacketFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_EndDownloadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_EndDownloadRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_EndDownloadSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_EndDownloadSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_EndDownloadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_EndDownloadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_BeginUploadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_BeginUploadRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_BeginUploadSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_BeginUploadSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_BeginUploadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_BeginUploadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_UploadPacketRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_UploadPacketRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_UploadPacketSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_UploadPacketSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_UploadPacketFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_UploadPacketFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_EndUploadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_EndUploadRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_EndUploadSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_EndUploadSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_EndUploadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_EndUploadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_BackupRestoreRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_BackupRestoreRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_BackupRestoreSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_BackupRestoreSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_BackupRestoreFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_BackupRestoreFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_DiagnosticRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_DiagnosticRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_DiagnosticSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_DiagnosticSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_DiagnosticFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_DiagnosticFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_MonitorGetStatusRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_MonitorGetStatusRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_MonitorSetLinkanimRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_MonitorSetLinkanimRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_MonitorWriteWordRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_MonitorWriteWordRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_MonitorWriteBitRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_MonitorWriteBitRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_MonitorReadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_MonitorReadRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_MonitorBeginModifyRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_MonitorBeginModifyRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_ReadBolRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_ReadBolRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_ReadBolSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_ReadBolSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_ReadBolFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_ReadBolFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_WriteBolRequest_SenderIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_WriteBolRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_WriteBolSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_WriteBolSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ModbusTcp_WriteBolFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: UmasSysCommand_WriteBolFailed
+        target: receiver
+        confidence: 100

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadURLs>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>4559</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://netcologne.dl.sourceforge.net/project/sevenzip/7-Zip/15.14/7z1514.exe</UrlS>
+		<SHA256>ae895c2831ff7f3c446a45b93b41bac8300038d0fbbc0fd6e4de6ff744bd81cb</SHA256>
+		<ID>4536</ID>
+		<Size>1098961</Size>
+	</DownloadURL>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>4560</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://netcologne.dl.sourceforge.net/project/sevenzip/7-Zip/15.14/7z1514-x64.msi</UrlS>
+		<SHA256>cefe1a9092d8a6be68468c33910d6206b40e934fb63cab686c5cccf369fbf712</SHA256>
+		<ID>4537</ID>
+		<Size>1655808</Size>
+	</DownloadURL>
+</DownloadURLs>

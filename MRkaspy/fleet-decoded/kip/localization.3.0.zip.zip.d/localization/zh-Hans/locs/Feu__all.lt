@@ -1,0 +1,11 @@
+addr_lab_ip = 'IP 地址'
+addr_descr_ip = '控制器 IP 地址'
+addr_lab_port = 'TCP 端口'
+addr_descr_port = '网络服务 TCP 端口'
+
+col_dev_address = $ip + ':' + $port
+
+tag_lab_datatype = '数据类型'
+tag_descr_datatype = '数据类型'
+tag_lab_identifier = 'FEU ID'
+tag_descr_identifier = 'FEU 标记 ID'

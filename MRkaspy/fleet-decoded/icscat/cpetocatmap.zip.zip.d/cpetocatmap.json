@@ -1,0 +1,776 @@
+[
+    {
+        "cpe": "cpe:/a:avtomatizatsiia_proizvodstv:apdar",
+        "name": "Автоматизация Производств АПДАР",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:avads:sa",
+        "name": "АВАДС СА (Сервер Архивирования)",
+        "product_type": "Historian server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:avads:sar-ekspert",
+        "name": "АВАДС САР-Эксперт",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:kaskad-grup:scada-sistema_kaskad",
+        "name": "Каскад-ГРУП SCADA-система КАСКАД",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:kaskad-grup:klogic",
+        "name": "Каскад-ГРУП KLogic",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:sibkom_cifra:kaskad_cifra",
+        "name": "СибКом Цифра КАСКАД Цифра",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:abb:control_builder_safe",
+        "name": "ABB Control Builder M Professional",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:abb:800xa_for_dci",
+        "name": "ABB 800xA for DCI",
+        "product_type": "Server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:abb:device_library_wizard",
+        "name": "ABB Device Library Wizard",
+        "product_type": "Server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:abb:800xa_for_mod_300",
+        "name": "ABB 800xA for MOD 300",
+        "product_type": "Server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:abb:800xa_rnrp",
+        "name": "ABB 800xA RNRP",
+        "product_type": "Workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:abb:base_software_for_softcontrol",
+        "name": "ABB Base Software for SoftControl",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:abb:mms_server_for_ac_800m",
+        "name": "ABB MMS Server for AC 800M",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:abb:opc_server_for_ac_800m",
+        "name": "ABB OPC Server for AC 800M",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:abb:800xa_batch_management",
+        "name": "ABB 800xA Batch Management",
+        "product_type": "Workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:abb:800xa_history",
+        "name": "ABB 800xA History",
+        "product_type": "Historian server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:arc_informatique:pcvue",
+        "name": "ARC Informatique PcVue",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:aveva:communication_drivers_pack",
+        "name": "AVEVA Communication Drivers Pack",
+        "product_type": "Gateway",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:aveva:intouch",
+        "name": "AVEVA InTouch",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:aveva:intouch_access_anywhere",
+        "name": "AVEVA InTouch Access Anywhere",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:aveva:wonderware_system_platform",
+        "name": "Wonderware System Platform",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:codesys:eni_server",
+        "name": "Codesys ENI server",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:codesys:plcwinnt",
+        "name": "Codesys PLCWinNT",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:codesys:sysdrv3s",
+        "name": "Codesys SysDrv3S",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:codesys:web_server",
+        "name": "Codesys Web Server",
+        "product_type": "Workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:codesys:development_system",
+        "name": "Codesys Development System",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:codesys:hmi",
+        "name": "Codesys HMI (SL)",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:ekra:ekrasms-sp",
+        "name": "EKRASMS-SP",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:ekra:ekrascada",
+        "name": "ЭКРА EKRASCADA",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:general_electric:cimplicity",
+        "name": "General Electric CIMPLICITY",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:general_electric:proficy_historian",
+        "name": "General Electric Proficy Historian",
+        "product_type": "Historian server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:hirschmann:industrial_hivision",
+        "name": "Hirschmann Industrial HiVision",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:hirschmann:hiview",
+        "name": "Hirschmann HiView",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:invensys:industrial_application_server",
+        "name": "Industrial Application Server",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:invensys:wonderware_application_server",
+        "name": "Wonderware Application Server",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:measuresoft:scadapro_server",
+        "name": "Measuresoft ScadaPro Server",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:opc_foundation:local_discovery_server",
+        "name": "OPC Foundation Local Discovery Server",
+        "product_type": "Server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:ptc:kepserverex",
+        "name": "PTC KEPServerEX",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_view:::~~se~~~",
+        "name": "Rockwell Automation FactoryTalk View SE",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_alarms_and_events",
+        "name": "Rockwell Automation FactoryTalk Alarms and Events",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_linx",
+        "name": "Rockwell Automation FactoryTalk Linx (RSLinx Enterprise)",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:rslinx:::~~classic~~~",
+        "name": "Rockwell Automation RSLinx Classic",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_services_platform",
+        "name": "Rockwell Automation FactoryTalk Services Platform",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_system_services",
+        "name": "Rockwell Automation FactoryTalk System Services",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_policy_manager",
+        "name": "Rockwell Automation FactoryTalk Policy Manager",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_view:::~~me~~~",
+        "name": "Rockwell Automation FactoryTalk View ME",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_remote_access",
+        "name": "Rockwell Automation FactoryTalk Remote Access",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_diagnostics_receiver",
+        "name": "Rockwell Automation FactoryTalk Diagnostics Receiver",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_diagnostics_viewer",
+        "name": "Rockwell Automation FactoryTalk Diagnostics Viewer",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_activation_manager",
+        "name": "Rockwell Automation FactoryTalk Activation Manager",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_updater_client",
+        "name": "Rockwell Automation FactoryTalk Updater Client",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_updater_agent",
+        "name": "Rockwell Automation FactoryTalk Updater Agent",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_updater_server",
+        "name": "Rockwell Automation FactoryTalk Updater Server",
+        "product_type": "Server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:thinmanager_thinserver",
+        "name": "Rockwell Automation ThinManager ThinServer",
+        "product_type": "Server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_viewpoint",
+        "name": "Rockwell Automation FactoryTalk ViewPoint",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_action_manager",
+        "name": "Rockwell Automation Action Manager",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_optix_studio",
+        "name": "Rockwell Automation FactoryTalk Optix Studio",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:rockwell_automation:factorytalk_assetcentre",
+        "name": "Rockwell Automation FactoryTalk AssetCentre",
+        "product_type": "Server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:citect_scada",
+        "name": "Schneider Electric Citect SCADA",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:clearscada",
+        "name": "Schneider Electric ClearSCADA",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:control_expert",
+        "name": "Schneider Electric EcoStruxure Control Expert",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:sft2841",
+        "name": "Schneider Electric EcoStruxure SEPAM Setting Software SFT2841",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:unity_pro",
+        "name": "Schneider Electric Unity Pro",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:easergy_builder",
+        "name": "Schneider Electric Easergy Builder",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:easergy_studio",
+        "name": "Schneider Electric Easergy Studio",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:geo_scada_expert",
+        "name": "Schneider Electric EcoStruxure Geo SCADA Expert",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:igss_data_server",
+        "name": "Schneider Electric IGSS Data Server",
+        "product_type": "Server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:opc_factory_server",
+        "name": "Schneider Electric OPC Factory Server",
+        "product_type": "Gateway",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:somachine_hvac",
+        "name": "Schneider Electric SoMachine HVAC",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:vijeo_citect",
+        "name": "Schneider Electric Vijeo Citect",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:wonderware_intouch_access_anywhere",
+        "name": "Schneider Electric Wondeware InTouch Access Anywhere",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:wonderware_historian",
+        "name": "Schneider Electric Wondeware Historian",
+        "product_type": "Historian server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:wonderware_information_server",
+        "name": "Schneider Electric Wondeware Information Server",
+        "product_type": "Server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:wonderware_intouch",
+        "name": "Schneider Electric Wondeware InTouch",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:citect_anywhere_server",
+        "name": "Schneider Electric Citect Anywhere",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:modbus_driver",
+        "name": "Schneider Electric Modbus Driver",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:remoteconnect",
+        "name": "Schneider Electric RemoteConnect for the SCADAPack x70",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:uni-telway_driver",
+        "name": "Schneider Electric Uni-Telway driver",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:schneider_electric:floating_license_manager",
+        "name": "Schneider Electric Floating License Manager",
+        "product_type": "Server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:jt2go",
+        "name": "Siemens JT2Go",
+        "product_type": "Workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:simatic_net_pc_software",
+        "name": "Siemens SIMATIC NET PC Software",
+        "product_type": "Gateway",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:simatic_wincc",
+        "name": "Siemens SIMATIC WinCC",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:simatic_wincc_oa",
+        "name": "Siemens SIMATIC WinCC OA",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:simatic_wincc_unified_pc",
+        "name": "Siemens SIMATIC WinCC Unified PC",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:simatic_wincc_unified_es",
+        "name": "Siemens SIMATIC WinCC Unified ES",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:simatic_wincc_flexible",
+        "name": "Siemens SIMATIC WinCC Flexible",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:sinema_remote_connect_client",
+        "name": "Siemens SINEMA Remote Connect Client",
+        "product_type": "Workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:simatic_step_7",
+        "name": "Siemens SIMATIC STEP 7",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:digsi_4",
+        "name": "Siemens DIGSI 4",
+        "product_type": "Workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:digsi_5",
+        "name": "Siemens DIGSI 5",
+        "product_type": "Workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:sinec_nms",
+        "name": "Siemens SINEC NMS",
+        "product_type": "Server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:tia_project-server",
+        "name": "Siemens TIA Project-Server",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:tia_multiuser_server",
+        "name": "Siemens TIA Multiuser Server",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:simatic_s7-plcsim",
+        "name": "Siemens SIMATIC S7-PLCSIM",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:simatic_s7-plcsim_advanced",
+        "name": "Siemens SIMATIC S7-PLCSIM Advanced",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:sicam_pas",
+        "name": "Siemens SICAM PAS",
+        "product_type": "Workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:sicam_pqs",
+        "name": "Siemens SICAM PQS",
+        "product_type": "Workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:simotion_scout",
+        "name": "Siemens SIMOTION SCOUT",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:simotion_scout_tia",
+        "name": "Siemens SIMOTION SCOUT TIA",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:siemens:software_center",
+        "name": "Siemens Software Center",
+        "product_type": "Workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:valmet:dna",
+        "name": "Valmet DNA",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:valmet:dna_operate",
+        "name": "Valmet DNA Operate",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:yokogawa_electric:centum_vp_graphic_builder",
+        "name": "Yokogawa Electric CENTUM VP Graphic Builder",
+        "product_type": "Workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:mps_soft:masterscada",
+        "name": "МПС софт MasterSCADA",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:mps_soft:masterscada_4d",
+        "name": "МПС софт MasterSCADA 4D",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:mps_soft:masterscada_4d_rt",
+        "name": "МПС софт MasterSCADA 4D RT",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:sibmir:sibmirscada",
+        "name": "СибМир SibmirSCADA",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:wellintech:kinghistorian",
+        "name": "WellinTech KingHistorian",
+        "product_type": "Historian server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:xinhua:ican",
+        "name": "Xinhua iCAN",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:exacq_technologies:exacqvision_server",
+        "name": "Exacq Technologies exacqVision Server",
+        "product_type": "Server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:exacq_technologies:exacqvision_enterprise_manager",
+        "name": "Exacq Technologies exacqVision Enterprise Manager",
+        "product_type": "Server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:exacq_technologies:exacqvision_web_service",
+        "name": "Exacq Technologies exacqVision Web Service",
+        "product_type": "Server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:zhejiang_chitic_control_engineering:chitic",
+        "name": "Zhejiang Chitic Control Engineering Chitic SCADA",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:generic_vendor:generic_hmi_scada_product",
+        "name": "Generic CPE for HMI/SCADA Role",
+        "product_type": "HMI/SCADA",
+        "confidence": 30
+    },
+    {
+        "cpe": "cpe:/a:generic_vendor:generic_historian_product",
+        "name": "Generic CPE for Historian Role",
+        "product_type": "Historian server",
+        "confidence": 30
+    },
+    {
+        "cpe": "cpe:/a:adastra:trace_mode",
+        "name": "AdAstra Trace Mode",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:ks-it:delta-k",
+        "name": "КС-ИТ Дельта-К",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:mekhanotronika:webscadamt",
+        "name": "Механотроника WebScadaMT",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:elara:ptk_sura",
+        "name": "ЭЛАРА ПТК Сура",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:elara:elikont-ks",
+        "name": "ЭЛАРА Эликонт-КС",
+        "product_type": "Server",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:prosoft-systems:astra_ide",
+        "name": "Прософт-Системы Astra.IDE",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:prosoft-systems:energosphere",
+        "name": "Прософт-Системы Энергосфера",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:krug:krug-2000",
+        "name": "Круг КРУГ-2000",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:simp_light:scada_simp_light",
+        "name": "Симп Лайт SCADA SIMP Light",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:conkor:pp_kt",
+        "name": "Конкор Программная платформа КТ",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:trei:unimod_pro",
+        "name": "ТРЭИ Unimod Pro",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:avm-energo:scada_sonica",
+        "name": "АВМ-Энерго SCADA Соника",
+        "product_type": "HMI/SCADA",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:mitsubishi_electric:gx_works2",
+        "name": "Mitsubishi Electric GX Works2",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    },
+    {
+        "cpe": "cpe:/a:mitsubishi_electric:gx_works3",
+        "name": "Mitsubishi Electric GX Works3",
+        "product_type": "Engineering workstation",
+        "confidence": 80
+    }
+]

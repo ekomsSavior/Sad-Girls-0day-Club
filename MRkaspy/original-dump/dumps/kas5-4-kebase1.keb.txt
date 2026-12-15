@@ -1,0 +1,29 @@
+kracked/kas5-4-kebase1.keb.bin: 6303 bytes
+  SQZU header: ver=1 hdrsz=24 decsz=6279 packedsz=6750 crc=0x646f7ecb
+  payload: 6279 bytes  magic=f5fafff6
+  top bytes: [('0xb3', 313), ('0x26', 37), ('0xe6', 36)]
+  dominant byte 0xb3 (fill?): 313/6279 = 4%
+  data regions: 79, total data bytes: 5966
+    @0x000000 +6     f5fafff6c3ab  ......
+    @0x00000c +15    d8d6d1d2c0d6829dd4c0d4f5e0fb82  ...............
+    @0x000057 +4     1cc5a7aa  ....
+    @0x00005d +485   b2dc5b706cbcd49d1069e6972d343478982db8fdd40edc4c4732d055e6f5c2b9dc8b243ffe2e66a3230653f764b2d3be  ..[pl....i..-44x.-.....LG2.U......$?..f.#.S.d...
+    @0x000243 +181   58eb914b9f7c543b4c27f1efe33c570df76598548baf77e807187cf19511f3a9b45a0c55d0bf1e80805ecdfa2ff8c436  X..K.|T;L'...<W..e.T..w...|......Z.U.....^../..6
+    @0x0002f9 +337   b7f91e94303c0bb1ef336c1fc71c14d7eab032890b45ceb867c899903d82f79c30a9f466f5874cb1543fec7e5f223aa1  ....0<...3l.......2..E..g...=...0..f..L.T?.~_":.
+    @0x00044b +40    a9405f2b90bcb7d146cfaeb902399dded2e1a0d2f039f5203218fd87b8bfdedd738f6cd9eac6839f  .@_+....F....9.......9. 2.......s.l.....
+    @0x000474 +82    5f7ef1157d5c4c46ba136a3763cd903f446c191c414cdbb40b2ec33fc64ab9862f58caef4020f9f6f2340357e680d665  _~..}\LF..j7c..?Dl..AL.....?.J../X..@ ...4.W...e
+    @0x0004c7 +197   fc4d3d3786d681e7e48fa7254ad67140e0c24812531c8810d31812634c3b9829f798b50878d2f25b82012fe30333eed7  .M=7.......%J.q@..H.S......cL;.)....x..[../..3..
+    @0x00058d +31    313e8186fbb79a58a51f0f149e7000e6e2f341293a0b46aa812dd535440193  1>.....X.....p....A):.F..-.5D..
+    @0x0005ad +220   354a06ccab0e07cd6953701992749e7ae5ca21219b65efb7cc564824cd0d68f8b1980792ad8d9a954529d30e891e6c8e  5J......iSp..t.z..!!.e...VH$..h.........E)....l.
+    @0x00068a +520   04c31de2eddb0a0ef40cd17c9aded005946c266ce479a62d9fd013d7724e1789f9229bb9408310babc078d52e086c092  ...........|.....l&l.y.-....rN..."..@......R....
+    @0x000893 +601   1d264704a954caa5ea4e41b5f4bc1c3299adfa327c1cb2cee5962fe3a5719a97354faca65b985072b72f75516cd55165  .&G..T...NA....2...2|...../..q..5O..[.Pr./uQl.Qe
+    @0x000aed +134   4d0040b450462319cfa52c2d8344df8a9ee788001409d3d009f58b9bc2bef693a1bec09ba5664d920322414dfdcea659  M.@.PF#...,-.D.......................fM.."AM...Y
+    @0x000b74 +184   7bd428222779e772db70b5fa4aa3c9dfb56870518f11793234dfcaebb48f933d0a84231a20d4d8ccaca4605bc5395764  {.("'y.r.p..J....hpQ..y24......=..#. .....`[.9Wd
+    @0x000c2d +707   384a78c785753df6f779f1ef8e26c6675716e81da5c5558e8604f86e75d577481d82f2aec4603dc8c9f268ff0bf23209  8Jx..u=..y...&.gW.....U....nu.wH.....`=...h...2.
+    @0x000ef1 +514   1ce72a68d7f659db1507ceaa4d58f42ea76b44a7e945f97497b869784777e7de8b71f8d26a802cc64f79bbedf006546f  ..*h..Y.....MX...kD..E.t..ixGw...q..j.,.Oy....To
+    @0x0010f4 +202   6309fa03facb67b0986e27859bee400f759b8091a18ec4cc166fa492457227c026f5dd7552cb40c736ae29a9796fc791  c.....g..n'...@.u........o..Er'.&..uR.@.6.).yo..
+    @0x0011bf +292   ac2501c66ccd45ac8fe01de2afe6a914bb8f84e125df19392923f1501048fe57962cf1e5a6f831f8257a6188cac5308d  .%..l.E.............%..9)#.P.H.W.,....1.%za...0.
+    @0x0012e4 +250   7889b7a35cfcd99f3635a31c413f67ab7c6f3c5aea8fd15df4e815cc8ebbb8ca2dec5bfa929c1e0a9262f9209551f03c  x...\...65..A?g.|o<Z...]........-.[......b. .Q.<
+    @0x0013df +681   bfffa1323b58d50e8db40c6986e8d0e53d871d68f1a44ceb20aa6f377a8ad5c02c6a46957ebfba526d47c28958cea37f  ...2;X.....i....=..h..L. .o7z...,jF.~..RmG..X...
+    @0x001689 +214   06fe5b99bee088b146cc2f91880d66ff16be76a8e3a2a8bb2473ee9fec2f9e3334ccadc00d2c8c1b5a1eb76db2ad39fe  ..[.....F./...f...v.....$s.../.34....,..Z..m..9.
+    @0x001797 +4     f4e0f4e3  ....

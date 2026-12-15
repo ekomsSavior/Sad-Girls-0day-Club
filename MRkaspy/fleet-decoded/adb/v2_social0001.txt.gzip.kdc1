@@ -1,0 +1,7 @@
+swingliteracy.com#?#.tve_social_items:style(visibility:hidden !important)
+ultraslan.com#?#body,html:style(height: auto !important; overflow: auto !important)
+govtrack.us#?#body:style(overflow: auto !important;)
+vgtimes.com#?#body:style(overflow: auto !important; position: initial !important;)
+gulte.com#?#body:style(overflow: auto !important;)
+aliprice.com#?#body:style(overflow: auto !important;)
+finance.yahoo.com#?#html:style(overflow: auto !important; position: initial !important;)

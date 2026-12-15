@@ -1,0 +1,29 @@
+risks:
+    # Вероятная потеря приоритета для протокола GOOSE
+    - risk:
+        type_id: 5000030000
+        category: 1
+        cooldown: 600
+        base_score: 8.1
+        version: 2
+    # Небезопасные настройки по умолчанию для протокола GOOSE
+     - risk:
+        type_id: 5000030001
+        category: 1
+        cooldown: 600
+        base_score: 6.0
+        version: 2
+    # Имитированный сигнал GOOSE в сети
+     - risk:
+        type_id: 5000030002
+        category: 1
+        cooldown: 600
+        base_score: 8.1
+        version: 2
+    # Обнаружен одинаковый goID для протокола GOOSE у разных устройств
+     - risk:
+        type_id: 5000030003
+        category: 1
+        cooldown: 600
+        base_score: 8.1
+        version: 2

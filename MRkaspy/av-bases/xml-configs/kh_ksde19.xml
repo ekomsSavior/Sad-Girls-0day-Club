@@ -1,0 +1,69 @@
+<root unique_id="28781853">
+
+  <items>
+  
+		<!-- Misc statistics, listed in alphabetical order -->
+<!-- In PUB need to set usersPercent="100" for KSNQ and KSNQ_2 statistics!!! -->
+	<item_0001 unique_id="4116561639" id="0x16445daf" name="KSNQ_2"			probability="100" amount="0"	time="0" service="S" usersPercent="100"/>
+	<item_0002 unique_id="4116561639" id="0xf453e3d"  name="UCPQ"			probability="100" amount="0"	time="0" service="S"/> 
+	<item_0003 unique_id="4116561639" id="0xd71ab188" name="WiFi_Plus"		probability="100" amount="0"    time="0" service="S" osInfo="1"/>
+		
+		<!-- Dummy records for Install and Uninstall statistics, which are sent without KSN PDK -->
+	<!-- _STATPANEL_  serId="0x52b0556a" name="InstallEvent" probability="100" amount="0" time="0" -->
+	<!-- _STATPANEL_  serId="0x914bc16a" name="UninstallEvent" probability="100" amount="0" time="0" -->
+
+		<!-- Statistics about updates -->
+	<item_0010 unique_id="4116561639" id="0x701e6b9a" name="ProductUpdateEvent" probability="100" amount="0" time="0" service="S"/>
+    <item_0011 unique_id="4116561639" id="0x4c2be98f" name="SUPD"			 probability="1"   amount="10"  time="24" service="S"/>
+    <item_0012 unique_id="4116561639" id="0xa7778f0b" name="SUPDR"			 probability="100" amount="1"   time="1"  service="S"/>
+	<item_0013 unique_id="4116561639" id="0x931f1b19" name="UPDQ"			 probability="10"  amount="5"	time="1"  service="S" params=""/> 
+
+		<!-- VPN Statistics -->
+	<item_0020 unique_id="4116561639" id="0x6ae0ab8c" name="VPN_AdaptiveScenario"		probability="100" amount="0" time="0" service="S" osInfo="1"/>
+	<item_0021 unique_id="4116561639" id="0x39330a44" name="VPN_Ping"					probability="100" amount="0" time="0" service="S" osInfo="1"/>
+	<item_0022 unique_id="4116561639" id="0xa0e56141" name="VPN_Session"				probability="100" amount="0" time="0" service="S"/>	
+			<!-- VPN_Settings includes 3 stats - URL, WiFi and Scenario changes -->
+	<item_0023 unique_id="4116561639" id="0x369f1306" name="VPN_Settings"				probability="100" amount="0" time="0" service="S" osInfo="1"/>
+
+		<!-- NOT statistics, records for KSN SERVICES (for GDPR); service="S" parameter is ignored here -->
+	<item_0110 unique_id="4116561639" id="S"			name="S"			probability="100" amount="0"	time="0" service="S"/>
+	<item_0111 unique_id="4116561639" id="Z"			name="Z"			probability="100" amount="0"	time="0" service="S"/>
+	<item_0112 unique_id="4116561639" id="PTC"			name="PTC"			probability="100" amount="0"	time="0" service="S"/>
+	<item_0113 unique_id="4116561639" id="WFP"			name="WFP"			probability="100" amount="0"	time="0" service="S"/>
+	
+		<!-- NOT statistics, records for not-KSN Services (for GDPR); service="S" parameter is ignored here -->
+	<item_0120 unique_id="4116561639" id="0x0a38fde9"	name="ucp-pdk-access-control"	probability="100" amount="0"	time="0" service="S"/>	
+	
+		<!-- New stats in VPN 3.0 (KSDE 2019) -->
+	<item_0150 unique_id="4116561639" id="0x63cd7f54"	name="FUPD"			probability="100" amount="0"	time="0" service="S" osInfo="1"/>
+	
+	<item_0151 unique_id="4116561639" id="0x1413ab69"	name="AGR"			probability="100" amount="0"   	time="0" service="S"/>
+	
+  </items>
+  
+  
+  <streamItems>
+		<!-- Persistent statistics, listed in alphabetical order -->
+	<!-- KSNQ_2 -->
+		<item_0001 unique_id="684473791" id="0x16445daf" sizeLimit="100"	overflowPolicy="0" service="S"/>
+	<!-- Product Update Event -->
+		<item_0002 unique_id="684473791" id="0x701e6b9a" sizeLimit="50"		overflowPolicy="0" service="S"/>		
+	<!-- UCPQ -->
+		<item_0003 unique_id="684473791" id="0xf453e3d"	 sizeLimit="10"		overflowPolicy="0" service="S"/>		
+	<!-- VPN_AdaptiveScenario -->
+		<item_0004 unique_id="684473791" id="0x6ae0ab8c" sizeLimit="10"		overflowPolicy="0" service="S"/>
+	<!-- VPN_Ping -->
+		<item_0005 unique_id="684473791" id="0x39330a44" sizeLimit="10"		overflowPolicy="0" service="S"/>
+	<!-- VPN_Session -->
+		<item_0006 unique_id="684473791" id="0xa0e56141" sizeLimit="10"		overflowPolicy="0" service="S"/>		
+	<!-- VPN_Settings -->
+		<item_0007 unique_id="684473791" id="0x369f1306" sizeLimit="10"		overflowPolicy="0" service="S"/>		
+	<!-- WiFi-Plus -->
+		<item_0008 unique_id="684473791" id="0xd71ab188" sizeLimit="100"	overflowPolicy="0" service="S"/>
+		
+		<!-- New persistent statistics -->
+	<!-- AGR -->
+		<item_0010 unique_id="684473791" id="0x1413ab69" sizeLimit="128"	overflowPolicy="0" service="S"/>		
+  </streamItems>
+  
+</root>

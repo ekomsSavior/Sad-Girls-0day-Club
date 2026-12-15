@@ -1,0 +1,26 @@
+addr_lab_ip = 'IP address'
+addr_descr_ip = 'Controller IP address'
+addr_lab_port = 'TCP port'
+addr_descr_port = 'Network service TCP port'
+
+col_dev_address = $ip + ':' + $port
+
+dev_lab_configType                  = 'Source of Telnet commands list'
+dev_descr_configType                = 'Source of Telnet protocol command denylist'
+
+dev_lab_config                      = 'File containing command denylist'
+dev_descr_config                    = 'File containing Telnet protocol command denylist'
+
+dev_val_configType_FromFile         = 'File'
+dev_descr_configType_FromFile       = 'Specified file for loading Telnet protocol command denylist'
+
+dev_val_configType_FromEdit         = 'Telnet commands'
+dev_descr_configType_FromEdit       = 'List of forbidden commands of the Telnet protocol manually defined by a user line-by-line in the format <full form of command>;<short form> (the separator character and short form of the command may be omitted)'
+
+dev_lab_configCustom                = 'Custom command denylist'
+dev_descr_configCustom              = 'List of forbidden commands of the Telnet protocol manually defined by a user'
+
+telnetLoader_BadCommandsList        = 'Invalid description of Telnet commands'
+telnetLoader_BadCommandDescription  = 'Invalid description on command denylist: Telnet command ' + $shortForm + ' is not the short form of the command ' + $fullForm
+telnetLoader_TooManyColumns         = 'Invalid description on command denylist: too many delimiters for command ' + $command
+telnetLoader_SymbolProhibited       = 'Command denylist contains invalid character ' + $symbol + ' in string ' + $line + ' at position ' + $position

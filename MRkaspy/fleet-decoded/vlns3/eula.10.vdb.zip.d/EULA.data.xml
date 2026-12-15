@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EULAs>
+	<EULA>
+		<EulaGroupID>237</EulaGroupID>
+		<IntNameS>qBit EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>0</Flag>
+		<URLS>https://github.com/qbittorrent/qBittorrent/blob/master/COPYING</URLS>
+		<ID>250</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>238</EulaGroupID>
+		<IntNameS>Flameshot EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>0</Flag>
+		<URLS>https://flameshot.org/docs/overview/overview/#license</URLS>
+		<ID>252</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>239</EulaGroupID>
+		<IntNameS>GIMP EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>0</Flag>
+		<URLS>https://www.gimp.org/about/COPYING</URLS>
+		<ID>253</ID>
+		<DataS></DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>240</EulaGroupID>
+		<IntNameS>OpenVPN EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>0</Flag>
+		<URLS>https://openvpn.net/_assets/Open_VPN_Terms_of_Use_8b4b99d1b3.pdf</URLS>
+		<ID>255</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>241</EulaGroupID>
+		<IntNameS>PDFsam Basic EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>0</Flag>
+		<URLS>https://pdfsam.org/pdfsam-enhanced/eula/</URLS>
+		<ID>256</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>243</EulaGroupID>
+		<IntNameS>VSCode EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>0</Flag>
+		<URLS>https://code.visualstudio.com/license</URLS>
+		<ID>258</ID>
+		<DataS> </DataS>
+	</EULA>
+	<EULA>
+		<EulaGroupID>244</EulaGroupID>
+		<IntNameS>Bitrix24 EULA</IntNameS>
+		<LangCode>0</LangCode>
+		<Flag>0</Flag>
+		<URLS>https://www.bitrix24.com/eula/</URLS>
+		<ID>259</ID>
+		<DataS> </DataS>
+	</EULA>
+</EULAs>

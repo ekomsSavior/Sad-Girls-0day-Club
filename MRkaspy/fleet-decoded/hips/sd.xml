@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <Description>
+    <CreateDate>28.10.2010 11:00::00</CreateDate>
+    <PackageVersion>2010-09-17T15:47:54.5756083Z</PackageVersion>
+    <PackageSignature />
+    <QuantityRules>1</QuantityRules>
+    <Hash />
+  </Description>
+  <Categories>
+    <Category Name="HasTrustedVersionInfo" Id="00000000-0000-0000-0000-000000000001" Description="">
+      <Criteria>
+        <Like Field="Vendor.Name" Value="?*" />
+      </Criteria>
+    </Category>
+
+    <Category Name="HasTrustedSignatureInfo" Id="00000000-0000-0000-0000-000000000002" Description="">
+      <Criteria>
+        <Like Field="Vendor.Name" Value="?*" />
+      </Criteria>
+    </Category>
+
+    <Category Name="HasUntrustedVersionInfo" Id="00000000-0000-0000-0000-000000000003" Description="">
+
+      <Criteria>
+        <And>
+          <Equal Field="File.Name" Value="sd-test.dll" />
+          <And>
+            <Equal Field="Vendor.Name" Value="1f6ea76404ef79a6e7c1a52c975ca6a3" />
+            <Equal Field="Product.Name" Value="Self defence test library" />
+          </And>
+        </And>
+      </Criteria>
+
+      <Criteria>
+        <And>
+          <BeginsWith Field="File.Name" Value="qscan.kdl" />
+          <And>
+            <Equal Field="Vendor.Name" Value="Kaspersky Lab ZAO" />
+            <Equal Field="Product.Name" Value="Kaspersky Anti-Virus" />
+          </And>
+        </And>
+      </Criteria>
+
+    </Category>
+  </Categories>
+</Package>

@@ -1,0 +1,633 @@
+# Rules for Honeywell Experion EpicMo, stack type 42
+
+device_type_detects:
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetStatusRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetStatusRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetStatusSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetStatusSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetStatusFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetStatusFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetFwInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetFwInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetFwInfoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetFwInfoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetFwInfoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetFwInfoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetTimeRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetTimeRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetTimeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetTimeSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetTimeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetTimeFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetRedundancyInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetRedundancyInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetRedundancyInfoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetRedundancyInfoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetRedundancyInfoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetRedundancyInfoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetFactoryDataRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetFactoryDataRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetFactoryDataSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetFactoryDataSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetFactoryDataFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetFactoryDataFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetSystemInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetSystemInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetSystemInfoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetSystemInfoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetSystemInfoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetSystemInfoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetFwUpdateStatusRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetFwUpdateStatusRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetFwUpdateStatusSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetFwUpdateStatusSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetFwUpdateStatusFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetFwUpdateStatusFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetLogsRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetLogsRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetLogsSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetLogsSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetLogsFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetLogsFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetHistoryDataRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetHistoryDataRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetHistoryDataSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetHistoryDataSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetHistoryDataFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetHistoryDataFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetCrashBlockListRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetCrashBlockListRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetCrashBlockListSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetCrashBlockListSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetCrashBlockListFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetCrashBlockListFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoEraseRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoEraseRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoEraseSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoEraseSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoEraseFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoEraseFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoMonitoringRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoMonitoringRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoMonitoringSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoMonitoringSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoMonitoringFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoMonitoringFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoTraceRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoTraceRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoTraceSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoTraceSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoTraceFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoTraceFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetFwTypeRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetFwTypeRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetFwTypeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetFwTypeSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetFwTypeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetFwTypeFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoSendFwRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoSendFwRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoSendFwSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoSendFwSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoSendFwFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoSendFwFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetSomeInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetSomeInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetSomeInfoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetSomeInfoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetSomeInfoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetSomeInfoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetMemoryMapRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetMemoryMapRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetMemoryMapSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetMemoryMapSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetMemoryMapFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetMemoryMapFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoMemoryReadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoMemoryReadRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoMemoryReadSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoMemoryReadSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoMemoryReadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoMemoryReadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoMemoryWriteRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoMemoryWriteRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoMemoryWriteSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoMemoryWriteSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoMemoryWriteFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoMemoryWriteFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoRebootRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoRebootRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoRebootSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoRebootSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoRebootFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoRebootFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoRedundancyControlRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoRedundancyControlRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoRedundancyControlSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoRedundancyControlSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoRedundancyControlFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoRedundancyControlFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoDeveloperCommandRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoDeveloperCommandRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoDeveloperCommandSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoDeveloperCommandSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoDeveloperCommandFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoDeveloperCommandFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGenerateTrafficRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGenerateTrafficRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGenerateTrafficSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGenerateTrafficSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGenerateTrafficFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGenerateTrafficFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetEthernetInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetEthernetInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetEthernetInfoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetEthernetInfoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetEthernetInfoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetEthernetInfoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoIolRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoIolRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoIolSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoIolSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoIolFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoIolFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoWriteFactoryDataRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoWriteFactoryDataRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoWriteFactoryDataSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoWriteFactoryDataSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoWriteFactoryDataFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoWriteFactoryDataFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetTickConstantRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetTickConstantRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetTickConstantSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetTickConstantSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetTickConstantFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetTickConstantFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoSaveTaskStatRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoSaveTaskStatRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoSaveTaskStatSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoSaveTaskStatSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoSaveTaskStatFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoSaveTaskStatFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetTaskStatRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetTaskStatRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetTaskStatSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetTaskStatSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoGetTaskStatFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoGetTaskStatFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoWriteHwVersionRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoWriteHwVersionRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoWriteHwVersionSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoWriteHwVersionSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_EpicMoWriteHwVersionFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_EpicMoWriteHwVersionFailed
+        target: receiver
+        confidence: 100
+

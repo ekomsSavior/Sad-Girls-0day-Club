@@ -1,0 +1,49 @@
+; НЕ ЗАЛИВАЙТЕ многострочные значения ключей локализации. Это ломает скрипты локализации. Подробности у Doc&Loc.
+; DON'T UPLOAD multiline values. These are not compatible with localization scripts. Contact Doc&Loc for details.
+
+LuaScriptTemplate_default_title = 'Default Lua script'
+LuaScriptTemplate_default_description = 'Default Lua script template'
+LuaScriptTemplate_default_script = '-- This is a Lua script from the default template\n' + $used_tags + '\n-- Write your trigger code here.\n-- To register an event, fill in\n-- the parameters by calling _AddEventParam\n-- and specify true as the return value.\n-- If no event needs to be registered,\n-- specify false as the return value.\nreturn false'
+
+LuaScriptTemplate_default_global_title = 'Default global Lua script'
+LuaScriptTemplate_default_global_description = 'Global Lua script template containing a description of permitted contents'
+LuaScriptTemplate_default_global_script = '-- This is the global Lua script from the\n-- default template\n\n-- Here you initialize the functions and variables\n-- so that they can be used in the code of triggers.\n-- For access to objects of the global script,\n-- you need to indicate them in Lua scripts\n-- by using the prefix `global.`.\n-- You cannot specify links to tags in the\n-- global Lua script.'
+
+LuaRules_ts_modifier_descr = 'UTC time of latest tag value update since 1970.01.01 in microseconds.'
+LuaRules_type_modifier_descr = 'Field type name'
+LuaRules_str_modifier_descr = 'String value'
+LuaRules_loc_modifier_descr = 'Localized field value'
+
+LuaRules_GetCurrentTimestamp_descr = 'Get current UTC time since 1970.01.01 in microseconds.'
+
+LuaRules_WriteDebugLog_descr = 'Write Debug-level logString message to log.'
+LuaRules_WriteDebugLog_logString_descr = 'message text'
+
+LuaRules_WriteInfoLog_descr = 'Write Info-level logString message to log.'
+LuaRules_WriteInfoLog_logString_descr = 'message text'
+
+LuaRules_WriteWarningLog_descr = 'Write Warning-level logString message to log.'
+LuaRules_WriteWarningLog_logString_descr = 'message text'
+
+LuaRules_WriteErrorLog_descr = 'Write Error-level logString message to log.'
+LuaRules_WriteErrorLog_logString_descr = 'message text'
+
+LuaRules_AddEventParam_descr = 'Add parameter to event (used if the Lua script function returns true).'
+LuaRules_AddEventParam_paramName_descr = 'parameter name in event (prefix "extra." to parameter name to use parameter)'
+LuaRules_AddEventParam_paramValue_descr = 'parameter value in event'
+
+LuaRules_print_descr = 'Write Debug-level varg arguments to log (separated by a tab character).'
+LuaRules_print_varg_descr = 'list of arguments to write to log (separated by commas)'
+
+; deprecated
+
+LuaRules_WriteCriticalLog_descr = '[Deprecated function: duplicates _WriteErrorLog.]\nWrite Error-level logString message to log.'
+LuaRules_WriteCriticalLog_logString_descr = 'message text'
+
+LuaRules_AddAlertParam_descr = '[Deprecated function: duplicates _AddEventParam.]\nAdd parameter to event (used if the Lua script function returns true).'
+LuaRules_AddAlertParam_paramName_descr = 'parameter name in event (prefix "extra." to parameter name to use parameter)'
+LuaRules_AddAlertParam_paramValue_descr = 'parameter value in event'
+
+LuaRules_AddAlertParamDeprecated_descr = '[Deprecated function: duplicates _AddEventParam.]\nAdd parameter to event (used if the Lua script function returns true).'
+LuaRules_AddAlertParamDeprecated_paramName_descr = 'parameter name in event (prefix "extra." to parameter name to use parameter)'
+LuaRules_AddAlertParamDeprecated_paramValue_descr = 'parameter value in event'

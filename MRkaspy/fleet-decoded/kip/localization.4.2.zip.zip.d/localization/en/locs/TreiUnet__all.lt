@@ -1,0 +1,37 @@
+addr_lab_ip = 'IP address'
+addr_descr_ip = 'Controller IP address'
+addr_lab_port = 'TCP port'
+addr_descr_port = 'Network service TCP port'
+
+col_dev_address = $ip + ':' + $port
+
+st_ValueType_Bool = 'bool'
+st_ValueType_Byte = 'byte'
+st_ValueType_Int = 'int'
+st_ValueType_Real = 'float'
+st_ValueType_Double = 'double'
+st_ValueType_String = 'string'
+st_ValueType_Timer = 'timer'
+
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+col_tag_address = $offset
+col_tag_type = $type
+col_tag_value = $value
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+
+tag_lab_datatype = 'Data type'
+tag_descr_datatype = 'Tag value data type'
+tag_lab_offset = 'Tag address'
+tag_descr_offset = 'Tag address in PLC memory'
+
+tag_val_datatype_Bool = 'bool'
+tag_val_datatype_Byte = 'byte'
+tag_val_datatype_Int = 'int'
+tag_val_datatype_Real = 'float'
+tag_val_datatype_Double = 'double'
+tag_val_datatype_String = 'string'
+tag_val_datatype_Timer = 'timer'

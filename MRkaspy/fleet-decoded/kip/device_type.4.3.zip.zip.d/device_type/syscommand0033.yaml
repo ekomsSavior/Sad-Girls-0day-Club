@@ -1,0 +1,423 @@
+# Rules for ControlWave Designer, stack type 33
+
+device_type_detects:
+    - device_type_detect:
+        id: ControlWaveDesigner_GetVersionRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_GetVersionRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_GetVersionResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_GetVersionResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_GetProjectInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_GetProjectInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_GetProjectInfoResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_GetProjectInfoResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_PlcStopRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_PlcStopRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_PlcStopResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_PlcStopResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_ColdStartRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_ColdStartRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_ColdStartResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_ColdStartResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_ResetPlcRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_ResetPlcRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_ResetPlcResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_ResetPlcResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_WarmStartRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_WarmStartRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_WarmStartResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_WarmStartResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_HotStartRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_HotStartRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_HotStartResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_HotStartResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_ActivateProjectRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_ActivateProjectRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_ActivateProjectResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_ActivateProjectResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_ResetForceListRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_ResetForceListRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_ResetForceListResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_ResetForceListResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_OpenFileRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_OpenFileRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_OpenFileResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_OpenFileResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_ReadFileListRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_ReadFileListRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_ReadFileResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_ReadFileResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_WriteFileRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_WriteFileRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_WriteFileResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_WriteFileResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_CloseFileRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_CloseFileRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_CloseFileResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_CloseFileResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_InitDownloadZipProjectRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_InitDownloadZipProjectRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_InitDownloadZipProjectResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_InitDownloadZipProjectResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_CloseWriteFileRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_CloseWriteFileRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_CloseWriteFileResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_CloseWriteFileResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_CreateProjectInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_CreateProjectInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_CreateProjectInfoResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_CreateProjectInfoResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_CloseCommunicationRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_CloseCommunicationRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_CloseCommunicationResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_CloseCommunicationResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_CipherTypeRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_CipherTypeRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_CipherTypeResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_CipherTypeResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_AuthRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_AuthRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_AuthResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_AuthResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_DeleteTargetRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_DeleteTargetRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_DeleteTargetResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_DeleteTargetResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_DownloadDataBlockRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_DownloadDataBlockRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_DownloadDataBlockResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_DownloadDataBlockResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_EndDownloadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_EndDownloadRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_EndDownloadResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_EndDownloadResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_TransferInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_TransferInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_TransferInfoResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_TransferInfoResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_TransferPingRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_TransferPingRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_TransferPingResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_TransferPingResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_DownloadFinishRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_DownloadFinishRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_DownloadFinishResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_DownloadFinishResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_IntAdviceDownloadEndRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_IntAdviceDownloadEndRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_IntAdviceDownloadEndResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_IntAdviceDownloadEndResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_InitializingDownloadChangesRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_InitializingDownloadChangesRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_InitializingDownloadChangesResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_InitializingDownloadChangesResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_RemoveVariableSubscribeRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_RemoveVariableSubscribeRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_RemoveVariableSubscribeResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_RemoveVariableSubscribeResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_NewVariableSubscribeRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_NewVariableSubscribeRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_NewVariableSubscribeResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_NewVariableSubscribeResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_ReadVariableSubscribeRequest_SenderIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_ReadVariableSubscribeRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: ControlWaveDesigner_ReadVariableSubscribeResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: ControlWaveDesignerSysCommand_ReadVariableSubscribeResponse
+        target: receiver
+        confidence: 100
+

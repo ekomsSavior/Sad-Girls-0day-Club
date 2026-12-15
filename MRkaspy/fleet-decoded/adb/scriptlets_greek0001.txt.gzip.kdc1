@@ -1,0 +1,4 @@
+!kl_scriptletV2:arcadiaportal.gr##+js(aost.js,Drupal,copyprevention)
+!kl_scriptletV2:arcadiaportal.gr##+js(ra.js,oncopy,body,complete)
+!kl_scriptletV2:kavalanews.gr##+js(ra.js,onselectstart|oncopy,body,complete)
+!kl_scriptletV2:kolydas.gr##+js(ra.js,onselectstart|oncopy|oncontextmenu,body,complete)

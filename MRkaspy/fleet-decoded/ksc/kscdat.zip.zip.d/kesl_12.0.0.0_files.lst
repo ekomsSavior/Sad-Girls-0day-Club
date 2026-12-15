@@ -1,0 +1,27 @@
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.0.0.6672/multilanguage-12.0.0.6672/3739343634377c44454c7c4e554c4c/kesl-klever-12.0.0.6672.zip]
+LCID=1031,2052,1033,1036,1049,1041
+extract_unsupported=3
+internal_version=12.0.0.0
+kscmode=4
+lang=de,zh-hans,en,fr,ru,ja
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 12.0 for Linux
+product_name_1031=Kaspersky Endpoint Security 12.0 für Linux (Deutsch)
+product_name_1033=Kaspersky Endpoint Security 12.0 for Linux (English)
+product_name_1036=Kaspersky Endpoint Security 12.0 for Linux (Français (France))
+product_name_1041=Kaspersky Endpoint Security 12.0 for Linux (日本語)
+product_name_1049=Kaspersky Endpoint Security 12.0 для Linux (Русский)
+product_name_2052=Kaspersky Endpoint Security 12.0 for Linux (简体中文)
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.0.0.6672/english-20231204_131454/3739343636317c44454c7c4e554c4c/release_notes_KESL_12.0_en.txt
+readme_1031=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.0.0.6672/german-20231204_131454/3739343635317c44454c7c4e554c4c/release_notes_KESL_12.0_de.txt
+readme_1033=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.0.0.6672/english-20231204_131454/3739343636317c44454c7c4e554c4c/release_notes_KESL_12.0_en.txt
+readme_1036=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.0.0.6672/french-20231204_131454/3739343636347c44454c7c4e554c4c/release_notes_KESL_12.0_fr.txt
+readme_1041=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.0.0.6672/japanese-20231204_131454/3739343636377c44454c7c4e554c4c/release_notes_KESL_12.0_ja.txt
+readme_1049=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.0.0.6672/russian-20231204_131454/3739343637307c44454c7c4e554c4c/release_notes_KESL_12.0_ru.txt
+readme_2052=https://products.s.kaspersky-labs.com/endpoints/keslinux10/12.0.0.6672/chinese_simplified-20231204_131454/3739343635377c44454c7c4e554c4c/release_notes_KESL_12.0_zh-hans.txt
+sha256=f2ced80734a9de526668ee0592c7c02dc2e2aac890f9d6e71dc45c7f84f674b3
+timestamp=2023-12-13 13:00:02
+type=1
+uid=cccf45f3-2c87-4be4-80c4-9e376d8a1b57
+version=12.0.0.6672

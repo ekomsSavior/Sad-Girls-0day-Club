@@ -1,0 +1,21 @@
+<root unique_id="28781853">
+
+  <items>
+		<!-- NOT statistics, filtering records for File Reputation service -->	
+	<item_0000 unique_id="4116561639" id="UdsSync"	  name=""				 probability="100" amount="0"	time="0" checkKsn="1" service="F"/>
+    <item_0001 unique_id="4116561639" id="UdsAsync"	  name=""				 probability="100" amount="0"	time="0" checkKsn="1" service="F"/>
+	<item_0002 unique_id="4116561639" id="FMT_PE"     name=""      			 probability="100" amount="0"	time="0" checkKsn="1" service="F"/>
+    <item_0003 unique_id="4116561639" id="FMT_PDF"    name=""      			 probability="100" amount="0"	time="0" checkKsn="1" service="F"/>
+    <item_0004 unique_id="4116561639" id="FMT_MACHO"  name=""      			 probability="100" amount="0"	time="0" checkKsn="1" service="F"/>
+    <item_0005 unique_id="4116561639" id="FMT_SCRIPT" name=""     			 probability="100" amount="0"	time="0" checkKsn="1" service="F"/>
+    <item_0006 unique_id="4116561639" id="FMT_ELF"    name=""     			 probability="100" amount="0"	time="0" checkKsn="1" service="F"/>
+    <item_0007 unique_id="4116561639" id="FMT_XAR"    name=""     			 probability="100" amount="0"	time="0" checkKsn="1" service="F"/>
+    <item_0008 unique_id="4116561639" id="FMT_JAR"    name=""     			 probability="100" amount="0"	time="0" checkKsn="1" service="F"/>
+    <item_0009 unique_id="4116561639" id="FMT_DMG"    name=""     			 probability="100" amount="0"	time="0" checkKsn="1" service="F"/>
+  </items>
+
+  
+  <streamItems>
+  <!-- Persistent statistics, listed in alphabetical order -->
+  </streamItems>
+</root>

@@ -1,0 +1,248 @@
+# Rules for Honeywell Experion CDAcomm, stack type 43
+
+device_type_detects:
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommCyclicCreateRequest_SenderIsHmiScada
+        device_type: 17
+        system_command: HoneywellExperionSysCommand_CdaCommCyclicCreateRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommCyclicCreateResponse_ReceiverIsHmiScada
+        device_type: 17
+        system_command: HoneywellExperionSysCommand_CdaCommCyclicCreateResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommCyclicDeleteRequest_SenderIsHmiScada
+        device_type: 17
+        system_command: HoneywellExperionSysCommand_CdaCommCyclicDeleteRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommCyclicDeleteResponse_ReceiverIsHmiScada
+        device_type: 17
+        system_command: HoneywellExperionSysCommand_CdaCommCyclicDeleteResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommCyclicTrigger_ReceiverIsHmiScada
+        device_type: 17
+        system_command: HoneywellExperionSysCommand_CdaCommCyclicTrigger
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommEnableNotifications_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommEnableNotifications
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommDisableNotifications_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommDisableNotifications
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommCreateBlockRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommCreateBlockRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommCreateBlockSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommCreateBlockSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommCreateBlockFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommCreateBlockFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommDeleteBlockRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommDeleteBlockRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommDeleteBlockSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommDeleteBlockSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommDeleteBlockFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommDeleteBlockFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommInitializeBlockRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommInitializeBlockRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommInitializeBlockSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommInitializeBlockSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommInitializeBlockFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommInitializeBlockFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommInitializeInnerBlocksRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommInitializeInnerBlocksRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommInitializeInnerBlocksSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommInitializeInnerBlocksSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommInitializeInnerBlocksFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommInitializeInnerBlocksFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommChangeScatterIdRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommChangeScatterIdRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommChangeScatterIdSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommChangeScatterIdSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommChangeScatterIdFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommChangeScatterIdFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommInitializeInnerBlockRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommInitializeInnerBlockRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommInitializeInnerBlockSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommInitializeInnerBlockSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommInitializeInnerBlockFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommInitializeInnerBlockFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommDoWithAllBlocksRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommDoWithAllBlocksRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommDoWithAllBlocksSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommDoWithAllBlocksSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommDoWithAllBlocksFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommDoWithAllBlocksFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommInitializeVariableRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommInitializeVariableRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommInitializeVariableSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommInitializeVariableSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommInitializeVariableFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommInitializeVariableFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommCheckVariableRequest_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommCheckVariableRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommCheckVariableSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommCheckVariableSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommCheckVariableFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommCheckVariableFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: HoneywellExperion_CdaCommLoadCustomLibrary_SenderIsEngineering
+        device_type: 22
+        system_command: HoneywellExperionSysCommand_CdaCommLoadCustomLibrary
+        target: sender
+        confidence: 100
+

@@ -1,0 +1,387 @@
+# Rules for Digsi4, stack type 8
+
+device_type_detects:
+    - device_type_detect:
+        id: Digsi4_ResetTerminalLeds_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_ResetTerminalLeds
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiConnectToServer_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiConnectToServer
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_BlockDataTransfer_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_BlockDataTransfer
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_ResetTerminal_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_ResetTerminal
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_StartupTerminal_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_StartupTerminal
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiConnectToServerSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiConnectToServerSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiOpenFileForRead_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiOpenFileForRead
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiOpenFileForWrite_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiOpenFileForWrite
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiConnectToServerFailed_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiConnectToServerFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_FirmwareUpdate_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_FirmwareUpdate
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_BlockDataTransferOff_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_BlockDataTransferOff
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiOpenFileSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiOpenFileSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiOpenFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiOpenFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiAbortOperation_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiAbortOperation
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiAbortOperationResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiAbortOperationResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiChangePositionInFile_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiChangePositionInFile
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiChangePositionInFileSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiChangePositionInFileSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiChangePositionInFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiChangePositionInFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiRenameFile_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiRenameFile
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiRenameFileSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiRenameFileSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiRenameFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiRenameFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiChangeWorkingDirectory_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiChangeWorkingDirectory
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiChangeWorkingDirectorySuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiChangeWorkingDirectorySuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiChangeWorkingDirectoryFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiChangeWorkingDirectoryFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiChangeFileAttribute_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiChangeFileAttribute
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiChangeFileAttributeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiChangeFileAttributeSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiChangeFileAttributeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiChangeFileAttributeFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiDeleteFile_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiDeleteFile
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiDeleteFileSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiDeleteFileSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiDeleteFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiDeleteFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiCreateDirectory_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiCreateDirectory
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiCreateDirectorySuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiCreateDirectorySuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiCreateDirectoryFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiCreateDirectoryFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiListDirectory_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiListDirectory
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiCheckStatus_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiCheckStatus
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiSendFileData_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiSendFileData
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiInitializeReadFromFile_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiInitializeReadFromFile
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiInitializeReadFromFileSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiInitializeReadFromFileSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiInitializeReadFromFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiInitializeReadFromFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiInitializeWriteToFile_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiInitializeWriteToFile
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiInitializeWriteToFileSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiInitializeWriteToFileSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiInitializeWriteToFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiInitializeWriteToFileFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiConnectToService_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiConnectToService
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiConnectToServiceSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiConnectToServiceSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiConnectToServiceFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiConnectToServiceFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiStartService_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiStartService
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiStartServiceSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiStartServiceSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiStartServiceFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiStartServiceFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiStopService_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiStopService
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiStopServiceSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiStopServiceSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiStopServiceFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiStopServiceFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiDisconnectFromServer_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiDisconnectFromServer
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_TerminalTestModeOn_SenderIsEngineering
+        device_type: 22
+        system_command: SysCommand_TerminalTestModeOn
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_TerminalTestModeOff_SenderIsEngineering
+        device_type: 22
+        system_command: SysCommand_TerminalTestModeOff
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Digsi4_DigsiSendDataBlock_SenderIsEngineering
+        device_type: 22
+        system_command: Digsi4SysCommand_DigsiSendDataBlock
+        target: sender
+        confidence: 100

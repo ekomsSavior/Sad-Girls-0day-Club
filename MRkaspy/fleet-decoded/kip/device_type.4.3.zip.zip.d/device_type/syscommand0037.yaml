@@ -1,0 +1,122 @@
+# Rules for BSAP, stack type 37
+
+device_type_detects:
+    - device_type_detect:
+        id: Bsap_SetAiFlag_SenderIsHmiScada
+        device_type: 17
+        system_command: BsapSysCommand_SetAiFlag
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Bsap_SetMiFlag_SenderIsHmiScada
+        device_type: 17
+        system_command: BsapSysCommand_SetMiFlag
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Bsap_SetCiFlag_SenderIsHmiScada
+        device_type: 17
+        system_command: BsapSysCommand_SetCiFlag
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Bsap_ClearAiFlag_SenderIsHmiScada
+        device_type: 17
+        system_command: BsapSysCommand_ClearAiFlag
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Bsap_ClearMiFlag_SenderIsHmiScada
+        device_type: 17
+        system_command: BsapSysCommand_ClearMiFlag
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Bsap_ClearCiFlag_SenderIsHmiScada
+        device_type: 17
+        system_command: BsapSysCommand_ClearCiFlag
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Bsap_SetRtuModeBackup_SenderIsEngineering
+        device_type: 22
+        system_command: BsapSysCommand_SetRtuModeBackup
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Bsap_SetRtuModeOnline_SenderIsEngineering
+        device_type: 22
+        system_command: BsapSysCommand_SetRtuModeOnline
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Bsap_WriteFlash_SenderIsEngineering
+        device_type: 22
+        system_command: BsapSysCommand_WriteFlash
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Bsap_DeleteFile_SenderIsEngineering
+        device_type: 22
+        system_command: BsapSysCommand_DeleteFile
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Bsap_DeleteDirectory_SenderIsEngineering
+        device_type: 22
+        system_command: BsapSysCommand_DeleteDirectory
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Bsap_ListFiles_SenderIsEngineering
+        device_type: 22
+        system_command: BsapSysCommand_ListFiles
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Bsap_ListDirectories_SenderIsEngineering
+        device_type: 22
+        system_command: BsapSysCommand_ListDirectories
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Bsap_StartFileTransfer_SenderIsEngineering
+        device_type: 22
+        system_command: BsapSysCommand_StartFileTransfer
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Bsap_ReadFileBlock_SenderIsEngineering
+        device_type: 22
+        system_command: BsapSysCommand_ReadFileBlock
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Bsap_WriteFileBlock_SenderIsEngineering
+        device_type: 22
+        system_command: BsapSysCommand_WriteFileBlock
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: Bsap_FinishFileTransfer_SenderIsEngineering
+        device_type: 22
+        system_command: BsapSysCommand_FinishFileTransfer
+        target: sender
+        confidence: 100
+

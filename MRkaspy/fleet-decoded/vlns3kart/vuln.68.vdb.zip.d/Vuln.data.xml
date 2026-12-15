@@ -1,0 +1,3843 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Vulns>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2025-12-07</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>SB vulnerabilities in Apache Tomcat</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90892</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68000</ID>
+		<NameS>KLA90892</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-02-17</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90893</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68001</ID>
+		<NameS>KLA90893</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-02-17</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90894</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68002</ID>
+		<NameS>KLA90894</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-02-18</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90895</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68003</ID>
+		<NameS>KLA90895</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-02-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90896</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68004</ID>
+		<NameS>KLA90896</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-02-20</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90897</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68005</ID>
+		<NameS>KLA90897</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-02-19</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>SB vulnerability in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90898</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68006</ID>
+		<NameS>KLA90898</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-02-23</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90899</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68007</ID>
+		<NameS>KLA90899</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-02-24</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90900</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68008</ID>
+		<NameS>KLA90900</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-02-24</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90901</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68009</ID>
+		<NameS>KLA90901</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-02-24</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90902</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68010</ID>
+		<NameS>KLA90902</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-02-24</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90903</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68011</ID>
+		<NameS>KLA90903</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-02-25</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90904</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68012</ID>
+		<NameS>KLA90904</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-02-25</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90905</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68013</ID>
+		<NameS>KLA90905</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-02-25</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90906</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68014</ID>
+		<NameS>KLA90906</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-02-26</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90907</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68015</ID>
+		<NameS>KLA90907</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-03-03</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90908</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68016</ID>
+		<NameS>KLA90908</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-03-06</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90909</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68017</ID>
+		<NameS>KLA90909</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2025-08-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>DoS vulnerability in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90910</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68018</ID>
+		<NameS>KLA90910</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2025-08-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>DoS vulnerability in Microsoft Products (ESU)</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90911</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68019</ID>
+		<NameS>KLA90911</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-03-05</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>ACE vulnerability in Microsoft Device</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90912</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68020</ID>
+		<NameS>KLA90912</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-03-05</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90913</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68021</ID>
+		<NameS>KLA90913</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-03-05</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Payment Orchestrator Service</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90914</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68022</ID>
+		<NameS>KLA90914</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2025-05-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>SB vulnerability in Microsoft Visual Studio Code</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90915</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68023</ID>
+		<NameS>KLA90915</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2025-04-08</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Visual Studio Code</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90916</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68024</ID>
+		<NameS>KLA90916</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2025-03-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Visual Studio Code</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90917</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68025</ID>
+		<NameS>KLA90917</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2025-02-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Visual Studio Code</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90918</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68026</ID>
+		<NameS>KLA90918</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>7680</Flag>
+		<DetectDate>2026-03-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90919</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68027</ID>
+		<NameS>KLA90919</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Open Source Software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90920</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68028</ID>
+		<NameS>KLA90920</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-03-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Developer Tools</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90921</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68029</ID>
+		<NameS>KLA90921</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerabilities in Microsoft SQL Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90922</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68030</ID>
+		<NameS>KLA90922</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-03-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft System Center</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90923</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68031</ID>
+		<NameS>KLA90923</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-03-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90924</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68032</ID>
+		<NameS>KLA90924</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-03-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90925</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68033</ID>
+		<NameS>KLA90925</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>7680</Flag>
+		<DetectDate>2026-03-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Products (ESU)</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90926</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68034</ID>
+		<NameS>KLA90926</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-03-10</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>OSI vulnerability in Microsoft Apps</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90927</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68035</ID>
+		<NameS>KLA90927</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2025-07-08</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>OSI vulnerability in Git for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90928</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68036</ID>
+		<NameS>KLA90928</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2025-10-28</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>OSI vulnerability in Git for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90929</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68037</ID>
+		<NameS>KLA90929</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2025-11-17</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>OSI vulnerability in Git for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90930</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68038</ID>
+		<NameS>KLA90930</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-02-02</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>OSI vulnerability in Git for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90931</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68039</ID>
+		<NameS>KLA90931</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-02-11</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90932</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68040</ID>
+		<NameS>KLA90932</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-03-11</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>ACE vulnerability in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90933</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68041</ID>
+		<NameS>KLA90933</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-03-10</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90934</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68042</ID>
+		<NameS>KLA90934</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-13</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90935</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68043</ID>
+		<NameS>KLA90935</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-03-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>OSI vulnerability in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90936</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68044</ID>
+		<NameS>KLA90936</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-03-12</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>OSI vulnerability in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90937</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68045</ID>
+		<NameS>KLA90937</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-03-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>OSI vulnerability in Microsoft Apps</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90938</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68046</ID>
+		<NameS>KLA90938</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-03-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>OSI vulnerability in Microsoft SQL Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90939</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68047</ID>
+		<NameS>KLA90939</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-12</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90940</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68048</ID>
+		<NameS>KLA90940</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-13</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90941</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68049</ID>
+		<NameS>KLA90941</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-15</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Opera</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90942</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68050</ID>
+		<NameS>KLA90942</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-16</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>DoS vulnerability in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90943</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68051</ID>
+		<NameS>KLA90943</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90944</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68052</ID>
+		<NameS>KLA90944</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-03-19</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Server Software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90945</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68053</ID>
+		<NameS>KLA90945</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-03-19</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90946</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68054</ID>
+		<NameS>KLA90946</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-03-19</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90947</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68055</ID>
+		<NameS>KLA90947</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-03-19</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>OSI vulnerability in Microsoft Copilot Studio</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90948</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68056</ID>
+		<NameS>KLA90948</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-03-19</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>PE vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90949</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68057</ID>
+		<NameS>KLA90949</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-23</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90950</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68058</ID>
+		<NameS>KLA90950</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-23</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90951</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68059</ID>
+		<NameS>KLA90951</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-22</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>DoS vulnerability in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90952</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68060</ID>
+		<NameS>KLA90952</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-27</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90953</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68061</ID>
+		<NameS>KLA90953</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-03-20</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90954</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68062</ID>
+		<NameS>KLA90954</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-24</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90955</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68063</ID>
+		<NameS>KLA90955</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-24</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90956</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68064</ID>
+		<NameS>KLA90956</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-24</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90958</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68066</ID>
+		<NameS>KLA90958</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-31</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>ACE vulnerability in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90960</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68068</ID>
+		<NameS>KLA90960</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-03-19</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Apps</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90961</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68069</ID>
+		<NameS>KLA90961</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-24</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90962</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68070</ID>
+		<NameS>KLA90962</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-31</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90963</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68071</ID>
+		<NameS>KLA90963</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>DoS vulnerabilities in Opera</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90964</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68072</ID>
+		<NameS>KLA90964</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-04-02</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90965</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68073</ID>
+		<NameS>KLA90965</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2023-03-26</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>DoS vulnerability in Microsoft Mariner</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90968</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68076</ID>
+		<NameS>KLA90968</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-04-07</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90969</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68077</ID>
+		<NameS>KLA90969</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-04-07</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90970</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68078</ID>
+		<NameS>KLA90970</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-04-07</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90971</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68079</ID>
+		<NameS>KLA90971</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-04-07</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90972</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68080</ID>
+		<NameS>KLA90972</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-04-07</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90973</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68081</ID>
+		<NameS>KLA90973</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-03-20</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Apache Tomcat</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90974</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68082</ID>
+		<NameS>KLA90974</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-04-03</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Apache Tomcat</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90975</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68083</ID>
+		<NameS>KLA90975</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-04-10</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90976</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68084</ID>
+		<NameS>KLA90976</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-04-11</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in Adobe Acrobat Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90977</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68085</ID>
+		<NameS>KLA90977</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-04-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>OSI vulnerability in Microsoft Dynamics</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90979</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68087</ID>
+		<NameS>KLA90979</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>11776</Flag>
+		<DetectDate>2026-04-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Products (ESU)</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90980</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68088</ID>
+		<NameS>KLA90980</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2026-04-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Developer Tools</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90982</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68089</ID>
+		<NameS>KLA90982</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-04-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft System Center</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90983</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68090</ID>
+		<NameS>KLA90983</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2026-04-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90984</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68091</ID>
+		<NameS>KLA90984</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-04-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90985</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68092</ID>
+		<NameS>KLA90985</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>13824</Flag>
+		<DetectDate>2026-04-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90986</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68093</ID>
+		<NameS>KLA90986</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2026-04-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft SQL Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90987</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68094</ID>
+		<NameS>KLA90987</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2025-11-27</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Products (ESU)</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90988</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68095</ID>
+		<NameS>KLA90988</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2025-11-27</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90989</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68096</ID>
+		<NameS>KLA90989</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-04-15</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90990</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68097</ID>
+		<NameS>KLA90990</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-04-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90991</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68098</ID>
+		<NameS>KLA90991</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2026-04-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90992</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68099</ID>
+		<NameS>KLA90992</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-04-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90993</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68100</ID>
+		<NameS>KLA90993</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-04-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90994</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68101</ID>
+		<NameS>KLA90994</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-04-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90995</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68102</ID>
+		<NameS>KLA90995</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-04-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle VirtualBox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90996</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68103</ID>
+		<NameS>KLA90996</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-04-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle Java</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90997</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68104</ID>
+		<NameS>KLA90997</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-04-21</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Developer Tools</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90998</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68105</ID>
+		<NameS>KLA90998</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-04-17</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA90999</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68106</ID>
+		<NameS>KLA90999</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2026-04-02</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91000</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68107</ID>
+		<NameS>KLA91000</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-04-24</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91001</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68108</ID>
+		<NameS>KLA91001</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-04-23</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91002</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68109</ID>
+		<NameS>KLA91002</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-04-22</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91003</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68110</ID>
+		<NameS>KLA91003</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-04-23</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Dynamics</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91004</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68111</ID>
+		<NameS>KLA91004</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-04-23</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Apps</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91005</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68112</ID>
+		<NameS>KLA91005</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-04-28</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91007</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68114</ID>
+		<NameS>KLA91007</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-04-28</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91008</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68115</ID>
+		<NameS>KLA91008</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-04-28</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91009</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68116</ID>
+		<NameS>KLA91009</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-04-28</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91010</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68117</ID>
+		<NameS>KLA91010</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-04-28</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>DoS vulnerability in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91011</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68118</ID>
+		<NameS>KLA91011</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-01</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91012</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68119</ID>
+		<NameS>KLA91012</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>512</Flag>
+		<DetectDate>2026-04-02</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Apps</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91013</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68120</ID>
+		<NameS>KLA91013</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-04-30</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91014</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68121</ID>
+		<NameS>KLA91014</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-04-30</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91015</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68122</ID>
+		<NameS>KLA91015</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>17920</Flag>
+		<DetectDate>2026-04-29</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91016</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68123</ID>
+		<NameS>KLA91016</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>3584</Flag>
+		<DetectDate>2026-04-29</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91017</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68124</ID>
+		<NameS>KLA91017</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-04-22</DetectDate>
+		<SolutionS>Update to latest version</SolutionS>
+		<DescriptionS>Memory handling vulnerability in Linux Kernel</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91018</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68125</ID>
+		<NameS>KLA91018</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-04</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Apache HTTP Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91019</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68126</ID>
+		<NameS>KLA91019</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-05-08</DetectDate>
+		<SolutionS>Update to latest version or remove vulnerable modules (esp4, esp6, rxrpc)</SolutionS>
+		<DescriptionS>Memory handling vulnerability in Linux Kernel</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91020</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68127</ID>
+		<NameS>KLA91020</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-08</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91021</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68128</ID>
+		<NameS>KLA91021</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-08</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91022</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68129</ID>
+		<NameS>KLA91022</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-07</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91023</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68130</ID>
+		<NameS>KLA91023</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-07</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91024</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68131</ID>
+		<NameS>KLA91024</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-07</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91025</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68132</ID>
+		<NameS>KLA91025</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-05</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91026</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68133</ID>
+		<NameS>KLA91026</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-11</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91027</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68134</ID>
+		<NameS>KLA91027</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-07</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>OSI vulnerability in Microsoft Developer Tools</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91028</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68135</ID>
+		<NameS>KLA91028</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-07</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>OSI vulnerability in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91029</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68136</ID>
+		<NameS>KLA91029</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-07</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91030</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68137</ID>
+		<NameS>KLA91030</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-07</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91031</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68138</ID>
+		<NameS>KLA91031</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-07</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>OSI vulnerabilities in Microsoft Apps</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91032</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68139</ID>
+		<NameS>KLA91032</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-07</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Dynamics</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91033</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68140</ID>
+		<NameS>KLA91033</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91034</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68141</ID>
+		<NameS>KLA91034</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91035</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68142</ID>
+		<NameS>KLA91035</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Dynamics</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91036</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68143</ID>
+		<NameS>KLA91036</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Developer Tools</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91037</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68144</ID>
+		<NameS>KLA91037</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-05-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Products (ESU)</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91038</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68145</ID>
+		<NameS>KLA91038</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>ACE vulnerability in Microsoft SQL Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91039</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68146</ID>
+		<NameS>KLA91039</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-05-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91040</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68147</ID>
+		<NameS>KLA91040</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-12</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Apps</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91041</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68148</ID>
+		<NameS>KLA91041</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-12</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91042</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68149</ID>
+		<NameS>KLA91042</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-10</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Apache Tomcat</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91043</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68150</ID>
+		<NameS>KLA91043</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-12</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91044</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68151</ID>
+		<NameS>KLA91044</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-15</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91045</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68152</ID>
+		<NameS>KLA91045</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-05-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>SUI vulnerability in Microsoft Server Software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91046</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68153</ID>
+		<NameS>KLA91046</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>OSI vulnerability in Microsoft Apps</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91047</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68154</ID>
+		<NameS>KLA91047</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-05-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>SUI vulnerability in Microsoft Products (ESU)</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91048</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68155</ID>
+		<NameS>KLA91048</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-14</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>DoS vulnerability in PostgreSQL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91049</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68156</ID>
+		<NameS>KLA91049</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-14</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in PostgreSQL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91050</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68157</ID>
+		<NameS>KLA91050</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-14</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in PostgreSQL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91051</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68158</ID>
+		<NameS>KLA91051</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-14</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in PostgreSQL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91052</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68159</ID>
+		<NameS>KLA91052</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-06</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Opera</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91053</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68160</ID>
+		<NameS>KLA91053</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-04-08</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Opera</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91054</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68161</ID>
+		<NameS>KLA91054</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-18</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91055</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68162</ID>
+		<NameS>KLA91055</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>3072</Flag>
+		<DetectDate>2026-04-29</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>DoS vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91056</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68163</ID>
+		<NameS>KLA91056</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-01-14</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>DoS vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91057</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68164</ID>
+		<NameS>KLA91057</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91058</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68165</ID>
+		<NameS>KLA91058</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91059</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68166</ID>
+		<NameS>KLA91059</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91060</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68167</ID>
+		<NameS>KLA91060</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91061</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68168</ID>
+		<NameS>KLA91061</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91062</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68169</ID>
+		<NameS>KLA91062</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-05-19</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerability in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91063</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68170</ID>
+		<NameS>KLA91063</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-19</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91064</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68171</ID>
+		<NameS>KLA91064</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-05-19</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft System Center</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91065</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68172</ID>
+		<NameS>KLA91065</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-19</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91066</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68173</ID>
+		<NameS>KLA91066</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-21</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91067</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68174</ID>
+		<NameS>KLA91067</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-05-21</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>ACE vulnerability in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91068</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68175</ID>
+		<NameS>KLA91068</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-21</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>ACE vulnerability in Microsoft Dynamics</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91069</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68176</ID>
+		<NameS>KLA91069</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-21</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91070</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68177</ID>
+		<NameS>KLA91070</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-21</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>OSI vulnerability in Microsoft Device</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91071</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68178</ID>
+		<NameS>KLA91071</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-21</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Apps</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91072</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68179</ID>
+		<NameS>KLA91072</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2025-08-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>DoS vulnerability in Microsoft Developer Tools</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91073</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68180</ID>
+		<NameS>KLA91073</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-27</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91074</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68181</ID>
+		<NameS>KLA91074</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-31</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91075</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68182</ID>
+		<NameS>KLA91075</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-05-29</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>ACE vulnerability in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91076</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68183</ID>
+		<NameS>KLA91076</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>68184</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-05-29</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91077</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68184</ID>
+		<NameS>KLA91077</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-06-02</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>DoS vulnerabilities in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91078</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68185</ID>
+		<NameS>KLA91078</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-06-02</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91079</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68186</ID>
+		<NameS>KLA91079</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-04</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91080</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68187</ID>
+		<NameS>KLA91080</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-04</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Apps</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91081</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68188</ID>
+		<NameS>KLA91081</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-04</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>OSI vulnerability in Microsoft Server Software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91082</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68189</ID>
+		<NameS>KLA91082</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-04</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>OSI vulnerability in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91083</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68190</ID>
+		<NameS>KLA91083</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-06-05</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91084</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68191</ID>
+		<NameS>KLA91084</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-06-08</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91085</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68192</ID>
+		<NameS>KLA91085</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-06-08</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Apache HTTP Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91086</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68193</ID>
+		<NameS>KLA91086</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-06-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Developer Tools</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91087</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68194</ID>
+		<NameS>KLA91087</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>3072</Flag>
+		<DetectDate>2026-06-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Apps</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91088</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68195</ID>
+		<NameS>KLA91088</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91089</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68196</ID>
+		<NameS>KLA91089</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-06-09</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91090</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68197</ID>
+		<NameS>KLA91090</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>15872</Flag>
+		<DetectDate>2026-06-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Products (ESU)</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91091</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68198</ID>
+		<NameS>KLA91091</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Dynamics</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91092</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68199</ID>
+		<NameS>KLA91092</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>3584</Flag>
+		<DetectDate>2026-06-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91093</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68200</ID>
+		<NameS>KLA91093</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Nuance PowerScribe</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91094</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68201</ID>
+		<NameS>KLA91094</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>3584</Flag>
+		<DetectDate>2026-06-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Server Software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91095</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68202</ID>
+		<NameS>KLA91095</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft System Center</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91096</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68203</ID>
+		<NameS>KLA91096</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>15872</Flag>
+		<DetectDate>2026-06-09</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91097</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68204</ID>
+		<NameS>KLA91097</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-11</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91098</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68205</ID>
+		<NameS>KLA91098</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-06-15</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91099</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68206</ID>
+		<NameS>KLA91099</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-06-16</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91100</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68207</ID>
+		<NameS>KLA91100</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-06-16</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91101</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68208</ID>
+		<NameS>KLA91101</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-06-16</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft System Center</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91102</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68209</ID>
+		<NameS>KLA91102</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-06-16</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91103</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68210</ID>
+		<NameS>KLA91103</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-06-16</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91105</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68211</ID>
+		<NameS>KLA91105</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-16</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91106</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68212</ID>
+		<NameS>KLA91106</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-16</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91107</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68213</ID>
+		<NameS>KLA91107</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2024-07-25</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>ACE vulnerability in Microsoft System Center</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91108</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68214</ID>
+		<NameS>KLA91108</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2024-07-25</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>ACE vulnerability in Microsoft Mariner</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91110</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68215</ID>
+		<NameS>KLA91110</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-19</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91111</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68216</ID>
+		<NameS>KLA91111</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-18</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91112</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68217</ID>
+		<NameS>KLA91112</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-18</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Apps</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91113</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68218</ID>
+		<NameS>KLA91113</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-18</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>SUI vulnerability in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91114</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68219</ID>
+		<NameS>KLA91114</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-18</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Server Software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91115</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68220</ID>
+		<NameS>KLA91115</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-18</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>SUI vulnerability in Microsoft Dynamics</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91116</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68221</ID>
+		<NameS>KLA91116</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-18</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft 365 and Dynamics 365</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91117</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68222</ID>
+		<NameS>KLA91117</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-06-23</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91118</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68223</ID>
+		<NameS>KLA91118</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-06-26</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91120</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68224</ID>
+		<NameS>KLA91120</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-25</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91119</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68225</ID>
+		<NameS>KLA91119</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2025-03-06</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>SB vulnerability in Apache Tomcat</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91121</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68226</ID>
+		<NameS>KLA91121</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-06-23</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Apache Tomcat</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91122</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68227</ID>
+		<NameS>KLA91122</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-30</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerability in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91123</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68228</ID>
+		<NameS>KLA91123</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-06-30</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91124</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68229</ID>
+		<NameS>KLA91124</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-30</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>DoS vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91125</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68230</ID>
+		<NameS>KLA91125</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-06-30</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>DoS vulnerabilities in Mozilla Thunderbird ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91126</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68231</ID>
+		<NameS>KLA91126</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-07-03</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91127</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68232</ID>
+		<NameS>KLA91127</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-02</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Apps</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91128</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68233</ID>
+		<NameS>KLA91128</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-02</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91129</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68234</ID>
+		<NameS>KLA91129</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-02</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerability in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91130</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68235</ID>
+		<NameS>KLA91130</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-07-02</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Server Software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91131</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68236</ID>
+		<NameS>KLA91131</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-08</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>SB vulnerability in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91133</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68238</ID>
+		<NameS>KLA91133</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-08</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91134</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68239</ID>
+		<NameS>KLA91134</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>5120</Flag>
+		<DetectDate>2026-07-08</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91135</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68240</ID>
+		<NameS>KLA91135</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-07-08</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Wireshark</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91136</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68241</ID>
+		<NameS>KLA91136</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-07-11</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91137</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68242</ID>
+		<NameS>KLA91137</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-07-07</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>SB vulnerabilities in Apache Tomcat</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91138</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68243</ID>
+		<NameS>KLA91138</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91139</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68244</ID>
+		<NameS>KLA91139</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91140</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68245</ID>
+		<NameS>KLA91140</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Apps</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91141</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68246</ID>
+		<NameS>KLA91141</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91142</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68247</ID>
+		<NameS>KLA91142</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Developer Tools</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91143</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68248</ID>
+		<NameS>KLA91143</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerability in Microsoft Device</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91144</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68249</ID>
+		<NameS>KLA91144</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>32256</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Products (ESU)</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91145</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68250</ID>
+		<NameS>KLA91145</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerability in Microsoft Dynamics</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91146</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68251</ID>
+		<NameS>KLA91146</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>3584</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91147</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68252</ID>
+		<NameS>KLA91147</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Open Source Software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91148</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68253</ID>
+		<NameS>KLA91148</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Copilot Plugin</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91149</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68254</ID>
+		<NameS>KLA91149</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Server Software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91150</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68255</ID>
+		<NameS>KLA91150</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft SQL Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91151</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68256</ID>
+		<NameS>KLA91151</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft System Center</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91152</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68257</ID>
+		<NameS>KLA91152</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>58880</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91153</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68258</ID>
+		<NameS>KLA91153</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Visual Studio Code</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91154</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68259</ID>
+		<NameS>KLA91154</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-16</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91155</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68260</ID>
+		<NameS>KLA91155</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-07-15</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>ACE vulnerability in 7-Zip</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91162</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68261</ID>
+		<NameS>KLA91162</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-17</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91156</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68262</ID>
+		<NameS>KLA91156</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-16</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerability in Microsoft Apps</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91157</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68263</ID>
+		<NameS>KLA91157</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-16</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91158</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68264</ID>
+		<NameS>KLA91158</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-16</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Products (ESU)</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91159</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68265</ID>
+		<NameS>KLA91159</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-16</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>SUI vulnerability in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91160</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68266</ID>
+		<NameS>KLA91160</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-16</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91161</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68267</ID>
+		<NameS>KLA91161</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-07-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91163</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68268</ID>
+		<NameS>KLA91163</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-07-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91164</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68269</ID>
+		<NameS>KLA91164</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-07-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91165</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68270</ID>
+		<NameS>KLA91165</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91166</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68271</ID>
+		<NameS>KLA91166</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-07-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle Java</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91167</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68272</ID>
+		<NameS>KLA91167</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Oracle VirtualBox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91168</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68273</ID>
+		<NameS>KLA91168</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-07-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91169</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68274</ID>
+		<NameS>KLA91169</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-07-21</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91170</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68275</ID>
+		<NameS>KLA91170</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-23</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91171</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68276</ID>
+		<NameS>KLA91171</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-25</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91172</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68277</ID>
+		<NameS>KLA91172</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-24</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91173</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68278</ID>
+		<NameS>KLA91173</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-23</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>ACE vulnerability in Microsoft Apps</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91174</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68279</ID>
+		<NameS>KLA91174</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-23</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91175</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68280</ID>
+		<NameS>KLA91175</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-23</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91176</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68281</ID>
+		<NameS>KLA91176</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-23</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>PE vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91177</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68282</ID>
+		<NameS>KLA91177</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-23</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>SUI vulnerability in Microsoft Server Software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91178</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68283</ID>
+		<NameS>KLA91178</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>ACE vulnerability in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91179</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68284</ID>
+		<NameS>KLA91179</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-28</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91180</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68285</ID>
+		<NameS>KLA91180</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-29</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>SB vulnerability in TeamViewer</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91182</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68286</ID>
+		<NameS>KLA91182</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-29</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91183</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68287</ID>
+		<NameS>KLA91183</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-30</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>ACE vulnerability in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91184</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68288</ID>
+		<NameS>KLA91184</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-31</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91185</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68289</ID>
+		<NameS>KLA91185</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-07-31</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>ACE vulnerability in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91186</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68290</ID>
+		<NameS>KLA91186</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-06-27</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>SB vulnerability in 7-Zip</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91187</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68291</ID>
+		<NameS>KLA91187</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-04</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>OSI vulnerability in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91188</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68292</ID>
+		<NameS>KLA91188</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-06</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91189</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68293</ID>
+		<NameS>KLA91189</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-06</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91190</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68294</ID>
+		<NameS>KLA91190</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-06</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Device</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91191</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68295</ID>
+		<NameS>KLA91191</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-06</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Dynamics</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91192</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68296</ID>
+		<NameS>KLA91192</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-06</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91193</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68297</ID>
+		<NameS>KLA91193</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>3584</Flag>
+		<DetectDate>2024-09-12</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91198</UrlS>
+		<KLRating>1</KLRating>
+		<ID>68298</ID>
+		<NameS>KLA91198</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>7680</Flag>
+		<DetectDate>2021-07-13</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Server Software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91200</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68299</ID>
+		<NameS>KLA91200</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-11</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91201</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68300</ID>
+		<NameS>KLA91201</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft Apps</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91202</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68301</ID>
+		<NameS>KLA91202</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Azure</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91203</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68302</ID>
+		<NameS>KLA91203</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-11</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91204</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68303</ID>
+		<NameS>KLA91204</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Developer Tools</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91205</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68304</ID>
+		<NameS>KLA91205</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-11</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Visual Studio Code</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91206</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68305</ID>
+		<NameS>KLA91206</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>28160</Flag>
+		<DetectDate>2026-08-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Products (ESU)</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91207</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68306</ID>
+		<NameS>KLA91207</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Dynamics</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91208</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68307</ID>
+		<NameS>KLA91208</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-08-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update component usually can be accessed from the Control Panel) and updates from the Update Options section, that are listed in your Office Account (Office Account tab usually can be accessed from the File menu)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Office</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91209</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68308</ID>
+		<NameS>KLA91209</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-08-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Server Software</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91210</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68309</ID>
+		<NameS>KLA91210</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>ACE vulnerability in Microsoft SQL Server</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91211</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68310</ID>
+		<NameS>KLA91211</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerability in Microsoft System Center</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91212</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68311</ID>
+		<NameS>KLA91212</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-07-14</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>SB vulnerability in Git for Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91213</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68312</ID>
+		<NameS>KLA91213</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>40448</Flag>
+		<DetectDate>2026-08-11</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Windows</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91214</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68313</ID>
+		<NameS>KLA91214</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-13</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>OSI vulnerability in Foxit Reader</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91221</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68314</ID>
+		<NameS>KLA91221</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-14</DetectDate>
+		<SolutionS>Install necessary updates from the Settings and more menu, that are listed in your About Microsoft Edge page (Microsoft Edge About page usually can be accessed from the Help and feedback option)</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Microsoft Browser</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91222</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68315</ID>
+		<NameS>KLA91222</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-08-14</DetectDate>
+		<SolutionS>Install necessary updates from the KB section, that are listed in your Windows Update (Windows Update usually can be accessed from the Control Panel)</SolutionS>
+		<DescriptionS>PE vulnerability in Microsoft System Center</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91223</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68316</ID>
+		<NameS>KLA91223</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-08-13</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in PostgreSQL</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91224</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68317</ID>
+		<NameS>KLA91224</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-08-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91225</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68318</ID>
+		<NameS>KLA91225</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-08-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91226</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68319</ID>
+		<NameS>KLA91226</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-08-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91227</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68320</ID>
+		<NameS>KLA91227</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-08-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Firefox ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91228</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68321</ID>
+		<NameS>KLA91228</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-08-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91229</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68322</ID>
+		<NameS>KLA91229</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-08-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91230</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68323</ID>
+		<NameS>KLA91230</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1024</Flag>
+		<DetectDate>2026-08-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91231</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68324</ID>
+		<NameS>KLA91231</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>1536</Flag>
+		<DetectDate>2026-08-18</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Mozilla Thunderbird ESR</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91232</UrlS>
+		<KLRating>2</KLRating>
+		<ID>68325</ID>
+		<NameS>KLA91232</NameS>
+	</Vuln>
+	<Vuln>
+		<GlobalID>NULL</GlobalID>
+		<VulnGroupID>4</VulnGroupID>
+		<Flag>0</Flag>
+		<DetectDate>2026-08-20</DetectDate>
+		<SolutionS>Update to the latest version</SolutionS>
+		<DescriptionS>Multiple vulnerabilities in Google Chrome</DescriptionS>
+		<UrlS>https://threats.kaspersky.com/en/vulnerability/KLA91233</UrlS>
+		<KLRating>3</KLRating>
+		<ID>68326</ID>
+		<NameS>KLA91233</NameS>
+	</Vuln>
+</Vulns>

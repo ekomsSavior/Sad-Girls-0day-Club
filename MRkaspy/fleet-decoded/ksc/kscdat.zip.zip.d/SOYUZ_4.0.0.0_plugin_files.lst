@@ -1,0 +1,161 @@
+[https://products.s.kaspersky-labs.com/endpoints/keagent/3.12.0.382/multilanguage-0.1.0/3530393636387c44454c7c31/klcfginst.msi]
+LCID=1033,1049
+extract_unsupported=2
+internal_version=4.0.0.0
+lang=en,ru
+platform=2
+product=SOYUZ
+product_name=Kaspersky Endpoint Agent 3.12
+product_name_1033=Kaspersky Endpoint Agent 3.12
+product_name_1049=Kaspersky Endpoint Agent 3.12
+readme=https://products.s.kaspersky-labs.com/endpoints/keagent/3.12.0.382/english-20220112_123620/3530393637347c44454c7c4e554c4c/release_notes.txt
+readme_1033=https://products.s.kaspersky-labs.com/endpoints/keagent/3.12.0.382/english-20220112_123620/3530393637347c44454c7c4e554c4c/release_notes.txt
+readme_1049=https://products.s.kaspersky-labs.com/endpoints/keagent/3.12.0.382/russian-20220112_123620/3530393637397c44454c7c4e554c4c/release_notes.txt
+sha256=01e40d4f4693df46eb9f084987f798d2d83992c903bda79b03298c40fa670510
+timestamp=2022-01-13 12:18:36
+type=2
+uid=4ec60fe4-a04e-419b-8d08-8d8951221533
+version=3.12.0.382
+
+[https://products.s.kaspersky-labs.com/endpoints/keagent/3.13.0.241/multilanguage-0.1.0/3538333636327c44454c7c4e554c4c/klcfginst.msi]
+LCID=1033,1049
+extract_unsupported=2
+internal_version=4.0.0.0
+lang=en,ru
+platform=2
+product=SOYUZ
+product_name=Kaspersky Endpoint Agent 3.13
+product_name_1033=Kaspersky Endpoint Agent 3.13
+product_name_1049=Kaspersky Endpoint Agent 3.13
+readme=https://support.kaspersky.com/help/KEA/3.13/en-US/199051.htm
+readme_1033=https://support.kaspersky.com/help/KEA/3.13/en-US/199051.htm
+readme_1049=https://support.kaspersky.com/help/KEA/3.13/ru-RU/199051.htm
+sha256=7757c698de315a106fe3978a2694d955b0e64517dccd3cae337fa242ec23f728
+timestamp=2022-07-08 02:00:30
+type=2
+uid=b8691e2a-e10e-5c2d-b4ef-4041ceed1f29
+version=3.13.0.241
+
+[https://products.s.kaspersky-labs.com/endpoints/keagent/3.14.0.273/multilanguage-0.1.0/3637303235377c44454c7c4e554c4c/klcfginst.msi]
+LCID=1033,1049
+extract_unsupported=2
+internal_version=4.0.0.0
+lang=en,ru
+platform=2
+product=SOYUZ
+product_name=Kaspersky Endpoint Agent 3.14
+product_name_1033=Kaspersky Endpoint Agent 3.14
+product_name_1049=Kaspersky Endpoint Agent 3.14
+readme=https://support.kaspersky.com/help/KEA/3.14/en-US/199051.htm
+readme_1033=https://support.kaspersky.com/help/KEA/3.14/en-US/199051.htm
+readme_1049=https://support.kaspersky.com/help/KEA/3.14/ru-RU/199051.htm
+sha256=9f81c59077cbb680f9f80e6b71a832d6d1dff3119aedfe625411e5efcd4842d7
+timestamp=2023-01-11 13:25:07
+type=2
+uid=bdbf36a4-fade-54fe-9be4-8331195c187b
+version=3.14.0.273
+
+[https://products.s.kaspersky-labs.com/endpoints/keagent/3.15.0.279/english-20230802_000003/3735323335347c44454c7c4e554c4c/klcfginst.msi]
+LCID=1033
+extract_unsupported=2
+internal_version=4.0.0.0
+lang=en
+platform=2
+product=SOYUZ
+product_name=Kaspersky Endpoint Agent 3.15
+readme=https://support.kaspersky.com/help/KEA/3.15/en-us/199051.htm
+sha256=6e7c76d59db3a8e375763bdd57a1a5988987896ced2076e7d440377415b83a88
+timestamp=2023-08-04 10:47:55
+type=2
+uid=3a3de185-8112-598e-ad25-c74d2db6caa4
+version=3.15.0.279
+
+[https://products.s.kaspersky-labs.com/endpoints/keagent/3.15.0.279/russian-20230802_000003/3735323335397c44454c7c4e554c4c/klcfginst.msi]
+LCID=1049
+extract_unsupported=2
+internal_version=4.0.0.0
+lang=ru
+platform=2
+product=SOYUZ
+product_name=Kaspersky Endpoint Agent 3.15
+readme=https://support.kaspersky.com/help/KEA/3.15/ru-ru/199051.htm
+sha256=6e7c76d59db3a8e375763bdd57a1a5988987896ced2076e7d440377415b83a88
+timestamp=2023-08-04 10:47:55
+type=2
+uid=1e6ebd35-2379-5818-bd98-3a4793a2fc5b
+version=3.15.0.279
+
+[https://products.s.kaspersky-labs.com/endpoints/keagent/3.16.0.195/english-20240709_145618/3837333837387c44454c7c4e554c4c/klcfginst.msi]
+LCID=1033
+extract_unsupported=2
+internal_version=4.0.0.0
+lang=en
+platform=2
+product=SOYUZ
+product_name=Kaspersky Endpoint Agent 3.16
+readme=https://support.kaspersky.com/help/KEA/3.16/en-us/199051.htm
+sha256=e42481b67d1554886683f6c3858f87abbbea7491e6ca6c0e6f641115e61c57fe
+timestamp=2024-07-11 18:04:06
+type=2
+uid=7ea05015-ef93-42fb-b094-121d335c265d
+version=3.16.0.195
+
+[https://products.s.kaspersky-labs.com/endpoints/keagent/3.16.0.195/russian-20240709_145618/3837333838337c44454c7c4e554c4c/klcfginst.msi]
+LCID=1049
+extract_unsupported=2
+internal_version=4.0.0.0
+lang=ru
+platform=2
+product=SOYUZ
+product_name=Kaspersky Endpoint Agent 3.16
+readme=https://support.kaspersky.com/help/KEA/3.16/ru-ru/199051.htm
+sha256=e42481b67d1554886683f6c3858f87abbbea7491e6ca6c0e6f641115e61c57fe
+timestamp=2024-07-11 18:04:06
+type=2
+uid=0ac4c56f-3fc3-48a3-a15f-97fff74f0792
+version=3.16.0.195
+
+[https://products.s.kaspersky-labs.com/endpoints/keagent/4.0.0.272/chinese_simplified-20240917_075932/3931303130357c44454c7c4e554c4c/klcfginst.msi]
+LCID=2052
+extract_unsupported=2
+internal_version=4.0.0.0
+lang=zh-hans
+platform=2
+product=SOYUZ
+product_name=Kaspersky Endpoint Agent 4.0
+readme=https://support.kaspersky.com/help/KEA/4.0/zh-Hans/199051.htm
+sha256=2045c55df28a9d93c7aa2ce724a659ad005250fc5f9750afa61efa5797e6713b
+timestamp=2024-09-23 13:14:18
+type=2
+uid=771e4657-e48b-5c14-a662-bea553c5a6e2
+version=4.0.0.272
+
+[https://products.s.kaspersky-labs.com/endpoints/keagent/4.0.0.272/english-20240917_075932/3931303039337c44454c7c4e554c4c/klcfginst.msi]
+LCID=1033
+extract_unsupported=2
+internal_version=4.0.0.0
+lang=en
+platform=2
+product=SOYUZ
+product_name=Kaspersky Endpoint Agent 4.0
+readme=https://support.kaspersky.com/help/KEA/4.0/en-US/199051.htm
+sha256=2045c55df28a9d93c7aa2ce724a659ad005250fc5f9750afa61efa5797e6713b
+timestamp=2024-09-23 13:14:18
+type=2
+uid=6a29d379-763b-573d-9ea3-0d7d776eff17
+version=4.0.0.272
+
+[https://products.s.kaspersky-labs.com/endpoints/keagent/4.0.0.272/russian-20240917_075932/3931303039397c44454c7c4e554c4c/klcfginst.msi]
+LCID=1049
+extract_unsupported=2
+internal_version=4.0.0.0
+lang=ru
+platform=2
+product=SOYUZ
+product_name=Kaspersky Endpoint Agent 4.0
+readme=https://support.kaspersky.com/help/KEA/4.0/ru-RU/199051.htm
+sha256=2045c55df28a9d93c7aa2ce724a659ad005250fc5f9750afa61efa5797e6713b
+timestamp=2024-09-23 13:14:18
+type=2
+uid=f34ef5b8-7b22-5c11-b26f-f2c2eb137444
+version=4.0.0.272

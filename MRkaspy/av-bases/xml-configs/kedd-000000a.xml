@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CFDoc xmlns="http://www.ashmanov.com/cf/1.0/">
+<Category ID="Spam" title="SPAM" difflimit="90">
+<Category ID="Recent_Samples" title="Spam &gt; Recent Samples" difflimit="90">
+</Category>
+</Category>
+</CFDoc>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadLinks>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>3690</PatchID>
+		<SigVendorID>15127</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>2GISShell-3.16.3.0.msi</DownloadNameS>
+		<FileNameS>2GISShell-3.16.3.0.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>2GIS 3.x</DescrS>
+		<ID>16044</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Igor Pavlov</VendorS>
+		<PatchID>3979</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>7-Zip</ProductS>
+		<DownloadNameS>7z1514-x64.exe</DownloadNameS>
+		<FileNameS>7z1514-x64.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>2</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright (c) 1999-2015 Igor Pavlov</CopyrightS>
+		<DescriptionS>7-Zip Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>15.14</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>7-Zip 15.x x64</DescrS>
+		<ID>17299</ID>
+		<FileVersionS>15.14</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Piriform Ltd</VendorS>
+		<PatchID>4510</PatchID>
+		<SigVendorID>11863</SigVendorID>
+		<ProductS>Recuva</ProductS>
+		<DownloadNameS>rcsetup153.exe</DownloadNameS>
+		<FileNameS>rcsetup153.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright © 2006-2016 Piriform Ltd</CopyrightS>
+		<DescriptionS>Recuva Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.0.0.0</ProductVersionS>
+		<Revision>2</Revision>
+		<DescrS>Recuva 1.x</DescrS>
+		<ID>18592</ID>
+		<FileVersionS>1.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>RealVNC Ltd</VendorS>
+		<PatchID>4563</PatchID>
+		<SigVendorID>14</SigVendorID>
+		<ProductS>VNC Server</ProductS>
+		<DownloadNameS>VNC-5.3.2-Windows.exe</DownloadNameS>
+		<FileNameS>VNC-5.3.2-Windows.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>2</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright В© 2002-2016 RealVNC Ltd.</CopyrightS>
+		<DescriptionS>VNCВ® Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>2</Revision>
+		<DescrS>RealVNC 5.x</DescrS>
+		<ID>18649</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+</DownloadLinks>

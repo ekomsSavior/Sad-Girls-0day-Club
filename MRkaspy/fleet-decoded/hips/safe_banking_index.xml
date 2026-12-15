@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <Links>
+    <Link File="safe_banking.xms"/>
+  </Links>
+</Package>

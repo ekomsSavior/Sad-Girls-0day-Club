@@ -1,0 +1,2080 @@
+! KL ADB processed on 2026-08-24 11:16 build 20260824.2
+! Title 🇬🇧: Dandelion Sprout's Nordic filters for tidier websites
+! Last modified: 18August2026v1
+! Expires: 18 hours
+! Lisens / Licence: https://github.com/DandelionSprout/adfilt/blob/master/LICENSE.md
+! Homepage: https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md
+! 🇳🇴：Denne listen dekker nettsteder for Norge, Danmark, Island, Færøyene, Grønland, Schleswig-Holsteins danske minoritet, og samebefolkningen. For mere informasjon, detaljer, hjelpemidler, og andre lister jeg har laget, gå til https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md#norsk
+! 🇩🇰：Denne liste dækker websider for Danmark, Norge, Island, Færøerne, Grønland, Sydslesvig, og den samiske befolkning. For mere information-, detaljer-, nyttige værktøjer- og andre lister, jeg har lavet, besøg https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md#dansk
+! 🇳🇴🏞：Denne lista dekkar nettstader for Noreg, Danmark, Island, Færøyane, Grønland, Schleswig-Holsteins danske minoritet, og samefolkesetnadene. For meire informasjon, detaljar, hjelpemiddel, og anna listar eg har laga, gå til https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md#norsk-nynorsk
+! Description: 🇬🇧: This list covers websites for Norway, Denmark, Iceland, Danish territories, Schleswig-Holstein's Danish minority, and the Sami indigenous population. For more information, details, helpful tools, and other lists that I've made, visit https://github.com/DandelionSprout/adfilt/blob/master/Wiki/General-info.md#-english
+! If you wish to remove cookie banners from Nordic websites, check out https://filters.adtidy.org/windows/filters/18.txt
+! Starting 13 May 2024, reports about non-blocked banners on digi.no and tu.no must instead be sent to https://reports.adguard.com/new_issue.html and/or https://github.com/uBlockOrigin/uAssets/issues. No exceptions under any circumstances. They're simply far, far better at them than me. They must either fix it on their own, or have written all needed entries on their own in advance before they forward such reports to me. If they ever say otherwise, show them this line of text.
+! Starting 10 April 2025, comments under so-called "commits" on GitHub will not be read under any circumstances. Other comment methods on GitHub will still be read.
+! 🇳🇴：Fjerning av reklamebokser og tomme overskuddsbokser
+! 🇩🇰：Fjernelse af annonceboxer og tomme overskudsrammer
+! 🇮🇸：Fjarlægir auglýsingaramma og staðgengla
+! 🇫🇴：Strika lýsingarrammur og staðhaldarar
+! 🇬🇱：Piĳaĳuq saqqĳaaqtittĳjutinik puuksanik ammalu iniksanginnik
+! ❄️：Váldá eret reklámarámmaid ja sajádagaid
+! 🇬🇧：Ads and leftovers removal entries / Hiding-type rules
+nordjyske.dk##.print-to-web-row
+markedsforing.dk##.mega-banner
+altomcamping.dk##.article-content > div[style^=width]
+ni.dk###st-bottom
+vagabond.no###facebook + .ad
+crazygames.no##.jss270
+filmweb.no##.mpu
+nyteknikk.no##.toppbanner
+gaming.dk##.main > .container > .row > .col-md-12
+gamer.no##.aaa-placeholder
+tek.no##div[class^=adStyles_]
+gunnarandreassen.com,fodboldspilleren.dk##a[href*=betting]
+gratisspil.dk###amLargeLeaderboard
+herognu.dk##.header-sidebar
+spurt.no##.cp-popup-container
+daria.no##div[style*=";width:200px;"]
+skessuhorn.is##.kostad-efni
+politiken.dk##.u-clearfix.row--justify-center.row > .js-sticky-container
+spritnyt.com##.td-g-rec
+alletilbudsaviser.co.no##.banner-inline
+madridista.dk##.uk-grid:not([class*=" "])
+edbpriser.dk##.inlist-ad-block
+altomfotball.no##div[style^="padding: 15px"]
+startsiden.no##.wp-block-create-block-prisjakt-product
+abcnyheter.no##.container-newsfeed + section .u-x3of5-medium
+tvguide.vg.no##.lg\:my-12
+treningsforum.no##.ad.rightboard
+bt.no##.perks-container
+bilgalleri.dk###rightFloatingBanner
+veitingageirinn.is###mvp-leader-wrap
+hwt.dk##.box.text-center
+hardwareonline.dk##.containerlefttop
+kreativeideer.no##.strossle-container
+fcbarcelona.dk###advert
+guloggratis.dk##.bannerHookTop
+eavisa.com##.post-content > .items-container
+friflyt.no###wallpaperCenterAd
+digi.no##.native
+spillespill.no##.push
+kart.1881.no##.panel-ad-skyscraper
+1881.no###dimmer_ad
+presse-fotos.dk##div[data-is-absolute-layout][style^="top:;"]
+guloggratis.dk##.adservering-container
+vl.no##.ad-cols
+nakenprat.com##.threadbit:not([id])
+extraavisen.no##.extra-adlabel
+byggebolig.no##.maestro-content-plugins
+onlineposten.dk###header
+melkoghonning.no##.g
+klikk.no##.floatRight.columns
+xlmoto.no##.overlay-wrapper
+byggebolig.no##.maestro-content-plugins + div[style]
+gulesider.no##aside > .h-fit.p-4
+netdoktor.dk##.common-advert-bold
+digi.no##.commercial
+www-vg-no.translate.goog,vg.no##.betting-widgets
+verktoy24.no##.g-dyn > p
+ksu.no##.center.size-100:not(.nopaddingall)
+altomfotball.no##div[style^="padding: 30px"]
+apningstider.org##.header_middle
+herognu.dk##.single-sidebar
+aftenposten.no###article-tags + div[class^=" css-"]
+nordlysid.fo##column[class*=ad-style]:not([collapse])
+viralomania.com##.sidebar > div[id^=block-]
+trening.no###dt-top-banner
+fodboldspilleren.dk##a[href*=tjen-penge]
+ekstrabladet.dk,ekstrabladet-dk.translate.goog###manipulate_monster
+superchat.dk###topbanner_container
+dn.no##[id^=dn_toppbanner]
+version2.dk,techmanagement.dk,radar.dk,ing.dk##div:not([class]) > .jobs-wrapper
+version2.dk,techmanagement.dk,radar.dk,ing.dk##.in-content-article
+yrkesbil.no,bilnorge.no###nettboard_art1
+gunnarandreassen.com##a[href*=rizk]
+tvsporten.dk,tvkampen.com##.tvg-manager-tracking-event
+vredens-gnag.no##.ab-appnexus-ads-wrapper
+spillespill.no##.banner-leaderboard
+tvsporten.dk,tvkampen.com###clickable-bg
+tvsporten.dk##a[href^="/_c/"][rel=nofollow]
+tvsporten.dk,tvkampen.com##.odds
+aftenposten.no##.container > div[class=block]
+xstra.no##.td-fix-index
+madensverden.dk##.maden-after-content
+indkast.dk##.site_ad_container
+f7.no##.td-loader-gif
+gaffa.no##.ad-continues-txt
+spill.no##.footer_widget.widget-3
+dagensbyggeri.dk##div.no-print.hidden-xs.row
+markedsforing.dk##.acf-block
+123mc.dk##.text-center.sidebar-module-inset
+aftenposten.no###widget-recirculation-matrix + div[class^=" hyperion-"]
+vl.no##.vlDesktopAd
+kanalfrederikshavn.dk##td[width="315"][height="55"]
+bloggomtoppbloggere.com##.eaa.widget_text
+rorfag.no###right_side
+dba.dk##.search-dbashopping
+newsbreak.dk##.ad-unit-center
+skipsrevyen.no,kyst.no##.disableFocus > .kbSkip + .container
+filmz.dk##.page-top-wrapper
+teknologiskmatforum.no##.page-home__logos-sidebar
+e24.no,e24-no.translate.goog##div[data-placement^=native_in_text_]
+startsidendin.no##a[href*=blackjack]
+opp.no##.classified-ads
+e24.no,e24-no.translate.goog##.bg-xAdrow
+byggebolig.no##.maestro-resize
+gamer.no##body > div.d-none.mb-4
+danishfamilysearch.dk##div[id^=ContentPlaceHolder1_div_annonce]
+meremobil.dk##.a-single
+tu.no,digi.no##.mx-auto > div:empty:first-of-type
+tidende.dk##div[id^=bm-lb]
+insidetelecom.no##.items-center:empty
+travservice.dk##.widget_widgetkit
+mobilsiden.dk,frisms.nu##.side-block-products
+itavisen.no##.adsbygoogle
+finn.no##article[id^=ad-stream_]
+extraavisen.no##.widget_media_image
+shareholders.dk,dk-kogebogen.dk###top_banner
+finn.no###afshcontainer
+localeyes.dk,karfan.is##.td-header-rec-wrap
+iform.dk,historienet.no##.responsive-images
+fodboldspilleren.dk###footer-widgets
+eikernytt.no##[href*="eikernytt.no/linkout/"]
+tvsporten.dk,tvkampen.com##.partners-section
+in.fo##.mobile-hide[class*=" banner-"]
+tipsbladet.dk##.h-background-color-gray-background
+nordlysid.fo##.adgroup--component[collapse=vertical]
+xlmoto.no##.sb-overlay
+gamer.no##div[data-unit$=banner]
+sysla.no##.ad-nexus-ad
+filmweb.no##[class^=ad_adWrapper]
+tvsporten.dk,tvkampen.com###event_banner
+pulze.dk###topads
+123mc.dk##div[class^=col-][class*=padmar]
+travservice.dk##.tm-main-top
+pent.no##div:not([class]) > div:empty
+vl.no##.ad-fullwidth-container
+gaffa.dk##.sticky-banner-wrapper
+langrenn.com##div[id^=bannerlocation]
+finn.no##.ads__unit--banner
+bt.no##div[class^=article-wrapper-] > div[class^=_]
+sundhedslex.dk##.boxl
+mytastenor.com,mytastednk.com##.affiliate
+byggfakta.no##.sponsor-row
+nattogdag.no##.category-annonse
+norskemagasinet.com##a[href*=nett][href*=spill]
+itavisen.no##.ad::before
+aarhusupdate.dk##.adslot-tag
+forum.kvinneguiden.no##.ehm-megaboard
+tvsporten.dk,tvkampen.com##div[class*=desktop-ads]
+shareholders.dk###right_section
+startsiden.no##[class*=adStyles]
+www-vg-no.translate.goog,vg.no##div[class^=Ad_root_]
+flyprat.no###header_right_cell
+scm.dk,installator.dk##.banner-hidden
+abcnyheter.no##div[class^=AdSlot__]
+telepristjek.dk,mobilsiden.dk###wrapper-top
+procycling.no##.container-ad
+gamer.no##.posta-placeholder
+norskkalender.no##.spacerDesktop
+fl-arena.de##.do_not_print.article_teaser_no_border
+itavisen.no##.itavi-after-content
+borsen.dk,borsen-dk.translate.goog##.side-banner
+travelmarket.dk##.pages-container__element:first-of-type
+byggebolig.no##.maestro-banner-wallpaper
+rett24.no##.p_banner-responsive
+e24.no,e24-no.translate.goog###adPlaceholderFront
+mytastenor.com,mytastednk.com##div[class$=_panorama]
+anlast.no##.BannerContainerTop
+avisen.dk##.Ad
+fcbarcelona.dk###middlecoulmn > #social_links
+topp.no##a[href*="/annonse/"]
+tek.no##main > div > section + div:last-of-type
+trondheim24.no##.recommended-module
+karfan.is##.td-pb-span6
+realmadrid.dk##div[style^="float:right;width:300px"]
+canariajournalen.no##.ad-separator-top
+finna.is,1819.is##.augl
+eyjar.net##.hausad
+baeredygtigtfiskeri.dk##div[data-element_type=widget][data-widget_type="search-form.default"] ~ div[data-element_type=widget][data-widget_type="image.default"]
+musikknyheter.no##.centered:not(#toTop)
+tu.no##.undefined.hidden
+recordere.dk##.td-header-header
+esportsmagasinet.dk##.sidebar > div[class=widget] ~ *
+alletilbudsaviser.co.no##td.visible-lg
+altinget.no##div[class*=advert-banner-]
+onlineaviser.no##a[href="../html/gratis_no.html"]
+nutiminn.is##article .tdc-row:first-of-type
+gamer.no##img[src^="blob:"]
+biip.no###advertisement
+presse-fotos.dk##wix-iframe
+min-mave.dk##.topAdBannerFixed
+filmfront.no##.annonse_forklaring
+tek.no##body::before
+trinesmatblogg.no##.sidebar__widget--ad
+sn.dk##.first_paragraph_banner
+kondis.no##.articles .bannerlocation
+liverpool.no##.ot-ad
+allematpriser.no##.bottom-center-box
+borsen.dk,borsen-dk.translate.goog##.native-ads
+feltet.dk##.box_300_default
+cw.no##.ad-displace-sidebar::before
+sistenytt.com###midten
+digi.no##.carpet
+portal.fo###sidebar_asside > a
+bold.dk##div[class*=ad-top-wallpaper]
+politiken.dk##.ad--monster
+magasinetreiselyst.no##.adLarge
+amino.dk###Abox.AminoBox
+feltet.dk##a[onclick^=octo_]
+startsiden.no##div[class*=_dashboardAd_]
+gaysir.no##div[info*=annonse]
+sva.no##.code-block-1
+madensverden.dk##.maden-site-header
+dinavis.no##.newsAD
+itavisen.no###contents-wrap > .ai-viewport-1:first-of-type + div[id^=block-wrap-]
+dba.dk##.banners
+apningstider.org,alle-apningstider.com##div[id^=google_ad_]
+folkebladet.no###viewport > #outer
+ordtak.no##.boksmarg
+filmweb.no##div[class^=ad-module]
+lydogbillede.dk,lydogbilde.no##.adremark
+www-vg-no.translate.goog,vg.no##.tipster
+hblad.no##.ad-container-na-ne
+digi.no##main > .hidden
+livescore.dk###betting_offer
+www-dagbladet-no.translate.goog,dagbladet.no##main > div[class^=Row-] > div[class^=Column-]:last-of-type
+aftenbladet.no###weather-provider-url
+klikk.no##div[id^=lpc_belowArticle]
+www-vg-no.translate.goog,vg.no##.partnerstudio-front
+www-vg-no.translate.goog,vg.no##.dr-edition-wrapper[data-edition-name^=vg-partnerstudio]
+blogg.no##.contentmarketing-box
+flatpanels.dk##.visible-xs-block
+www-vg-no.translate.goog,vg.no##div[class$=" ad-container"]
+jyllands-posten.dk,jyllands--posten-dk.translate.goog##section[id^=commercial]
+transitmag.no,onlineposten.dk##.textwidget
+femina.dk##.mb-30.bg-grey-100
+bvbnorge.no##.wsite-spacer
+gjerrigknark.com##.dividerBlock:not(.clearfix)
+version2.dk###headersub
+herognu.dk##div[id^=herognu_]
+tynsetingen.no,alvdalmiv.no##.widgetFullWidth.columns-5
+lav-det-selv.dk##.topic-aftercontent-desktop
+mc-avisa.no##.avisa-widget
+hblad.no##.ad-container-wrap
+nordlysid.fo##.adgroup--component[collapse=top]
+marsteinen.no###text-14
+ni.dk##.narrow-banner
+jn.fo###the_banners
+bb.is##.wpb_content_element
+audlindin.is##.main-post
+familieklubben.no##.tracking-article-offers
+tipsbladet.dk##.concept_banners-tag-wrapper
+gaming.fo###sticky_ad
+samferdselinfra.no##div[class="ct-div-block "]:last-of-type
+diskusjon.no##.prisguide-content
+kanalen.no##.bannergroup
+kulturportalen.dk##.banner-block
+erotikmix.dk##.hustle-slidein
+videnskab.dk##.topbanner_wrapper
+tek.no##section[class*=canvas]
+vimedhund.dk,madogvenner.dk##.g-ads
+vp.fo###top
+filmweb.no##a[class*=programControlsSponsor]
+fcbarcelona.dk###rightcolumn
+boligpluss.no##.article-footer + .wg-editorial
+portal.fo###top_vev
+ukendtnummer.dk,telefonterror.co.no##.ad-comments
+tiendeo.no###header-standard-container
+indblik.net##div[id^=adni_widgets-]
+bt.no###related-articles + div[class^=_]
+itavisen.no##.td-header-ad-wrap
+purehelp.no##.dfptop
+eikernytt.no###nav_menu-3.widget_nav_menu
+yrkesbil.no##td:empty
+tynsetingen.no,alvdalmiv.no##.widget-1.columns-5
+eyjar.net##div[style^="width:100%;max-width:390px;"]
+nordjyske.dk##.ad-unit--body-wide
+rorfag.no##.anonse
+tvsporten.dk,tvkampen.com##a.rt-channel-link[href*="/go?link="]
+kanalfrederikshavn.dk###c888
+onlinenytt.com##.textwidget > p
+viralefilmer.no##.td_mod_wrap
+fla.de##.adsenseblock
+1881.no##.ad-sleepy
+babyklar.dk##.text_box
+gamer.no##.site__sticky__ads + div[class*=" "]
+gaming.dk##div[style^="width: 370px; "]
+ukenr.no,ugenr.dk##.bannerad:not(empty)
+bilbasen.dk##.nmp-ads-layout__top
+vg.no,bt.no##div[id^=adPlacement]
+nyheder24.dk##div[id^=taboola-right-rail-thumbnails-]
+varden.no##.top_banner
+cw.no##.w-advert-article
+bt.no##div[class*=netboard-wrapper]
+ni.dk###related-i
+123mc.dk##.padtop15.row
+ligeher.nu,bypatrioten.com##.banner.ad
+prissok.no##.internal-poster
+bold.dk###dstop
+gulesider.no##.PartnerLinks
+tek.no##div[class^=styles__]
+bilnorge.no##td[colspan="7"][style]
+nyheder.tv2.dk,nyheder-tv2-dk.translate.goog##.o-article_sidebar > div.g-item
+samvirke.dk##.external-banner--continue
+dagensbyggeri.dk##.banner-megaboard-top
+fcbarcelona.dk##.yellow
+bt.dk##contimo-widget
+bt.dk##.dre-group--sm-empty
+friflyt.no###ads_fullwidth_container
+utvarpsaga.is##.textwidget > center
+gamer.no##body > .content-wrap
+smartepenger.no###g-expanded
+nt24.no##.ygg-base-article + .x10
+bramat.no###g-slideshow > .g-container > .g-grid > .size-100.g-block
+frisms.nu##.numbered-phones
+dv.is##.ticker
+maskinbladet.dk##.megaboard-inner
+lindaben.is##.h-banner
+golferen.no###smallboard
+m.feltet.dk##.banner_mobile
+bramat.no##.scs-banner
+vartoslo.no##.vo-annonse
+gamer.no##[data-uname=gamer_artikkelboard]
+feltet.dk##p[style^=" color:#bbb;"]
+tv-kalundborg.dk##div.col-s-100.col-50:nth-of-type(2)
+sveip.no##.notnews
+diabetes.no##h2.list-heading
+bt.dk##.dre-item--feature-e-commerce
+dingeo.dk###nordea-beregner
+oppdrettstorget.no##.index_extadsm
+gaysir.no##.ad_wrapper_content
+tvsporten.dk,tvkampen.com##div[data-hbwrap]
+kommunikationsforum.dk##.col-xs-12[style]
+krs247.no##.prl-span-12 + h5
+spillespill.no###bannerAdmeenRectangleTopContainer
+e24.no,e24-no.translate.goog##a[href*="/go.click?"]
+liverpool.no##.spklw-post-attr[data-content-source]
+spurt.no##.typology-ad
+ekstrabladet.dk,ekstrabladet-dk.translate.goog##.advertorials
+gastrofun.dk##div[id^=block-steprectangle]
+dba.dk##.marketing-container
+koplr.no##.column-banner-ads
+ejendomswatch.dk##div[data-sentry-component$=Ad]
+estatemedia.dk##.banner
+365design.dk##.dominans-wrapper
+tilbudmaskin.no##.rek-container
+babyklar.dk##.top_header
+gratiskryssord.no##.adSign
+www-vg-no.translate.goog,vg.no##div[id^=ad-front-netboard_]
+www-dagbladet-no.translate.goog,sol.no,sol-no.translate.goog,dagbladet.no##[class^=AdPrefix-]
+bilgalleri.dk##.container-featured + .container:last-of-type
+jyllands-posten.dk,jyllands--posten-dk.translate.goog##div[id^=MediumRectangle]
+verktoy24.no,inputmag.dk##.stream-item
+vielskerserier.dk,udeoghjemme.dk##div.hidden.justify-center
+parcferme.no##.code-block > p
+boligdebatten.dk###selvsalg-reklame
+tv3.dk##.channelHeaderLogo:not(:empty)
+jn.fo##.lysingarspot
+dusken.no##.ad-in-column
+midtsiden.no##div[class^=CustomBlock__Container-]
+magasinetskolen.dk##.region-sidebar-first > .clearfix > .first
+e24.no,e24-no.translate.goog##.teaser__preview
+travservice.dk##.et_pb_slider
+tilbudmaskin.no##.page-body .col-sm-6
+dagens.dk##.generic-widget[class*=" d-none-"]
+treningsforum.no###dfp-leaderboard-container
+filmweb.no###adPosContainer
+sognavis.no##.row.hidden-print:not(.vspace)
+xlmoto.no##.overlay-container
+matoppskrift.no###sticky
+tipsbladet.dk##.c-single__box-inset
+www-tv2-no.translate.goog,tv2.no##.esi-include
+finn.no##.banners
+dagens.dk##.col-sticky > p
+udeoghjemme.dk##.bg-brown-200.py-30
+jyllands-posten.dk,jyllands--posten-dk.translate.goog###MegaBoard_Top
+tipsbladet.dk##main > section.l-padding-top-lg
+dn.no##[id^=googlead-]:not(#googlead-toppbanner)
+forum.kvinneguiden.no##div[class*=" ehm-affiliate-"]
+mindrift.no##.bannerlocation-tag
+studieportalen.dk###base-form > div[style^="width:"]
+voguescandinavia.com##div[class^=AdssetsAd_]
+prisjagt.dk##.max-w-page-content-incl-ads > div[data-sentry-component=Section]:empty
+prisjagt.dk##.pjra\:hidden
+tv2.no##.adunit-wrapper--padded
+klikk.no##.gpt-sticky
+godstart.dk###ad_PageBottom
+videnskab.dk##.advertisements
+bobedre.dk,bo-bedre.no##.mb-50.text-center
+abcnyheter.no###commercial
+digi.no##.items-center.mx-auto.flex-col
+gamer.no##[class^=ad-placeholder]
+itavisen.no##.block-wrap-columns
+amino.dk###top-shadow-pad
+eavisa.com##.custom-a-ds
+bt.no###topstripes
+e24.no,e24-no.translate.goog##div[class^=article-wrapper] > div[class^=_][class*=" "]
+fcbarcelona.dk###bottom_footer
+elmagasinet.no##.SkyskraperWrapper
+fl-arena.de##.content_right_medium_rect_ad_box
+kanalfrederikshavn.dk###c890
+xn--bodposten-n8a.no,ranaposten.no##a[href$="/vpn-til-mac/"]
+bilgalleri.dk##.recbanner300x250
+gamer.no##.netboard-wrap
+bt.dk##.sidebar.col-xl-4.col-lg-4.col-md-12.col-sm-12.col-xs-12
+pressfire.no##.ad-netboard
+nettavisen.no##.commercial
+treningsforum.no##.ad.superboard
+flatpanels.dk###content > .container[style*=padding-bottom][style*=text-align]
+startsiden.no##div[class*=__adContainer__]
+aperitif.no##div[class^=edge-]
+peters1.dk##.sleeknote-anchor
+www-dust2-dk.translate.goog,dust2.dk##.target-concept
+trening.no##.mb-top-banner-wrapper
+daria.no##.container[style*=" solid "]
+digi.no##div[class*=ads-wrapper]
+indkast.dk##.flat
+bold.dk##._adr_abp_container
+studvest.no##div.studv-widget.widget
+nordjyske.dk##div[class^=jubii-]
+tv2.no##.feed-ad
+thainytt.no##.blog-entry > .stacks_out
+vb.is##.big_spons
+nordjyske.dk##div[class*=banner]
+klikk.no,blogg.no##div[class^="ad-container "]
+jubii.dk##.mobiletakeover-background
+norskemagasinet.com##a[href*=freespin]
+livescore.dk##div[style^="padding:5px; "]
+bilnorge.no###artikkel300x250right
+gamer.no##.feed--commercial
+golferen.no##.os_big_board_box
+hockeymagasinet.dk##.ss-left-sky-reclam
+startsiden.no##a[id^=desked-section-][rel=nofollow]
+extraavisen.no##figure.wp-caption
+gamer.no##article ~ .text-center
+tu.no##.carpet
+hushagehobby.no##.sidebar-inner aside:last-of-type
+heilsutorg.is##.strevda
+finans.dk##.o-article__background
+finans.dk##.items-center.hidden
+finans.dk##div[obs-boundary-id*=monster]
+finans.dk##.mx-auto.my-2
+tvsporten.dk##.match-channels > li.tv11110
+bilbasen.dk##.vip-finance
+bikelifenorge.no##.dannys-ad-container
+intrafish.no##.row > .d-lg-block
+gulesider.no##.min-h-\[300px\]
+reiseplaneten.no###rt-sidebar-c
+ekstrabladet.dk,ekstrabladet-dk.translate.goog##div[id^=ebbanner_]
+ugeskriftet.dk##.ufl-banner
+123nyheter.no##a[href*="clk.tradedoubler."]
+tvsporten.dk,tvkampen.com##.panorama-wrapper
+bodonu.no##.sidecol.hidden-xs
+gaming.dk##.article-body > .row
+minmote.no##.advert-horseshoe
+kreativtforum.no##aside > .overflow-hidden.mb-6
+norsk-rally.com###left > .bgbottom > .moduletable
+gulesider.no##div[class*=" h-[calc"]
+www-vg-no.translate.goog,vg.no##.type-advert
+proff.no,proff.dk##.topbanner-wrapper
+ridr.dk##.partnersites
+tu.no,digi.no##div[class*=" clear"]
+valutakurser.dk,euroinvestor.dk###ctl00_BannerContainerTop
+tilbudsuken.no##.contentBanner
+kanalfrederikshavn.dk###c1670
+kanalfrederikshavn.dk###c2283
+amino.dk##.topAd930x180
+vglive.no##[class*="betting-tip"]
+fiskeribladet.no##div[id^=banner_billboard1_]
+hytteavisen.no##.onlybigplaktat
+kondis.no##.bannerlocatixxxxon
+godstart.dk###ad_PageTop
+peters1.dk##div[style="width: 100%;"] + p
+borsen.dk,borsen-dk.translate.goog##.native-ads-item
+flashscore.dk##div[class^=box_over_content]
+nattogdag.no##.dfp_mod
+godt.no##[class^=advert]
+tv2.no##.tv2-ad
+123mc.dk##.dfp_front_special_ad
+marsteinen.no###horizontal-outer-widgets-1
+nordlysid.fo###ease_adgroup_3
+guloggratis.dk##.ad_form_header_right
+skivefolkeblad.dk##.view-cf-skf-avisannoncer
+kendte.dk##.transparent-bg
+itavisen.no##.itavi-homepage-video-player-instream
+musikknyheter.no##.spklw-widget
+vilgerneleve.dk##div[class^=container-inner] > section[id^=text-]
+bobilverden.no##.grid > h5
+tek.no,aftenposten.no###wallpaper
+dk-kogebogen.dk###banners_left
+bt.dk##.ncpost-banner-container
+startsiden.no##div[class*=advertisement_]
+finndel.no###ads
+mittkongsvinger.no##.advertising
+gamer.no##[id$=-netboard]
+gamer.no##div.mb-4.mt-3:not(.row)
+startsiden.no###stop-sticky-ad + h4
+ekstrabladet.dk,ekstrabladet-dk.translate.goog###front-ekstrabladet-dk-native-1
+pressfire.no##.ad-netboard-front
+glr.no##.topBarInLogoArea
+handyhand.dk##.main-content > .row
+sistenytt.com###annonse_side
+trening.no##.dfp-netboard
+itavisen.no##.itavi-article-page-video-player-outstream
+hvat.fo##.vev-wrap
+mobilsiden.dk##.content-widget-HTML
+kondis.no##.wallpaperad
+ddig.dk##.td-main-sidebar
+portal.fo##.ablock
+nutiminn.is##section[id^=wp_is_mobile]
+www-vg-no.translate.goog,vg.no##.df-skin-vgpartnerstudio
+bygg.no##.ads-floating
+ing.dk##.block-tm-kevel
+in.fo##div[class*=midlads]
+guloggratis.dk##div.item_profa
+kanalfrederikshavn.dk##td[height="237"][width="315"]:not(#colRight)
+erotikmix.dk##.ai_widget
+ytresogn.no###hcol
+tiendeo.no##.js-print-container > li[order]
+gamer.no##.d-none.d-lg-flex
+123nyheter.no##.visible-lg-block
+utdanningsnytt.no##fieldset
+matematikbogen.dk##td:nth-of-type(3)
+vb.is##.spons
+bt.dk##.injecton-banners-container
+sermitsiaq.ag##.rek-wrapper
+e24.no,e24-no.translate.goog##.dr-edition-teaser
+apningstider.org##.block_w3 + .block_w3
+jyllands-posten.dk,jyllands--posten-dk.translate.goog##.jp-banner
+dagens.no##div > [href*="partner-ads.com/no/klikbanner."][style*=float]
+minmote.no##.advert-container-inline
+borsen.dk,borsen-dk.translate.goog##.dfp
+www-computerworld-dk.translate.goog,computerworld.dk###computerworldleaderboard
+nyteknikk.no##.rightbanner
+kapital.no,h-a.no,finansavisen.no##article[id^=lpc_belowarticle]
+no.afterdawn.com##.ni_holder
+sporttv.is##div[class^=auglysing-]
+spaniaidag.no##.row-si
+onlineaviser.no##body > table > tbody > tr > td:nth-of-type(2):last-of-type
+min-mave.dk##.vspacer
+gamer.no##.moved
+marsteinen.no###horizontal-outer-widgets-2
+e24.no,e24-no.translate.goog##.component_content-marketing
+madensverden.dk##.maden-widget
+tek.no###application > div[class]:nth-of-type(1):nth-last-of-type(2)
+fcfredericia.dk##.et_pb_equal_columns
+politiken.dk##.js-sticky-container.col--overflow
+!!!visir.is##section > .padded--tight (https://github.com/DandelionSprout/adfilt/issues/1241#issuecomment-4186382884)
+feltet.dk###struct_topBanner
+reiseliv.no##a[href*=annonsorartikler][href*=aksje]
+kanalfrederikshavn.dk##table[width="620"]
+tv-kalundborg.dk##.flickity-viewport
+vgtv.no##.apnx-container
+tu.no,digi.no###brandBoardTop
+tu.no,digi.no###brandBoardBottom
+tu.no,digi.no###brandBoardTopMobile
+tu.no,digi.no###skyscraperLeft
+tu.no,digi.no###skyscraperRight
+abcnyheter.no##span[class*=-ad__]
+www-tv2-no.translate.goog,tv2.no##div[data-third-party-link^="\[\""]
+mbl.is##div[class*=-src-ad-]
+eyjafrettir.is##a[href*="&utm_medium=banner"]
+eyjafrettir.is##a[data-element_type=container]
+version2.dk,techmanagement.dk,radar.dk,ing.dk##div[class^=layout] > .block-tm-kevel
+aftenbladet.no##div[class^=article-wrapper-] > div[class^=" css"]
+langrenn.com##.bannerlocation:not(#location1)
+visir.is##.df-auto-article
+sporttv.is##div.col-xs-4.items:nth-of-type(5) > .box
+ekstrabladet.dk,ekstrabladet-dk.translate.goog##.scrb-posts > .flex-column
+norskenettsider.no##table
+jyllands-posten.dk,jyllands--posten-dk.translate.goog##div[class*=" jp-banner--"]
+1001spill.no###footer
+filmweb.no##.topad.row
+crazygames.no##div[class*=" jss312 "]
+cw.no##.desktop-only.l-row > .omega.grid-12.grid-item.col
+diabetes.no,biff.no##.ads
+nyereiselivsavisen.no##.widget-annonse
+familieklubben.no##div[id*=familieklubben-wde-article_]
+itavisen.no##.article-ad-video
+ridr.dk##a[href="/blog"]
+startsiden.no##div[class*=partnerWidgetContainer]
+jodelgrin.dk###text-2
+migogaarhus.dk,migogaalborg.dk##div[id^=Step-network_]
+dagsavisen.no##.clickad-container > .row
+gastromand.dk##.mfrek-widget
+elmagasinet.no##.RightBoxWrapper
+hytteavisen.no##.prodlist > .row > .small-12
+kanalfrederikshavn.dk###knapper
+bold.dk##div[class*="_banner"]
+123mc.dk##.text-center.col-md-4
+abcnyheter.no##.c-native-group__container
+sundhedsguiden.dk##div[id^=bm-]
+stiften.dk###lpc_belowArticle_1
+h-a.no##.banners-row
+netavis.dk##.widget_banner_ads
+gastromad.dk##.gastromad-widget
+viivilla.no##.tree-house
+globalnyt.dk##.banner-double-wrapper
+detailersclub.no##.cWidgetContainer[data-widgetarea=footer]
+gamer.no##.comcontent
+salangen-nyheter.com##.bannerspot
+audlindin.is##.owl-stage-outer
+canariavisen.no##.fullscreen-ad-space
+kommunikationsforum.dk##div[style="padding-top: 20px; padding-bottom: 20px; "]
+borsen.dk,borsen-dk.translate.goog##.overflow-hidden
+gulesider.no##.ResultListBanner
+1001spill.no##.layout-two-columns-aside
+docplayer.dk###ban_200x200
+newsbreak.dk##.post-the-content > div[class*=rectangle]
+pslife.dk##.banner_300
+canariposten.no##.theiaStickySidebar > .widget-1
+austurfrett.is##.lowerad
+steinkjer24.no##article.ad
+dagensbyggeri.dk##.pushBelow.pushAbove
+finn.no,aftenposten.no##div[id^=netboard_]
+euroman.dk##.happy-place--labeled
+latterkula.no##a[title*=casino]
+veitingastadir.is##.footer_top > .footer-wrap > .columns
+www-nettavisen-no.translate.goog,nettavisen.no##.skyskraper-container
+norskenettsider.no###g_image4
+kreativtforum.no##.sidebar-box
+sol.dk###linkbox
+fiskeribladet.no##div[id^=banner_billboard1_] + .hide_on_print
+trening.no##.cp-slidein-body
+dk-kogebogen.dk###banners_right
+kode24.no##.top-bar-ad
+kode24.no##div.sponsors
+borsen.dk,borsen-dk.translate.goog##[href*="://borsen.dk/sponsoreret"]
+maskinbladet.dk##.outer-skybanner
+samler.no##div[class^=sl-banner-outside-child-]
+bt.dk##.hidden-sm-down
+digi.no##.hidden[class*=" lg:flex"]
+in.fo##.mobile-hide.section[class*=ads]
+bussmagasinet.no##.textwidget > div[align=center]
+utrop.no##.bottom-widead
+side6.dk##.apn-banner
+fjellforum.no###elPostFeed > form > center
+goerdetselv.dk##div[id^=cx_]
+bygg.no##.ads-strip
+tynsetingen.no,alvdalmiv.no##.article-panel-mixed + .front-page-widget
+www-vg-no.translate.goog,vg.no##.wid-betting
+hangar.no##.theiaStickySidebar >  .widget_text
+jyllands-posten.dk,jyllands--posten-dk.translate.goog##section[id^=monster_]
+123mc.dk##td[colspan="6"]:not([class])
+www-vg-no.translate.goog,vg.no##.finn-placeholder
+gamer.no##.article__articleboard
+xklub.dk###seealladv
+e24.no,e24-no.translate.goog##.content-marketing-container
+komogvind.dk##.spotContainer
+familieklubben.no##div[id*=familieklubben-wde-front_]
+3point.dk###top-header-partner
+gamer.no##.aaa-980x150
+livescore.dk###right_sidebar_news
+www-dagbladet-no.translate.goog,dagbladet.no##.xrow.fullwidth
+fla.de##.font-robotoregular.font10
+railgun.dk,newz.dk##.widget_widget_ads
+gaffa.dk##.external-branding
+radiololand.no##.elementor-widget-theme-post-content + .elementor-widget-text-editor
+spaniaidag.no##.footer > .wf-wrap
+tek.no##header ~ div > div:empty
+www-vg-no.translate.goog,vg.no##hr[class^=creative_feature_]
+midjan.is##.widget[class*=bs-hidden-xs]:not([id*=thumbnail])
+madensverden.dk###yb_anchor_wrapper
+amino.dk##.ad624-60
+fcbarcelona.dk###columnc
+rssnyheter.sveip.no##div[class^=ad_]
+historienet.no##.col-md-12
+tvsporten.dk,tvkampen.com###before-matches
+tiendeo.no##li[style^="order:"]:not([style*="order: "])
+bilgalleri.dk###leftFloatingBanner
+skagensavis.dk##.auto_expandable[style$=";margin-top:172px"]
+artige.no##a[href="//artige.no/blogg"]
+f7city.no###text-5
+www-nettavisen-no.translate.goog,nettavisen.no##[param-editionid=reklame]
+peters1.dk##div[style="width: 100%;"]
+studievalg.no,studenttorget.no###top-announce
+flatpanels.dk##.hidden-xs.forsideboks2
+hockeymagasinet.dk##.ss-right-sky-reclam
+ekstrabladet.dk,ekstrabladet-dk.translate.goog##article[class*=dre-item--skin-native]
+fodboldspilleren.dk##a[href*=odds]
+gamer.no##.pst-placeholder
+seksualitet24.no##a[href*="partner-ads."]
+skaunnytt.no##.sb-widget
+poki.no##div[class*=" advertisement-GP-"]
+kanalfrederikshavn.dk##td[height="237"]:not([valign])
+madbanditten.dk##.madbanditten-widget
+gunnarandreassen.com##a[href*=dreamz]
+midtsiden.no##main > div > div:not([class])
+datamaskin.biz##.ad2
+latterkula.no##a[title*=spill]
+tilbudsaviseronline.dk,kundeavisogtilbud.no##.anchor-wrapper
+fcbarcelona.dk##.bluebox.custom
+randaberg24.no###site-main > main + div.container
+fvn.no##.brandboard-container
+visir.is##section.-bg-gray > .padded--less:not(.padded--no-bottom)
+retten.no##.adp-inscreen
+trening.no##[id^=dt-netboard]
+vaktin.is###banners
+skagensavis.dk##.scroller
+diskusjon.no##.skyskraper
+visir.is##div[data-placeholder=ad]
+skinnelangs.no###sponsor_large
+1001spill.no##.omega.grid_6
+side2.no##.doubleclickAd
+treningsforum.no##.ad.sideboard
+reiseplaneten.no##.custom > p:nth-of-type(1n+2)
+dingeo.dk##.alert-offers
+www-vg-no.translate.goog,vg.no##div[class^=article-wrapper-] > div[class^=" css-"]
+vilgerneleve.dk,juicynet.dk##main > section[id^=text-]
+filmfront.no##.responsiv_reklame
+heimildin.is##div.ad:not(:empty)
+medier24.no,digi.no##.ad-label-vertical
+fjellforum.no##li[class=ipsDataItem]
+ni.dk###e-header > div[style^=height]
+www-computerworld-dk.translate.goog,computerworld.dk##.paragraphAd
+valutakurser.dk##.bottom_banner_div
+hardwareonline.dk##.centerfull
+gamer.no##div[data-track-visibility]
+magasinetskolen.dk##.region-leaderboard
+aftenposten.no###superright-side
+klendr.net##div[class*=ad-module--ad--]
+tek.no##.partnerstudio-ad-inline
+diskusjon.no##.love-placeholder
+autouncle.dk##body > div[style^="text-align: center;"]
+dbrs.dk##.grid__sticky-block
+bdb.no##.bx-wrapper
+vagabond.no##.simple-news + .ad
+storm.no,borsen.dk,borsen-dk.translate.goog###topbanner
+hammerfestingen.no##.annonsestyle
+vf.is##.m-auto.ad
+tidssonen.no##.post-content > p[style*=font]
+medier24.no##.ad-toppbanner-article
+rykindribe.dk##.fusion-row .code-block
+bardufoss.no##.btDivider + section:not(.btDivider)
+yrkesbil.no###side > div:nth-of-type(1)
+noresk.com,eroguide.dk##.ipsSpacer_both
+vafo.dk,folketidende.dk##.top_banner_container
+magasinetreiselyst.no,guloggratis.dk###topBanner
+e24.no,e24-no.translate.goog##div[data-config*=fallbackAdPlacement]
+dagsavisen.no##.dagsavisenDesktopAd
+tu.no,digi.no##h3 ~ div[class=clear-both]
+r7.fo##div[id*=adgroup]
+gratiskryssord.no###adSign
+iphoneluppen.dk##a[href*=bingo]
+guloggratis.dk###bottomBanner
+aftenposten.no###topboard
+utemagasinet.no,terrengsykkel.no,norsk-klatring.no,landevei.no,jeger.no,friflyt.no##.text-center
+avvir.no##.avvir-block-top.avvir-block-container
+www-tv2-no.translate.goog,tv2.no##div[data-cyp$=Advertisement]
+ba.no###cm2-1
+www-tv2-no.translate.goog,tv2.no##.lp-r > div
+framtiden.no##.center[style*=";font-weight:700;"]
+ni.dk###st-back
+tu.no,digi.no##a[href*="/tumstudio/"]
+bt.dk##.hidden-md-down
+rejsespejder.dk##.an-unit
+dusken.no##.ad-col-article
+portal.fo##.full-width-vev.all
+cdplanet.no##.frame > .d-flex
+sveip.no##.fromod_section_2
+boblad.no##.uk-overlay-hover.uk-panel
+elberegner.dk##div[data-banner-id]
+flatpanels.dk##div[id^=lg-wallpaper-]
+opn.no###sidebar_2 #sidebarelement_2
+xlmoto.no##.overlay-bg
+e24.no,e24-no.translate.goog##.content-marketing
+austurfrett.is##.upperad
+denstoredanske.dk###banner-zone-1
+f7.no##div[class*=-custom_ad_]
+netthandel.no##.type-post .elementor-widget-shortcode
+netthandel.no##body.home > div section[data-settings*=background_background]
+baadmagasinet.dk##.t3-sl
+tek.no##.big-preamble.access-public.commercial
+skinnelangs.no###sponsor_frame_front_white
+familieklubben.no##div.netboard
+nickelodeon.no##div[class=ad-container]
+utdanningsnytt.no###Topbanner
+gamer.no##body > header + div[class] + div[class*=" "]
+webopskrifter.dk,guloggratis.dk##.banner-container
+sveip.net##.app_ad2
+diskusjon.no###diskusjon_toppbanner
+fla.de##div[data-glade]
+test.no##.ad-stamp
+sveip.net##.logoads_wrap
+kommunal-rapport.no##.dre-item--skin-reklame
+vagabond.no##.social + .ad
+popidol.no,helsesjefen.no##.td-footer-ad
+hestafrettir.is##.wpb_raw_code
+realmadrid.dk##.TopBanner
+tu.no##.frontpage-top-poster-wrap
+gaffa.no##.single-post > .wrapper-2
+kreativtforum.no##.overflow-hidden.hidden
+gamer.no##.mkdsk-placeholder
+billedbladet.dk##.lg\:flex.hidden
+dagensmedisin.no##.widget-article-ad.widget
+e24.no,e24-no.translate.goog###main > div:nth-of-type(3)
+www-alt-dk.translate.goog,alt.dk##.section-banner
+sedirekte.com###streamstopad
+purehelp.no##.h-300px
+sykepleien.no##.advertisement-responsive
+bygge-anlaegsavisen.dk##.main--add
+gulesider.no##div[class*=-spacing-xs-] > div[class^="MuiBox-root css-"]
+sedirekte.com###streamsbottomad
+finn.no##div.ads__unit[aria-hidden]
+bt.no##div[class^=article-wrapper-] > div[class^=" "]
+golferen.no###os_ad_beam
+gamer.no##body > div[class^="content-element "]
+startsiden.no##div[class*=layout_adsContainer__]
+uniavisen.dk##.hide-from-print.banner-module.module
+e24.no,e24-no.translate.goog##div[data-ad-subtype]
+finansavisen.no##.parallax-container
+selvsalg.dk##.frontpage-nordea
+samferdselinfra.no##.banner-slider
+tilbudmaskin.no##.page-body .col-xs-12
+smartepenger.no###g-utility > .g-container
+www-computerworld-dk.translate.goog,computerworld.dk##.candis-spot
+norges.online###modaladv
+samferdselinfra.no##.banner-item
+skagafm.dk##.frontbanner
+lokalavisen.dk##.custom-annoncer-wrapper
+itavisen.no##article[class*=annonse]
+keldan.is##.x-box-inner > .x-panel-noborder:not(.x-grid-panel)
+vg.no,familieklubben.no##.appnexus
+bold.dk##div[id$=-banner]
+onlineaviser.no##body > div > table > tbody > tr > td > table > tbody > tr > td:nth-of-type(2):last-of-type
+kondis.no##.thearticlecontent > .bannerlocation
+nutiminn.is,newz.dk##.custom-html-widget.textwidget
+lorenskogkino.no,filmweb.no,~www.filmweb.no##div[data-debuglabel]
+bornholm.nu##.bannercontent
+ba.no##.lp_realestatecarousel.realestatecarousel
+shareholders.dk###left_section
+itavisen.no##p[style="text-align: center;"]
+klikk.no##article[id^=lpc_belowArticle_]
+pressfire.no##.section-10
+pent.no##.MuiSkeleton-rectangular
+treningsforum.no##.ad.post-item
+newsbreak.dk##.post-the-content > .clearfix
+tu.no,digi.no##main > div > div:empty
+itavisen.no##.\35 00Add:not(.homepage-video-area)
+austurfrett.is##.banneritem
+flatpanels.dk##div[style="text-align:center;clear:both;"]
+mobilkunden.dk,mobil.nu##.tower
+123mc.dk##.dfp-top-wrp-wide
+flatpanels.dk###sb-site > .hidden-xs.container
+tvsporten.dk,tvkampen.com###panorama
+amino.dk##.ad624x60
+tu.no,digi.no##[id^=adContainer-]:not([id$=-afterBody])
+skinnelangs.no###sponsor
+kommunikationsforum.dk##.banner-top
+itavisen.no##.td-c-loop-ad
+installator.dk##.addon--ad
+kanalfrederikshavn.dk##div.top-banner-first
+test.no##.ad-position-top
+tvsporten.dk,tvkampen.com##a.p-icon.partner
+norges.online##.modal-backdrop
+terrengsykkel.no,friflyt.no##.inlineAdBlock
+!!!jyllands-posten.dk##.m-auto > div.border-b:not([id]) (Known to break articles for logged-in subscribers, but not for anyone else.)
+!!!jyllands-posten.dk##.relative:has(> div > [obs-elem-type*=advertisement]) (Known to break articles for logged-in subscribers, but not for anyone else.)
+gulesider.no##.min-h-8
+dagens.dk##.col-sticky > div > p
+storfjordnytt.no##.wpls-logo-clearfix
+kanalfrederikshavn.dk###c1671
+dmi.dk##.add-container
+bt.no##.contentboard-container
+bt.no##.classic-perks-container
+thaiguiden.no###extraContainer3
+cw.no##.ad-fit-body
+lav-det-selv.dk##.topwide
+information.dk##.masthead
+pressfire.no,byas.no##.section-ad-netboard
+freak.no##.right-column-wrapper
+www-vg-no.translate.goog,vg.no##.finn-blink-loaded
+fotbolti.net##div[id^=banner]
+bold.dk##.wrapper-banner
+bold.dk##.integration-wrapper
+bold.dk##.mobile-ad-wrapper
+budstikka.no##.bazaar
+xn--bodposten-n8a.no,ranaposten.no##.widget_links
+itavisen.no##.fifth-article-ad
+vgtv.no##.video-branding
+utdanningsnytt.no,sporttv.is##.banner-right
+sjoborg.no##div[data-debuglabel=_app]
+sn.dk###bannerStuff
+sn.dk##.locked-template-block
+jyllands-posten.dk,jyllands--posten-dk.translate.goog##div[class*=adnm-]
+abcnyheter.no##.c-article__bottom-ad
+sykepleien.no##.content-extra__ads
+kondis.no,custompublish.com##.bannerlocation
+motorhobby.no##.hidden-phone.rt-block
+euroinvestor.dk##.banner-mb-20
+kino.dk##div[class^=ads-topscroll]
+bydrammen.no##.by-slider
+bydrammen.no##.elementor-widget-ucaddon_portfolio_carousel
+politiken.dk##.space-y-gutter > div:not([id])
+nordsoeposten.dk##.jeg_sticky_sidebar
+nordsoeposten.dk##.langbanner
+lastbilmagasinet.dk##.rotating-mowgli
+tara.no##div[type=inserted_code]
+senest.dk##.d-none-mobile.generic-widget
+tvkampen.com##.lock-scroll-x
+vg.no##section[class*=articles_zulis]
+fotballen.eu##a[href*="//sports.betway.com/?s="]
+fotballen.eu##a[href*="//media."][href*="/tracking.php?"]
+fotballen.eu##a[href*="//record."]
+fotballen.eu##td[align=left] + td[rowspan="3"]
+smartepenger.no##section.nopaddingall#g-utility
+ullensakerkino.no,hamarkino.no##main > div[data-debuglabel=_app]:first-of-type
+timeanddate.no##.layout-grid__sky--sticky
+klikk.no##.affiliateAd
+juleweb.dk##p + div[data-elementor-type=section]
+kondis.no##.fullbanner
+kondis.no##.maincontainer
+sportsidioten.no##.scap
+sportsidioten.no###snack_dex5
+avisen.nu##.td-ss-main-sidebar > .widget_custom_html
+dinavis.dk###topscroll-desktop
+jyllands-posten.dk,dinavis.dk##div.md\:block
+gaffa.no##a[href*=casino]
+gaffa.no##a[href*=kasino]
+gaffa.no##div[id^=cncpt-]
+jyllands-posten.dk##div[class*=interscrollerAd]
+kristeligt-dagblad.dk##.article__ad
+kunmedierne.dk##.ad-before-content
+kunmedierne.dk##.ad-for-footer
+kunmedierne.dk##.dvrt
+kunmedierne.dk##a.dvrt-link ~ .posts-slider
+politiken.dk###js-ad-grid
+politiken.dk##.js-ad-elem
+kjavis.dk##div[id^=td_uid_1_]
+norskebank.no###yui-main
+bankimistnorge.com##.container-right
+bankernorge.com##aside#sidebar
+lav-det-selv.dk##.forum-sidebar .d-none
+seoghoer.dk##div[data-type=ad]
+xn--nyhetsstrmmen-jnb.no##.aunit
+nummeruke.no##header ~ a[href*="://go.adt242.com/"]
+klokkeonline.no###pnl-ne0n
+bilmagasinet.dk##.bp-ads
+www.tv2.no##.channels-ad
+sporten.com##.td-header-sp-recs
+sportsidioten.no##.sticky-half-page
+austurfrett.is##.uk-width-auto\@m
+akureyri.net###banner
+handkastid.net##.brz-wp-shortcode
+handkastid.net##div[id^=handk-]
+pixel.tv##._banner_container
+seniornews.dk##.seniornews-after-header-ad
+seniornews.dk##div[class^=bottom-billboard]
+hvakosterstrommen.no##.bg-sponsor
+gladkokken.no##.recipe__ad:not([data-component])
+gladkokken.no##.-type-ad
+kabaler.dk##aside > table[bgcolor^=FFF]
+prisjakt.no##div[class^="pjra:r"]
+tog24.no###hot_news_pro_posts_grid_section
+travelnews.no##.a-wrap-2
+! — — — — — — — — — — — — — — — — —
+! 🇳🇴：Oppføringer for minst 3 nettsteder
+! 🇬🇧：Entries for at least 3 websites
+teknologia.no,startsidendin.no,sporten.com,pappaportalen.no,nyheder24.dk,ni.dk,migogkbh.dk,leinstrand-il.no,latterkula.no,iphoneluppen.dk,handballmagasinet.no,gunnarandreassen.com,godtnoe.no,fodboldspilleren.dk,finansleksikon.no,eikernytt.no,butikkoversikten.no,artige.no,addpressure.no##a[href*=casino]
+tidssonen.no,peters1.dk,hushagehobby.no,glr.no,erotikmix.dk##.widget_custom_html
+teknologia.no,pappaportalen.no,nyheder24.dk,norskemagasinet.com,gunnarandreassen.com##a[href*=kasino]
+roysni.fo,portal.fo,orkan.fo,fiskur.fo,dagur.fo###footer-adds
+thetravelinspector.no,storfjordnytt.no,isolor.no,digitalt.tv,boosted.dk##.code-block
+tara.no,magasinetliv.dk,iform.dk,boligpluss.no##.horseshoe
+/images/banners$image,domain=samler.no|norsk-rally.com|fcbarcelona.dk|austurfrett.is
+tek.no,gamer.no,digi.no##.products-carousel
+vvsaktuelt.no,byggfaktabolig.no,byggfakta.no###bannerContainer:not(.HeaderBanner1)
+officeplusdesign.dk,magasinetgulv.dk,byggeplads.dk##.region-header
+officeplusdesign.dk,magasinetgulv.dk,byggeplads.dk##.region-sidebar-second > div:first-of-type
+midtjyllandsavis.dk,ikast-brandenyt.dk,herningfolkeblad.dk##main > .container:not([class*=" "])
+midtjyllandsavis.dk,ikast-brandenyt.dk,herningfolkeblad.dk##.container-spacer
+midtjyllandsavis.dk,ikast-brandenyt.dk,herningfolkeblad.dk##.container-outer-wrapper > .col-2:last-of-type
+www-tv3sport-dk.translate.goog,tv3sport.dk,mytastenor.com,mytastednk.com##.panorama:not(:empty)
+isabellas.dk,femina.dk,billedbladet.dk##div[data-type=ad]
+startsidendin.no,norskemagasinet.com,iphoneluppen.dk##a[href*=gambling]
+lokalavisen.dk,jyllands-posten.dk,jyllands--posten-dk.translate.goog,finans.dk##div[class*=banner-container]
+utvarpsaga.is,bb.is,audlindin.is##.g-dyn
+||widgets.sprinklecontent.com^$domain=startsiden.no|musikknyheter.no|klikk.no
+tvguide.dk,sportsbibelen.net,itavisen.no##div[id^=ad-]
+latterkula.no,gunnarandreassen.com##a[href*=spill]
+!+ NOT_OPTIMIZED
+velferd.no,kulturplot.no,dagensperspektiv.no###main > .small-12:nth-of-type(1)
+! — — — — — — — — — — — —
+! 🇳🇴：Brede eller heldomenebaserte blokkeringsoppføringer
+! 🇬🇧：Broad or whole-domain blocking rules
+||dk/ad/
+||dk/ads/
+||is/ad/
+||is/augl/
+||is/netbordar/
+||is/skrar/augl/
+||no/ad/
+/annonsar/*
+/annonse_$image
+/auglysing/*
+/auglysingar/*
+/vefauglysingar/*
+||ad.*.no^$domain=~ba.no|~ad.mallingeiendommer.no|~ad.hem.no|~ad.dep.no|~ad.amediakreativ.no
+||ad.*.dk^
+||ad1.*.dk^
+||ad1.*.no^
+||ads.*.dk^$domain=~ads.mst.dk
+||ads.*.is^
+||ads.*.no^
+||ads2.*.no^
+||adserver.*.dk^
+||annonser.*.no^$domain=~annonser.gess.no
+||banner.*.no^
+||helios.*.no^
+||adext.inkclub.com^
+||advert.*.no^
+||advertisement.*.no^
+||banner.3loops.com^
+||bilborsen.webannonse.no^
+||ndstage.wpengine.com^$image
+||svindel.info^
+!+ NOT_OPTIMIZED
+||print2web.sn.dk^$image
+!+ NOT_OPTIMIZED
+||lib.idg.no^
+! AdressaNO
+||drbrand.herokuapp.com^
+! bobilverdenNO
+/annonse-$image
+! https://www•ballade•no/
+/wp-content/uploads/*_annonse_$image
+_toppbanner_$image,domain=~onninen.no|~dahl.no
+! https://www.osterud.name/FF57W10/norwegian-filters.txt
+/bannerannonser/*
+! byggenyttNO
+/_annonser^$image
+! frendeNO
+||api.frende.no/webshop/log$xmlhttprequest,domain=www.frende.no
+! https://malviknytt•no/2020/07/31/skyting-pa-hjemmebande/ (16/08/2020)
+/nettbanner-$image
+! sexpigerDK
+||lh3.googleusercontent.com/*=w468-h60-$image
+||lh3.googleusercontent.com/*=w970-h250-$image
+! salangen-nyheterCOM, hytteavisenNO, strafferundenNO, langrennCOM (12/10/2020)
+/getbanner.php^$image
+! biffNO (26/10/2020)
+_nettannonse.
+/binary/*-banner-*.gif^
+/binary/*%20200x300.jpg^
+! nettNO (30/11/2020)
+/byteads^
+! adressaNO (02/12/2020)
+/polarnexus.js
+! reavisaNO (06/12/2020)
+_nettbanner_$image
+_visittkortannonse_$image
+-visittkortannonse-$image
+! ytresognNO (16/12/2020)
+/hnuannonse^
+! heilsutorgIS (17/04/2021)
+||is/static/strevda/$image
+! fugleognaturDK (14/05/2021)
+/images/bannere^$image
+! https://norges•online/produkt/nestle-viking-melk-410-g
+! skagensavisDK
+/wp-content/uploads/i123_ads/*.gif|
+/wp-content/uploads/i123_ads/*_460x196.jpg|
+/wp-content/uploads/i123_ads/930x180_
+! tv-kalundborgDK
+/system_files/banner/ckfinder^
+! keldanIS (05/01/2021)
+/images/augl^
+||tac.is/kunnar^
+! isolorNO (16/01/2021)
+-skyskraper-annonse.$image
+! norskemagasinetCOM (24/01/2021)
+||img.norrbom.com/*-300x60.png^
+! vgNO (14/04/2021)
+/gfx/fishfingers^
+! xpresstrykDK
+||images.staticjw.com/*/casino24.jpg^
+! https://www•diabetes•no/mer/nyheter-om-diabetes/nyheter-2021/sporsmal-og-svar-om-koronavaksinen-og-diabetes/ (16/11/2021)
+/globalassets/banner_
+! https://github.com/AdguardTeam/AdguardFilters/issues/114245#issuecomment-1085683154
+||no/vendor/apx^$script
+! https://viivilla•no/hage/terrasse/slik-gjor-du-terrassen-festklar-til-17-mai-pa-1-2-3/ (18/05/2023)
+! samferdselinfraNO (18/05/2023)
+/wp-content/uploads/ad-html^
+! https://spurt•no/zyrtec-mot-myggstikk/ (01/06/2023)
+/convertpro/*/cp-popup.min.css|
+! https://www•version2•dk/artikel/medie-yngre-er-til-nemid-aeldre-til-mitid (02/11/2023)
+||service.tekhus.dk/*.jpg^$image,third-party
+! vilgernelevelDK (25/12/2023)
+! skessuhornIS (29/12/2023)
+! https://bygge-anlaegsavisen•dk/historisk-vejprojekt-mellem-sisimiut-og-kangerlussuaq-undervejs (30/12/2023)
+||s3.eu-west-1.amazonaws.com/ads.$subdocument
+! https://www•minmote•no/interioer/gjoer-det-selv/a/EQBava/slik-faar-du-den-perfekte-uteplassen-til-vaarsesongen
+! https://github.com/DandelionSprout/adfilt/discussions/932#discussioncomment-8408727
+! snDK (19/07/2024)
+/annoncer/scripts/*
+! https://inmagasinet•custompublish•com/blir-det-gull•4528974-87197•html
+/annonser-vert.gif^
+! https://www•motorhobby•no/no/events/arr-etter-type/item/6-stjordal-motorshow-trondheim-mai-2025-stjordal-motorshow-i-abrahallen (13/09/2024)
+.no/images/banners/$image
+! nordsoepostenDK (17/02/2025)
+.dk/wp-content/uploads/ap-plugin-upload^$image
+! https://byggeri-arkitektur•dk/600-boliger-skal-renoveres-i-Gellerupparken-og-bliver-til-750 (20/04/2025)
+||cloudfront.net/mediaxpress/ad^$image
+||cloudfront.net/mediaxpress/banner^$image
+! tvkampenCOM (Firefox Android; 31/08/2025)
+||import.roninmedia.io^$subdocument
+! Borrowed from "Frellwit's Swedish Filter" (29/11/2024)
+||gtm.findroommate.dk^
+! https://bb•is/2025/10/vikuvidtalid-embla-dogg-bachmann/ (17/10/2025)
+/wp-content/uploads/*-vefbordar3$image
+! bb•IS (17/10/2025)
+/wp-content/uploads/*_vefbordi_$image
+! https://www•akureyri•net/is/frettir (17/10/2025)
+/static/strevda^$image
+! https://www•austurfrett•is/frettir/finna-vaxandi-ahuga-a-lodhum-vidh-mjoeyrarhoefn (17/10/2025)
+/images/*_auglysingar^
+! vf•is (17/10/2025)
+-vefbordar-*x$image
+/starfsauglysing-$image
+! https://handkastid•net/2025/10/16/erlendar-frettir-islendingar-i-eldlinunni-2/ (17/10/2025)
+/wp-content/uploads/*_augl_10$image
+! ff7IS (17/10/2025)
+.is/wp-content/uploads/*1018x360$image
+! btDK (25/10/2025)
+! seoghoerDK (01/12/2025)
+/aller-ads$domain=~seiska.fi
+! boldDK (12/12/2025)
+! travelnewsNO (02/06/2026)
+px_toppbanner-$image
+! tog24NO (02/06/2026)
+/annonsebanner-*.png^$domain=no
+! — — — — —
+! 🇳🇴：Domenefokuserte blokkeringsoppføringer
+! 🇳🇴🏞：Domenefokuserande bloknadsoppføringar
+! 🇳🇴：Domænefokuserede blokeringsindførsler
+! 🇩🇰：Domain-speficic blocking-entries
+/gifs/*emty.gif^$domain=yrkesbil.no|bilnorge.no
+-banner_$image,domain=hnytt.no
+-bazaar-$script,domain=www-nettavisen-no.translate.goog|nettavisen.no
+-l%c3%bdsing-$image,domain=news.fo
+/930x180_*.gif^$domain=noresk.com|eroguide.dk
+/bannere/*$image,domain=tek.no|gamer.no
+/banners^$domain=musikknyheter.no|fotbolti.is|bilasolur.is
+/bazaar/*$script,domain=www-nettavisen-no.translate.goog|nettavisen.no
+/bilder/erotikk1.jpg$domain=eavisa.com
+/js/smartbanner/*$domain=tvsporten.dk|tvkampen.com
+/liveodds-button_nordicbet$domain=tvsporten.dk|tvkampen.com
+/mediaxpress/ad^$image,domain=bygge-anlaegsavisen.dk
+/nordicbet_logo$domain=tvsporten.dk|tvkampen.com
+/partners/*_ad_icon$image,domain=tvsporten.dk|tvkampen.com
+/resources/dfp/*$domain=www-nettavisen-no.translate.goog|nettavisen.no
+/tv2ads.js$domain=tv2.dk|tv2-dk.translate.goog
+/wp-content/banners^$image,domain=avvir.no|arendalstidende.no
+/wp-content/uploads/*.gif^$domain=karfan.is|hnytt.no
+/wp-content/uploads/*bruktbilann*.jpg^$domain=tynsetingen.no|alvdalmiv.no
+/wp-content/uploads/*casino$domain=xn--bodposten-n8a.no|viralefilmer.no|ranaposten.no
+@@.no/api/tekjobb|$xmlhttprequest
+@@||cdnboligkanalen.azureedge.net/*width=2000^
+@@||musikknyheter.no/banners/skribent
+@@||n247.no/salg/an_%7b40
+@@||n247.no/salg/an_%7b6c
+@@||n247.no/salg/karusell_17
+@@||radiohallingdal.no/abanners/img/facebook.
+@@||siglo.is/static/strevda/*upphafssida$image
+_300x250px-*.gif^$domain=ilaks.no
+_300x500pix$image,domain=rykindribe.dk
+_930x180pix$image,domain=rykindribe.dk
+contentmarketing$xmlhttprequest,domain=sol.no|sol-no.translate.goog
+|blob:https://www.veier24.no/$image
+||1819.is/infosmall/$image
+||aa-cdn.mytaste.org/js/ad.js$script
+||aftenposten.no/seksjon/dist/ads-$script
+||akamaihd.net^$media,domain=discoveryplus.com
+||amino.dk/images/partners/agera/240x140-forside-hardcoded*.jpg^
+||annoncelight.dk/graphics/banner^
+||appetitt.no/uploads/library/*_1150x350*.jpg^
+||appetitt.no/uploads/library/*_bannere_$image
+||appetitt.no/uploads/library/*_widescreen_1920x1080_*.jpg^
+||appetitt.no/uploads/library/1150$image
+||appetitt.no/uploads/library/320x640-*.png^
+||appetitt.no/uploads/library/annis.jpg^
+||appetitt.no/uploads/library/topp-banner-*.jpg^
+||arendalstidende.no/wp-content/uploads/*_490px.jpg^
+||austevollforlag.no/wp-content/*/yachtmarine2014.$image
+||austurfrett.is/images/*augl.jpg^
+||ballade.no/wp-content/uploads/*uke*_sky
+||biip.no/wp-content/uploads/*320x250.jpg^$image
+||bilbasen.dk/vip/getvipfinancebanner^
+||bobilverden.no/wp-content/uploads/*/banner-1200x300px.jpg^
+||bornholm.nu/nonsec/banner$image
+||canariposten.no/wp-content/uploads/300x1500$image
+||check-in.dk/wp-content/uploads/*_930x180.gif^
+||cms.sona.fo/ads^
+||danishfamilysearch.dk/images/xp2^$image
+||detailersclub.no/uploads/*_banner.$image
+||dnitv.com^$media,domain=discoveryplus.com
+||dust2.dk/img/banners/$image
+||erotikmix.dk/mixads300.html^
+||escort46.dk/bg_images^$image
+||export.prisguiden.no^$domain=diskusjon.no
+||eyjar.net/skrar/ads
+||fcbarcelona.dk/*/images/footerbg.jpg^$image
+||fcbarcelona.dk/images/bcn_*.gif^
+||feltet.dk/*/topbanner_*.jpg^
+||feltet.dk/*/wallpaper_1.jpg^
+||feltet.dk/*_300x60.gif^
+||footy.dk/wp-content/uploads/*/sk%c3%a6rmbillede-*.png^
+||frilansinfo.no/wp-content/themes/frilansinfo-no/img/*-annonse.jpg^
+||gaysir.no/rek^
+||healthtalkweb.s3.amazonaws.com/images/*_560x210.$image
+||hnytt.no/wp-content/uploads/*/fluffy.jpg^$image
+||i0.wp.com/bobilportalen.no/*/180x500.png^
+||img.sofabold.dk/images/banner^
+||indblik.net/wp-content/uploads/angwp^$image
+||isolor.no/wp-content/uploads/*-toppbanner-$image
+||isolor.no/wp-content/uploads/*_480x150px.jpg^
+||karfan.is/*-470x130*.jpg^
+||karfan.is/*300x250.jpg^
+||karfan.is/wp-content/uploads/*-vefbor%c3%b0i-$image
+||ksu247.no/wp-content/uploads/*-300x64.jpg^
+||ksu247.no/wp-content/uploads/*/banner-*.jpg^
+||ksu247.no/wp-content/uploads/*/bp-logo-*.png^
+||ksu247.no/wp-content/uploads/*/bunnpris2.jpg^
+||leikjaland.is/*/bannerstopright/$image
+||leikjaland.is/images/*logo.png|
+||levmeddiabetes.no/content/uploads/*/accu-$image
+||magasinetreiselyst.no/wp-content/*_annonse*promo$image
+||malviknytt.no/*/ani*-*.gif^
+||malviknytt.no/wp-content/uploads/*-998x1024.jpeg^
+||malviknytt.no/wp-content/uploads/*-firkant-*e1*.$image
+||mc-avisa.no/wp-content/uploads/*/banner-*.jpg|
+||melkoghonning.no/wp-content/uploads/*_980x300px.jpg^
+||melkoghonning.no/wp-content/uploads/*_banner_$image
+||n247.no/salg^
+||ni.dk/ni-img/*banner
+||nocc.no/system_promoteringssaker^
+||norskenettsider.no/images/ageras-banner.jpg
+||norskenettsider.no/images/remember-banner-2016.jpg
+||nvnytt.no/images/*annonse-$image
+||nyteknikk.no/images.php/180x^$image
+||nyteknikk.no/images.php/x150^$image
+||oppdrettstorget.no/images/cms^$image
+||oyggjatidindi.com/vev_banners/*l%c3%bdsing$image
+||r7.fo/lysing^
+||radiohallingdal.no/abanners^
+||radiorana.no/wp-content/uploads/*-300x300.jpg^
+||radiorana.no/wp-content/uploads/*/meyership.jpg^
+||radiorana.no/wp-content/uploads/*/telemix2.jpg^
+||reavisa.blob.core.windows.net/*-annonse-$image
+||reavisa.blob.core.windows.net/*-net.jpg^
+||reavisa.blob.core.windows.net/*-nett.jpg^
+||reavisa.blob.core.windows.net/*_300x100$image
+||reavisa.blob.core.windows.net/*_annonse_$image
+||reavisa.blob.core.windows.net/*_nett.jpg^
+||reavisa.blob.core.windows.net/*visittkort$image
+||reiseliv.no/wp-content/uploads/*-annons%c3%b8rinnhold-*-aksjer-*.$image
+||rett24.no*/_/attachment/inline/$image
+||rett24.no^*bannerizor.js
+||ridr.dk/images/partners^
+||s3-eu-west-1.amazonaws.com/froya/*-980x500-$image
+||s3-eu-west-1.amazonaws.com/froya/*-annonse-*.gif|
+||s3-eu-west-1.amazonaws.com/froya/*-toppannonse-$image
+||s3-eu-west-1.amazonaws.com/froya/*.-jpg.jpg|
+||s3-eu-west-1.amazonaws.com/froya/*.jpeg.jpg|
+||s3-eu-west-1.amazonaws.com/froya/*nettannonse-$image
+||s3-eu-west-1.amazonaws.com/froya/bilder/nordbohus.gif|
+||saernieh.no/wp-content/uploads/2020/03/j%c3%b8rn-jensen.jpg^
+||seksualitet24.no/wp-content/uploads/*/sinful_$image
+||semegleren.com/video^$domain=canariajournalen.no
+||skagensavis.dk/annonceblok_baggrund.jpg^
+||skagensavis.dk/wp-content/uploads/i123_ads/skagennet
+||smakmagasinet.no/contentassets/*/170x500-
+||smakmagasinet.no/contentassets/*/970x250-
+||spaniaidag.no/wp-content/uploads/*/alltihus.jpg^
+||spaniaidag.no/wp-content/uploads/*/ceru-design-web-*.jpg^
+||spaniaidag.no/wp-content/uploads/*/kolstad-gif-si.gif^
+||spanienidag.es/sites/default/files/patrocinadores^
+/^.*://w{3}\.(tu|d\ig\i)\.n\o/(\d|[a-zA-Z_-]){130,}$/$xmlhttprequest,domain=no
+||static.finncdn.no/*/finnexternaldistribution.js^$domain=aftenposten.no|aftenbladet.no
+||static.vg.no/css/admark_top.gif^
+||stream.fo/wp-content/uploads/*-300x111.jpg^
+||teknologiskmatforum.no/viewimage.aspx?*width=343^$image
+||tvsporten.dk/media/tvchannels/100x60_logo.png^
+||thainytt.no/files/*-160.jpg^
+||thainytt.no/files/160_$image
+||travservice.dk/wp-content^$image
+||trolli.is/wp-content/*/banner$image
+||trolli.is/wp-content/*/benecta.png
+||trolli.is/wp-content/*/hollin_olafsfirdi$image
+||trolli.is/wp-content/*/syngjum-kubbur$image
+||trolli.is/wp-content/*/vefsmarinn$image
+||trolli.is/wp-content/*/videoval_logo$image
+||trolli.is/wp-content/uploads/*logo-*.png^
+||trolli.is/wp-content/uploads/2018/05/untitled-1-1.jpg^
+||tunnelsyn1.files.wordpress.com/*/sotra-trelast-isolasjon$image
+||tv-kalundborg.dk/system_files/banner^
+||tv2.no/prod/sponsor^$image
+||tvkampen.com/media/*/banner$image
+||tvkampen.com/media/partners/unibet-lo$image
+||utrop.no/wp-content/uploads/*/banner_utrop$image
+||utrop.no/wp-content/uploads/2019/07/utrop.no_-1.jpg^
+||utvarpsaga.is/file/*-bordi.jpg^
+||utvarpsaga.is/file/*_banner.png^
+||vaktin.is/grkuk^$image
+||veitingageirinn.is/haus20g.jpg^
+||verktoy24.no/wp-content/uploads/*/banner-*px.jpg^
+||verktoy24.no/wp-content/uploads/*_300px-scaled.jpg^
+||vf.is/media/1/*2000x616.jpg^
+||vf.is/media/1/geysir-dekkjaskipti.jpg^
+||elton.app/widget/$domain=tek.no
+||viasport-assets.mtg-api.com/*/prod/comscore-*.js$script
+||vikari.is/skjol/frjalsi-lif*.png^
+||viralefilmer.no/wp-content/uploads/*slot-
+||webforumet.no/blogg/wp-content/uploads/ad-*.jpg^
+||webforumet.no/images/*-250x250.jpg^
+||www-presse-fotos-dk.filesusr.com^
+||xklub.dk/bannercache^
+||xklub.dk/xsite/img/banner^
+||yrkesbil.no/gifs/1pix.gif^
+||ytresogn.no/ete/index.html^
+||ytresogn.no/wp-content/*-copy.jpg^
+||ytresogn.no/wp-content/*-topbanner-
+||ytresogn.no/wp-content/uploads/*-1.jpg^
+||ytresogn.no/wp-content/uploads/*-nett.jpg^
+||ytresogn.no/wp-content/uploads/2016/04/128829765_1713260288837784_946999945581640675_n.jpg^
+||ytresogn.no/wp-content/uploads/2016/04/default_file-1607345037.png^
+||ytresogn.no/wp-content/uploads/2016/04/fj.-varmepumpe.png^
+||ytresogn.no/wp-content/uploads/2016/05/fureli-nett-mobil.jpg^
+||ytresogn.no/wp-content/uploads/2017/04/image007.jpg^
+||ytresogn.no/wp-content/uploads/2020/02/ytre_718_360_2.jpg^
+||gamereactor.*/ads^
+||gamereactor.*/exclusive.json^
+||datamaskin.biz/ad/
+||ukenr.no/bobs/iframe.php^$subdocument
+||ugenr.dk/bobs/iframe.php^$subdocument
+||cdplanet.no/images/previews/*_app_preview.png^
+||infohelgeland.no/banner^
+||fotballen.eu/*468*.gif^
+||fotballen.eu/20*/bet$image
+||fotballen.eu/20*/chips.jpg|
+||fotballen.eu/20*/folkeriket.jpg|
+||fotballen.eu/20*/html/images/jack.jpg^
+||fotballen.eu/20*/vaiplay$image
+||fotballen.eu/20*casino.$image
+||sportsidioten.no/wp-content/uploads/*-oslo-sportslager-pc.$image
+||counter4all.dk/wp-content/uploads/*-300x250.$image
+||kjavis.dk/wp-content/uploads/20*/900x180_$image
+||kjavis.dk/wp-content/uploads/20*-banner-$image
+||kjavis.dk/wp-content/uploads/20*/ann-$image
+||kjavis.dk/wp-content/uploads/20*/jme3.png^$image
+||kjavis.dk/wp-content/uploads/20*_300x250px_$image
+||kjavis.dk/wp-content/uploads/20*/vaffelhuset-1.png$image
+||kjavis.dk/wp-content/uploads/20*/ryobi-slag-jpeg.$image
+||kjavis.dk/wp-content/uploads/20*/berghodt.jpg^
+||kjavis.dk/wp-content/uploads/20*_ann_$image
+||kjavis.dk/wp-content/uploads/20*/annonce-$image
+||kjavis.dk/wp-content/uploads/20*/marslev-cykler-1.png$image
+||kjavis.dk/wp-content/uploads/20*/kirkeladen.png^$image
+||kjavis.dk/wp-content/uploads/20*/aeldresagen-1-$image
+||kjavis.dk/wp-content/uploads/20*/cykelgaarden-1.png$image
+||kjavis.dk/wp-content/uploads/20*/930x120_$image
+||kjavis.dk/wp-content/uploads/20*/vvs-eks.png^
+||kjavis.dk/wp-content/uploads/2025/04/byg.png|
+||kjavis.dk/wp-content/uploads/2025/01/breg.png|
+||kjavis.dk/wp-content/uploads/20*/930x180_$image
+||kjavis.dk/wp-content/uploads/20*/benedikte-1.png|
+||kjavis.dk/wp-content/uploads/20*/munkebo-kro.png|
+||kjavis.dk/wp-content/uploads/20*/20-3.jpg|$image
+||kjavis.dk/wp-content/uploads/20*/topann-$image
+||kjavis.dk/wp-content/uploads/20*/ellinge4.png|$image
+||www.hvidovreavis.dk/media/*/hvidover-*-1080x1080.$image
+||nummeruke.no/*-banner.$image
+||klokkeonline.no/img/hac^
+||handkastid.net/wp-content/uploads/*310*400$image
+||handkastid.net/wp-content/uploads/*830*135$image
+||vf.is/media/*310x400-$image
+||vf.is/media/*1300x360-$image
+||vf.is/media/*1170x360$image
+||vf.is/banners^
+||pixel.tv/wp-content/uploads/202*-300x300-$image
+||tv-kalundborg.b-cdn.net//system_files/banner^
+||dagens.dk/wp-content/themes/mgdk-master/pricerunner-widget.php^
+||kabaler.dk/templates/blue3/images/demens.jpg^
+||tog24.no/wp-content/uploads/20*/cropped-jbf-*.png^$image
+||tog24.no/wp-content/uploads/20*/sj-nord-logo*.png^$image
+||travelnews.no/wp-content/uploads/20*/707x436-no.png^
+||travelnews.no/wp-content/uploads/20*/7peoplepeles.png^
+||travelnews.no/wp-content/uploads/20*/chatgpt-image-*.png^
+||travelnews.no/wp-content/uploads/20*1280x228.jpg^
+||travelnews.no/wp-content/uploads/20*400x400.gif^
+||travelnews.no/wp-content/uploads/20*_banner_*.gif^
+||travelnews.no/wp-content/uploads/202*/hertz.png^
+||tronderporten.no/wp-content/uploads/20*/1450mmx350mm$image
+! — — — — — — —
+! 🇳🇴：Filtjener- eller nettstedsspesifikke oppføringer med kilder
+! 🇳🇴🏞：Filtenar- eller nettstadsspesifikke oppføringar med kildar
+! 🇩🇰：Filserver- eller webstedsspecifikke indførsler med kilder
+! 🇬🇧：Fileserver or site-specific blocking rules with sources
+! bilasolurIS (03/05/2020)
+/lykill_banner$image
+! btNO
+! https://newsbreak•dk/a01-problemer-hos-tdc-maaske-kan-du-ikke-ringe-01072020/
+||images.sprinklecontent.com/*.amazonaws.com%2fimages%$image
+! https://github.com/AdguardTeam/AdguardFilters/issues/67358#issuecomment-724888304
+||gfx.no^*/refererpromo$script,stylesheet
+! buildingsupplyNO, maskinregisteretNO, metalsupplyNO, plastforumNO
+||f.nordiskemedier.dk/*.gif^
+! building-supplyDK
+||f.nordiskemedier.dk/banner^
+! metalsupplyNO, licitationenDK
+! viivillaNO (10/11/2020)
+||bcm.interactives.dk/script/
+! adressaNO (10/11/2020)
+||static.polarismedia.no/*/cxense.js
+! https://github.com/uBlockOrigin/uAssets/issues/13661 (11/06/2022)
+! https://github.com/DandelionSprout/adfilt/issues/968
+! https://github.com/DandelionSprout/adfilt/issues/983
+.no/api/unit-image?config=$image
+! artoDK
+||artodata.net/site/ads/$subdocument
+! inderoyningenNO (20/08/2024)
+! flashscoreDK (06/02/2024)
+! fotballenEU (29/03/2025)
+||eu/annonse/$image
+||kindredplc.com/ad.
+||media.comeon.com/tracking.
+||media.folkeautomaten.com/tracking.
+||media.getlucky.com/tracking.
+! politikenDK (08/02/2025)
+://aj2*.online^$xmlhttprequest
+://aj2*.bid^$xmlhttprequest
+! skagensavisDK (30/05/2025)
+/wp-content/uploads/i123_ads^$image
+! hvidovreavisDK (30/05/2025)
+.dk/media/*-topbanner-$image
+! https://play•tv2•no/direkte-tv/hits-q7bsv1v6?play=true (Tested with TV2 Play's no-ads Total pack; 21/10/2025)
+://sponsorship.public.tv2.no/spons/play/v2?params=
+! https://www•smakelig•com/sjokoladens-magi-lag-din-egen-sjokolade-bade-klassisk-og-sunn-variant/ (16/02/2026)
+||smakelig.com/wp-content/uploads/202*.gif|
+! — — — — —
+! 🇳🇴：Generelle oppføringer med kilder
+! 🇬🇧：Generic entries that have sources
+! framtiaNO, sovestenNO, arendalstidendeNO, bil24NO, 730NO, frettatiminnIS, oppNO, melkoghonningNO
+! Exceptions: balladeNO
+! https://www•totensblad•no/2019/nyheter/forsynte-seg-gradig-av-medaljene-i-nm/
+! arendalstidendeNO
+! https://www.langrenn.com/cppage.6250314-1743.html
+! bobilverdenNO
+! norskenettsiderNO, svaNO
+! https://www•diskusjon•no/topic/1760306-ogs%C3%A5-onecall-lanserer-rollover-av-data/
+! tv2NO
+www-tv2-no.translate.goog,tv2.no##.spklw-post-attr[data-pc]
+! https://kulturplot•no/synspunkt/2020/hva-er-malet-for-kultur-i-regionreformen
+! https://www•dagbladet•no/mat/spaghetti--la-capri-italienerne-liker-sausen-men-n-ting-far-slakt---dette-er-ikke-pasta/67659821
+! portalFO (09/05/2020)
+! jyllands-postenDK
+! buildingsupplyNO, maskinregisteretNO, metalsupplyNO, plastforumNO, retailnewsDK
+! retailnewsDK (11/09/2020)
+! n247NO
+! healthtalkNO
+! appetittNO
+! ekstrabladetDK
+! nabNO (Only shown if cookies are accepted; 18/08/2020)
+! Bet365 widget triggered for Norwegian audiences only
+! borsenNO (08/10/2020)
+! https://www•nettavisen•no/3424050834.html (24/11/2020)
+! reavisaNO (06/12/2020)
+! ytresognNO (16/12/2020)
+! nettavisenNO (25/12/2020)
+! aoNO (28/12/2020)
+! keldanIS (05/01/2021)
+! madridistaDK (21/04/2021)
+/banners/casinotop$image
+! gnavergalleriDK (along with ~60 affiliates sites)
+! https://github.com/DandelionSprout/adfilt/issues/233
+galleri.dk/content/images/fixed^$image
+! solDK (25/04/2021)
+! bilgalleriDK (25/04/2021)
+! forum.ipmsnorge.org (24/05/2021)
+! tipsbladetDK (15/06/2021)
+! solNO (22/09/2021)
+! vesterbrolivDK, vafoDK, amagerlivDK
+##.splitblock__column > .block > .adblock:not(:empty)
+dk##section.article__adblock
+! https://github.com/uBlockOrigin/uAssets/issues/13224
+! rett24NO (13/06/2022)
+! metalsupplyNO, licitationenDK (08/03/2023)
+! https://www•licitationen•dk/article/view/900259/efter_entreprenors_konkurs_river_106_ufaerdige_huse_ned_i_hojetaastrup (08/03/2023)
+! maskinregisteretNO (08/03/2023)
+###front-page-app .row > #box2-container:not(:empty)
+! eikernyttNO (18/05/2023)
+! Various now-dead Frettabladid subdomains
+! migogkbhDK (22/06/2023)
+! digitalt.tv (08/09/2023)
+! h-avisNO (11/12/2023)
+! skessuhornIS (29/12/2023)
+!#if !env_mobile
+!#endif
+! solNO
+!!!##div[itemtype$=WPAdBlock]:not(body,:empty) (https://www•tb•no/vis/dodsannonser)
+! www•qxl•no
+! www•vtb•no
+! vafoDK
+vafo.dk##.adform-flexblock
+! reelligestillingDK
+! www•rbnett•no
+! www•op•no
+! journalistenDK
+! www•altomfotball•no
+! dvIS
+! btNO
+! latterkula•no/se-streamerne-som-vinner-store-gevinster-mens-de-streamer-live/
+! www•latterkula•no/artikler/
+! www•mbl•is/frettir/
+! adressaNO
+! https://nyheder.tv2•dk/2021-02-04-soennerne-saa-frem-til-en-arv-fra-deres-far-efter-mange-aars-lidelser-indtil-han-giftede (04/02/2021)
+! kkNO, solNO
+! (Exception：https://github.com/AdguardTeam/AdguardFilters/issues/58527)
+! historienetNO, natgeoNO, komputerNO
+! qxlNO
+! gamerNO, veier24NO, atNO, portenNO, insidetelecomNO, elektronikkbransjenNO, tu.no, digi•no
+! demokratenNO, avisa-hordalandNO, blvNO, gatNO, lpNO, osogfusaNO, raumnesNO, setesdolenNO, sunnhordlandNO, vaksdalpostenNO, vtbNO
+! baNO
+! https://github.com/DandelionSprout/adfilt/pull/53
+! aftenbladetNO
+! avisalofotenNO
+! blv•no/nyheter/kan-bruke-23-millioner-pa-the-whale-undersokelsene
+! https://www•aftenposten•no/sport/sjakk/i/4qKxMg/carlsen-overbeviste-verdensmestertakter
+! https://www•aftenposten•no/sport/sjakk/i/0nyKLG/sjakkstjernen-mistet-kona
+! aftenpostenNO (Mobile useragent)
+! https://www•brannmannen•no/brann/store-utfordringer-ved-togulykken-pa-asta/
+||85.17.76.181^$image
+! krs247NO
+! lskNO
+! https://www•budstikka•no/
+! e24NO, aftenbladetNO, syslaNO
+! https://www•austurfrett•is/frettir/lagt-smithlutfall-a-austurlandi (15/04/2020)
+! https://fiskur•fo/gitte-henning-1-landar-i-maloy (09/05/2020)
+||fo/css/img/banner2x1.png$image
+! https://www•dagsavisen•no/nyheter/verden/1.1731911 (18/06/2020)
+! https://www•nordlys•no/egon-i-tromso-evakuert-tok-fyr-i-en-ovn/s/5-34-1326807 (10/07/2020)
+! advokatbladet.no; https://gardsdrift•no/maskiner-potet-fagdag/folksomt-under-potato-scandinavia/185668 (16/08/2020)
+! kimbinoNO, kimbinoDK (13/09/2020)
+! lokal-avisaNO, ringsakernNO (19/09/2020)
+! gjoviksbladNO (19/09/2020)
+! midtjyllandsavisDK, herningfolkebladDK, ikast-brandenytDK (30/09/2020)
+! godstartDK, solDK (30/09/2020)
+! fyensDK, stiftenDK, jvDK, dagbladet-holstebro-struerDK, hsfoDK (30/09/2020)
+! https://www•nutiminn•is/menn-is/spilagaldur-ruglar-i-hausnum-thinum-varud-gaeti-fengid-thig-til-ad-trua-a-galdra-myndband/
+! dagsavisenNO (30/05/2021)
+! aftenpostenNO, hockeymagasinetDK, l-aNO, aftenbladetNO (30/10/2020)
+! btNO, byasNO, aftenbladetNO (30/10/2020)
+! costumeNO, costumeDK (09/11/2020)
+##.grid > div[class=flow-banner]:not(body)
+! boligplussNO (09/11/2020), womenDK
+! ytresognNO (16/12/2020)
+_980banner_
+! ambulanseforumNO (26/12/2020)
+! fyensDK, faaDK, stiftenDK, jvDK, amtsavisenDK, vafoDK, viborg-folkebladDK, hsfoDK, frdbDK, folkebladetlemvigDK, dbrsDK, dagbladet-holstebro-stuerDK, helsingordagbladDK (02/01/2021)
+##.splitblock__column--2 > .block > .adblock:not(:empty)
+! forum•doktoronline•no (06/01/2021), forum•klikk•no, forum.kvinneguiden•no
+! nettavisenNO (20/01/2021)
+! https://www•helsenett•no/spor-oss/har-du-smabarn/50657-svstadig-tilbakevendende-forkjolelsehostefeber.html (10/02/2021)
+! https://www•tronderdebatt•no/vet-regjeringen-at-det-bor-folk-langs-grensen-nord-i-trondelag/o/5-122-18453 (20/03/2021), baNO
+! https://viralefilmer•no/norske-henry-78-kjopte-superbil-med-700-hestekrefter-til-43-millioner/ (25/03/2021), eavisaNO
+! https://www•terrengsykkelforumet•no/ubbthreads.php?ubb=showflat&Number=2453543 (31/03/2021), terrengsykkelNO
+! nettavisenNO (04/04/2021)
+! gnavergalleriDK (along with ~60 affiliates sites; 21/04/2021)
+! nidarosNO
+! dagsavisenNO
+! elbil24NO, viNO (21/06/2021)
+! farmatidNO (16/11/2021)
+! https://radioh•no/norsk-opphenting-mot-nederland-sikret-vm-kvartfinale-storm-i-kastene/ (14/12/2021)
+! nordlysNO, anNO (19/06/2022)
+! nidarosNO (22/02/2023)
+! jyllands-postenDK (22/03/2023)
+! forum•kvinneguiden•no (Mobile user agent; 05/04/2023)
+! Various now-dead Frettabladid subdomains from 2020
+! https://www•aftenposten•no/sport/fotball/i/QoP7KA/spansk-fotballstreik-fortsetter (26/12/2023)
+! e24NO (Mid-December 2023)
+! https://heimildin.is/greinar/?label=1 (09/10/2024)
+! euroinvestorDK (13/11/2024)
+! https://www•avvir•no/samegiella-ja-mearkagiella-vuosttasgiellan/
+! https://ugenr•dk/kalender (03/12/2024)
+###addemam-wrapper:not(:empty)
+! dagensDK/NO articles
+##div.inArticleBanner
+! flashscoreDK (06/02/2025)
+##div#box-over-content-revive
+! gatNO, drivaNO (18/02/2025)
+##div.gridnetboard
+! https://www•tv2•no/livesport/vintersport/oversikt (09/03/2025)
+tv2.no##.aside > .ad-container
+! TV2dk's feeds on phones (11/03/2025)
+##div.tc_adwrap
+! abcnyheterNO
+##div.c-lw-adContainer:not(:empty)
+! gulesiderNO, degulesiderDK, krakDK
+! arendalstidendeNO, sorlandsavisenNO, eirikurjonssonIS
+! building-supplyDK, licitationenDK, jernindustriDK
+! veier24NO
+! migogaarhusDK, migogaalborgDK, migogkbhDK
+! frolendingenNO, ytringenNO (20/05/2025)
+! flaDE (30/05/2025)
+! https://www•kanalfrederikshavn•dk/vis/nyhed/oslo-faergernes-skaebne-i-frederikshavn-afgoeres-foerst-efter-sommerferien
+! seoghoerDK (01/07/2025)
+##section[data-aller-id^=strossleabb]
+! spill•abcnyheter•no (27/07/2025)
+! https://sporten•com/etter-storsmellen-mot-bodo-glimt-matte-sturm-graz-minne-seg-selv-pa-at-de-faktisk-er-regjerende-mestere/ (22/08/2025)
+! 180 (14/10/2025)
+! https://keldan•is/Frettir (17/10/2025)
+! portalFO (17/10/2025)
+fo##.vev
+! https://heimildin•is/frettir/ (17/10/2025)
+! https://kjarninn•is/frettir/ (17/10/2025)
+###sidebar-floating-ad
+! https://www•akureyri•net/is/frettir (17/10/2025)
+! (https://github.com/AdguardTeam/AdguardFilters/issues/215945)
+!!!mbl.is##div:not([id]):has(> aside.augl)
+! effektivtlandbrug•landbrug•net (Mobil(e), 03/11/2025)
+! https://nordlysid•fo/tidindi (29/11/2025)
+! boligaDK (07/12/2025)
+! https://www•billedbladet•dk/kendte/jesper-steinmetz-har-smidt-millioner-i-danmark-men-han-skal-ikke-selv-bo-i-lejligheden (12/12/2025)
+###adnm-stickies:not(:empty)
+! hvakosterstrommenNO (02/01/2026)
+! https://www•moviezine•no/nyheter/den-tapeligste-komedien-fra-2025-er-na-tilgjengelig-for-streaming (15/01/2026)
+! https://www•abcnyheter•no/nyheter/life-of-brian-40-ar-kontroversiell-komiklassiker-vender-tilbake-til-kinolerretet/253634 (04/06/2026)
+! — — — — — — — — — — — — — — — — — — — — — — — — — — —
+! 🇳🇴：Oppføringer med spesielle omstendigheter
+! 🇬🇧：Entries with special circumstances
+!#if false
+!#endif
+!+ NOT_OPTIMIZED
+||samimag.no/wp-content/uploads/2019/11/screenshot-2020-03-21-at-12.40.32.png^
+!#if !env_mobile
+bt.dk##.article-container > .row > .sidebar
+politiken.dk##.bg-paper-200
+! https://www•aftenposten•no/sport/i/kR20OL/uno-x-soeker-om-worldtour-lisens-en-droem-som-har-modnet-over-tid (03/09/2022)
+!#endif
+!+ NOT_OPTIMIZED
+innherred.no##.master.x10
+!+ NOT_OPTIMIZED
+rbkweb.no##font > table:first-of-type
+!+ NOT_OPTIMIZED
+baadmagasinet.dk##.article-bottom .qx-inner > .qx-section:last-of-type
+! Should not have ":not" + ":empty" added to it due to costume•no
+! https://github.com/uBlockOrigin/uAssets/issues/28638
+!#if env_firefox
+!#endif
+! — — — — — — — — — — — — — — — — — — — — — — — — — — —
+! 🇳🇴/🇩🇰：IP-adresser
+! 🇳🇴🏞：IP-adressar
+! 🇬🇧：IP addresses
+!#if env_firefox
+! politikenDK (08/02/2025)
+!#endif
+!#if !env_firefox
+://178.79.136.45^
+://3.248.18.175^
+://35.227.231.163^
+://45.58.146.154^
+://82.196.13.38^
+://82.221.81.9^
+! politikenDK (08/02/2025)
+!#endif
+! 🇳🇴/🇩🇰：——— Sporingsfiler ———
+! 🇳🇴🏞：——— Sporingsfilar ———
+! ❄：——— Guorrafiilaid ———
+! 🇬🇧：——— Tracker files ———
+! https://github.com/DandelionSprout/adfilt/pull/699
+||s.api.no/mittari/c/article/*/sectionid/*.gif^
+! https://github.com/uBlockOrigin/uAssets/issues/18880
+! 🇳🇴：——— Tomme skillebokser ———
+! 🇩🇰：——— Tomme adskillerbokser ———
+! 🇳🇴🏞：——— Tomme skiljeboksar ———
+! 🇮🇸：——— Tóma skilirammar ———
+! 🇬🇧：——— Empty divider spaces ———
+! Was supposed to be synced often with https://raw.githubusercontent.com/DandelionSprout/adfilt/master/EmptyPaddingRemover.txt, which has not been the case.
+steigan.no,allers.no##.vc_empty_space
+byggebolig.no##.body-spacer
+dyrevennene.no##.td-footer-wrapper
+ice.no##.air-block
+icelandreview.com##.mk-padding-divider
+kvf.fo##.panels-flexible-row-grein-rnd-13
+oyggjatidindi.com##.bottom_space
+talkmore.no##.spacer
+foodora.no##.top-skinny-banner-container
+mediavejviseren.dk###sectionBeforeBottom
+!+ NOT_OPTIMIZED
+avvir.no###block-block-1 > p:nth-of-type(4)
+! aİD (Phone user agent)
+! https://github.com/AdguardTeam/AdguardFilters/issues/189667
+! https://www•dagsavisen•no/sport/2024/10/31/kfum-oslo-var-uhyre-naer-et-finaleran/
+! 🇳🇴：——— Distraherende bakgrunnsbilder ———
+! 🇩🇰：——— Distraherende baggrundsbilleder ———
+! 🇮🇸：——— Truflanda baksýnsmyndir ———
+! 🇬🇧：——— Distracting background images ———
+||images.media.xxlsports.com/images/h90/h9d/9339713159198/bg.jpg$image
+||platekompaniet.no/assets/img/background.png$image
+||pepcall.no/wp-content/uploads/2015/04/bakgrunn-forside.jpg$image
+||tv2.no/s/lab/2.5/p/img/tv2-background.svg$image
+! 🇳🇴：——— Fiksing av knekte sider ———
+! 🇩🇰：——— Fiksing af knækte websider ———
+! 🇮🇸：——— Óbrot ———
+! 🇬🇧：——— Unbreakage ———
+! Posten's new parcel tracker, fixes the form for giving them delivery information (doorbell name/number)
+! Makes articles that would be counted as ads anywhere else on SeHer, show up on that page.
+! https://github.com/DandelionSprout/adfilt/issues/63#issuecomment-683430537
+! ★★★ Caused by «EasyPrivacy» ★★★
+! Attempting to fix a problem with voting online on Idol Norway
+! Attempts to resolve how some frontpage articles are hard to open
+@@||schibsted.com/autotracker$domain=vg.no
+! https://github.com/easylist/easylist/issues/18542 (These entries are here to stay, regardless of the report's outcome.)
+@@||medlemskap.*.no^
+! Similar cases. I cannot in good conscience let Norwegian and Danish users be affected by entry patterns like these, even less so after AdGuard Tracking Protection Filter was removed from uBO's opt-ins.
+! Bank login problems
+@@/pm-blikunde/1x1.png^$domain=sparebank1.no
+! ★★★ Caused by «EasyList – Social Widgets», if I recall correctly ★★★
+krom.is#@#.share-container
+@@/images/*youtube.jpg$domain=realityportalen.dk
+@@||api.instagram.com^$domain=samiteahter.org
+! https://github.com/ryanbr/fanboy-adblock/issues/1261
+! https://github.com/easylist/easylist/issues/7805 (05/05/2021)
+@@||cookieinformation.com^$domain=krak.dk|gulesider.no|degulesider.dk|altibox.no
+! ★★★ Caused by «Fanboy's Annoyances List» and «EasyList Cookie List» ★★★
+! https://github.com/ryanbr/fanboy-adblock/issues/1243
+||ktg-content.cdn.prismic.io/api/*/documents/*(my.newsletter_popup.uid
+! https://github.com/ryanbr/fanboy-adblock/issues/1339
+@@/obj/global/feature/tagCommander/$script,domain=eventim.no|billetlugen.dk
+! https://github.com/ryanbr/fanboy-adblock/issues/1468
+lampegiganten.no,lampegiganten.dk#@##newsletter-overlay
+@@/newsletter/newsletter_popup.gif^$domain=lampegiganten.no|lampegiganten.dk
+!#if !ext_ublock
+! https://github.com/easylist/easylist/issues/12067#issuecomment-1132797711
+clasohlson.com#@#.cookie-bar:not(body):not(html)
+clasohlson.com#@##js-cookie-notification
+!#endif
+! https://github.com/easylist/easylist/issues/20085
+tikkio.com#@#.mfp-ready
+! ★★★ Caused by «Fanboy's Enhanced Blocking List» ★★★
+! https://github.com/DandelionSprout/adfilt/discussions/779#discussioncomment-5962141
+! ★★★ Caused by «EasyList» ★★★
+eyjar.net#@#.side_ads
+@@://billink*.blob.core.windows.net/*/annonser^
+check-in.dk#@#.home-ads
+check-in.dk#@#.ads-top
+@@||bluesnews.no/files/images/annonser^
+@@||lnk.no/wp-content/uploads/*/ads
+@@||marketingfabrikken.dk/page-data/google-ads/page-data.json^
+! https://raw.githubusercontent.com/hkarn/scandinavianlist/master/scandinavianlist/scandinavianlist_whitelist.txt
+@@||cdn.easy-ads.com/js/swipemod.js^$script,domain=vestbyavis.no|varingen.no|tvedestrandsposten.no|tk.no|telen.no|tb.no|ta.no|svelviksposten.no|strandbuen.no|solungavisa.no|solabladet.no|sognavis.no|smaalenene.no|sb.no|sandnesposten.no|sandeavis.no|sa.no|ringsaker-blad.no|ringblad.no|rha.no|retten.no|rb.no|ranablad.no|rablad.no|r-a.no|oyene.no|ostlendingen.no|op.no|oblad.no|oa.no|nordlys.no|nordhordland.no|noblad.no|nidaros.no|moss-avis.no|lyngdalsavis.no|lofotposten.no|lierposten.no|laagendalsposten.no|kvinnheringen.no|kv.no|jbl.no|jarlsbergavis.no|indre.no|iharstad.no|helg.no|hardanger-folkeblad.no|hadeland.no|ha-halden.no|h-avis.no|glomdalen.no|gjengangeren.no|gbnett.no|fremover.no|firdaposten.no|firda.no|finnmarken.no|finnmarkdagblad.no|f-b.no|enebakkavis.no|eikerbladet.no|dt.no|dalane-tidende.no|bygdeposten.no|bygdebladet.no|ba.no|avisenagder.no|austagderblad.no|auraavis.no|ao.no|an.no|amta.no|aasavis.no
+@@||easy-ads.com/subscriber^$image,domain=vestbyavis.no|varingen.no|tvedestrandsposten.no|tk.no|telen.no|tb.no|ta.no|svelviksposten.no|strandbuen.no|solungavisa.no|solabladet.no|sognavis.no|smaalenene.no|sb.no|sandnesposten.no|sandeavis.no|sa.no|ringsaker-blad.no|ringblad.no|rha.no|retten.no|rb.no|ranablad.no|rablad.no|r-a.no|oyene.no|ostlendingen.no|op.no|oblad.no|oa.no|nordlys.no|nordhordland.no|noblad.no|nidaros.no|moss-avis.no|lyngdalsavis.no|lofotposten.no|lierposten.no|laagendalsposten.no|kvinnheringen.no|kv.no|jbl.no|jarlsbergavis.no|indre.no|iharstad.no|helg.no|hardanger-folkeblad.no|hadeland.no|ha-halden.no|h-avis.no|glomdalen.no|gjengangeren.no|gbnett.no|fremover.no|firdaposten.no|firda.no|finnmarken.no|finnmarkdagblad.no|f-b.no|enebakkavis.no|eikerbladet.no|dt.no|dalane-tidende.no|bygdeposten.no|bygdebladet.no|ba.no|avisenagder.no|austagderblad.no|auraavis.no|ao.no|an.no|amta.no|aasavis.no
+! Forum feeds in the upper right of articles
+babyklar.dk#@#.ad-cell
+babyklar.dk#@#.ads300-250
+! Makes 1p info banners show up correctly
+@@_980x100.$domain=ruijan-kaiku.no
+! https://github.com/uBlockOrigin/uAssets/issues/11546
+findbolig.nu#@#.advertLink
+! https://github.com/uBlockOrigin/uAssets/issues/13907
+@@://imasdk.googleapis.com/js/sdkloader/ima3.js^$domain=tv2.dk
+! http://sosialurin•fo/news-detail/steypafinala-vilhelm-og-rogvi-a-ruv1-fra-klokkan-1630
+sosialurin.fo#@#.ads-banner
+! ekstrabladet•dk/klip/(...) (11/03/2026)
+@@||imasdk.googleapis.com/js/core/bridge^$domain=ekstrabladet.dk
+! ★★★ Caused by «I Don't Care About Cookies» (Its maintainer couldn't reproduce it) ★★★
+! Fullpage uncloseable overlay when browsing around on Telenor Norway's TV section
+telenor.no##.global-overlay-background
+! ★★★ Unknown cause ★★★
+! https://github.com/DandelionSprout/adfilt/issues/67
+@@||fe.adstate.net/assets/common/img/web_ad^$domain=vestbyavis.no|varingen.no|tvedestrandsposten.no|tk.no|telen.no|tb.no|ta.no|svelviksposten.no|strandbuen.no|solungavisa.no|solabladet.no|sognavis.no|smaalenene.no|sb.no|sandnesposten.no|sandeavis.no|sa.no|ringsaker-blad.no|ringblad.no|rha.no|retten.no|rb.no|ranablad.no|rablad.no|r-a.no|oyene.no|ostlendingen.no|op.no|oblad.no|oa.no|nordlys.no|nordhordland.no|noblad.no|nidaros.no|moss-avis.no|lyngdalsavis.no|lofotposten.no|lierposten.no|laagendalsposten.no|kvinnheringen.no|kv.no|jbl.no|jarlsbergavis.no|indre.no|iharstad.no|helg.no|hardanger-folkeblad.no|hadeland.no|ha-halden.no|h-avis.no|glomdalen.no|gjengangeren.no|gbnett.no|fremover.no|firdaposten.no|firda.no|finnmarken.no|finnmarkdagblad.no|f-b.no|enebakkavis.no|eikerbladet.no|dt.no|dalane-tidende.no|bygdeposten.no|bygdebladet.no|ba.no|avisenagder.no|austagderblad.no|auraavis.no|ao.no|an.no|amta.no|aasavis.no
+@@||fe.adstate.net/stream_file.php?type=ad_preview_image$domain=vestbyavis.no|varingen.no|tvedestrandsposten.no|tk.no|telen.no|tb.no|ta.no|svelviksposten.no|strandbuen.no|solungavisa.no|solabladet.no|sognavis.no|smaalenene.no|sb.no|sandnesposten.no|sandeavis.no|sa.no|ringsaker-blad.no|ringblad.no|rha.no|retten.no|rb.no|ranablad.no|rablad.no|r-a.no|oyene.no|ostlendingen.no|op.no|oblad.no|oa.no|nordlys.no|nordhordland.no|noblad.no|nidaros.no|moss-avis.no|lyngdalsavis.no|lofotposten.no|lierposten.no|laagendalsposten.no|kvinnheringen.no|kv.no|jbl.no|jarlsbergavis.no|indre.no|iharstad.no|helg.no|hardanger-folkeblad.no|hadeland.no|ha-halden.no|h-avis.no|glomdalen.no|gjengangeren.no|gbnett.no|fremover.no|firdaposten.no|firda.no|finnmarken.no|finnmarkdagblad.no|f-b.no|enebakkavis.no|eikerbladet.no|dt.no|dalane-tidende.no|bygdeposten.no|bygdebladet.no|ba.no|avisenagder.no|austagderblad.no|auraavis.no|ao.no|an.no|amta.no|aasavis.no
+! https://new•reddit•com/r/uBlockOrigin/comments/gye2f2/cant_watch_videos_on_a_specific_website_with/ft9zlse/
+@@||dialogue.sp-prod.net/messagingwithoutdetection.js$script,domain=ekstrabladet.dk
+!#if env_firefox
+@@||sp-prod.net^$xmlhttprequest,domain=ekstrabladet.dk
+!#endif
+@@||ad.amediakreativ.no/widgets/stillingskarusell^
+! ★★★ Caused by «Peter Lowe's Ad and tracking server list» ★★★
+! ★★★ Caused by «Dan Pollock's hosts file» ★★★
+! ★★★ Forårsaket av / Caused by «AdGuard Cookie Notices filter» ★★★
+@@||glassoginterior.no/css/modules/consent.css^
+norge.no#@##cookie-dialog
+! Made most thumbnails blurry (08/03/2026)
+@@://consent.cookiebot.com^$script,domain=politiken.dk
+! https://github.com/AdguardTeam/AdguardFilters/issues/235302 (10/07/2026)
+tronderporten.no#@##cmplz-cookiebanner-container
+! ★★★ 🇳🇴：Forårsaket av «AdGuards spionvarefilter» ★★★
+! ★★★ 🇬🇧：Caused by «AdGuard Tracking Protection Filter» ★★★
+! https://github.com/AdguardTeam/AdguardFilters/issues/209205
+@@||tv2.no/*/snowplow/$script
+! ★★★ 🇳🇴：Forårsaket av / Caused by «Frellwit's Swedish Filter» ★★★
+! https://github.com/DandelionSprout/adfilt/issues/1174
+@@||cl.k5a.io^$domain=abcnyheter.no
+! (02/06/2026)
+@@/wp-content/uploads/*/randi-ness$domain=tog24.no
+! ★★★ Forårsaket av / Caused by «uBlock Filters - Cookie Notices»
+! (10/06/2026)
+!
+!#include NorwegianExperimentalList%20alternate%20versions/AntiAdblockEntries.txt
+! 🇳🇴/🇩🇰：Anti-'CPU-massakrering'
+! 🇮🇸：And-örgjörvislatrun
+! 🇬🇧：Anti-'CPU slaughtering'
+! 🇳🇴：——— Norsk Tipping, inkl. tvilsomt motiverte lottoreklamer (Noen ikke-påtrengende tippereklamer er greit nok i mine øyne) ———
+! 🇩🇰：——— Norsk Tipping, inkl. nogle tvivlsomt motiverede lottoreklamer (Nogle ikke-påtrængende sportstipsreklamer er akseptabelt i mine øjne) ———
+! 🇳🇴🏞：——— Norsk Tipping, inkl. tvilsamt motiverte lottoreklamar (Ein håndfull ikkje-påtrengande tippereklamar er i orden for meg) ———
+! 🇬🇧：——— Norsk Tipping, incl. poorly motivated lotto ads (A few non-pushy football pool ads are fine in my book) ———
+vglive.no##.tipster-liveodds-embed
+ba.no##.sportspill
+! https://www•nettavisen•no/
+! https://www•ba•no/s/5-8-1221171
+www-nettavisen-no.translate.goog,nettavisen.no##a[href*=lotto-million]
+dagsavisen.no##a[href*="norsk-tipping.no/artikler/"]
+startsiden.no##div[class*=partnerModule][data-ga-category^=NorskTipping]
+side2.no##.markupbox
+||vg.no/vgc/pool/tipster.png^$image
+/pustehullet/betting-header.png^$image
+startsiden.no###consumer_service_tipping
+@@||oddstips.norsktippingpartner.no^
+startsiden.no##div[class^=nyttig__tippingHeader__]
+||cloudfront.net/v*/liveoddsen.aspx^$domain=vglive.no
+abcnyheter.no##div + section[class*=" o-section__between-layout"]
+startsiden.no##a[id^=desked-section][data-orig-url]
+.cloudfront.net/oddsen^$subdocument,third-party,domain=~tipster.no|~norsk-tipping.no
+! nidarosNO (02/12/2021)
+! h-avisNO (11/12/2023)
+! https://github.com/DandelionSprout/adfilt/discussions/932#discussioncomment-7794535
+! https://github.com/DandelionSprout/adfilt/discussions/932#discussioncomment-7865350
+! https://www•nettavisen•no/sportspill/her-er-tallene-som-vil-fa-liverpool-fansen-i-godt-humor/s/5-95-1529066
+! 🇳🇴：Oppføringer for ytre-høyre-nettsteder. Støtte for disse nettstedene er begrenset, og de fleste nye oppføringer som blir foreslått for dem vil bli ordrett godkjent.
+! 🇮🇸：Skráningar fyrir ytrihægri-vefsiður. Stuðningur við þessar síður er takmarkaður, og flestar nýjar skráningar sem mælt er með fyrir þær verða innifalin orðrétt.
+! 🇬🇧：Entries for far-right websites. Support for these sites is limited, and most new entries that are suggested for them will be accepted verbatim.
+alternativ-media.com##.wpa
+norgesavisen.no##.td-fix-index
+frihetskamp.net##a[href*="greenpilled.com"]
+! https://github.com/uBlockOrigin/uAssets/issues/16138
+! https://github.com/ryanbr/fanboy-adblock/issues/1405
+@@||politainment.no^*/cookieconsent.min.js
+! 🇳🇴：Falske innlastinger som sløser bort tid
+! 🇩🇰：Falske indlastinger, der søler bort tid
+! 🇬🇧：Fake loading screens that waste time
+www-nettavisen-no.translate.goog,nettavisen.no###topover-loader
+www-nettavisen-no.translate.goog,nettavisen.no###topover
+! adressaNO (02/12/2020)
+! "Generic Hide"
+!#if false
+! Fixed in better ways in AdGuard Base and uBlock Filters, but is needed for ABP
+@@||inputmag.dk^$generichide
+!#endif
+! 🇳🇴：Hvitelisteoppføringer for å unngå å trigge anti-reklameblokkeringstiltak (Slike hvitelistinger er fullt tillatt av Adblock Plus som det er meg bekjent)
+! 🇬🇧：Allowlist entries to avoid triggering anti-adblock measures (Such allowlistings are fully allowed by Adblock Plus from what I'm aware of)
+@@.dk/assets/templates/*/ads.png^$image,domain=maskinteknik.dk|maskinbladet.dk|gronteknik.dk|fritidsmarkedet.dk|dagensbyggeri.dk|agrar-plus.dk
+@@||fwmrm.net/crossdomain.xml$domain=embed.viaplay.com
+@@||sumo.cdn.tv2.no/ads^
+ukenr.no,ugenr.dk#@#.bannerad
+! https://github.com/AdguardTeam/AdguardFilters/issues/121422
+@@.v.fwmrm.net/ad/g^*:mtg_play_
+! gamerNO (27/07/2025)
+@@/vendor/_a/gpt.js?
+! aftenbladetNO
+@@/ad-banner-sponsor-advertisement/*
+! 🇳🇴：Oppføringer som også er tilstede i «AdGuards hovedfilter / AdGuard Base Filter», for de som bruker ABP og AdBlock, eller som ikke har tatt seg bryet å bruke 8 sekunder på å skru den på i uBlock Origin.
+! 🇩🇰：Opføringer som også er tilstede i «AdGuard Basisfilter / AdGuard Base Filter», for de der bruger ABP og AdBlock, eller der ikke har tatt seg bryd at bruge 8 sekunder på at abonnere på den i uBlock Origin.
+! 🇬🇧：Entries that are also present in AdGuard Base Filter, for those who use ABP and AdBlock, or who haven't felt a need to spend 8 seconds to subscribe to it in uBlock Origin.
+! Only entries from newer than #50000 in AdGuard Filters' issue section will be included in this section, to avoid very outdated entries.
+! foreignTXT
+gamer.no##[data-uname^=gamer_skyskraper_]
+jobindex.dk##div[aria-label=Annonce]
+jyllands-posten.dk##body section[id^=monster_]
+kundeavisogtilbud.no##div[class^=ad_]
+nettavisen.no##amedia-include[param-editionid=kommersiellartikkel]
+prisjakt.no##.max-w-page-content-incl-ads > div[data-sentry-component=Section]:empty
+prisjakt.no##.pjra\:hidden
+soefart.dk##div[class*=mowgli]
+sofabold.dk##div[class^=sidebanner]
+xn--bredbnd-ixa.dk##div[class^=speedtest-bg] > a > img
+!!!||freewheel-mtgx-tv.akamaized.net^$media,domain=tv3sport.dk
+! jyllands-postenDK (09/07/2020)
+###topBanners
+! specificTXT
+vejrogradar.dk##wo-ad
+euautodeler.co.no,euautodele.dk##.traffic_banner_wrapper
+radio.co.dk,nettradionorge.com###ad
+radio-norge.org,radio-danmark.dk###team_ad
+||openx.gamereactor.dk/adclick.php
+||travian.dk/?uc=$third-party
+! https://github.com/uBlockOrigin/uAssets/issues/26263 (02/12/2024)
+!#if !ext_ublock
+! 🇬🇧：Entries that are also present in «uBlock Filters», for those who use ABP and AdGuard
+triplx.dk##.aff-inner-col
+!#endif
+! 🇳🇴：Svindelnettsteder og virusnettsteder (Ikke besøk dem hvis du har dine datamaskiner og lommebøker kjært)
+! Rask leksjon: Mange svindelnettsteder bruker adresser som ligner på adressene til store nettsteder, men som inneholder tilfeldige ekstra smådetaljer som gjør dem til en helt annen adresse. "||vg.no." vil blokkere vg.no.iphone-svindel-eksempel.xyz, men ikke vg.no eller vg.no/sport
+! 🇩🇰：Fupsider og virussider (Besøg dem ikke, hvis du sætter pris på dine computere og tegnebøger)
+! 🇮🇸：Svindlsidur og vírussidur (Ekki heimsæk þeim ef þér líkar þinni tölvur og peningaveskur)
+! 🇫🇴：Svikasíður og virussíður (Vitja tær ikki, um tú virðismetir tínar teldur og pengapung)
+! 🇬🇱：Silairrĳainirmut ikiaqqiviujut (Pulaariaqattangillugit pimmariugiguvigit qaritaujatit amma kiinaujakkuvik)
+! ❄️：Beahttašansiiddut ja virussiiddut (Ale geahča daid jus atná árvvus dihtoriid ja logahagaid)
+! 🇬🇧：Scam sites and virus sites (Do not visit them if you value your computers and wallets)
+! Quick 101: Many scam sites use addresses that resemble those of major sites, but which contain random extra tidbits that make them a whole different address. "||vg.no." will block vg.no.iphone-scam-example.xyz, but not vg.no or vg.no/sport
+://52.216.146.90^
+://92.42.104.146^
+||marked.no^
+!+ NOT_OPTIMIZED
+! 🇬🇧：Copied over from «Dandelion Sprout's Anti-Malware List»
+! 🇬🇧：Scam domains as reported in https://github.com/DandelionSprout/adfilt/issues/63#issuecomment-988127908
+! https://www•tek•no/i/lVeQAe/
+! https://www•nkom•no/aktuelt/ikke-trykk-pa-lenker-i-sms--for-du-er-helt-sikker/
+! Fake Gymshark webshops
+! E-mail tips
+! https://github.com/DandelionSprout/adfilt/discussions/932#discussioncomment-9075749
+! 🇳🇴：Som nevnt i diverse nyhetsartikler om svindelsider
+! 🇩🇰：Som nævnt i diverse nyhedsartikler om fupwebsider
+! 🇬🇧：As mentioned in various news articles about fraud sites
+! https://www•tv2•no/nyheter/10493336/
+! https://www•nrk•no/norge/1.14511067
+! https://www•datahjelperne•no/verifiser-get-konto-falsk-mail/
+! https://www•datahjelperne•no/gratulerer-du-har-vunnet-en-gave-mail-svindel/
+! https://www•nrk•no/livsstil/1.14732503
+! https://www•datahjelperne•no/sparebank1-kortet-ditt-er-blokkert-mail-phishing/
+! https://www.facebook.com/viralspiralen/posts/2494251397311027
+! https://www•mm•dk/tjekdet/artikel/faarup-sommerland-advarer-mod-gratis-billetter-det-er-spam-og-fup
+! https://www•mm•dk/tjekdet/artikel/det-er-fup-heller-ikke-denne-gang-giver-legoland-5-gratis-billetter-vaek
+! https://www•mm•dk/tjekdet/artikel/ogsaa-chili-klaus-maa-staa-model-til-falske-annoncer
+! https://www•nrk•no/troms/1.14788086
+! https://www•nrk•no/nyheter/1.14793929
+! https://www•online•no/sikkerhet/falsk-online-nettside
+! https://nyheder.tv2•dk/krimi/2020-02-11-politiet-advarer-mod-svindler-smser-forsoger-at-fa-billede-af-nemid
+! https://www•faktisk•no/faktasjekker/vw8/erik-gikk-fra-arbeidsledig-til-millionaer-pa-8-uker
+! https://www•mm•dk/tjekdet/artikel/fup-artikel-hun-er-tiltalt-for-millionsvindel-men-nu-pludselig-loesladt
+! https://www•tv2•no/nyheter/11516670/
+! https://www•datahjelperne•no/posten-informerer-deg-om-forsendelsen-din-mail-svindel/
+! https://www•datahjelperne•no/skatteberegning-mail-svindel/
+! https://www•datahjelperne•no/olav-thon-facebook-svindel/
+! https://www•datahjelperne•no/vipps-sms-svindel/
+! https://www•datahjelperne•no/hvit-bjorn-river-kvinne-i-stykker-facebook-spam-oppdatert/
+! https://www•adressa•no/pluss/nyheter/2020/08/26/Kristofer-Hivju-V%C3%A6r-s%C3%A5-snill-og-slutt-22527944.ece
+! https://www•datahjelperne•no/coop-du-har-fatt-nye-kuponger-mail-svindel/
+! https://www•datahjelperne•no/elkjop-kontaktforsok-mail-svindel/
+! https://www•datahjelperne•no/sparebank-1-din-tilganger-er-blokkert-svindel/
+! https://www•dinside•no/okonomi/advarer-mot-falsk-facebook/72891041
+! https://www•datahjelperne•no/norske-facebook-profiler-misbrukes-i-svindel/
+! https://www•datahjelperne•no/telenor-din-faktura-mislyktes-svindel/
+! https://www•datahjelperne•no/eurocard-falsk-epost-faktura/
+! https://www•nrk•no/norge/1.15235615
+! https://www•datahjelperne•no/er-det-deg-facebook-video-spam/
+! https://www•datahjelperne•no/posten-sms-svindel/
+! https://www•adressa•no/pluss/nyheter/2021/03/30/Ser-du-hvilken-profil-som-er-ekte-23739076.ece
+! Googling Aksel Hennie (Results for prior week) in late July 2021
+! Various Google results for 'jesper buch bitcoin'
+! https://www•adressa•no/pluss/nyheter/2021/12/04/Posten-advarer-Vi-sender-ikke-slike-tekstmeldinger-24894483.ece
+! https://www•vi•no/forbruker/ikke-trykk-pa-lenka-fra-skatteetaten/75666026
+! https://github.com/DandelionSprout/adfilt/issues/63#issuecomment-1114669106
+! https://www•kode24•no/artikkel/75980495
+! https://www•telia•no/kundeservice/mobil/malware-flubot-android/
+! https://dinside.dagbladet•no/mobil/ikke-la-deg-friste/76730599
+! https://dinside.dagbladet•no/okonomi/tusenvis-forsokt-lurt/76921148
+! https://www•tv2•no/nyheter/innenriks/advarer-om-svindel-sms-sender-aldri-slike-henvendelser/16284207/ (15/12/2023)
+! https://github.com/DandelionSprout/adfilt/issues/747
+! https://github.com/DandelionSprout/adfilt/issues/748
+! https://www•adressa•no/nyheter/trondheim/i/Moq2wR/svindlere-kaarer-vinnere-i-konkurranser-gir-en-daarlig-foelelse-aa-forklare-at-dette-bare-er-tull
+! https://www•adressa•no/nyheter/trondheim/i/69d3lL/spisesteder-rammet-det-er-forferdelig-jeg-fikk-panikk
+! https://www•tv2•no/nyheter/innenriks/olav-thon-misbrukes-i-svindelannonser-ble-feilaktig-meldt-dod/15818647/
+! https://www•tv2•no/nyheter/innenriks/advarer-ikke-klikk-pa-lenken/16040614/
+! https://github.com/DandelionSprout/adfilt/discussions/932#discussioncomment-7694946
+://74.119.239.234^
+://162.241.194.206^
+! IP addresses of servers notorious for hosting many of the sites above
+!#if env_firefox
+!#endif
+!#if !env_firefox
+://51.195.133.131^
+://66.206.3.34^
+://82.118.242.69^
+://134.209.82.119^
+://136.243.73.30^
+://138.201.126.227^
+://154.213.16.136^
+://156.236.126.173^
+://158.247.212.220^
+://165.227.168.212^
+://167.71.49.177^
+://196.196.230.76^
+!#endif
+!+ NOT_OPTIMIZED
+://132.148.220.142^
+!+ NOT_OPTIMIZED
+://104.160.10.$domain=~in-addr.arpa
+://165.231.154.$domain=~in-addr.arpa
+://167.99.196.225^
+! https://github.com/DandelionSprout/adfilt/discussions/932#discussioncomment-7872103
+! https://github.com/DandelionSprout/adfilt/discussions/932#discussioncomment-7873648
+! https://sol•no/81812194/ / https://github.com/DandelionSprout/adfilt/discussions/932#discussioncomment-10360231
+!#if !ext_ublock
+!#endif
+||xss.my.id^$third-party
+! 🇳🇴：E-post-spammere (Falsk DHP, osv.)
+! 🇬🇧：E-mail spammers (Fake DHP, etc.)
+! https://www•tv2•no/nyheter/innenriks/slar-svindelalarm-trykker-pa-de-riktige-knappene/17975382/
+! https://www.tv2.no/nyheter/innenriks/raser-mot-nettside-laget-for-a-lure-folk/17976442/
+! Sø(k|g)eresultater på Qwant
+! 🇬🇧：Pirate-product-selling stores
+!#if !env_firefox
+://5.39.217.206^
+://5.39.221.180^
+://193.148.70.153^
+!#endif
+!#if env_firefox
+!#endif
+! https://www•dr•dk/nyheder/seneste/sundhed-dk-advarer-mod-sms-er-og-falsk-hjemmeside (30/09/2025)
+! Inspired by https://nyheder•tv2•dk/samfund/2025-10-23-sundheddk-faar-hundreder-af-henvendelser-om-falske-smser
+!#if !env_firefox
+!#endif
+!#if env_firefox
+!#endif
+! https://www•nrk•no/sorlandet/1•17739914 (27/01/2026)
+!#if !env_firefox
+!#endif
+!#if env_firefox
+!#endif
+! https://www•tjekdet•dk/fup-og-spam/pas-paa-falske-beskeder-fra-dao-rammer-danmark
+!#if !env_firefox
+!#endif
+!#if env_firefox
+!#endif
+! 🇳🇴：Falske nettapoteker
+! 🇬🇧：Fake online pharmacies
+! 🇬🇧：Old domains stolen by casino sites
+! 🇬🇧：Various postal credential fraud syndicates
+!#if env_firefox
+!#endif
+! 🇬🇧：Copied over from DNS-BH Malware Domains and verified to actually be malicious (as that list has a whole lot of false positives)
+||desidert.no^
+!+ NOT_OPTIMIZED
+||storustovu.dk^
+!+ NOT_OPTIMIZED
+! 🇬🇧：Copied over from URLHaus and verified
+||hagebakken.no^
+||mdb.nu^
+||idj.no^
+://1.14.61.188^
+||trafikkskoleapp.no^
+! 🇬🇧：Intended for Adblock Plus
+!#if false
+@@||prosent.no^$generichide
+!#endif
+!#if env_mobile
+!#include NorwegianExperimentalList%20alternate%20versions/NordicFilters-FirefoxAndroidUBOWorkaround.txt
+!#endif
+!#if !env_firefox
+!+ NOT_OPTIMIZED
+!#include NorwegianExperimentalList%20alternate%20versions/NordicFilters-NotFirefox.txt
+!#endif
+!#include NorwegianExperimentalList%20alternate%20versions/NordicFilters-NotBrave.txt
+!#if ext_ublock
+!#include NorwegianExperimentalList%20alternate%20versions/AdditionalGenericEntriesForUBO.txt
+!#endif
+!#if adguard
+!#include NorwegianExperimentalList%20alternate%20versions/AdditionalGenericEntriesForAdGuard.txt
+!#endif
+! KL ADB EOF 2026-08-24 11:16 build 20260824.2

@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadLinks>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>4965</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>7z1604.msi</DownloadNameS>
+		<FileNameS>7z1604.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>7-Zip 16.x x32 (MSI installer)</DescrS>
+		<ID>20451</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Igor Pavlov</VendorS>
+		<PatchID>4966</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>7-Zip</ProductS>
+		<DownloadNameS>7z1604-x64.exe</DownloadNameS>
+		<FileNameS>7z1604-x64.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright (c) 1999-2016 Igor Pavlov</CopyrightS>
+		<DescriptionS>7-Zip Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>16.4.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>7-Zip 16.x x64</DescrS>
+		<ID>20452</ID>
+		<FileVersionS>16.4.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Igor Pavlov</VendorS>
+		<PatchID>4968</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>7-Zip</ProductS>
+		<DownloadNameS>7z1604.exe</DownloadNameS>
+		<FileNameS>7z1604.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright (c) 1999-2016 Igor Pavlov</CopyrightS>
+		<DescriptionS>7-Zip Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>16.4.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>7-Zip 16.x</DescrS>
+		<ID>20454</ID>
+		<FileVersionS>16.4.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Oracle Corporation</VendorS>
+		<PatchID>5021</PatchID>
+		<SigVendorID>97</SigVendorID>
+		<ProductS>Oracle VM VirtualBox</ProductS>
+		<DownloadNameS>VirtualBox-5.0.28-111378-Win.exe</DownloadNameS>
+		<FileNameS>VirtualBox-5.0.28-111378-Win.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright (C) 2009-2016 Oracle Corporation</CopyrightS>
+		<DescriptionS>VirtualBox</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>5.0.28.11378</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Oracle VirtualBox 5.x</DescrS>
+		<ID>20513</ID>
+		<FileVersionS>5.0.28.11378</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Piriform Ltd</VendorS>
+		<PatchID>5837</PatchID>
+		<SigVendorID>11863</SigVendorID>
+		<ProductS>Speccy</ProductS>
+		<DownloadNameS>spsetup131.exe</DownloadNameS>
+		<FileNameS>spsetup131.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright © 2006-2017 Piriform Ltd</CopyrightS>
+		<DescriptionS>Speccy Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Speccy 1.x</DescrS>
+		<ID>25332</ID>
+		<FileVersionS>1.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>The qBittorrent project</VendorS>
+		<PatchID>6058</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>qBittorrent</ProductS>
+		<DownloadNameS>qbittorrent_3.3.16_setup.exe</DownloadNameS>
+		<FileNameS>qbittorrent_3.3.16_setup.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright ©2006-2017 The qBittorrent project</CopyrightS>
+		<DescriptionS>qBittorrent - A Bittorrent Client</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>3.3.16.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>qBittorrent 3.x</DescrS>
+		<ID>26389</ID>
+		<FileVersionS>3.3.16.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>6350</PatchID>
+		<SigVendorID>113</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>vlc-2.2.8-win32.exe</DownloadNameS>
+		<FileNameS>vlc-2.2.8-win32.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>VLC media player 2.x</DescrS>
+		<ID>27796</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>6351</PatchID>
+		<SigVendorID>113</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>vlc-2.2.8-win64.exe</DownloadNameS>
+		<FileNameS>vlc-2.2.8-win64.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>VLC media player 2.x x64</DescrS>
+		<ID>27797</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+</DownloadLinks>

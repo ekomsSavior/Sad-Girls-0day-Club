@@ -1,0 +1,2267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Flags>
+	<Flag>
+		<NameFlagS>Not supported</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>ProductVersion</TableNameS>
+		<Position>1</Position>
+		<DescrS>Версия не поддерживается</DescrS>
+		<ID>1</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Need to close file</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>DetectFile</TableNameS>
+		<Position>1</Position>
+		<DescrS>Файл должен быть закрыт при инсталляции патчей</DescrS>
+		<ID>11</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>File is run module</NameFlagS>
+		<Mask>32</Mask>
+		<TableNameS>DetectFile</TableNameS>
+		<Position>1</Position>
+		<DescrS>Файл является основным запускаемым модулем</DescrS>
+		<ID>12</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Version of product from productVersion</NameFlagS>
+		<Mask>64</Mask>
+		<TableNameS>DetectFile</TableNameS>
+		<Position>1</Position>
+		<DescrS>По productVersion можно определить версию продукта</DescrS>
+		<ID>13</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Version of product from FileVersion</NameFlagS>
+		<Mask>128</Mask>
+		<TableNameS>DetectFile</TableNameS>
+		<Position>1</Position>
+		<DescrS>По FileVersion Можно определить версию продукта</DescrS>
+		<ID>14</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Part of distr</NameFlagS>
+		<Mask>256</Mask>
+		<TableNameS>DetectFile</TableNameS>
+		<Position>1</Position>
+		<DescrS>Файл является частью дистрибутива</DescrS>
+		<ID>15</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Full distributive</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>Patch</TableNameS>
+		<Position>1</Position>
+		<DescrS>Это полный дистрибутив</DescrS>
+		<ID>16</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Need deinstall</NameFlagS>
+		<Mask>32</Mask>
+		<TableNameS>Patch</TableNameS>
+		<Position>1</Position>
+		<DescrS>Нужна деинсталляция или нет</DescrS>
+		<ID>17</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Need validation licence</NameFlagS>
+		<Mask>64</Mask>
+		<TableNameS>Patch</TableNameS>
+		<Position>1</Position>
+		<DescrS>Нужна валидация лицензии или нет</DescrS>
+		<ID>18</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>DISABLED</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>Vendor</TableNameS>
+		<Position>3</Position>
+		<DescrS>Do not expotr to any base</DescrS>
+		<ID>19</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>DEAD</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>Vendor</TableNameS>
+		<Position>1</Position>
+		<DescrS>Dead</DescrS>
+		<ID>20</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>Cmd</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>21</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>CmdList</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>22</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>CmdParam</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>23</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>DetectFile</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>24</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>DownloadLink</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>25</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>DownloadType</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>26</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>EULA</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>27</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>EULAList</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>28</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>ExitCode</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>29</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>ExitCodeType</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>30</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>KeyType</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>31</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>LangCnvName</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>32</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>LangConvert</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>33</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>LogParse</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>34</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>NeedToClose</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>35</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>Operation</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>36</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>OperationType</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>37</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>Patch</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>38</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>PCode</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>39</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>Product</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>40</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>ProductVersion</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>41</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>ReqProducts</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>43</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>Script</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>44</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>ScriptLang</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>45</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>UpdateTable</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>48</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>Vuln</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>50</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>VulnAV</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>51</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>VulnAVSys</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>52</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>VulnComment</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>53</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>VulnDetect</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>54</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>VulnFolder</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>55</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>VulnFormat</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>56</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>VulnGroup</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>57</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>VulnImpact</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>58</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>VulnName</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>59</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>VulnPatch</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>60</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>VulnUrl</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>61</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>NEED_UNINSTALL</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>NeedToClose</TableNameS>
+		<Position>1</Position>
+		<DescrS>Incompatible product</DescrS>
+		<ID>62</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>CmdProcess</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>63</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MSI_GUID</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>Pcode</TableNameS>
+		<Position>1</Position>
+		<DescrS>Для поиска по MSI базе</DescrS>
+		<ID>64</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>ARP_LM_GUID</NameFlagS>
+		<Mask>32</Mask>
+		<TableNameS>Pcode</TableNameS>
+		<Position>1</Position>
+		<DescrS>для поиска по ветке HKEY_LOCAL_MACHINE\..\uninstall</DescrS>
+		<ID>65</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>ARP_USERS_GUID</NameFlagS>
+		<Mask>64</Mask>
+		<TableNameS>Pcode</TableNameS>
+		<Position>1</Position>
+		<DescrS>поиск по HK_USERS\..\Uninstall</DescrS>
+		<ID>66</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>APP1</NameFlagS>
+		<Mask>128</Mask>
+		<TableNameS>Pcode</TableNameS>
+		<Position>1</Position>
+		<DescrS>Для определения ветки APP1 (поиск по всему реестру)</DescrS>
+		<ID>67</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>APP2</NameFlagS>
+		<Mask>256</Mask>
+		<TableNameS>Pcode</TableNameS>
+		<Position>1</Position>
+		<DescrS>Для определения ветки APP2 (поиск по всему реестру)</DescrS>
+		<ID>68</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>DETECT_ARP</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>Ключ используется для определения ARP ветки реестра</DescrS>
+		<ID>69</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>INSIDE_ARP</NameFlagS>
+		<Mask>32</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>Ключ внутри APR ветки</DescrS>
+		<ID>70</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>DETECT_MSI</NameFlagS>
+		<Mask>64</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>Ключ для определения приложения в MSI базе</DescrS>
+		<ID>71</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>INSIDE_MSI</NameFlagS>
+		<Mask>128</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>Ключ внутри MSI базы</DescrS>
+		<ID>72</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>CHECKFILE_32</NameFlagS>
+		<Mask>256</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>Ключ используется для определения Х86 приложения</DescrS>
+		<ID>73</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>PR_EXTID</NameFlagS>
+		<Mask>512</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>Ключ используется для определения id расширения браузера</DescrS>
+		<ID>74</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>CHECKFILE_64</NameFlagS>
+		<Mask>1024</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>Ключ используется для определения X64 приложения</DescrS>
+		<ID>75</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>PR_PUBLISHER</NameFlagS>
+		<Mask>2048</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>Ключ для определения вендора продукта</DescrS>
+		<ID>76</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>PR_NAME</NameFlagS>
+		<Mask>4096</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>Ключ используется для определения имени продукта</DescrS>
+		<ID>77</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>PR_VER</NameFlagS>
+		<Mask>8192</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>Ключ используется для определения версии</DescrS>
+		<ID>78</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>PR_INST</NameFlagS>
+		<Mask>16384</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>Ключ используется для определения InstallLocation</DescrS>
+		<ID>79</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>PR_LOC</NameFlagS>
+		<Mask>32768</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>Ключ используется для определения локализации</DescrS>
+		<ID>80</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>DETECT_PRODUCT</NameFlagS>
+		<Mask>65536</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>Ключ детектирует наличие продукта</DescrS>
+		<ID>81</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>CONV_REGEXP regexp</NameFlagS>
+		<Mask>131072</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>Для преобразования (если нет, то для сравнения)</DescrS>
+		<ID>82</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>84</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>ScriptType</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>85</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Disabled</NameFlagS>
+		<Mask>1</Mask>
+		<TableNameS>DownloadURL</TableNameS>
+		<Position>1</Position>
+		<DescrS>Disabled</DescrS>
+		<ID>94</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>REGEXP</NameFlagS>
+		<Mask>512</Mask>
+		<TableNameS>Pcode</TableNameS>
+		<Position>1</Position>
+		<DescrS>Это регулярное выражение</DescrS>
+		<ID>101</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>PR_PARAM1</NameFlagS>
+		<Mask>524288</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>NULL</DescrS>
+		<ID>103</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>PR_PARAM2</NameFlagS>
+		<Mask>1048576</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>NULL</DescrS>
+		<ID>104</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>PR_PARAM3</NameFlagS>
+		<Mask>2097152</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>NULL</DescrS>
+		<ID>105</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>PR_PARAM4</NameFlagS>
+		<Mask>4194304</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>NULL</DescrS>
+		<ID>106</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>WOW64_64KEY</NameFlagS>
+		<Mask>1024</Mask>
+		<TableNameS>Pcode</TableNameS>
+		<Position>1</Position>
+		<DescrS>доступ к реестру с флагом KEY_WOW64_64KEY (искать в 64-х битных ветках реестра)</DescrS>
+		<ID>111</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>INSIDE_ROOT</NameFlagS>
+		<Mask>8388608</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>ключ в реестре по полному пути</DescrS>
+		<ID>112</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>INSIDE_ROOTWOW64</NameFlagS>
+		<Mask>16777216</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>ключ в реестре по полному пути в wow64</DescrS>
+		<ID>113</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>DETECT_BY_VERSION</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>VulnDetect</TableNameS>
+		<Position>1</Position>
+		<DescrS>уязвимость детектируется по версии продукта</DescrS>
+		<ID>114</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>DETECT_BY_FILE_PROD_VER</NameFlagS>
+		<Mask>32</Mask>
+		<TableNameS>VulnDetect</TableNameS>
+		<Position>1</Position>
+		<DescrS>уязвимость детектируется по версии файла (ProductVersion)</DescrS>
+		<ID>115</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>DETECT_BY_FILE_FILE_VER</NameFlagS>
+		<Mask>64</Mask>
+		<TableNameS>VulnDetect</TableNameS>
+		<Position>1</Position>
+		<DescrS>уязвимость детектируется по версии файла (FileVersion)</DescrS>
+		<ID>116</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>LOCATION_DETECT</NameFlagS>
+		<Mask>512</Mask>
+		<TableNameS>DetectFile</TableNameS>
+		<Position>1</Position>
+		<DescrS>По файлу можно определить INSTALL_LOCATION</DescrS>
+		<ID>117</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Edited</NameFlagS>
+		<Mask>2</Mask>
+		<TableNameS>VulnDetect</TableNameS>
+		<Position>1</Position>
+		<DescrS>Если запись была изменена вручную, флаг выставляется автоматически. Если флаг присутствует, то при следующем автообновлении запись не будет редактироваться.</DescrS>
+		<ID>118</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>SUCCESS</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>ExitCodeType</TableNameS>
+		<Position>1</Position>
+		<DescrS>команда выполнена успешно</DescrS>
+		<ID>119</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>NEED_REBOOT</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>Cmd</TableNameS>
+		<Position>1</Position>
+		<DescrS>после выполнения команды нужна перезагрузка</DescrS>
+		<ID>120</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>AUTO_REBOOT</NameFlagS>
+		<Mask>32</Mask>
+		<TableNameS>Cmd</TableNameS>
+		<Position>1</Position>
+		<DescrS>после выполнения команды начнется перезагрузка</DescrS>
+		<ID>121</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>DISTR_FOLDER_DETECT</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>DownloadLink</TableNameS>
+		<Position>1</Position>
+		<DescrS>по этому файлу детектируется папка дистрибутива которую дал админ.</DescrS>
+		<ID>122</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MSI_GET_LOCALE</NameFlagS>
+		<Mask>32</Mask>
+		<TableNameS>DownloadLink</TableNameS>
+		<Position>1</Position>
+		<DescrS>это MSI файл, локализацию нужно получить через MSI API из этого файла.</DescrS>
+		<ID>123</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MSI_LOG</NameFlagS>
+		<Mask>64</Mask>
+		<TableNameS>Cmd</TableNameS>
+		<Position>1</Position>
+		<DescrS>Эта команда оставляет MSI лог файл.</DescrS>
+		<ID>124</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>GUI</NameFlagS>
+		<Mask>128</Mask>
+		<TableNameS>Cmd</TableNameS>
+		<Position>1</Position>
+		<DescrS>появится GUI</DescrS>
+		<ID>125</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>SEARCH_UP</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>LogParse</TableNameS>
+		<Position>1</Position>
+		<DescrS>искать строки с конца фйла</DescrS>
+		<ID>126</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>OP_NEED_REBOOT</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>Operation</TableNameS>
+		<Position>1</Position>
+		<DescrS>после завершения операции нужно перезагрузиться</DescrS>
+		<ID>127</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>OP_AUTO_REBOOT</NameFlagS>
+		<Mask>32</Mask>
+		<TableNameS>Operation</TableNameS>
+		<Position>1</Position>
+		<DescrS>после опрерации произойдет перезагрузка</DescrS>
+		<ID>128</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>OP_GUI</NameFlagS>
+		<Mask>64</Mask>
+		<TableNameS>Operation</TableNameS>
+		<Position>1</Position>
+		<DescrS>появится GUI</DescrS>
+		<ID>129</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>NOT_FOUND</NameFlagS>
+		<Mask>32</Mask>
+		<TableNameS>LogParse</TableNameS>
+		<Position>1</Position>
+		<DescrS>если нет подходящей строки</DescrS>
+		<ID>130</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>EXIT_NEED_REBOOT</NameFlagS>
+		<Mask>32</Mask>
+		<TableNameS>ExitCodeType</TableNameS>
+		<Position>1</Position>
+		<DescrS>нужна перезагрузка</DescrS>
+		<ID>131</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>UNKN_ERROR</NameFlagS>
+		<Mask>64</Mask>
+		<TableNameS>ExitCodeType</TableNameS>
+		<Position>1</Position>
+		<DescrS>произошла ошибка</DescrS>
+		<ID>132</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MANDATORY</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>CmdParam</TableNameS>
+		<Position>1</Position>
+		<DescrS>обязательный параметр</DescrS>
+		<ID>133</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VARIABLE</NameFlagS>
+		<Mask>32</Mask>
+		<TableNameS>CmdParam</TableNameS>
+		<Position>1</Position>
+		<DescrS>изменяемый параметр</DescrS>
+		<ID>134</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>CASE_PARAM</NameFlagS>
+		<Mask>64</Mask>
+		<TableNameS>CmdParam</TableNameS>
+		<Position>1</Position>
+		<DescrS>список возможных параметров находится в AllowCharS, они разделены &quot;|&quot;</DescrS>
+		<ID>135</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>NUMBER</NameFlagS>
+		<Mask>128</Mask>
+		<TableNameS>CmdParam</TableNameS>
+		<Position>1</Position>
+		<DescrS>параметр - число, диапазон значений в AllowCharS</DescrS>
+		<ID>136</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>REG_STR</NameFlagS>
+		<Mask>256</Mask>
+		<TableNameS>CmdParam</TableNameS>
+		<Position>1</Position>
+		<DescrS>параметр строка, она должна подходить по регулярное выражение в AllowCharS</DescrS>
+		<ID>137</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>DATETIME</NameFlagS>
+		<Mask>512</Mask>
+		<TableNameS>CmdParam</TableNameS>
+		<Position>1</Position>
+		<DescrS>параметр дата, в AllowCharS она описана в формате http://linux.about.com/od/commands/l/blcmdl1_date.htm</DescrS>
+		<ID>138</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>CHARS</NameFlagS>
+		<Mask>1024</Mask>
+		<TableNameS>CmdParam</TableNameS>
+		<Position>1</Position>
+		<DescrS>параметр - строка символов, в AllowCharS перечисленны символы которые можно использовать</DescrS>
+		<ID>139</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>CHARS_NOT</NameFlagS>
+		<Mask>2048</Mask>
+		<TableNameS>CmdParam</TableNameS>
+		<Position>1</Position>
+		<DescrS>параметр - строка символов, в AllowCharS перечисленны символы которые нельзя использовать</DescrS>
+		<ID>140</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>CONTINUE_ON_ERROR</NameFlagS>
+		<Mask>256</Mask>
+		<TableNameS>Cmd</TableNameS>
+		<Position>1</Position>
+		<DescrS>выполнять следующую команду даже в случае ошибки</DescrS>
+		<ID>141</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>JOB_WAIT</NameFlagS>
+		<Mask>512</Mask>
+		<TableNameS>Cmd</TableNameS>
+		<Position>1</Position>
+		<DescrS>нужно ждать завершения всех процессов входящих в JOB</DescrS>
+		<ID>142</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>TOGETHER</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>ReqProducts</TableNameS>
+		<Position>1</Position>
+		<DescrS>это продукт ставится вместе с патчем</DescrS>
+		<ID>143</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>NOT_FOUND</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>ExitCode</TableNameS>
+		<Position>1</Position>
+		<DescrS>если нет подходящего кода, использовать эту запись</DescrS>
+		<ID>146</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>EXPLOIT_EXISTS</NameFlagS>
+		<Mask>512</Mask>
+		<TableNameS>Vuln</TableNameS>
+		<Position>1</Position>
+		<DescrS>Для данной узвимости существует эксплоит</DescrS>
+		<ID>147</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MALWARE_EXISTS</NameFlagS>
+		<Mask>1024</Mask>
+		<TableNameS>Vuln</TableNameS>
+		<Position>1</Position>
+		<DescrS>Существуют угрозы, эксплуатирующие данную уязвимость</DescrS>
+		<ID>148</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>DETECTED</NameFlagS>
+		<Mask>8192</Mask>
+		<TableNameS>Vuln</TableNameS>
+		<Position>1</Position>
+		<DescrS>Уязвимость детектируется нашим продуктом</DescrS>
+		<ID>149</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Patched</NameFlagS>
+		<Mask>16384</Mask>
+		<TableNameS>Vuln</TableNameS>
+		<Position>1</Position>
+		<DescrS>есть патч для закрытия</DescrS>
+		<ID>150</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Critical</NameFlagS>
+		<Mask>2048</Mask>
+		<TableNameS>Vuln</TableNameS>
+		<Position>1</Position>
+		<DescrS>опасная уязвимость</DescrS>
+		<ID>151</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Critical High</NameFlagS>
+		<Mask>4096</Mask>
+		<TableNameS>Vuln</TableNameS>
+		<Position>1</Position>
+		<DescrS>очень опасная уязвимость</DescrS>
+		<ID>152</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>RUN_AS_MSP</NameFlagS>
+		<Mask>1024</Mask>
+		<TableNameS>Cmd</TableNameS>
+		<Position>10</Position>
+		<DescrS>NULL</DescrS>
+		<ID>163</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>RUN_AS_MSI</NameFlagS>
+		<Mask>2048</Mask>
+		<TableNameS>Cmd</TableNameS>
+		<Position>11</Position>
+		<DescrS>NULL</DescrS>
+		<ID>164</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>RUN_AS_SCRIPT</NameFlagS>
+		<Mask>4096</Mask>
+		<TableNameS>Cmd</TableNameS>
+		<Position>12</Position>
+		<DescrS>NULL</DescrS>
+		<ID>165</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Web UI flag</NameFlagS>
+		<Mask>2</Mask>
+		<TableNameS>Cmd</TableNameS>
+		<Position>13</Position>
+		<DescrS>NULL</DescrS>
+		<ID>166</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MISC_FILE</NameFlagS>
+		<Mask>64</Mask>
+		<TableNameS>DownloadLink</TableNameS>
+		<Position>4</Position>
+		<DescrS>Файл может отсутствовать в дистрибутиве. Если он есть, определять дистрибутив по другим файлам.</DescrS>
+		<ID>167</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>CHK_UPD_IS_ON</NameFlagS>
+		<Mask>33554432</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>если совпадает, автоапдейт включен</DescrS>
+		<ID>168</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>CHK_UPD_IS_OFF</NameFlagS>
+		<Mask>67108864</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>если совпадает, автоапдейт выключен</DescrS>
+		<ID>169</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>SET_UPD_ON</NameFlagS>
+		<Mask>134217728</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>включить автоапдейт</DescrS>
+		<ID>170</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>SET_UPD_OFF</NameFlagS>
+		<Mask>268435456</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>выключение автоапдейта</DescrS>
+		<ID>171</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>SET_AS_DWORD</NameFlagS>
+		<Mask>536870912</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>записывать в реестр как dword, иначе как строку</DescrS>
+		<ID>172</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>SecuniaEoL</NameFlagS>
+		<Mask>32</Mask>
+		<TableNameS>ProductVersion</TableNameS>
+		<Position>1</Position>
+		<DescrS>End of Live по базе secunia</DescrS>
+		<ID>173</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>WhiteList</NameFlagS>
+		<Mask>32</Mask>
+		<TableNameS>Product</TableNameS>
+		<Position>1</Position>
+		<DescrS>Файловые детекты не удаляются из базы</DescrS>
+		<ID>174</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>TEST_SAMPLE</NameFlagS>
+		<Mask>32</Mask>
+		<TableNameS>Vendor</TableNameS>
+		<Position>4</Position>
+		<DescrS>Product only for testing, users mustn't see this vendor</DescrS>
+		<ID>178</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Check Install Path</NameFlagS>
+		<Mask>1024</Mask>
+		<TableNameS>DetectFile</TableNameS>
+		<Position>1</Position>
+		<DescrS>Если флаг установлен, то продукт должен сравнивать значение PR_INST с полным путём до папки, гдё нашёлся файл</DescrS>
+		<ID>179</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>QuickScan</NameFlagS>
+		<Mask>64</Mask>
+		<TableNameS>Product</TableNameS>
+		<Position>1</Position>
+		<DescrS>This product is included Quick Scan list (KSU)</DescrS>
+		<ID>180</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>In test</NameFlagS>
+		<Mask>128</Mask>
+		<TableNameS>Patch</TableNameS>
+		<Position>1</Position>
+		<DescrS>Flag for patches that now are in testing: they will be exported only to the test source</DescrS>
+		<ID>182</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>CHECK_BY_MSI</NameFlagS>
+		<Mask>2048</Mask>
+		<TableNameS>Pcode</TableNameS>
+		<Position>1</Position>
+		<DescrS>для проверки того, что найдено в реестре, еще раз с помощью MSI</DescrS>
+		<ID>183</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MARKED_TO_REMOVE</NameFlagS>
+		<Mask>32768</Mask>
+		<TableNameS>Vendor</TableNameS>
+		<Position>6</Position>
+		<DescrS>Remove this with the next KLAA synch</DescrS>
+		<ID>191</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>marked_to_remove</NameFlagS>
+		<Mask>32768</Mask>
+		<TableNameS>Product</TableNameS>
+		<Position>3</Position>
+		<DescrS>Remove this with the next KLAA synch</DescrS>
+		<ID>192</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>marked_to_remove</NameFlagS>
+		<Mask>32768</Mask>
+		<TableNameS>ProductVersion</TableNameS>
+		<Position>2</Position>
+		<DescrS>Remove this with the next KLAA synch</DescrS>
+		<ID>193</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>marked_to_remove</NameFlagS>
+		<Mask>32768</Mask>
+		<TableNameS>DetectFile</TableNameS>
+		<Position>2</Position>
+		<DescrS>Remove this with the next KLAA synch</DescrS>
+		<ID>194</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>Cmd</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>283</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>CmdList</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>284</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>CmdParam</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>285</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>CmdProcess</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>286</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>DetectFile</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>287</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>DownloadLink</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>288</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>DownloadType</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>289</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>DownloadURL</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>290</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>EULA</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>291</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>EULAList</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>292</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>ExitCode</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>293</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>ExitCodeType</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>294</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>KeyType</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>295</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>LangCnvName</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>296</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>LangConvert</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>297</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>LogParse</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>298</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>NeedToClose</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>299</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>Operation</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>300</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>OperationType</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>301</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>Patch</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>302</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>PCode</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>303</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>Product</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>304</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>ProductVersion</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>305</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>306</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>ReqProducts</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>307</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>Script</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>308</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>ScriptLang</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>309</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>ScriptType</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>310</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>UpdateTable</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>311</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>Vendor</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>312</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>Vuln</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>313</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>VulnAV</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>314</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>VulnAVSys</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>315</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>VulnComment</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>316</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>VulnDetect</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>317</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>VulnFolder</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>318</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>VulnFormat</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>319</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>VulnGroup</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>320</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>VulnImpact</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>321</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>VulnName</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>322</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>VulnPatch</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>323</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>MPM_DISABLED</NameFlagS>
+		<Mask>8</Mask>
+		<TableNameS>VulnUrl</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the MicroPM database</DescrS>
+		<ID>324</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>Cmd</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>325</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>CmdList</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>326</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>CmdParam</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>327</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>CmdProcess</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>328</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>DetectFile</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>329</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>DownloadLink</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>330</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>DownloadType</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>331</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>DownloadURL</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>332</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>EULA</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>333</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>EULAList</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>334</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>ExitCode</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>335</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>ExitCodeType</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>336</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>KeyType</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>337</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>LangCnvName</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>338</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>LangConvert</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>339</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>LogParse</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>340</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>NeedToClose</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>341</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>Operation</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>342</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>OperationType</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>343</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>Patch</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>344</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>PCode</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>345</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>Product</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>346</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>ProductVersion</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>347</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>348</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>ReqProducts</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>349</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>Script</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>350</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>ScriptLang</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>351</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>ScriptType</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>352</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>UpdateTable</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>353</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>Vendor</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>354</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>Vuln</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>355</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>VulnAV</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>356</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>VulnAVSys</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>357</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>VulnComment</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>358</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>VulnDetect</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>359</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>VulnFolder</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>360</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>VulnFormat</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>361</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>VulnGroup</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>362</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>VulnImpact</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>363</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>VulnName</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>364</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>VulnPatch</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>365</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>KSC_DISABLED</NameFlagS>
+		<Mask>4</Mask>
+		<TableNameS>VulnUrl</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the KSC10 database</DescrS>
+		<ID>366</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>EDITED_LOCKED</NameFlagS>
+		<Mask>2</Mask>
+		<TableNameS>DetectFile</TableNameS>
+		<Position>11</Position>
+		<DescrS>EDITED_LOCKED</DescrS>
+		<ID>367</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>QuickScan</NameFlagS>
+		<Mask>64</Mask>
+		<TableNameS>ProductVersion</TableNameS>
+		<Position>1</Position>
+		<DescrS>This product is included Quick Scan list (KSU)</DescrS>
+		<ID>368</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>PUPS</NameFlagS>
+		<Mask>128</Mask>
+		<TableNameS>ProductVersion</TableNameS>
+		<Position>2</Position>
+		<DescrS>For PUPs detection</DescrS>
+		<ID>369</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>UPDATABLE</NameFlagS>
+		<Mask>256</Mask>
+		<TableNameS>ProductVersion</TableNameS>
+		<Position>3</Position>
+		<DescrS>Patch Management products</DescrS>
+		<ID>370</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>PR_ICON</NameFlagS>
+		<Mask>1073741824</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>1</Position>
+		<DescrS>Ключ используется для определения файла с иконкой продукта</DescrS>
+		<ID>371</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Statistics</NameFlagS>
+		<Mask>512</Mask>
+		<TableNameS>ProductVersion</TableNameS>
+		<Position>4</Position>
+		<DescrS>Send statistics about detected PUPs to KSN</DescrS>
+		<ID>372</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Silent</NameFlagS>
+		<Mask>1024</Mask>
+		<TableNameS>ProductVersion</TableNameS>
+		<Position>5</Position>
+		<DescrS>Don't show detected PUP to user, only send notification to the KSN</DescrS>
+		<ID>373</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>Cmd</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>374</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>CmdList</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>375</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>CmdParam</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>376</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>CmdProcess</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>377</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>DetectFile</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>378</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>DownloadLink</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>379</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>DownloadType</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>380</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>DownloadURL</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>381</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>EULA</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>382</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>EULAList</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>383</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>ExitCode</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>384</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>ExitCodeType</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>385</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>KeyType</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>386</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>LangCnvName</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>387</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>LangConvert</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>388</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>LogParse</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>389</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>NeedToClose</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>390</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>Operation</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>391</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>OperationType</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>392</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>Patch</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>393</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>Pcode</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>394</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>Product</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>395</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>ProductVersion</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>396</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>Registry</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>397</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>ReqProducts</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>398</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>Script</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>399</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>ScriptLang</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>400</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>ScriptType</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>401</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>UpdateTable</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>402</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>Vendor</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>403</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>Vuln</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>404</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>VulnAV</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>405</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>VulnAVSys</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>406</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>VulnComment</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>407</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>VulnDetect</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>408</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>VulnFolder</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>409</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>VulnFormat</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>410</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>VulnGroup</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>411</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>VulnImpact</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>412</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>VulnName</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>413</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>VulnPatch</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>414</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>VLNS_DISABLED</NameFlagS>
+		<Mask>262144</Mask>
+		<TableNameS>VulnUrl</TableNameS>
+		<Position>10</Position>
+		<DescrS>Dont export to the VLNS and VLNS2 database</DescrS>
+		<ID>415</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>DisableRarelyUsed</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>DbInfo</TableNameS>
+		<Position>1</Position>
+		<DescrS>Flag for disabling all RarelyUsed detects in PUPs</DescrS>
+		<ID>416</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>PasswordManager</NameFlagS>
+		<Mask>2048</Mask>
+		<TableNameS>ProductVersion</TableNameS>
+		<Position>6</Position>
+		<DescrS>Flag for Password Manager detection</DescrS>
+		<ID>417</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>ALL</NameFlagS>
+		<Mask>4096</Mask>
+		<TableNameS>ProductVersion</TableNameS>
+		<Position>7</Position>
+		<DescrS>Enumerate all installed products</DescrS>
+		<ID>418</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>GoToSite</NameFlagS>
+		<Mask>256</Mask>
+		<TableNameS>Patch</TableNameS>
+		<Position>1</Position>
+		<DescrS>(German) Need to accept EULA on the vendor's site before patch downloading</DescrS>
+		<ID>420</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>INSTALL_LOCATION</NameFlagS>
+		<Mask>32</Mask>
+		<TableNameS>NeedToClose</TableNameS>
+		<Position>2</Position>
+		<DescrS>Check if file was started from product's InstallLocation</DescrS>
+		<ID>421</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>PUPsExtension</NameFlagS>
+		<Mask>8192</Mask>
+		<TableNameS>ProductVersion</TableNameS>
+		<Position>8</Position>
+		<DescrS>PUPs extensions</DescrS>
+		<ID>422</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>Not supported</NameFlagS>
+		<Mask>16</Mask>
+		<TableNameS>Product</TableNameS>
+		<Position>1</Position>
+		<DescrS>Продукт не поддерживается</DescrS>
+		<ID>435</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>NEED_IA</NameFlagS>
+		<Mask>16384</Mask>
+		<TableNameS>ProductVersion</TableNameS>
+		<Position>9</Position>
+		<DescrS>Detect if IA is supported in product</DescrS>
+		<ID>436</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>PLATFORM_X64</NameFlagS>
+		<Mask>2048</Mask>
+		<TableNameS>DetectFile</TableNameS>
+		<Position>1</Position>
+		<DescrS>File is x64 executable</DescrS>
+		<ID>437</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>EXPECTED_ERROR</NameFlagS>
+		<Mask>32</Mask>
+		<TableNameS>ExitCode</TableNameS>
+		<Position>1</Position>
+		<DescrS>Designed to distinguish unexpected errors from expected in stats monitoring</DescrS>
+		<ID>438</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>TEST_SAMPLE</NameFlagS>
+		<Mask>65536</Mask>
+		<TableNameS>ProductVersion</TableNameS>
+		<Position>1</Position>
+		<DescrS>Product only for testing, users mustn't see this vendor</DescrS>
+		<ID>439</ID>
+	</Flag>
+	<Flag>
+		<NameFlagS>PRINST_Proc</NameFlagS>
+		<Mask>2</Mask>
+		<TableNameS>BlockingProcessList</TableNameS>
+		<Position>1</Position>
+		<DescrS>Ищем процесс в папке инсталяции и закрываем</DescrS>
+		<ID>440</ID>
+	</Flag>
+</Flags>

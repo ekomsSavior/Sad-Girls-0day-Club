@@ -1,0 +1,32 @@
+st_ValueType_Bool = 'bool'
+st_ValueType_Float = 'float'
+st_ValueType_String = 'string'
+
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+col_dev_address = $ip + ':' + $port
+col_tag_address = $msd + ':' + $msdversion + ' (' + $name + ')'
+col_tag_type = $type
+col_tag_value = $value
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+
+addr_lab_ip = 'IP address'
+addr_descr_ip = 'Controller IP address'
+addr_lab_port = 'UDP port'
+addr_descr_port = 'Network service UDP port'
+
+tag_lab_datatype = 'Data type'
+tag_descr_datatype = 'Tag value data type'
+tag_lab_msd = 'MSD ID'
+tag_descr_msd = 'Tag MSD ID'
+tag_lab_msdversion = 'MSD version'
+tag_descr_msdversion = 'Project MSD version'
+tag_lab_name = 'Symbolic name'
+tag_descr_name = 'Symbolic name of tag'
+
+tag_val_datatype_Bool = 'bool'
+tag_val_datatype_Float = 'float'
+tag_val_datatype_String = 'string'

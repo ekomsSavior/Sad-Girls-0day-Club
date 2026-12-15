@@ -1,0 +1,707 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadLinks>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>22719</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>Far30b6364.x86.20240824.msi</DownloadNameS>
+		<FileNameS>FAR_Manager_3.x_3.0.6446.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>FAR Manager 3.x 3.0.6446</DescrS>
+		<ID>122091</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>22720</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>Far30b6364.x64.20240824.msi</DownloadNameS>
+		<FileNameS>FAR_Manager_3.x_x64_3.0.6446.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>FAR Manager 3.x x64 3.0.6446</DescrS>
+		<ID>122092</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dominik Reichl                                              </VendorS>
+		<PatchID>22721</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>KeePass Password Safe                                       </ProductS>
+		<DownloadNameS>KeePass-1.42-Setup.exe</DownloadNameS>
+		<FileNameS>KeePass_Password_Safe_1.x_1.43.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright © 2003-2025 Dominik Reichl                                                                </CopyrightS>
+		<DescriptionS>KeePass Password Safe 1.43 Setup                            </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.43.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>KeePass Password Safe 1.x 1.43</DescrS>
+		<ID>122093</ID>
+		<FileVersionS>1.43.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Skype Technologies S.A.</VendorS>
+		<PatchID>22724</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Skype</ProductS>
+		<DownloadNameS>Skype-8.134.0.202.exe</DownloadNameS>
+		<FileNameS>Skype_for_Windows_8.x_8.137.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>(c) 2025 Skype and/or Microsoft</CopyrightS>
+		<DescriptionS>Skype Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>8.137.0.425</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Skype for Windows 8.x 8.137</DescrS>
+		<ID>122096</ID>
+		<FileVersionS>8.137.0.425</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<PatchID>22727</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Dropbox Update</ProductS>
+		<DownloadNameS>Dropbox%20215.4.7202%20Offline%20Installer.exe</DownloadNameS>
+		<FileNameS>Dropbox_219.x_KSC_219.4.4463.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright: Dropbox, Inc. 2015 (Omaha Copyright Google Inc.)</CopyrightS>
+		<DescriptionS>Dropbox Update Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.3.983.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Dropbox 219.x KSC 219.4.4463</DescrS>
+		<ID>122099</ID>
+		<FileVersionS>1.3.983.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Google LLC</VendorS>
+		<PatchID>22728</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Google Chrome Installer</ProductS>
+		<DownloadNameS>131.0.6778.265_chrome_installer.exe</DownloadNameS>
+		<FileNameS>Google_Chrome_134.x_x32_134.0.6998.36.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright 2025 Google LLC. All rights reserved.</CopyrightS>
+		<DescriptionS>Google Chrome Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>134.0.6998.36</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Google Chrome 134.x x32 134.0.6998.36</DescrS>
+		<ID>122100</ID>
+		<FileVersionS>134.0.6998.36</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Google LLC</VendorS>
+		<PatchID>22729</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Google Chrome Installer</ProductS>
+		<DownloadNameS>131.0.6778.265_chrome_installer.exe</DownloadNameS>
+		<FileNameS>Google_Chrome_134.x_x64_134.0.6998.36.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright 2025 Google LLC. All rights reserved.</CopyrightS>
+		<DescriptionS>Google Chrome Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>134.0.6998.36</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Google Chrome 134.x x64 134.0.6998.36</DescrS>
+		<ID>122101</ID>
+		<FileVersionS>134.0.6998.36</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>22730</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>GoogleChromeStandaloneEnterprise.msi</DownloadNameS>
+		<FileNameS>Google_Chrome_Enterprise_134.x_x32_134.0.6998.36.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>310</Revision>
+		<DescrS>Google Chrome Enterprise 134.x x32 134.0.6998.36</DescrS>
+		<ID>122102</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>22731</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>GoogleChromeStandaloneEnterprise64.msi</DownloadNameS>
+		<FileNameS>Google_Chrome_Enterprise_134.x_x64_134.0.6998.36.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>339</Revision>
+		<DescrS>Google Chrome Enterprise 134.x x64 134.0.6998.36</DescrS>
+		<ID>122103</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dominik Reichl                                              </VendorS>
+		<PatchID>22732</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>KeePass Password Safe                                       </ProductS>
+		<DownloadNameS>KeePass-2.57-Setup.exe</DownloadNameS>
+		<FileNameS>KeePass_Password_Safe_2.x_2.58.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright © 2003-2025 Dominik Reichl                                                                </CopyrightS>
+		<DescriptionS>KeePass Password Safe 2.58 Setup                            </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>2.58.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>KeePass Password Safe 2.x 2.58</DescrS>
+		<ID>122104</ID>
+		<FileVersionS>2.58.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Apache Software Foundation</VendorS>
+		<PatchID>22743</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Apache Tomcat</ProductS>
+		<DownloadNameS>apache-tomcat-9.0.98.exe</DownloadNameS>
+		<FileNameS>Apache_Tomcat_9.x_9.0.102.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright (c) 1999-2025 The Apache Software Foundation</CopyrightS>
+		<DescriptionS>Apache Tomcat Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>9.0.102.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Apache Tomcat 9.x 9.0.102</DescrS>
+		<ID>122673</ID>
+		<FileVersionS>9.0.102.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>22744</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>AppleMobileDeviceSupport.msi</DownloadNameS>
+		<FileNameS>Apple_Mobile_Device_Support_18.x_x32_18.0.0.45.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Apple Mobile Device Support 18.x x32 18.0.0.45</DescrS>
+		<ID>122674</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>22745</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>AppleMobileDeviceSupport64.msi</DownloadNameS>
+		<FileNameS>Apple_Mobile_Device_Support_18.x_x64_18.0.0.45.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Apple Mobile Device Support 18.x x64 18.0.0.45</DescrS>
+		<ID>122675</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>22746</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>iTunes.msi</DownloadNameS>
+		<FileNameS>Apple_iTunes_12.x_12.13.6.1.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Apple iTunes 12.x 12.13.6.1</DescrS>
+		<ID>122676</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>22747</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>iTunes64.msi</DownloadNameS>
+		<FileNameS>Apple_iTunes_12.x_x64_12.13.6.1.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Apple iTunes 12.x x64 12.13.6.1</DescrS>
+		<ID>122677</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>TeamViewer Germany GmbH</VendorS>
+		<PatchID>22750</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>TeamViewer</ProductS>
+		<DownloadNameS>TeamViewer_Setup.exe</DownloadNameS>
+		<FileNameS>TeamViewer_15.x_15.63.5.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>TeamViewer Germany GmbH</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>15.63.5.0</ProductVersionS>
+		<Revision>104</Revision>
+		<DescrS>TeamViewer 15.x 15.63.5</DescrS>
+		<ID>122680</ID>
+		<FileVersionS>15.63.5.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>TeamViewer Germany GmbH</VendorS>
+		<PatchID>22751</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>TeamViewer</ProductS>
+		<DownloadNameS>TeamViewer_Setup_x64.exe</DownloadNameS>
+		<FileNameS>TeamViewer_15.x_x64_15.63.5.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>TeamViewer Germany GmbH</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>15.63.5.0</ProductVersionS>
+		<Revision>16</Revision>
+		<DescrS>TeamViewer 15.x x64 15.63.5</DescrS>
+		<ID>122681</ID>
+		<FileVersionS>15.63.5.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>TeamViewer</VendorS>
+		<PatchID>22752</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>TeamViewer Host Installer</ProductS>
+		<DownloadNameS>TeamViewer_Host_Setup.exe</DownloadNameS>
+		<FileNameS>TeamViewer_Host_15.x_15.63.5.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>TeamViewer</CopyrightS>
+		<DescriptionS>TeamViewer Remote Control Application Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>15.63.5.0</ProductVersionS>
+		<Revision>28</Revision>
+		<DescrS>TeamViewer Host 15.x 15.63.5</DescrS>
+		<ID>122682</ID>
+		<FileVersionS>15.63.5.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>TeamViewer</VendorS>
+		<PatchID>22753</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>TeamViewer Host Installer</ProductS>
+		<DownloadNameS>TeamViewer_Host_Setup_x64.exe</DownloadNameS>
+		<FileNameS>TeamViewer_Host_15.x_x64_15.63.5.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>TeamViewer</CopyrightS>
+		<DescriptionS>TeamViewer Remote Control Application Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>15.63.5.0</ProductVersionS>
+		<Revision>16</Revision>
+		<DescrS>TeamViewer Host 15.x x64 15.63.5</DescrS>
+		<ID>122683</ID>
+		<FileVersionS>15.63.5.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Google LLC</VendorS>
+		<PatchID>22760</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Google Chrome Installer</ProductS>
+		<DownloadNameS>131.0.6778.265_chrome_installer.exe</DownloadNameS>
+		<FileNameS>Google_Chrome_134.x_x32_134.0.6998.89.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright 2025 Google LLC. All rights reserved.</CopyrightS>
+		<DescriptionS>Google Chrome Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>134.0.6998.89</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Google Chrome 134.x x32 134.0.6998.89</DescrS>
+		<ID>122690</ID>
+		<FileVersionS>134.0.6998.89</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Google LLC</VendorS>
+		<PatchID>22761</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Google Chrome Installer</ProductS>
+		<DownloadNameS>131.0.6778.265_chrome_installer.exe</DownloadNameS>
+		<FileNameS>Google_Chrome_134.x_x64_134.0.6998.89.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright 2025 Google LLC. All rights reserved.</CopyrightS>
+		<DescriptionS>Google Chrome Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>134.0.6998.89</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Google Chrome 134.x x64 134.0.6998.89</DescrS>
+		<ID>122691</ID>
+		<FileVersionS>134.0.6998.89</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>22762</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>GoogleChromeStandaloneEnterprise.msi</DownloadNameS>
+		<FileNameS>Google_Chrome_Enterprise_134.x_x32_134.0.6998.89.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>311</Revision>
+		<DescrS>Google Chrome Enterprise 134.x x32 134.0.6998.89</DescrS>
+		<ID>122692</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>22763</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>GoogleChromeStandaloneEnterprise64.msi</DownloadNameS>
+		<FileNameS>Google_Chrome_Enterprise_134.x_x64_134.0.6998.89.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>340</Revision>
+		<DescrS>Google Chrome Enterprise 134.x x64 134.0.6998.89</DescrS>
+		<ID>122693</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Skype Technologies S.A.</VendorS>
+		<PatchID>22764</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Skype</ProductS>
+		<DownloadNameS>Skype-8.134.0.202.exe</DownloadNameS>
+		<FileNameS>Skype_for_Windows_8.x_8.138.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>(c) 2025 Skype and/or Microsoft</CopyrightS>
+		<DescriptionS>Skype Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>8.138.0.203</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Skype for Windows 8.x 8.138</DescrS>
+		<ID>122694</ID>
+		<FileVersionS>8.138.0.203</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>The GIMP Team                                               </VendorS>
+		<PatchID>22776</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>GIMP                                                        </ProductS>
+		<DownloadNameS>gimp-2.10.38-setup.exe</DownloadNameS>
+		<FileNameS>GIMP_3.x_3.0.0.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>                                                                                                    </CopyrightS>
+		<DescriptionS>GIMP Setup                                                  </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>3.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>GIMP 3.x 3.0.0</DescrS>
+		<ID>122832</ID>
+		<FileVersionS>3.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>The Git Development Community                               </VendorS>
+		<PatchID>22777</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Git                                                         </ProductS>
+		<DownloadNameS>Git-2.47.1.2-64-bit.exe</DownloadNameS>
+		<FileNameS>Git_for_Windows_2.x_x64_2.49.0.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>                                                                                                    </CopyrightS>
+		<DescriptionS>Git Setup                                                   </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>2.49.0.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Git for Windows 2.x x64 2.49.0</DescrS>
+		<ID>122833</ID>
+		<FileVersionS>2.49.0.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Gen Digital Inc.</VendorS>
+		<PatchID>22781</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>CCleaner</ProductS>
+		<DownloadNameS>ccsetup631_slim.exe</DownloadNameS>
+		<FileNameS>CCleaner_6.x_6.34.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright © 2005-2025 Gen Digital Inc. All rights reserved.</CopyrightS>
+		<DescriptionS>CCleaner Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>6.34.0.11482</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>CCleaner 6.x 6.34</DescrS>
+		<ID>122837</ID>
+		<FileVersionS>6.34.0.11482</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<PatchID>22783</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Dropbox Update</ProductS>
+		<DownloadNameS>Dropbox%20215.4.7202%20Offline%20Installer.exe</DownloadNameS>
+		<FileNameS>Dropbox_220.x_KSC_220.4.4126.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright: Dropbox, Inc. 2015 (Omaha Copyright Google Inc.)</CopyrightS>
+		<DescriptionS>Dropbox Update Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.3.983.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Dropbox 220.x KSC 220.4.4126</DescrS>
+		<ID>122839</ID>
+		<FileVersionS>1.3.983.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Google LLC</VendorS>
+		<PatchID>22784</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Google Chrome Installer</ProductS>
+		<DownloadNameS>131.0.6778.265_chrome_installer.exe</DownloadNameS>
+		<FileNameS>Google_Chrome_134.x_x32_134.0.6998.118.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright 2025 Google LLC. All rights reserved.</CopyrightS>
+		<DescriptionS>Google Chrome Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>134.0.6998.118</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Google Chrome 134.x x32 134.0.6998.118</DescrS>
+		<ID>122840</ID>
+		<FileVersionS>134.0.6998.118</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Google LLC</VendorS>
+		<PatchID>22785</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Google Chrome Installer</ProductS>
+		<DownloadNameS>131.0.6778.265_chrome_installer.exe</DownloadNameS>
+		<FileNameS>Google_Chrome_134.x_x64_134.0.6998.118.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright 2025 Google LLC. All rights reserved.</CopyrightS>
+		<DescriptionS>Google Chrome Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>134.0.6998.118</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Google Chrome 134.x x64 134.0.6998.118</DescrS>
+		<ID>122841</ID>
+		<FileVersionS>134.0.6998.118</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>22786</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>GoogleChromeStandaloneEnterprise.msi</DownloadNameS>
+		<FileNameS>Google_Chrome_Enterprise_134.x_x32_134.0.6998.118.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>312</Revision>
+		<DescrS>Google Chrome Enterprise 134.x x32 134.0.6998.118</DescrS>
+		<ID>122842</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>22787</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>GoogleChromeStandaloneEnterprise64.msi</DownloadNameS>
+		<FileNameS>Google_Chrome_Enterprise_134.x_x64_134.0.6998.118.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>341</Revision>
+		<DescrS>Google Chrome Enterprise 134.x x64 134.0.6998.118</DescrS>
+		<ID>122843</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+</DownloadLinks>

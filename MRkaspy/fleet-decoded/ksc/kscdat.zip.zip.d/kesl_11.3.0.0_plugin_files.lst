@@ -1,0 +1,89 @@
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/chinese_simplified-20221130_110014/3635353137347c44454c7c31/klcfginst.msi]
+LCID=2052
+extract_unsupported=2
+internal_version=11.3.0.0
+lang=zh-hans
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 11.3.0 for Linux
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/chinese_simplified-20221115_174432/3635333331317c44454c7c4e554c4c/release_notes_KESL_11.3.0_zh-Hans.txt
+sha256=dedbbf7044babab3b339ec477536b1703d39264db8a446169b9a7973d163aff8
+timestamp=2022-12-20 16:49:23
+type=2
+uid=1da3af79-6a64-44b4-9682-cba202ffecaa
+version=11.3.0.539
+
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/english-20221130_110014/3635353137377c44454c7c31/klcfginst.msi]
+LCID=1033
+extract_unsupported=2
+internal_version=11.3.0.0
+lang=en
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 11.3.0 for Linux
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/english-20221115_174432/3635333331347c44454c7c4e554c4c/release_notes_KESL_11.3.0_en.txt
+sha256=df55ba541163112ea196793ab13368394ec090c4b04a478abcd38357038cbae0
+timestamp=2022-12-20 16:49:23
+type=2
+uid=2c5bf312-614c-47ae-9291-d9d095a98eac
+version=11.3.0.539
+
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/french-20221130_110014/3635353138307c44454c7c31/klcfginst.msi]
+LCID=1036
+extract_unsupported=2
+internal_version=11.3.0.0
+lang=fr
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 11.3.0 for Linux
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/french-20221115_174432/3635333331377c44454c7c4e554c4c/release_notes_KESL_11.3.0_fr.txt
+sha256=844a78a32f1358663c9ccf88ddd36114622bc6a2aa62fca5692db5ba73d9e4e6
+timestamp=2022-12-20 16:49:23
+type=2
+uid=3600db74-2fb6-4f32-bda5-3737940d6b24
+version=11.3.0.539
+
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/german-20221130_110014/3635353136397c44454c7c31/klcfginst.msi]
+LCID=1031
+extract_unsupported=2
+internal_version=11.3.0.0
+lang=de
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 11.3.0 für Linux
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/german-20221115_174432/3635333330387c44454c7c4e554c4c/release_notes_KESL_11.3.0_de.txt
+sha256=6d1bb40cbf66cb4b8cac166274927432b5357c769ae907581d51aa53f6c7830c
+timestamp=2022-12-20 16:49:23
+type=2
+uid=c897bf7b-fff6-4935-995a-124b4d6c93fc
+version=11.3.0.539
+
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/japanese-20221130_110014/3635353138337c44454c7c31/klcfginst.msi]
+LCID=1041
+extract_unsupported=2
+internal_version=11.3.0.0
+lang=ja
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 11.3.0 for Linux
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/japanese-20221115_174432/3635333332307c44454c7c4e554c4c/release_notes_KESL_11.3.0_ja.txt
+sha256=bce34c9e80ee6206f699826a9c3a6148edbb96aa20c4e76355d1b1695a7f1daf
+timestamp=2022-12-20 16:49:23
+type=2
+uid=21ce340a-2de5-457c-b509-89ca7da68da7
+version=11.3.0.539
+
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/russian-20221130_110014/3635353138367c44454c7c31/klcfginst.msi]
+LCID=1049
+extract_unsupported=2
+internal_version=11.3.0.0
+lang=ru
+platform=6
+product=kesl
+product_name=Kaspersky Endpoint Security 11.3.0 для Linux
+readme=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.3.0.7441/russian-20221115_174432/3635333332337c44454c7c4e554c4c/release_notes_KESL_11.3.0_ru.txt
+sha256=e8a2bd172db1c7f74aeda7501a5da58255df1c8ffecd03145a890c4d71f68f47
+timestamp=2022-12-20 16:49:23
+type=2
+uid=fd3ab4d6-0ef3-4d67-a698-8e2f059dd80a
+version=11.3.0.539

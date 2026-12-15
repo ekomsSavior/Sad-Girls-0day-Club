@@ -1,0 +1,14 @@
+[https://products.s.kaspersky-labs.com/workstations/kesmac10/11.2.0.60/multilanguage-20210722.1304.0/3437383930397c44454c7c4e554c4c/web_plugin_kes_mac_11.2.0.60.zip]
+LCID=0
+extract_unsupported=2
+internal_version=11.2.0.0
+lang=
+platform=10
+product=KESMAC11
+product_name=Kaspersky Endpoint Security for Mac Web Console Plugin 11.2
+readme=https://products.s.kaspersky-labs.com/workstations/kesmac10/11.2.0.60/english-20210726_141738/3437383931317c44454c7c4e554c4c/Kaspersky%20Endpoint%20Security%20for%20Mac%2011.2%20Release%20Notes.html
+sha256=41065af9c47d24c9ea29201bc3b99d2370341eef777aab70e2cc17a07bfd6076
+timestamp=2021-07-28 02:56:25
+type=16
+uid=0ee46a01-e323-4f7d-9226-13b66d73821f
+version=11.2.0.60

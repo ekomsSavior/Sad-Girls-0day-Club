@@ -1,0 +1,79 @@
+# Rules for IEC_60870_5_101, stack type 34
+
+device_type_detects:
+    - device_type_detect:
+        id: IEC_60870_5_101_ResetRemoteLink_SenderIsGateway
+        device_type: 31
+        system_command: Iec101SysCommand_ResetRemoteLink
+        target: sender
+        confidence: 70
+    
+    - device_type_detect:
+        id: IEC_60870_5_101_ResetRemoteLinkAck_ReceiverIsGateway
+        device_type: 31
+        system_command: Iec101SysCommand_ResetRemoteLinkAck
+        target: receiver
+        confidence: 70
+    
+    - device_type_detect:
+        id: IEC_60870_5_101_ResetRemoteLinkNack_ReceiverIsGateway
+        device_type: 31
+        system_command: Iec101SysCommand_ResetRemoteLinkNack
+        target: receiver
+        confidence: 70
+    
+    - device_type_detect:
+        id: IEC_60870_5_101_ResetOfUserProcess_SenderIsGateway
+        device_type: 31
+        system_command: Iec101SysCommand_ResetOfUserProcess
+        target: sender
+        confidence: 70
+    
+    - device_type_detect:
+        id: IEC_60870_5_101_ResetOfUserProcessAck_ReceiverIsGateway
+        device_type: 31
+        system_command: Iec101SysCommand_ResetOfUserProcessAck
+        target: receiver
+        confidence: 70
+    
+    - device_type_detect:
+        id: IEC_60870_5_101_ResetOfUserProcessNack_ReceiverIsGateway
+        device_type: 31
+        system_command: Iec101SysCommand_ResetOfUserProcessNack
+        target: receiver
+        confidence: 70
+    
+    - device_type_detect:
+        id: IEC_60870_5_101_TestFunctionOfLink_SenderIsGateway
+        device_type: 31
+        system_command: Iec101SysCommand_TestFunctionOfLink
+        target: sender
+        confidence: 70
+    
+    - device_type_detect:
+        id: IEC_60870_5_101_RequestStatusOfLink_SenderIsGateway
+        device_type: 31
+        system_command: Iec101SysCommand_RequestStatusOfLink
+        target: sender
+        confidence: 70
+    
+    - device_type_detect:
+        id: IEC_60870_5_101_StatusOfLinkAccessDemand_ReceiverIsGateway
+        device_type: 31
+        system_command: Iec101SysCommand_StatusOfLinkAccessDemand
+        target: receiver
+        confidence: 70
+    
+    - device_type_detect:
+        id: IEC_60870_5_101_LinkServiceNotFunctioning_ReceiverIsGateway
+        device_type: 31
+        system_command: Iec101SysCommand_LinkServiceNotFunctioning
+        target: receiver
+        confidence: 70
+    
+    - device_type_detect:
+        id: IEC_60870_5_101_LinkServiceNotImplemented_ReceiverIsGateway
+        device_type: 31
+        system_command: Iec101SysCommand_LinkServiceNotImplemented
+        target: receiver
+        confidence: 70

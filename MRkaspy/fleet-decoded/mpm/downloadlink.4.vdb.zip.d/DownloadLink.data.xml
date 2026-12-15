@@ -1,0 +1,1917 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadLinks>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Igor Pavlov</VendorS>
+		<PatchID>8498</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>7-Zip</ProductS>
+		<DownloadNameS>7z1900-x64.exe</DownloadNameS>
+		<FileNameS>7z1900-x64.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright (c) 1999-2018 Igor Pavlov</CopyrightS>
+		<DescriptionS>7-Zip Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>19.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>7-Zip 19.x x64</DescrS>
+		<ID>40470</ID>
+		<FileVersionS>19.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Igor Pavlov</VendorS>
+		<PatchID>8499</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>7-Zip</ProductS>
+		<DownloadNameS>7z1900.exe</DownloadNameS>
+		<FileNameS>7z1900.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright (c) 1999-2018 Igor Pavlov</CopyrightS>
+		<DescriptionS>7-Zip Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>19.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>7-Zip 19.x</DescrS>
+		<ID>40471</ID>
+		<FileVersionS>19.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>8572</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>MPM test sample</ProductS>
+		<DownloadNameS>MPM test sample non-critical_1.1.exe</DownloadNameS>
+		<FileNameS>MPM test sample non-critical_1.1.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>6</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.1</ProductVersionS>
+		<Revision>1</Revision>
+		<DescrS>MPM test sample non-critical 1.1</DescrS>
+		<ID>41224</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>                                                            </VendorS>
+		<PatchID>8573</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>MPM non critical sample                                     </ProductS>
+		<DownloadNameS>sample1.5_noncr.exe</DownloadNameS>
+		<FileNameS>sample1.5_noncr.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>6</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS>MPM non critical sample Setup                               </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>1</Revision>
+		<DescrS>MPM test sample non-critical 1.x</DescrS>
+		<ID>41225</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>                                                            </VendorS>
+		<PatchID>8574</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>MPM critical sample                                         </ProductS>
+		<DownloadNameS>sample1.1cr.exe</DownloadNameS>
+		<FileNameS>sample1.1cr.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>6</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS>MPM critical sample Setup                                   </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>MPM test sample critical 1.x</DescrS>
+		<ID>41226</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>                                                            </VendorS>
+		<PatchID>8575</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>MPM critical sample                                         </ProductS>
+		<DownloadNameS>sample1.5cr.exe</DownloadNameS>
+		<FileNameS>sample1.5cr.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>6</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS>MPM critical sample Setup                                   </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>MPM test sample critical 1.x</DescrS>
+		<ID>41227</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>                                                            </VendorS>
+		<PatchID>8584</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>MPM non critical sample EULA                                </ProductS>
+		<DownloadNameS>sample1.1_noncr_EULA.exe</DownloadNameS>
+		<FileNameS>sample1.1_noncr_EULA.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>6</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS>MPM non critical sample EULA Setup                          </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>MPM test sample non-critical EULA 1.x</DescrS>
+		<ID>41238</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>                                                            </VendorS>
+		<PatchID>8585</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>MPM non critical sample EULA                                </ProductS>
+		<DownloadNameS>sample1.5_noncr_EULA.exe</DownloadNameS>
+		<FileNameS>sample1.5_noncr_EULA.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>6</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS>MPM non critical sample EULA Setup                          </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>MPM test sample non-critical EULA 1.x</DescrS>
+		<ID>41239</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>                                                            </VendorS>
+		<PatchID>8586</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>MPM critical sample EULA                                    </ProductS>
+		<DownloadNameS>sample1.1cr_EULA.exe</DownloadNameS>
+		<FileNameS>sample1.1cr_EULA.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>6</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS>MPM critical sample EULA Setup                              </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>MPM test sample critical 1.x</DescrS>
+		<ID>41240</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>                                                            </VendorS>
+		<PatchID>8587</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>MPM critical sample EULA                                    </ProductS>
+		<DownloadNameS>sample1.5cr_EULA.exe</DownloadNameS>
+		<FileNameS>sample1.5cr_EULA.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>6</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS>MPM critical sample EULA Setup                              </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>MPM test sample critical EULA 1.x</DescrS>
+		<ID>41241</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>8611</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>7z1900.msi</DownloadNameS>
+		<FileNameS>7z1900.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>7-Zip 19.x x32 MSI installer</DescrS>
+		<ID>41268</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>8612</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>7z1900-x64.msi</DownloadNameS>
+		<FileNameS>7z1900-x64.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>7-Zip 19.x x64 MSI installer</DescrS>
+		<ID>41269</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Sublime HQ Pty Ltd                                          </VendorS>
+		<PatchID>8613</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Sublime Text 3                                              </ProductS>
+		<DownloadNameS>Sublime%20Text%20Build%203200%20Setup.exe</DownloadNameS>
+		<FileNameS>Sublime%20Text%20Build%203200%20Setup.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS>Sublime Text 3 Setup                                        </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Sublime Text 3.x</DescrS>
+		<ID>41270</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Sublime HQ Pty Ltd                                          </VendorS>
+		<PatchID>8614</PatchID>
+		<SigVendorID>15888</SigVendorID>
+		<ProductS>Sublime Text 3                                              </ProductS>
+		<DownloadNameS>Sublime%20Text%20Build%203200%20x64%20Setup.exe</DownloadNameS>
+		<FileNameS>Sublime%20Text%20Build%203200%20x64%20Setup.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS>Sublime Text 3 Setup                                        </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Sublime Text 3.x x64</DescrS>
+		<ID>41271</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Sublime HQ Pty Ltd                                          </VendorS>
+		<PatchID>8732</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Sublime Text 3                                              </ProductS>
+		<DownloadNameS>Sublime%20Text%20Build%203207%20Setup.exe</DownloadNameS>
+		<FileNameS>Sublime%20Text%20Build%203207%20Setup.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS>Sublime Text 3 Setup                                        </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Sublime Text 3.x</DescrS>
+		<ID>42306</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Sublime HQ Pty Ltd                                          </VendorS>
+		<PatchID>8733</PatchID>
+		<SigVendorID>15888</SigVendorID>
+		<ProductS>Sublime Text 3                                              </ProductS>
+		<DownloadNameS>Sublime%20Text%20Build%203207%20x64%20Setup.exe</DownloadNameS>
+		<FileNameS>Sublime%20Text%20Build%203207%20x64%20Setup.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS>Sublime Text 3 Setup                                        </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Sublime Text 3.x x64</DescrS>
+		<ID>42307</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<PatchID>9102</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Dropbox Update</ProductS>
+		<DownloadNameS>Dropbox%2075.4.141%20Offline%20Installer.exe</DownloadNameS>
+		<FileNameS>Dropbox%2075.4.141%20Offline%20Installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright: Dropbox, Inc. 2015 (Omaha Copyright Google Inc.)</CopyrightS>
+		<DescriptionS>Dropbox Update Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.3.189.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Dropbox 75.x</DescrS>
+		<ID>44633</ID>
+		<FileVersionS>1.3.189.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1025.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44857</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1026.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44858</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1027.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44859</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_2052.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44860</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1029.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44861</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1030.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44862</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1031.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44863</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1032.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44864</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_2057.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44865</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_11274.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44866</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1035.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44867</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1036.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44868</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1037.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44869</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1038.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44870</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1039.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44871</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1040.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44872</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1041.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44873</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1042.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44874</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1043.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44875</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1044.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44876</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1045.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44877</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1046.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44878</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1047.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44879</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1048.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44880</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1049.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44881</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1050.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44882</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1051.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44883</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1052.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44884</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1053.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44885</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1028.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44886</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1055.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44887</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1057.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44888</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1058.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44889</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1059.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44890</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1060.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44891</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1061.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44892</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1063.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44893</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1066.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44894</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1069.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44895</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1033.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44896</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1084.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44897</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1034.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44898</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_2074.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44899</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1110.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44900</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_2070.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44901</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_1115.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44902</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9137</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>NULL</DownloadNameS>
+		<FileNameS>Mozilla_Thunderbird_60.8.0_2068.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Mozilla Thunderbird 60.8.0</DescrS>
+		<ID>44903</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<PatchID>9138</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Dropbox Update</ProductS>
+		<DownloadNameS>Dropbox%2076.4.126%20Offline%20Installer.exe</DownloadNameS>
+		<FileNameS>Dropbox%2076.4.126%20Offline%20Installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright: Dropbox, Inc. 2015 (Omaha Copyright Google Inc.)</CopyrightS>
+		<DescriptionS>Dropbox Update Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.3.189.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Dropbox 76.x</DescrS>
+		<ID>44904</ID>
+		<FileVersionS>1.3.189.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<PatchID>9148</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Dropbox Update</ProductS>
+		<DownloadNameS>Dropbox%2077.4.131%20Offline%20Installer.exe</DownloadNameS>
+		<FileNameS>Dropbox%2077.4.131%20Offline%20Installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright: Dropbox, Inc. 2015 (Omaha Copyright Google Inc.)</CopyrightS>
+		<DescriptionS>Dropbox Update Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.3.189.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Dropbox 77.x</DescrS>
+		<ID>45115</ID>
+		<FileVersionS>1.3.189.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<PatchID>9195</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Dropbox Update</ProductS>
+		<DownloadNameS>Dropbox%2078.4.119%20Offline%20Installer.exe</DownloadNameS>
+		<FileNameS>Dropbox%2078.4.119%20Offline%20Installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright: Dropbox, Inc. 2015 (Omaha Copyright Google Inc.)</CopyrightS>
+		<DescriptionS>Dropbox Update Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.3.189.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Dropbox 78.x</DescrS>
+		<ID>45294</ID>
+		<FileVersionS>1.3.189.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<PatchID>9251</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Dropbox Update</ProductS>
+		<DownloadNameS>Dropbox%2079.4.143%20Offline%20Installer.exe</DownloadNameS>
+		<FileNameS>Dropbox%2079.4.143%20Offline%20Installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright: Dropbox, Inc. 2015 (Omaha Copyright Google Inc.)</CopyrightS>
+		<DescriptionS>Dropbox Update Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.3.189.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Dropbox 79.x</DescrS>
+		<ID>45350</ID>
+		<FileVersionS>1.3.189.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<PatchID>9361</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Dropbox Update</ProductS>
+		<DownloadNameS>Dropbox%2080.4.127%20Offline%20Installer.exe</DownloadNameS>
+		<FileNameS>Dropbox%2080.4.127%20Offline%20Installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright: Dropbox, Inc. 2015 (Omaha Copyright Google Inc.)</CopyrightS>
+		<DescriptionS>Dropbox Update Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.3.189.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Dropbox 80.x</DescrS>
+		<ID>46468</ID>
+		<FileVersionS>1.3.189.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<PatchID>9395</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Dropbox Update</ProductS>
+		<DownloadNameS>Dropbox%2081.4.195%20Offline%20Installer.exe</DownloadNameS>
+		<FileNameS>Dropbox%2081.4.195%20Offline%20Installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright: Dropbox, Inc. 2015 (Omaha Copyright Google Inc.)</CopyrightS>
+		<DescriptionS>Dropbox Update Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.3.241.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Dropbox 81.x</DescrS>
+		<ID>46706</ID>
+		<FileVersionS>1.3.241.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Sublime HQ Pty Ltd                                          </VendorS>
+		<PatchID>9453</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Sublime Text 3                                              </ProductS>
+		<DownloadNameS>Sublime%20Text%20Build%203211%20Setup.exe</DownloadNameS>
+		<FileNameS>Sublime%20Text%20Build%203211%20Setup.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS>Sublime Text 3 Setup                                        </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Sublime Text 3.x</DescrS>
+		<ID>46998</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Sublime HQ Pty Ltd                                          </VendorS>
+		<PatchID>9454</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Sublime Text 3                                              </ProductS>
+		<DownloadNameS>Sublime%20Text%20Build%203211%20x64%20Setup.exe</DownloadNameS>
+		<FileNameS>Sublime%20Text%20Build%203211%20x64%20Setup.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS>Sublime Text 3 Setup                                        </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Sublime Text 3.x x64</DescrS>
+		<ID>46999</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>9472</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>AppleSoftwareUpdate.msi</DownloadNameS>
+		<FileNameS>AppleSoftwareUpdate.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Apple Software Update 2.x</DescrS>
+		<ID>47147</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<PatchID>9486</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Dropbox Update</ProductS>
+		<DownloadNameS>Dropbox%2082.4.156%20Offline%20Installer.exe</DownloadNameS>
+		<FileNameS>Dropbox%2082.4.156%20Offline%20Installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright: Dropbox, Inc. 2015 (Omaha Copyright Google Inc.)</CopyrightS>
+		<DescriptionS>Dropbox Update Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.3.241.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Dropbox 82.x</DescrS>
+		<ID>47167</ID>
+		<FileVersionS>1.3.241.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<PatchID>9520</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Dropbox Update</ProductS>
+		<DownloadNameS>Dropbox%2083.4.152%20Offline%20Installer.exe</DownloadNameS>
+		<FileNameS>Dropbox%2083.4.152%20Offline%20Installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright: Dropbox, Inc. 2015 (Omaha Copyright Google Inc.)</CopyrightS>
+		<DescriptionS>Dropbox Update Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.3.241.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Dropbox 83.x</DescrS>
+		<ID>47376</ID>
+		<FileVersionS>1.3.241.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<PatchID>9596</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Dropbox Update</ProductS>
+		<DownloadNameS>Dropbox%2084.4.170%20Offline%20Installer.exe</DownloadNameS>
+		<FileNameS>Dropbox%2084.4.170%20Offline%20Installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright: Dropbox, Inc. 2015 (Omaha Copyright Google Inc.)</CopyrightS>
+		<DescriptionS>Dropbox Update Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.3.241.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Dropbox 84.x</DescrS>
+		<ID>47778</ID>
+		<FileVersionS>1.3.241.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<PatchID>9657</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Dropbox Update</ProductS>
+		<DownloadNameS>Dropbox%2085.4.155%20Offline%20Installer.exe</DownloadNameS>
+		<FileNameS>Dropbox%2085.4.155%20Offline%20Installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright: Dropbox, Inc. 2015 (Omaha Copyright Google Inc.)</CopyrightS>
+		<DescriptionS>Dropbox Update Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.3.241.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Dropbox 85.x</DescrS>
+		<ID>48295</ID>
+		<FileVersionS>1.3.241.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<PatchID>9717</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Dropbox Update</ProductS>
+		<DownloadNameS>Dropbox%2086.4.146%20Offline%20Installer.exe</DownloadNameS>
+		<FileNameS>Dropbox%2086.4.146%20Offline%20Installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright: Dropbox, Inc. 2015 (Omaha Copyright Google Inc.)</CopyrightS>
+		<DescriptionS>Dropbox Update Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.3.241.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Dropbox 86.x</DescrS>
+		<ID>48670</ID>
+		<FileVersionS>1.3.241.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9783</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>VATG blocking process sample All users</ProductS>
+		<DownloadNameS>VATG blocking process sample All users_1.1.exe</DownloadNameS>
+		<FileNameS>VATG blocking process sample All users_1.1.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.1</ProductVersionS>
+		<Revision>2</Revision>
+		<DescrS>VATG blocking process sample All users 1.1</DescrS>
+		<ID>48865</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>                                                            </VendorS>
+		<PatchID>9784</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>VATG bp sample                                              </ProductS>
+		<DownloadNameS>vatg_bp_sample1.5.exe</DownloadNameS>
+		<FileNameS>vatg_bp_sample1.5.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS>VATG bp sample Setup                                        </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>3</Revision>
+		<DescrS>VATG blocking process sample All users 1.x</DescrS>
+		<ID>48866</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<PatchID>9785</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Dropbox Update</ProductS>
+		<DownloadNameS>Dropbox%2087.4.138%20Offline%20Installer.exe</DownloadNameS>
+		<FileNameS>Dropbox%2087.4.138%20Offline%20Installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright: Dropbox, Inc. 2015 (Omaha Copyright Google Inc.)</CopyrightS>
+		<DescriptionS>Dropbox Update Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.3.241.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Dropbox 87.x</DescrS>
+		<ID>48867</ID>
+		<FileVersionS>1.3.241.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>NULL</VendorS>
+		<PatchID>9809</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>VATG blocking process sample Current user</ProductS>
+		<DownloadNameS>VATG blocking process sample Current user_1.1.exe</DownloadNameS>
+		<FileNameS>VATG blocking process sample Current user_1.1.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.1</ProductVersionS>
+		<Revision>2</Revision>
+		<DescrS>VATG blocking process sample Current user 1.1</DescrS>
+		<ID>48917</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>                                                            </VendorS>
+		<PatchID>9810</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>VATG bp sample                                              </ProductS>
+		<DownloadNameS>vatg_bp_sample1.5.exe</DownloadNameS>
+		<FileNameS>vatg_bp_sample1.5.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS>VATG bp sample Setup                                        </DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>0.0.0.0</ProductVersionS>
+		<Revision>3</Revision>
+		<DescrS>VATG blocking process sample Current user 1.x</DescrS>
+		<ID>48918</ID>
+		<FileVersionS>0.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<PatchID>9854</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Dropbox Update</ProductS>
+		<DownloadNameS>Dropbox%2088.4.172%20Offline%20Installer.exe</DownloadNameS>
+		<FileNameS>Dropbox%2088.4.172%20Offline%20Installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright: Dropbox, Inc. 2015 (Omaha Copyright Google Inc.)</CopyrightS>
+		<DescriptionS>Dropbox Update Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.3.241.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Dropbox 88.x</DescrS>
+		<ID>49267</ID>
+		<FileVersionS>1.3.241.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Dropbox, Inc.</VendorS>
+		<PatchID>9934</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS>Dropbox Update</ProductS>
+		<DownloadNameS>Dropbox%2089.4.278%20Offline%20Installer.exe</DownloadNameS>
+		<FileNameS>Dropbox%2089.4.278%20Offline%20Installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright: Dropbox, Inc. 2015 (Omaha Copyright Google Inc.)</CopyrightS>
+		<DescriptionS>Dropbox Update Setup</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.3.241.1</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Dropbox 89.x</DescrS>
+		<ID>49919</ID>
+		<FileVersionS>1.3.241.1</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>9945</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>Bonjour.msi</DownloadNameS>
+		<FileNameS>Bonjour.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Apple Bonjour for Windows 3.x</DescrS>
+		<ID>49977</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>9946</PatchID>
+		<SigVendorID>NULL</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>Bonjour64.msi</DownloadNameS>
+		<FileNameS>Bonjour64.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Apple Bonjour for Windows 3.x x64</DescrS>
+		<ID>49978</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+</DownloadLinks>

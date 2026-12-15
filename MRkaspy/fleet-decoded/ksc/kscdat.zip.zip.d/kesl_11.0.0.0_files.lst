@@ -1,0 +1,24 @@
+[https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.1.0.3013/multilanguage-INT-11.1.1.3013/3336303235357c44454c7c4e554c4c/kesl-11.1.0.3013.klever.zip]
+LCID=1033,1031,1036,1041,1049
+extract_unsupported=3
+internal_version=11.1.0.0
+kscmode=4
+lang=en,de,fr,ja,ru
+platform=6
+product=kesl
+product_name_1031=Kaspersky Endpoint Security 11.1.0 für Linux (Deutsch)
+product_name_1033=Kaspersky Endpoint Security 11.1.0 for Linux (English)
+product_name_1036=Kaspersky Endpoint Security 11.1.0 for Linux (Français (France))
+product_name_1041=Kaspersky Endpoint Security 11.1.0 for Linux (日本語)
+product_name_1049=Kaspersky Endpoint Security 11.1.0 для Linux (Русский)
+readme_1031=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.1.0.3013/german-INT-20200806_000015/3336303236347c44454c7c4e554c4c/release_notes_KESL11.1.0_de.txt
+readme_1033=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.1.0.3013/english-INT-20200806_000015/3336303236377c44454c7c4e554c4c/release_notes_KESL11.1.0_en.txt
+readme_1036=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.1.0.3013/french-INT-20200806_000015/3336303237307c44454c7c4e554c4c/release_notes_KESL11.1.0_fr.txt
+readme_1041=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.1.0.3013/japanese-INT-20200806_000015/3336303237337c44454c7c4e554c4c/release_notes_KESL11.1.0_ja.txt
+readme_1049=https://products.s.kaspersky-labs.com/endpoints/keslinux10/11.1.0.3013/russian-INT-20200806_000015/3336303237367c44454c7c4e554c4c/release_notes_KESL11.1.0_ru.txt
+sha256=5d47b5d5435ddd799490a8542604485ff3dfede19bea0c2f522276e04db3476b
+timestamp=2020-08-26 17:50:39
+type=1
+uid=f5162fec-c549-11ea-87d0-0242ac130003
+version=11.1.0.3013
+

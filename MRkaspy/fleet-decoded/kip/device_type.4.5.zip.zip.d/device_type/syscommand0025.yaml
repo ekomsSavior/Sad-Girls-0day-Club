@@ -1,0 +1,184 @@
+# Rules for AC700F_Dms, stack type 25
+
+device_type_detects:
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceWrite_ReceiverIsScada
+        device_type: 17
+        system_command: FreelanceSysCommand_Write
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceDefineValueList_ReceiverIsScada
+        device_type: 17
+        system_command: FreelanceSysCommand_DefineValueList
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceDeleteValueList_ReceiverIsScada
+        device_type: 17
+        system_command: FreelanceSysCommand_DeleteValueList
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceDownloadInitialize_ReceiverIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_DownloadInitialize
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceDownloadSegment_SenderIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_DownloadSegment
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceDownloadTerminate_SenderIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_DownloadTerminate
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceUploadInitialize_SenderIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_UploadInitialize
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceUploadSegment_SenderIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_UploadSegment
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceUploadTerminate_SenderIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_UploadTerminate
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceDeleteDomain_SenderIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_DeleteDomain
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceProgramStart_ReceiverIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_ProgramStart
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceProgramStop_ReceiverIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_ProgramStop
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceFastDownload_ReceiverIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_FastDownload
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceResolvedUdp_ReceiverIsScada
+        device_type: 17
+        system_command: FreelanceSysCommand_ResolvedUdp
+        target: receiver
+        confidence: 70
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceResetStationDelete_SenderIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_ResetStationDelete
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceResetStationCold_SenderIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_ResetStationCold
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceResetStationWarm_SenderIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_ResetStationWarm
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceDisconnect_SenderIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_Disconnect
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceSendTime_SenderIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_SendTime
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceResolvedTcp_ReceiverIsScada
+        device_type: 17
+        system_command: FreelanceSysCommand_ResolvedTcp
+        target: receiver
+        confidence: 70
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceBootConfigMessage_SenderIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_BootConfigMessage
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceBootConfigMessage2_SenderIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_BootConfigMessage2
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceBootLoadMessage_SenderIsEngineering
+        device_type: 22
+        system_command: FreelanceSysCommand_BootLoadMessage
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceRequestResponseMismatch_ReceiverIsScada
+        device_type: 17
+        system_command: FreelanceSysCommand_RequestResponseMismatch
+        target: receiver
+        confidence: 70
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceRequestWithoutResponse_SenderIsScada
+        device_type: 17
+        system_command: FreelanceSysCommand_RequestWithoutResponse
+        target: sender
+        confidence: 70
+
+    - device_type_detect:
+        id: AC700F_Dms_FreelanceTagValueWriteMismatch_ReceiverIsScada
+        device_type: 17
+        system_command: FreelanceSysCommand_TagValueWriteMismatch
+        target: receiver
+        confidence: 100

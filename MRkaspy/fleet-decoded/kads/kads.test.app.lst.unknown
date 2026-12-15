@@ -1,0 +1,13 @@
+;============================================================================
+; The special line beginning ";!", is used for the instruction of attributes
+; names. For each file undertakes attributes value from a corresponding line.
+; Names of attributes and all values SHOULD BE separated from each other by
+; TAB symbol. Attributes name CASESENSITIVE!
+;============================================================================
+;
+;! Name	CompID	App	KOSAppVersion	SrvPath	Platform
+;
+; ============================================================================
+
+appcollectioninfo.kos.kisg.json	KADS	KOSSDKKISG 3.[0-1]	1.0		kos.kisg
+appcollectioninfo.kos.kisg.json.sign	KADS	KOSSDKKISG 3.[0-1]	1.0		kos.kisg

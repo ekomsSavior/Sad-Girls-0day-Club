@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+	<description package_revision="2012-06-01T16:03:09.8730330Z" />
+	<default>
+		<settings mode="auto">
+			<enabled>true</enabled>
+			<default_deny>
+				<switch_on>
+					<enabled>false</enabled>
+				</switch_on>
+				<switch_off>
+					<enabled>true</enabled>
+					<criteria>
+						<verdict_change_count>2</verdict_change_count>
+						<period unit="days">1</period>
+						<fail_count>2</fail_count>
+					</criteria>
+				</switch_off>
+			</default_deny>
+			<inventarization>
+				<enabled>true</enabled>
+				<rescan_period unit="days">3650</rescan_period>
+				<dynamic_settings>
+					<start_delay unit="days">1</start_delay>
+					<min_duration unit="days">3650</min_duration>
+					<min_count>15000</min_count>
+				</dynamic_settings>
+				<completion_criteria>
+					<criteria state="rescan">
+						<max_not_trust_count>0</max_not_trust_count>
+						<min_trust_percent>100</min_trust_percent>
+					</criteria>
+					<criteria state="dynamic">
+						<max_not_trust_count>0</max_not_trust_count>
+						<min_trust_percent>100</min_trust_percent>
+					</criteria>
+					<criteria state="ais">
+						<max_not_trust_count>0</max_not_trust_count>
+						<min_trust_percent>100</min_trust_percent>
+					</criteria>
+					<criteria state="sco">
+						<max_not_trust_count>0</max_not_trust_count>
+						<min_trust_percent>100</min_trust_percent>
+					</criteria>
+					<criteria state="well-known">
+						<max_not_trust_count>0</max_not_trust_count>
+						<min_trust_percent>100</min_trust_percent>
+					</criteria>
+				</completion_criteria>
+			</inventarization>
+		</settings>
+		<settings mode="manual">
+			<enabled>true</enabled>
+			<inventarization>
+				<enabled>true</enabled>
+				<completion_criteria>
+					<criteria state="ais">
+						<max_not_trust_count>0</max_not_trust_count>
+						<min_trust_percent>100</min_trust_percent>
+					</criteria>
+					<criteria state="sco">
+						<max_not_trust_count>0</max_not_trust_count>
+						<min_trust_percent>100</min_trust_percent>
+					</criteria>
+					<criteria state="well-known">
+						<max_not_trust_count>10</max_not_trust_count>
+						<min_trust_percent>0</min_trust_percent>
+					</criteria>
+				</completion_criteria>
+			</inventarization>
+		</settings>
+	</default>
+</data>

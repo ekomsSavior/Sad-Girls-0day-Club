@@ -1,0 +1,67 @@
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/15.4.0.2019/english-INT-25768054-en/34bef7993c4e4db1b2ac4281d4d5686e/kliosmdm-x86_64-15.4.0.2019-rpm_en.tar.gz]
+LCID=1033
+bitmode=2
+extract_unsupported=3
+internal_version=1.0.0.0
+kscmode=4
+lang=en
+platform=6
+product=KLIOSMDM
+product_name=iOS MDM Server for Linux x64 rpm (English)
+readme=https://products.s.kaspersky-labs.com/endpoints/ksmobile10/15.4.0.2019/english-INT-25768054-en/d21b0be01a8b44b1be5946251649b0f8/release_notes_TR55_plug-in_en.htm
+sha256=c36cd9c17721bf4e260bf1493597166cf020c2c6cea080a38c1fd6d2cdb4de57
+timestamp=2025-10-07 13:25:35
+type=1
+uid=34bef799-3c4e-4db1-b2ac-4281d4d5686e
+version=15.4.0.2019
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/15.4.0.2019/english-INT-25768054-en/51d426eee2334e63b2071b87cb5305d9/kliosmdm-arm64-15.4.0.2019-rpm_en.tar.gz]
+LCID=1033
+bitmode=2
+extract_unsupported=3
+internal_version=1.0.0.0
+kscmode=4
+lang=en
+platform=6
+product=KLIOSMDM
+product_name=iOS MDM Server for Linux aarch64 rpm (English)
+readme=https://products.s.kaspersky-labs.com/endpoints/ksmobile10/15.4.0.2019/english-INT-25768054-en/d21b0be01a8b44b1be5946251649b0f8/release_notes_TR55_plug-in_en.htm
+sha256=0a405ee6f193d8b503fb7048f341446f5a1dba9ad7d04ca2e3290e2dfbee385c
+timestamp=2025-10-07 13:25:35
+type=1
+uid=51d426ee-e233-4e63-b207-1b87cb5305d9
+version=15.4.0.2019
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/15.4.0.2019/english-INT-25768054-en/beb7901c055c4d598cc0f3ac9a761d28/kliosmdm-arm64-15.4.0.2019-deb_en.tar.gz]
+LCID=1033
+bitmode=2
+extract_unsupported=3
+internal_version=1.0.0.0
+kscmode=4
+lang=en
+platform=6
+product=KLIOSMDM
+product_name=iOS MDM Server for Linux aarch64 deb (English)
+readme=https://products.s.kaspersky-labs.com/endpoints/ksmobile10/15.4.0.2019/english-INT-25768054-en/d21b0be01a8b44b1be5946251649b0f8/release_notes_TR55_plug-in_en.htm
+sha256=6732a7e726f5db111357abdde0ded3498b7218412261e64ad39b83c8ead26df4
+timestamp=2025-10-07 13:25:35
+type=1
+uid=beb7901c-055c-4d59-8cc0-f3ac9a761d28
+version=15.4.0.2019
+
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/15.4.0.2019/english-INT-25768054-en/eaf248502d2743f193e3c3f903d88afa/kliosmdm-x86_64-15.4.0.2019-deb_en.tar.gz]
+LCID=1033
+bitmode=2
+extract_unsupported=3
+internal_version=1.0.0.0
+kscmode=4
+lang=en
+platform=6
+product=KLIOSMDM
+product_name=iOS MDM Server for Linux x64 deb (English)
+readme=https://products.s.kaspersky-labs.com/endpoints/ksmobile10/15.4.0.2019/english-INT-25768054-en/d21b0be01a8b44b1be5946251649b0f8/release_notes_TR55_plug-in_en.htm
+sha256=32838e10906b367e772eccd812b87c1c5ad42db71b3461bbff4756df25d180df
+timestamp=2025-10-07 13:25:35
+type=1
+uid=eaf24850-2d27-43f1-93e3-c3f903d88afa
+version=15.4.0.2019

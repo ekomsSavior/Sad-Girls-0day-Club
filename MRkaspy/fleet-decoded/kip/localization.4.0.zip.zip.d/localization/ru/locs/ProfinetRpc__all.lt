@@ -1,0 +1,3 @@
+addr_lab_ip = 'IP-адрес'
+addr_descr_ip = 'IP-адрес контроллера'
+col_dev_address = $ip

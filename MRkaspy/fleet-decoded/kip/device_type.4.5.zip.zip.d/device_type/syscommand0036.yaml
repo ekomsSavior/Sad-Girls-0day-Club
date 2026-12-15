@@ -1,0 +1,205 @@
+# Rules for FoxboroHps, stack type 36
+
+device_type_detects:
+    - device_type_detect:
+        id: FoxboroHps_CheckpointLoadInitRequest_ReceiverIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_CheckpointLoadInitRequest
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_CheckpointLoadInitResponse_SenderIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_CheckpointLoadInitResponse
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_CheckpointLoadStart_ReceiverIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_CheckpointLoadStart
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_CheckpointLoadStop_ReceiverIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_CheckpointLoadStop
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_CheckpointLoad_SenderIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_CheckpointLoad
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_CheckpointLoadFinish_SenderIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_CheckpointLoadFinish
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_CheckpointSaveInitRequest_SenderIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_CheckpointSaveInitRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_CheckpointSaveInitResponse_ReceiverIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_CheckpointSaveInitResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_CheckpointSaveStart_SenderIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_CheckpointSaveStart
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_CheckpointSaveStop_SenderIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_CheckpointSaveStop
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_CheckpointSave_ReceiverIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_CheckpointSave
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_CheckpointSaveFinish_ReceiverIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_CheckpointSaveFinish
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_SmForcedDump_SenderIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_SmForcedDump
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_SmDump_SenderIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_SmDump
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_SmFirmwareUpdate_SenderIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_SmFirmwareUpdate
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_SmReboot_SenderIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_SmReboot
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_MtkPing_SenderIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_MtkPing
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_DbGetVersionRequest_SenderIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_DbGetVersionRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_DbGetVersionResponse_ReceiverIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_DbGetVersionResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_DbAddResponse_ReceiverIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_DbAddResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_DbAddRequest_SenderIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_DbAddRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_DbDeleteRequest_SenderIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_DbDeleteRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_DbDeleteResponse_ReceiverIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_DbDeleteResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_DbReplaceRequest_SenderIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_DbReplaceRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_DbReplaceResponse_ReceiverIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_DbReplaceResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_DbModifyRequest_SenderIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_DbModifyRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_DbModifyResponse_ReceiverIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_DbModifyResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_OpenBroadcastAndCreateList_SenderIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_OpenBroadcastAndCreateList
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: FoxboroHps_OpenBroadcastResponse_ReceiverIsScada
+        device_type: 17
+        system_command: FoxboroSysCommand_OpenBroadcastResponse
+        target: receiver
+        confidence: 100

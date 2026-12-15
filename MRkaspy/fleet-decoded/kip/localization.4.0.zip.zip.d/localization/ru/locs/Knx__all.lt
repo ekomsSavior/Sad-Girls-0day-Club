@@ -1,0 +1,30 @@
+st_ValueType_Uint8              = 'unsigned int8'
+st_ValueType_Uint16             = 'unsigned int16'
+st_ValueType_Uint32             = 'unsigned int32'
+st_ValueType_String             = 'string'
+
+col_descr_ts                    = ''
+col_descr_ts_status             = ''
+col_descr_data_status           = ''
+col_descr_initiator             = ''
+col_descr_cause_of_transmission = ''
+col_dev_address                 = $ip + ':' + $port
+col_tag_address                 = $address
+col_tag_type                    = $type
+col_tag_value                   = $value
+col_tag_values                  = 'value: ' + $value + ', type: ' + $type
+
+addr_lab_ip                     = 'IP-адрес'
+addr_descr_ip                   = 'IP-адрес контролера'
+addr_lab_port                   = 'UDP-порт'
+addr_descr_port                 = 'UDP-порт сетевого сервиса'
+
+tag_lab_datatype                = 'Тип данных'
+tag_descr_datatype              = 'Тип данных значения тега'
+tag_lab_address                 = 'Адрес'
+tag_descr_address               = 'Адрес тега'
+
+tag_val_datatype_Uint8          = 'unsigned int8'
+tag_val_datatype_Uint16         = 'unsigned int16'
+tag_val_datatype_Uint32         = 'unsigned int32'
+tag_val_datatype_String         = 'string'

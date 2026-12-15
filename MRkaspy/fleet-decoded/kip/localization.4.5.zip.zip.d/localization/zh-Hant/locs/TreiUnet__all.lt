@@ -1,0 +1,37 @@
+addr_lab_ip = 'IP 地址'
+addr_descr_ip = '控制器 IP 地址'
+addr_lab_port = 'TCP 端口'
+addr_descr_port = '网络服务 TCP 端口'
+
+col_dev_address = $ip + ':' + $port
+
+st_ValueType_Bool = 'bool'
+st_ValueType_Byte = 'byte'
+st_ValueType_Int = 'int'
+st_ValueType_Real = 'real'
+st_ValueType_Double = 'double'
+st_ValueType_String = 'string'
+st_ValueType_Timer = 'timer'
+
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+col_tag_address = $offset
+col_tag_type = $type
+col_tag_value = $value
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+
+tag_lab_datatype = 'zh: Тип данных'
+tag_descr_datatype = 'zh: Тип данных значения тега'
+tag_lab_offset = 'zh: Адрес тега'
+tag_descr_offset = 'zh: Адрес тега в памяти ПЛК'
+
+tag_val_datatype_Bool = 'bool'
+tag_val_datatype_Byte = 'byte'
+tag_val_datatype_Int = 'int'
+tag_val_datatype_Real = 'real'
+tag_val_datatype_Double = 'double'
+tag_val_datatype_String = 'string'
+tag_val_datatype_Timer = 'timer'

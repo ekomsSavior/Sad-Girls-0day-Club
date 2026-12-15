@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ObjectsToCheck>
+  <Path Value="%SystemRoot%\System32\win32k.sys"/>
+  <Path Value="%SystemRoot%\System32\drivers\afd.sys"/>
+  <Path Value="%SystemRoot%\System32\drivers\Partmgr.sys"/>
+  <Path Value="%SystemRoot%\System32\drivers\Tcpip.sys"/>
+  <Path Value="%SystemRoot%\System32\Ntoskrnl.exe"/>
+  <Path Value="%SystemRoot%\System32\drivers\dxgkrnl.sys"/>
+  <Path Value="%SystemRoot%\System32\Dwrite.dll"/>
+  <Path Value="%SystemRoot%\System32\Dciman32.dll"/>
+  <Path Value="%SystemRoot%\System32\drivers\Irbus.sys"/>
+  <Path Value="%SystemRoot%\System32\drivers\usbcir.sys"/>
+  <Path Value="%SystemRoot%\System32\drivers\Usbccgp.sys"/>
+  <Path Value="%SystemRoot%\System32\Schannel.dll"/>
+  <Path Value="%SystemRoot%\System32\Fontsub.dll"/>
+  <Path Value="%SystemRoot%\System32\Ntdll.dll"/>
+</ObjectsToCheck>
+

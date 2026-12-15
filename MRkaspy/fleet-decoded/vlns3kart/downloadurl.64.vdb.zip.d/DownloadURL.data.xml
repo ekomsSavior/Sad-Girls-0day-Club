@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadURLs>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>64230</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://clientupdates.dropboxstatic.com/dbx-releng/client/Dropbox%20123.4.4832%20Offline%20Installer.exe</UrlS>
+		<SHA256>5ad495377527400e5f972e822c3562383806626d8599c55efd432be39b246903</SHA256>
+		<ID>64064</ID>
+		<Size>140823440</Size>
+	</DownloadURL>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>64576</DownloadLinkID>
+		<Flag>2</Flag>
+		<UrlS>http://kl-test-page.avp.ru/vat/vapm_test_samples/Dl2TestText.txt</UrlS>
+		<SHA256>bb2f7ab6ed440c73038529bd69d75584772656f4f968f2105447aa509203b2c7</SHA256>
+		<ID>64410</ID>
+		<Size>6375</Size>
+	</DownloadURL>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>64609</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://clientupdates.dropboxstatic.com/dbx-releng/client/Dropbox%20124.4.4912%20Offline%20Installer.exe</UrlS>
+		<SHA256>841f3217e72c4896cbd3159c287b65a662c57e2866ce82afda353cf344737220</SHA256>
+		<ID>64443</ID>
+		<Size>141130632</Size>
+	</DownloadURL>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>64737</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://files.gpg4win.org/gpg4win-3.1.16.exe</UrlS>
+		<SHA256>c499213ff3e14e93c3b245546994cc0e654ec267b40a188788665ae8f4e9f5ad</SHA256>
+		<ID>64571</ID>
+		<Size>30136688</Size>
+	</DownloadURL>
+</DownloadURLs>

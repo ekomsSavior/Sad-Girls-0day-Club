@@ -1,0 +1,18 @@
+[https://products.s.kaspersky-labs.com/endpoints/ksmobile10/15.4.0.2019/multilanguage-INT-15.4.4.4/1fc208015e9d497da479db9032c46dfc/on_prem_iosmdm_15.4.4.4.zip]
+LCID=1033,1049
+extract_unsupported=2
+internal_version=1.0.0.0
+lang=en,ru
+platform=-1
+product=KLIOSMDM
+product_name=iOS MDM Server for Linux
+product_name_1033=iOS MDM Server for Linux
+product_name_1049=iOS MDM Server для Linux
+readme=https://products.s.kaspersky-labs.com/endpoints/ksmobile10/15.4.0.2019/english-INT-25768054-en/d21b0be01a8b44b1be5946251649b0f8/release_notes_TR55_plug-in_en.htm
+readme_1033=https://products.s.kaspersky-labs.com/endpoints/ksmobile10/15.4.0.2019/english-INT-25768054-en/d21b0be01a8b44b1be5946251649b0f8/release_notes_TR55_plug-in_en.htm
+readme_1049=https://products.s.kaspersky-labs.com/endpoints/ksmobile10/15.4.0.2019/russian-INT-25768051-ru/9b26d115dcb247599fe97a357d15b87d/release_notes_TR55_plug-in_ru-RU.htm
+sha256=0ea1f1a9be4a64967847a30cd9ee9275f0d0eff5a2fd5cb4b278f1fff0daf89f
+timestamp=2025-10-07 13:25:35
+type=16
+uid=1fc20801-5e9d-497d-a479-db9032c46dfc
+version=15.4.4.4

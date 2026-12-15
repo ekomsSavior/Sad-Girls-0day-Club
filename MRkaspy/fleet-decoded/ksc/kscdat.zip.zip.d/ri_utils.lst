@@ -1,0 +1,37 @@
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.2.0.917/english-INT-16.2.0.917/dc087bccae494428a49edadfd3af011f/ri_utils_win32.zip]
+LCID=0
+lang=
+not_managed=1
+type=8
+kscmode=7
+bitmode=1
+platform=-1
+extract_unsupported=2
+product=1093
+internal_version=1.0.0.0
+product_name=ri_utils_win32.zip
+readme=https://support.kaspersky.com/help/
+sha256=0CC2C0EE3226E2E802CC1AA540084E909CC9251DCB10D4174D78CC110B913D67
+uid=DC087BCC-AE49-4428-A49E-DADFD3AF011F
+bundle_id=4B96C2A4-91DD-4980-B28B-018186854850
+timestamp=2026-04-06 10:50:00
+version=16.2.0.917
+
+[https://products.s.kaspersky-labs.com/administrationkit/ksc10/16.2.0.917/english-INT-16.2.0.917/b4b9dfb2ec494bb58c5791bc715a96d8/ri_utils_arm64.zip]
+LCID=0
+lang=
+not_managed=1
+type=8
+kscmode=7
+bitmode=4
+platform=-1
+extract_unsupported=2
+product=1093
+internal_version=1.0.0.0
+product_name=ri_utils_arm64.zip
+readme=https://support.kaspersky.com/help/
+sha256=1A8685F62B6251C4E90EA6DC6F8963C6BDD55ED88F2CEB8C0C37C0487FD17FD0
+uid=B4B9DFB2-EC49-4BB5-8C57-91BC715A96D8
+bundle_id=79A5EF9F-13D4-4E61-9BC3-1618286FAA66
+timestamp=2026-04-06 10:50:00
+version=16.2.0.917

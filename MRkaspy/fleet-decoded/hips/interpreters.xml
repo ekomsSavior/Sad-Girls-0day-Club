@@ -1,0 +1,592 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Categories>
+	<Category Name="Golden Image" Id="00000000-0000-0000-0000-000000000004" Description="A Golden image is a template of the ideal installation, done according to best practices and tuned for the best possible performance. 'Golden Image' category include the list of most important software which is necessary to start operating systems">
+		<ChildCategories>
+			<ChildCategory Id="00000000-0000-0000-0000-00000000000a" />
+			<ChildCategory Id="00000000-0000-0000-0000-000000000074" />
+		</ChildCategories>
+	</Category>
+	<Category Name="Operating Systems &amp; Utilities" Id="00000000-0000-0000-0000-00000000004c" Description="This category includes a set of programs that manages computer hardware resources, and provides common services for application software">
+		<ChildCategories>
+			<ChildCategory Id="00000000-0000-0000-0000-000000000056" />
+			<ChildCategory Id="00000000-0000-0000-0000-000000000057" />
+		</ChildCategories>
+	</Category>
+	<Category Name="Golden Image\Operating Systems &amp; Utilities" Id="00000000-0000-0000-0000-00000000000a" Description="">
+		<ChildCategories>
+			<ChildCategory Id="00000000-0000-0000-0000-00000000000d" />
+		</ChildCategories>
+	</Category>
+	<Category Name="Golden Image\Trusted Installers" Id="00000000-0000-0000-0000-000000000074" Description="Utilities of operation system for installing applications on computer">
+		<ChildCategories>
+			<ChildCategory Id="00000000-0000-0000-0000-000080000034" />
+		</ChildCategories>
+	</Category>
+	<Category Name="Golden Image\Operating Systems &amp; Utilities\OS Components" Id="00000000-0000-0000-0000-00000000000d" Description="Components of operatiom system">
+		<ChildCategories>
+			<ChildCategory Id="00000000-0000-0000-0000-000080002de1" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080002de2" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000aa5" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000819" />
+			<ChildCategory Id="00000000-0000-0000-0000-00008000081b" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080002dea" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080002dde" />
+			<ChildCategory Id="00000000-0000-0000-0000-00008000081d" />
+			<ChildCategory Id="00000000-0000-0000-0000-00008000081c" />
+			<ChildCategory Id="00000000-0000-0000-0000-00008000081a" />
+			<ChildCategory Id="00000000-0000-0000-0000-00008000081f" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080002de0" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080002de3" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080002de9" />
+			<ChildCategory Id="00000000-0000-0000-0000-0000800000b3" />
+			<ChildCategory Id="00000000-0000-0000-0000-00008000081e" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000aa4" />
+		</ChildCategories>
+	</Category>
+	<Category Name=".NET Services Installation Tool" Id="00000000-0000-0000-0000-000080002de1" Description="RegSvcs.exe">
+		<Criteria Weight="100" Id="45a59b4a-4190-409b-ac43-e963419f09ec">
+			<And>
+				<And>
+					<And>
+						<BeginsWith Field="Vendor.Name" Value="Microsoft Corporation" />
+						<BeginsWith Field="Product.Name" Value="Microsoft" />
+					</And>
+					<Contains Field="Product.Name" Value=".NET Framework" />
+				</And>
+				<BeginsWith Field="File.Name" Value="RegSvcs.exe" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Assembly Registration Tool" Id="00000000-0000-0000-0000-000080002de2" Description="RegAsm.exe">
+		<Criteria Weight="100" Id="661a43ce-cbdd-4794-b708-19256b3588f6">
+			<And>
+				<And>
+					<And>
+						<BeginsWith Field="Vendor.Name" Value="Microsoft Corporation" />
+						<BeginsWith Field="Product.Name" Value="Microsoft" />
+					</And>
+					<Contains Field="Product.Name" Value=".NET Framework" />
+				</And>
+				<BeginsWith Field="File.Name" Value="RegAsm.exe" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Command Line Interpreter (CMD)" Id="00000000-0000-0000-0000-000080000aa5" Description="Command Line Interpreter">
+		<Criteria Weight="90" Id="ea082c14-1cfd-46b4-a144-36bf456dba61">
+			<Or>
+				<EndsWith Field="File.Path" Value="\SysWOW64\cmd.exe" />
+				<EndsWith Field="File.Path" Value="\System32\cmd.exe" />
+			</Or>
+		</Criteria>
+		<Criteria Weight="100" Id="e0cff2b4-4cec-4244-a7f8-a2d501142462">
+			<Or>
+				<Equal Field="File.Name" Value="Cmd.Exe.MUI" />
+				<Equal Field="File.Name" Value="Cmd.Exe" />
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Console Registry Tool" Id="00000000-0000-0000-0000-000080000819" Description="Console Registry Tool">
+		<Criteria Weight="100" Id="d4b941c8-40e8-46ac-98ba-3090270c453f">
+			<And>
+				<Contains Field="Vendor.Name" Value="Microsoft" />
+				<BeginsWith Field="File.Name" Value="reg.exe" />
+			</And>
+		</Criteria>
+		<Criteria Weight="90" Id="9f89d0d8-0f66-4a93-91de-40676868bfcf">
+			<Or>
+				<EndsWith Field="File.Path" Value="\SysWOW64\reg.exe" />
+				<EndsWith Field="File.Path" Value="\System32\reg.exe" />
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Console Script Host" Id="00000000-0000-0000-0000-00008000081b" Description="Console Script Host (cscript.exe)">
+		<Criteria Weight="120" Id="602fb010-db2d-4248-9592-570b865992a1">
+			<Or>
+				<And>
+					<Contains Field="Vendor.Name" Value="Microsoft" />
+					<BeginsWith Field="File.Name" Value="cscript.exe" />
+				</And>
+				<And>
+					<Contains Field="Vendor.Name" Value="Microsoft" />
+					<BeginsWith Field="File.Name" Value="wscript.exe" />
+				</And>
+			</Or>
+		</Criteria>
+		<Criteria Weight="90" Id="1ccf7878-c818-4b5a-b4f2-7eb6b88b2325">
+			<Or>
+				<EndsWith Field="File.Path" Value="\SysWOW64\cscript.exe" />
+				<EndsWith Field="File.Path" Value="\System32\cscript.exe" />
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Control.exe (Control Panel)" Id="00000000-0000-0000-0000-000080002dea" Description="Control.exe (Control Panel) Interpreters">
+		<Criteria Weight="120" Id="b55d8b6d-1f06-4581-be8f-1d9efe40e2c9">
+			<And>
+				<And>
+					<And>
+						<And>
+							<BeginsWith Field="Vendor.Name" Value="Microsoft Corporation" />
+							<Contains Field="Product.Name" Value="Operating System" />
+						</And>
+						<Contains Field="Product.Name" Value="Windows" />
+					</And>
+					<BeginsWith Field="Product.Name" Value="Microsoft" />
+				</And>
+				<BeginsWith Field="File.Name" Value="CONTROL.EXE" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="InstallUtil.exe" Id="00000000-0000-0000-0000-000080002dde" Description="InstallUtil.exe .NET Framework">
+		<Criteria Weight="120" Id="8add9449-3e11-4fb4-a344-aed60ee1a13e">
+			<And>
+				<And>
+					<And>
+						<BeginsWith Field="Vendor.Name" Value="Microsoft Corporation" />
+						<Contains Field="Product.Name" Value=".NET Framework" />
+					</And>
+					<BeginsWith Field="Product.Name" Value="Microsoft" />
+				</And>
+				<BeginsWith Field="File.Name" Value="InstallUtil.exe" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Microsoft HTML Application Host" Id="00000000-0000-0000-0000-00008000081d" Description="Microsoft HTML Application Host">
+		<Criteria Weight="90" Id="f8b9edbe-7a4f-4ae4-bf34-0db1917b9758">
+			<Or>
+				<EndsWith Field="File.Path" Value="\SysWOW64\mshta.exe" />
+				<EndsWith Field="File.Path" Value="\System32\mshta.exe" />
+			</Or>
+		</Criteria>
+		<Criteria Weight="110" Id="be7bc865-d6a9-4750-ae57-f43525915435">
+			<And>
+				<Contains Field="Vendor.Name" Value="Microsoft" />
+				<BeginsWith Field="File.Name" Value="MSHTA.EXE" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Microsoft Management Console (MMC)" Id="00000000-0000-0000-0000-00008000081c" Description="Microsoft Management Console">
+		<Criteria Weight="90" Id="fd2e33fb-76d9-44ae-93d4-98658dc3c903">
+			<Or>
+				<EndsWith Field="File.Path" Value="\SysWOW64\mmc.exe" />
+				<EndsWith Field="File.Path" Value="\System32\mmc.exe" />
+			</Or>
+		</Criteria>
+		<Criteria Weight="100" Id="ae01ffc1-19f3-41a9-9d6e-b3363cf58345">
+			<And>
+				<Contains Field="Vendor.Name" Value="Microsoft" />
+				<BeginsWith Field="File.Name" Value="mmc.exe" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Microsoft Registry Editor" Id="00000000-0000-0000-0000-00008000081a" Description="Microsoft Registry Editor">
+		<Criteria Weight="90" Id="1da6528d-237e-4cc5-b256-8cfc7f72ca94">
+			<Or>
+				<Or>
+					<Or>
+						<EndsWith Field="File.Path" Value="\System32\regedt32.exe" />
+						<EndsWith Field="File.Path" Value="\SysWOW64\regedt32.exe" />
+					</Or>
+					<EndsWith Field="File.Path" Value="\Windows\regedit.exe" />
+				</Or>
+				<EndsWith Field="File.Path" Value="\SysWOW64\regedit.exe" />
+			</Or>
+		</Criteria>
+		<Criteria Weight="110" Id="77e73f39-f378-45d5-ac62-b86405fdfb46">
+			<Or>
+				<BeginsWith Field="File.Name" Value="regedit.exe.mui" />
+				<And>
+					<Contains Field="Vendor.Name" Value="Microsoft" />
+					<BeginsWith Field="File.Name" Value="REGEDIT.EXE" />
+				</And>
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Microsoft WWA Host" Id="00000000-0000-0000-0000-00008000081f" Description="Microsoft WWA Host">
+		<Criteria Weight="90" Id="0572e84c-7497-4711-a60e-0cbd2b78c683">
+			<Or>
+				<EndsWith Field="File.Path" Value="\System32\WWAHost.exe" />
+				<EndsWith Field="File.Path" Value="\SysWOW64\WWAHost.exe" />
+			</Or>
+		</Criteria>
+		<Criteria Weight="100" Id="0b1b3a52-d171-4313-9415-385c9890192e">
+			<And>
+				<Contains Field="Vendor.Name" Value="Microsoft" />
+				<BeginsWith Field="File.Name" Value="WWAHost.exe" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="MSDT.exe" Id="00000000-0000-0000-0000-000080002de0" Description="Diagnostic Troubleshooting Wizard">
+		<Criteria Weight="100" Id="3765492e-fca6-4832-9b83-3f7f93a303c8">
+			<And>
+				<And>
+					<And>
+						<And>
+							<BeginsWith Field="Vendor.Name" Value="Microsoft Corporation" />
+							<BeginsWith Field="Product.Name" Value="Microsoft" />
+						</And>
+						<Contains Field="Product.Name" Value="Windows" />
+					</And>
+					<Contains Field="Product.Name" Value="Operating System" />
+				</And>
+				<BeginsWith Field="File.Name" Value="msdt.exe" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="regsvr32.exe" Id="00000000-0000-0000-0000-000080002de3" Description="regsvr32.exe">
+		<Criteria Weight="100" Id="47c446bb-9347-4466-bf6a-145b9d6f34e7">
+			<And>
+				<And>
+					<And>
+						<And>
+							<BeginsWith Field="Vendor.Name" Value="Microsoft Corporation" />
+							<BeginsWith Field="Product.Name" Value="Microsoft" />
+						</And>
+						<Contains Field="Product.Name" Value="Windows" />
+					</And>
+					<Contains Field="Product.Name" Value="Operating System" />
+				</And>
+				<BeginsWith Field="File.Name" Value="REGSVR32.EXE" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="RunLegacyCPLElevated.exe" Id="00000000-0000-0000-0000-000080002de9" Description="RunLegacyCPLElevated.exe Interpreters">
+		<Criteria Weight="120" Id="ecbce00a-59d7-4b0a-937e-f2bcc38f7ad9">
+			<And>
+				<And>
+					<And>
+						<And>
+							<BeginsWith Field="Vendor.Name" Value="Microsoft Corporation" />
+							<BeginsWith Field="Product.Name" Value="Microsoft" />
+						</And>
+						<Contains Field="Product.Name" Value="Windows" />
+					</And>
+					<Contains Field="Product.Name" Value="Operating System" />
+				</And>
+				<BeginsWith Field="File.Name" Value="RunLegacyCPLElevated.EXE" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Windows Explorer" Id="00000000-0000-0000-0000-0000800000b3" Description="Windows Explorer">
+		<Criteria Weight="100" Id="8032bfeb-5d48-4ad8-a62b-0057c16d7675">
+			<And>
+				<Contains Field="Product.Name" Value="Windows" />
+				<BeginsWith Field="File.Name" Value="EXPLORER.EXE" />
+			</And>
+		</Criteria>
+		<Criteria Weight="90" Id="37f99c9b-66a0-4611-a6bd-2bef0a58e08e">
+			<EndsWith Field="File.Path" Value="\Windows\explorer.exe" />
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Windows Host Process (rundll32.exe)" Id="00000000-0000-0000-0000-00008000081e" Description="Windows Host Process (rundll32.exe)">
+		<Criteria Weight="90" Id="6114da91-0a81-4ad8-aa06-4289b4f8a331">
+			<Or>
+				<EndsWith Field="File.Path" Value="\SysWOW64\rundll32.exe" />
+				<EndsWith Field="File.Path" Value="\System32\rundll32.exe" />
+			</Or>
+		</Criteria>
+		<Criteria Weight="100" Id="a9011983-7429-4476-bc8f-5fef0848159d">
+			<And>
+				<Contains Field="Vendor.Name" Value="Microsoft" />
+				<BeginsWith Field="File.Name" Value="RUNDLL32.EXE" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Windows PowerShell" Id="00000000-0000-0000-0000-000080000aa4" Description="new category description">
+		<Criteria Weight="100" Id="51bc3b33-d60e-4041-8a9c-7eecd5fea100">
+			<Or>
+				<And>
+					<BeginsWith Field="Vendor.Name" Value="Microsoft" />
+					<Equal Field="File.Name" Value="PowerShell.EXE.MUI" />
+				</And>
+				<And>
+					<BeginsWith Field="Vendor.Name" Value="Microsoft" />
+					<BeginsWith Field="File.Name" Value="PowerShell.exe" />
+				</And>
+			</Or>
+		</Criteria>
+		<Criteria Weight="90" Id="5aff3a99-b2f1-4615-b4b9-fd70872e04a5">
+			<Or>
+				<And>
+					<Contains Field="File.Path" Value="\System32\WindowsPowerShell\" />
+					<EndsWith Field="File.Path" Value="\powershell.exe" />
+				</And>
+				<And>
+					<EndsWith Field="File.Path" Value="\powershell.exe" />
+					<Contains Field="File.Path" Value="\SysWOW64\WindowsPowerShell\" />
+				</And>
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Msiexec" Id="00000000-0000-0000-0000-000080000034" Description="msiexec.exe">
+		<Criteria Weight="90" Id="8de85c22-3b46-45ec-8a39-45962d90a9d7">
+			<Or>
+				<EndsWith Field="File.Path" Value="\SysWOW64\msiexec.exe" />
+				<EndsWith Field="File.Path" Value="\System32\msiexec.exe" />
+			</Or>
+		</Criteria>
+		<Criteria Weight="100" Id="9c2cdff2-baea-487f-9449-501b1bad2b4d">
+			<Or>
+				<And>
+					<Contains Field="Vendor.Name" Value="Microsoft" />
+					<BeginsWith Field="File.Name" Value="msiexec.exe" />
+				</And>
+				<And>
+					<Contains Field="Product.Name" Value="Windows Installer" />
+					<BeginsWith Field="File.Name" Value="msiexec.exe" />
+				</And>
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Operating Systems &amp; Utilities\System Utilities" Id="00000000-0000-0000-0000-000000000056" Description="System Utilities">
+		<ChildCategories>
+			<ChildCategory Id="00000000-0000-0000-0000-000080000ade" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000ae1" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000ab5" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000ab6" />
+		</ChildCategories>
+	</Category>
+	<Category Name="Operating Systems &amp; Utilities\Virtualization Software" Id="00000000-0000-0000-0000-000000000057" Description="Virtualization software">
+		<ChildCategories>
+			<ChildCategory Id="00000000-0000-0000-0000-0000800000ca" />
+			<ChildCategory Id="00000000-0000-0000-0000-000080000837" />
+			<ChildCategory Id="00000000-0000-0000-0000-00008000001f" />
+		</ChildCategories>
+	</Category>
+	<Category Name="AutoHotkey" Id="00000000-0000-0000-0000-000080000ade" Description="AutoHotkey">
+		<Criteria Weight="100" Id="58f7e2a3-5842-4b03-819a-57bfdb1eb4e8">
+			<Or>
+				<Or>
+					<Or>
+						<EndsWith Field="File.Path" Value="\AutoHotkey.exe" />
+						<EndsWith Field="File.Path" Value="\AutoHotkeyA32.exe" />
+					</Or>
+					<EndsWith Field="File.Path" Value="\AutoHotkeyU32.exe" />
+				</Or>
+				<EndsWith Field="File.Path" Value="\AutoHotkeyU64.exe" />
+			</Or>
+		</Criteria>
+		<Criteria Weight="100" Id="c4a5f96c-ecb1-4444-b725-6241143ffb14">
+			<And>
+				<BeginsWith Field="Product.Name" Value="AutoHotkey" />
+				<Equal Field="File.Name" Value="AutoHotkey.exe" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="AutoIt" Id="00000000-0000-0000-0000-000080000ae1" Description="AutoIt">
+		<Criteria Weight="100" Id="d6e0cd41-aee7-4af1-9768-6cdedd63c942">
+			<Or>
+				<Or>
+					<Or>
+						<EndsWith Field="File.Path" Value="\AutoIt3.exe" />
+						<EndsWith Field="File.Path" Value="\AutoIt3_x64.exe" />
+					</Or>
+					<Equal Field="File.Name" Value="AutoIt3.exe" />
+				</Or>
+				<Equal Field="File.Name" Value="AutoIt3_x64.exe" />
+			</Or>
+		</Criteria>
+		<Criteria Weight="100" Id="4706594a-3445-441a-8c83-7c8e1396e68a">
+			<And>
+				<And>
+					<BeginsWith Field="Vendor.Name" Value="AutoIt Team" />
+					<Equal Field="Product.Name" Value="AutoIt v3 Script" />
+				</And>
+				<Equal Field="File.Name" Value="AutoIt3.exe" />
+			</And>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Python" Id="00000000-0000-0000-0000-000080000ab5" Description="new category description">
+		<Criteria Weight="90" Id="19e6babd-f3e8-4f8f-acce-ab69c536672b">
+			<Or>
+				<And>
+					<Contains Field="File.Path" Value="\Python2" />
+					<EndsWith Field="File.Path" Value="\python.exe" />
+				</And>
+				<And>
+					<EndsWith Field="File.Path" Value="\pythonw.exe" />
+					<Contains Field="File.Path" Value="\Python2" />
+				</And>
+			</Or>
+		</Criteria>
+		<Criteria Weight="100" Id="8990989d-a49c-431e-a266-bbae5260c16b">
+			<Or>
+				<Or>
+					<And>
+						<And>
+							<BeginsWith Field="Vendor.Name" Value="Python Software Foundation" />
+							<Contains Field="Product.Name" Value="Python" />
+						</And>
+						<BeginsWith Field="File.Name" Value="python.exe" />
+					</And>
+					<EndsWith Field="File.Path" Value="\python.exe" />
+				</Or>
+				<Equal Field="File.Name" Value="python.exe" />
+			</Or>
+		</Criteria>
+		<Criteria Weight="90" Id="71c619b9-e795-4437-aa97-f92e397f7698">
+			<Or>
+				<And>
+					<Contains Field="File.Path" Value="\Python3" />
+					<EndsWith Field="File.Path" Value="\pythonw.exe" />
+				</And>
+				<And>
+					<Contains Field="File.Path" Value="\Python3" />
+					<EndsWith Field="File.Path" Value="\python.exe" />
+				</And>
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Ruby" Id="00000000-0000-0000-0000-000080000ab6" Description="new category description">
+		<Criteria Weight="100" Id="816a9049-abce-4970-b364-137ef616cc0f">
+			<Or>
+				<And>
+					<BeginsWith Field="Product.Name" Value="Ruby interpreter" />
+					<Equal Field="File.Name" Value="rubyw.exe" />
+				</And>
+				<And>
+					<BeginsWith Field="Product.Name" Value="Ruby interpreter" />
+					<Equal Field="File.Name" Value="ruby.exe" />
+				</And>
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Java" Id="00000000-0000-0000-0000-0000800000ca" Description="new category description">
+		<Criteria Weight="80" Id="8ac52869-e0ac-4edf-8c08-713f1b6b7e69">
+			<Or>
+				<Or>
+					<Or>
+						<Or>
+							<Or>
+								<And>
+									<Contains Field="Product.Name" Value="Java" />
+									<Equal Field="File.Name" Value="javaw.exe" />
+								</And>
+								<And>
+									<Contains Field="Product.Name" Value="Java" />
+									<Equal Field="File.Name" Value="javaws.exe" />
+								</And>
+							</Or>
+							<And>
+								<Contains Field="Product.Name" Value="Java" />
+								<Equal Field="File.Name" Value="javaw.exe" />
+							</And>
+						</Or>
+						<And>
+							<Contains Field="Product.Name" Value="Java" />
+							<Equal Field="File.Name" Value="java.exe" />
+						</And>
+					</Or>
+					<And>
+						<Contains Field="Product.Name" Value="Java" />
+						<Equal Field="File.Name" Value="javaws.exe" />
+					</And>
+				</Or>
+				<And>
+					<BeginsWith Field="Vendor.Name" Value="IBM" />
+					<Equal Field="File.Name" Value="java.exe" />
+				</And>
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+	<Category Name="Java(TM)" Id="00000000-0000-0000-0000-000080000837" Description="java.exe">
+		<ChildCategories />
+	</Category>
+	<Category Name="Java(TM) Platform SE" Id="00000000-0000-0000-0000-00008000001f" Description="java.exe">
+		<Criteria Weight="100" Id="0ff3026b-9611-42e2-a179-a8fc9cf421f8">
+			<Or>
+				<Or>
+					<Or>
+						<Or>
+							<Or>
+								<And>
+									<And>
+										<And>
+											<Contains Field="Vendor.Name" Value="Oracle" />
+											<Contains Field="Product.Name" Value="Platform" />
+										</And>
+										<Contains Field="Product.Name" Value="Java" />
+									</And>
+									<Equal Field="File.Name" Value="javaws.exe" />
+								</And>
+								<And>
+									<And>
+										<And>
+											<Contains Field="Vendor.Name" Value="Oracle" />
+											<Contains Field="Product.Name" Value="Platform" />
+										</And>
+										<Contains Field="Product.Name" Value="Java" />
+									</And>
+									<Equal Field="File.Name" Value="java.exe" />
+								</And>
+							</Or>
+							<And>
+								<And>
+									<And>
+										<Contains Field="Vendor.Name" Value="Oracle" />
+										<Contains Field="Product.Name" Value="Platform" />
+									</And>
+									<Contains Field="Product.Name" Value="Java" />
+								</And>
+								<Equal Field="File.Name" Value="javaw.exe" />
+							</And>
+						</Or>
+						<And>
+							<And>
+								<And>
+									<Contains Field="Vendor.Name" Value="Sun Microsystem" />
+									<Contains Field="Product.Name" Value="Platform" />
+								</And>
+								<Contains Field="Product.Name" Value="Java" />
+							</And>
+							<Equal Field="File.Name" Value="javaws.exe" />
+						</And>
+					</Or>
+					<And>
+						<And>
+							<And>
+								<Contains Field="Vendor.Name" Value="Sun Microsystem" />
+								<Contains Field="Product.Name" Value="Platform" />
+							</And>
+							<Contains Field="Product.Name" Value="Java" />
+						</And>
+						<Equal Field="File.Name" Value="java.exe" />
+					</And>
+				</Or>
+				<And>
+					<And>
+						<And>
+							<Contains Field="Vendor.Name" Value="Sun Microsystem" />
+							<Contains Field="Product.Name" Value="Platform" />
+						</And>
+						<Contains Field="Product.Name" Value="Java" />
+					</And>
+					<Equal Field="File.Name" Value="javaw.exe" />
+				</And>
+			</Or>
+		</Criteria>
+		<ChildCategories />
+	</Category>
+</Categories>

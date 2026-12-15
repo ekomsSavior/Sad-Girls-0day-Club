@@ -1,0 +1,744 @@
+# Rules for DirectLogicEcom, stack type 53
+
+device_type_detects:
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteIoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteIoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteIoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteIoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteIoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteIoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicReadIoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicReadIoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicReadIoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicReadIoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicReadIoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicReadIoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteSetupDataRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteSetupDataRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteSetupDataSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteSetupDataSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteSetupDataFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteSetupDataFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicDeleteSetupDataRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicDeleteSetupDataRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicDeleteSetupDataSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicDeleteSetupDataSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicDeleteSetupDataFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicDeleteSetupDataFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteBaseDefRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteBaseDefRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteBaseDefSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteBaseDefSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteBaseDefFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteBaseDefFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicTimeSyncRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicTimeSyncRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteMemoryRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteMemoryRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteMemorySuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteMemorySuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteMemoryFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteMemoryFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicReadMemoryRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicReadMemoryRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicReadMemorySuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicReadMemorySuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicReadMemoryFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicReadMemoryFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicAccessMemorySuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicAccessMemorySuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicAccessMemoryFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicAccessMemoryFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicReadSharedRamRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicReadSharedRamRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicReadSharedRamSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicReadSharedRamSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicReadSharedRamFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicReadSharedRamFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteSharedRamRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteSharedRamRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteSharedRamSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteSharedRamSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteSharedRamFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteSharedRamFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteIoNoReadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteIoNoReadRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteIoNoReadSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteIoNoReadSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteIoNoReadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteIoNoReadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicRunProgrammRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicRunProgrammRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicRunProgrammSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicRunProgrammSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicRunProgrammFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicRunProgrammFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicRemoteApiRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicRemoteApiRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteEthernetSpaceRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteEthernetSpaceRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteEthernetSpaceSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteEthernetSpaceSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteEthernetSpaceFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteEthernetSpaceFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteConfigDataRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteConfigDataRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteConfigDataSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteConfigDataSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteConfigDataFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteConfigDataFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicResetToFactoryRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicResetToFactoryRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicResetToFactorySuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicResetToFactorySuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicResetToFactoryFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicResetToFactoryFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicTestStuffRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicTestStuffRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicTestStuffSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicTestStuffSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicTestStuffFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicTestStuffFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicSetOsLoadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicSetOsLoadRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicRebootRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicRebootRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicColdRebootRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicColdRebootRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteDevMemoryRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteDevMemoryRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteDevMemorySuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteDevMemorySuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicWriteDevMemoryFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicWriteDevMemoryFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicLockRamRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicLockRamRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicCheckLockRamRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicCheckLockRamRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicReadDevRamRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicReadDevRamRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicReadDevRamSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicReadDevRamSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicReadDevRamFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicReadDevRamFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicCopyRamToFlashRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicCopyRamToFlashRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicCopyRamToFlashSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicCopyRamToFlashSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicCopyRamToFlashFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicCopyRamToFlashFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicEraseFlashRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicEraseFlashRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicEraseFlashSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicEraseFlashSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicEraseFlashFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicEraseFlashFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicInternalComandRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicInternalComandRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicInternalComandSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicInternalComandSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicInternalComandFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicInternalComandFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicReadAdvInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicReadAdvInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicFwDownloadingFin_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicFwDownloadingFin
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicComPortWriteRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicComPortWriteRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicComPortWriteSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicComPortWriteSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicComPortWriteFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicComPortWriteFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicComPortSetupRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicComPortSetupRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicComPortSetupSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicComPortSetupSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicComPortSetupFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicComPortSetupFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicComPortReadSetupRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicComPortReadSetupRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicComPortReadSetupSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicComPortReadSetupSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicComPortReadSetupFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicComPortReadSetupFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicComPortAccessSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicComPortAccessSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicComPortAccessFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicComPortAccessFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqWriteSfInfoRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqWriteSfInfoRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqWriteSfInfoSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqWriteSfInfoSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqWriteSfInfoFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqWriteSfInfoFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqWriteIntFwRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqWriteIntFwRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqWriteIntFwSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqWriteIntFwSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqWriteIntFwFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqWriteIntFwFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqClearProgrammRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqClearProgrammRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqClearProgrammSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqClearProgrammSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqClearProgrammFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqClearProgrammFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqReadProgrammRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqReadProgrammRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqReadProgrammSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqReadProgrammSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqReadProgrammFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqReadProgrammFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqWriteProgrammRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqWriteProgrammRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqWriteProgrammSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqWriteProgrammSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqWriteProgrammFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqWriteProgrammFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqWriteScratchPadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqWriteScratchPadRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqWriteScratchPadSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqWriteScratchPadSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqWriteScratchPadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqWriteScratchPadFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqClearVMemRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqClearVMemRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqClearVMemSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqClearVMemSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqClearVMemFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqClearVMemFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqClearVMemRangeRequest_SenderIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqClearVMemRangeRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqClearVMemRangeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqClearVMemRangeSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: DirectLogicEcom_DirectLogicKseqClearVMemRangeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: DirectLogicSysCommand_DirectLogicKseqClearVMemRangeFailed
+        target: receiver
+        confidence: 100

@@ -1,0 +1,184 @@
+# Rules for VnetIp, stack type 18
+
+device_type_detects:
+    - device_type_detect:
+        id: VnetIp_VnetIpPlcStart_SenderIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_VnetIpPlcStart
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_VnetIpPlcStop_SenderIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_VnetIpPlcStop
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_ChangeBlockMode_SenderIsScada
+        device_type: 17
+        system_command: VnetIpSysCommand_ChangeBlockMode
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_WriteDataBlock_SenderIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_WriteDataBlock
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_ReadStationModel_SenderIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_ReadStationModel
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_GetPlcStatus_SenderIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_GetPlcStatus
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_GetPlcStatusResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_GetPlcStatusResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_StartIoMemoryRead_SenderIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_StartIoMemoryRead
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_StartIoMemoryReadResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_StartIoMemoryReadResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_ReadIoMemory_SenderIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_ReadIoMemory
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_ReadIoMemoryResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_ReadIoMemoryResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_FinishIoMemoryRead_SenderIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_FinishIoMemoryRead
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_FinishIoMemoryReadResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_FinishIoMemoryReadResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_StartProjectDownload_SenderIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_StartProjectDownload
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_DefineProjectAddress_SenderIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_DefineProjectAddress
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_CheckProgramIntegrity_SenderIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_CheckProgramIntegrity
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_EndProgramDownload_SenderIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_EndProgramDownload
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_SendTimeValueToPlc_SenderIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_SendTimeValueToPlc
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_SendTimeValueToPlcResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_SendTimeValueToPlcResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_SaveTuningParameters_SenderIsScada
+        device_type: 17
+        system_command: VnetIpSysCommand_SaveTuningParameters
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_InitializeBootProgram_SenderIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_InitializeBootProgram
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_InitializeBootProgramResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_InitializeBootProgramResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_InitializeTimer_SenderIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_InitializeTimer
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_InitializeTimerResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_InitializeTimerResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_StartPlcAfterDownload_SenderIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_StartPlcAfterDownload
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: VnetIp_StartPlcAfterDownloadResponse_ReceiverIsEngineering
+        device_type: 22
+        system_command: VnetIpSysCommand_StartPlcAfterDownloadResponse
+        target: receiver
+        confidence: 100

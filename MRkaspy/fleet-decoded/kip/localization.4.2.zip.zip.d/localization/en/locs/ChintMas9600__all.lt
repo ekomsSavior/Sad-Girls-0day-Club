@@ -1,0 +1,30 @@
+addr_lab_ip = 'IP address'
+addr_descr_ip = 'Controller IP address'
+addr_lab_port = 'UDP port'
+addr_descr_port = 'Network service UDP port'
+
+col_dev_address = $ip + ':' + $port
+
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+
+col_tag_type = $type
+col_tag_value = $value
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+col_tag_address = $address
+
+st_ValueType_Bool = 'bool'
+st_ValueType_Int32 = 'int32'
+st_ValueType_Double = 'double'
+
+tag_val_datatype_Bool = 'bool'
+tag_val_datatype_Int32 = 'int32'
+tag_val_datatype_Double = 'double'
+
+tag_lab_datatype        = 'Data type'
+tag_descr_datatype      = 'Tag value data type'
+tag_lab_address         = 'Address'
+tag_descr_address       = 'Tag address'

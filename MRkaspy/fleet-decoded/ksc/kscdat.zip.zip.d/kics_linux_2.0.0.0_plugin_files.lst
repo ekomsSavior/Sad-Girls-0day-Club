@@ -1,0 +1,29 @@
+[https://products.s.kaspersky-labs.com/special/KICSforLinuxNodes/2.0.0.5368/multilanguage-INT-2.0.0.5368/english-INT/944c13709eae470d9c0da89711d5541f/klcfginst.msi]
+LCID=1033
+extract_unsupported=2
+internal_version=2.0.0.0
+lang=en
+platform=6
+product=kics_linux
+product_name=Kaspersky Industrial CyberSecurity for Linux Nodes 2.0
+readme=https://products.s.kaspersky-labs.com/special/KICSforLinuxNodes/2.0.0.5368/multilanguage-INT-2.0.0.5368/english-INT/d01300a30f284030aa0fe33df0d36626/release_notes_KICS_2.0_en.txt
+sha256=63a97e0962f40846bd2c8d960d37c7ba4d9f9ac6c996f2ac4eb43cf9cf5f8ad1
+timestamp=2025-12-09 18:28:05
+type=2
+uid=944c1370-9eae-470d-9c0d-a89711d5541f
+version=2.0.0.1713
+
+[https://products.s.kaspersky-labs.com/special/KICSforLinuxNodes/2.0.0.5368/multilanguage-INT-2.0.0.5368/russian-INT/8b381d080893482195e868624fe587dc/klcfginst.msi]
+LCID=1049
+extract_unsupported=2
+internal_version=2.0.0.0
+lang=ru
+platform=6
+product=kics_linux
+product_name=Kaspersky Industrial CyberSecurity for Linux Nodes 2.0
+readme=https://products.s.kaspersky-labs.com/special/KICSforLinuxNodes/2.0.0.5368/multilanguage-INT-2.0.0.5368/russian-INT/1dfcaf2a4143400db2b0f71cf110be3b/release_notes_KICS_2.0_ru.txt
+sha256=9877d42041a9f8d6ac789b2d4a94bbab475771cfb14569768897324347c8593d
+timestamp=2025-12-09 18:28:05
+type=2
+uid=8b381d08-0893-4821-95e8-68624fe587dc
+version=2.0.0.1713

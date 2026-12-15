@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadURLs>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>27796</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://get.videolan.org/vlc/2.2.8/win32/vlc-2.2.8-win32.exe</UrlS>
+		<SHA256>3956020408c1666c168985a5afd01310dc5976cca67b458f9d70414d36f2608d</SHA256>
+		<ID>27781</ID>
+		<Size>30863288</Size>
+	</DownloadURL>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>27797</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://get.videolan.org/vlc/2.2.8/win64/vlc-2.2.8-win64.exe</UrlS>
+		<SHA256>e3dcf2e7c2cb6ed741e78e1bbdd198875ec626a261711c7580aec5c95c8edac2</SHA256>
+		<ID>27782</ID>
+		<Size>32024776</Size>
+	</DownloadURL>
+</DownloadURLs>

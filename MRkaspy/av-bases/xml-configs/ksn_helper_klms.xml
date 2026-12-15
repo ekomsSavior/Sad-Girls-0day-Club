@@ -1,0 +1,52 @@
+<root unique_id="28781853">
+
+  <items>
+
+  		<!-- Misc statistics, listed in alphabetical order -->
+	<item_0000 unique_id="4116561639" id="0x47f80d36"  name="AP"  	   	probability="100" amount="10000" time="1" checkKsn="1" service="S"/>
+	<item_0001 unique_id="4116561639" id="0x676df55e"  name="APCLOUD"   probability="100" amount="200" 	 time="1" checkKsn="1" service="S"/>
+	<item_0002 unique_id="4116561639" id="0xa707dad4"  name="APMAIL"    probability="100" amount="0"   	 time="0" checkKsn="1" service="S"/>
+	<item_0003 unique_id="4116561639" id="0x2df11a09"  name="KAS"	     	probability="100"  amount="0"   	 time="0" checkKsn="1" service="S"/>
+	<item_0004 unique_id="4116561639" id="0xb67ffa93"  name="MAV"  	  	probability="100" amount="1000"  time="1" checkKsn="1" service="Z"/>
+
+		<!-- NOT statistics, filtering records for URL Reputation service -->
+	<item_0010 unique_id="4116561639" id="Uds4UrlSend" name="Uds4UrlSend"    		probability="100" amount="0"   	 time="0" checkKsn="1" service="U"/>
+
+		<!-- NOT statistics, filtering records for File Reputation service -->
+	<item_0020 unique_id="4116561639" id="UdsPdfSend"  name="UdsPdfSend"     		probability="100" amount="0"   	 time="0" checkKsn="1" service="F"/>
+	<item_0021 unique_id="4116561639" id="UdsSync"	   name="UdsSync"		      	probability="100" amount="0"	   time="0" checkKsn="1" service="F"/>
+  <item_0022 unique_id="4116561639" id="UdsAsync"	   name="UdsAsync"		    	probability="100" amount="0"	   time="0" checkKsn="1" service="F"/>
+	<item_0023 unique_id="4116561639" id="FMT_PE"      name="FMT_PE"     	    	probability="100" amount="0"   	 time="0" checkKsn="1" service="F"/>
+	<item_0024 unique_id="4116561639" id="FMT_PDF"     name="FMT_PDF"       		probability="100" amount="0"   	 time="0" checkKsn="1" service="F"/>
+	<item_0025 unique_id="4116561639" id="FMT_MACHO"   name="FMT_MACHO"     		probability="100" amount="0"   	 time="0" checkKsn="1" service="F"/>
+	<item_0026 unique_id="4116561639" id="FMT_SCRIPT"  name="FMT_SCRIPT"     		probability="100" amount="0"   	 time="0" checkKsn="1" service="F"/>
+	<item_0027 unique_id="4116561639" id="FMT_ELF"     name="FMT_ELF"     	  	probability="100" amount="0"   	 time="0" checkKsn="1" service="F"/>
+	<item_0028 unique_id="4116561639" id="FMT_XAR"     name="FMT_XAR"       		probability="100" amount="0"   	 time="0" checkKsn="1" service="F"/>
+	<item_0029 unique_id="4116561639" id="FMT_JAR"     name="FMT_JAR"     	  	probability="100" amount="0"   	 time="0" checkKsn="1" service="F"/>
+	<item_0030 unique_id="4116561639" id="FMT_DMG"     name="FMT_DMG"     	  	probability="100" amount="0"   	 time="0" checkKsn="1" service="F"/>
+
+		<!-- Statistics about updates -->
+  <item_0040 unique_id="4116561639" id="0x4c2be98f" name="SUPD"		  probability="10"  amount="10"	 time="24" checkKsn="1" service="S"/>
+  <item_0041 unique_id="4116561639" id="0xa7778f0b" name="SUPDR"		probability="10"  amount="10"	 time="24" checkKsn="1" service="S"/>
+
+	<item_0042 unique_id="4116561639" id="0xa909627a" name="ZeroUpdateFailureLightStatistics" probability="100"  amount="50000"  time="1" checkKsn="1" service="S"/>
+
+		<!-- CR 2311697 -->
+	<item_0043 unique_id="4116561639" id="0x90dbe9b1" name="KSNFA"		probability="100" amount="500"	  time="1"  checkKsn="1" service="Z"/>
+
+    <!-- NOT statistics, records for KSN SERVICES (for GDPR); service="S" parameter is ignored here -->
+  <item_0200 unique_id="4116561639" id="S"			name="S"				 probability="100" amount="0"	time="0" checkKsn="0" service="S"/>
+  <item_0201 unique_id="4116561639" id="Z"			name="Z"				 probability="100" amount="0"	time="0" checkKsn="0" service="S"/>
+  <item_0202 unique_id="4116561639" id="V"			name="V"				 probability="100" amount="0"	time="0" checkKsn="0" service="S"/>
+  <item_0203 unique_id="4116561639" id="U"			name="U"				 probability="100" amount="0"	time="0" checkKsn="0" service="S"/>
+  <item_0204 unique_id="4116561639" id="I"	    name="I"				 probability="100" amount="0"	time="0" checkKsn="0" service="S"/>
+  <item_0205 unique_id="4116561639" id="F"			name="F"				 probability="100" amount="0"	time="0" checkKsn="0" service="S"/>
+  <item_0206 unique_id="4116561639" id="kas"		name="kas"			 probability="100" amount="0"	time="0" checkKsn="0" service="S"/>
+
+  </items>
+
+  <streamItems>
+  <!-- Persistent statistics, listed in alphabetical order -->
+  </streamItems>
+
+</root>

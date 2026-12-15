@@ -1,0 +1,59 @@
+<root unique_id="28781853">
+
+  <items>
+  
+		<!-- Misc statistics, listed in alphabetical order -->
+	<item_0000 unique_id="4116561639" id="0x139ed45f" name="LIN"			 probability="100" amount="0"   time="0"  service="S"/>
+	<item_0001 unique_id="4116561639" id="0x16445daf" name="KSNQ_2"			 probability="100" amount="0"	time="0"  service="S" usersPercent="100"/>
+	
+		<!-- Statistics about updates -->
+	<item_0010 unique_id="4116561639" id="0x63cd7f54" name="FUPD"			 probability="100" amount="0"   time="0"  service="S" osInfo="1"/>
+	<item_0011 unique_id="4116561639" id="0x4c2be98f" name="SUPD"			 probability="10"  amount="10"  time="24" service="S"/>
+	<item_0012 unique_id="4116561639" id="0xa7778f0b" name="SUPDR"			 probability="50"  amount="1"   time="24" service="S"/>
+	
+		<!-- Statistics about detects -->	
+	<item_0020 unique_id="4116561639" id="0xa774e39a" name="OAS"			 probability="100" amount="200" time="1"  service="Z"/>
+	<item_0021 unique_id="4116561639" id="0x3fd7948a" name="ODS"			 probability="100" amount="200" time="1"  service="Z"/>
+	<item_0022 unique_id="4116561639" id="0xa913d145" name="SC"				 probability="100" amount="200" time="1"  service="Z"/>
+	
+		<!-- Other statistics used by AMR -->	
+	<item_0030 unique_id="4116561639" id="0x90dbe9b1" name="KSNFA"			 probability="100" amount="500"	time="1"  service="Z"/>
+	<item_0031 unique_id="4116561639" id="0x45807187" name="RawData" 		 probability="100" amount="200" time="1"  service="S" params="10 20 2"/>
+	<item_0032 unique_id="4116561639" id="0x23ac7640" name="VHS"			 probability="1"   amount="50"	time="1"  service="Z"/>
+		
+		<!-- VHO statistics -->
+	<item_0040 unique_id="4116561639" id="0xc344dec2" name="VHODetect"		 probability="100" amount="0"	time="0"  service="Z" osInfo="1"/>
+	<item_0041 unique_id="4116561639" id="0xa241cf3d" name="VHOFalse"		 probability="100" amount="0"	time="0"  service="Z" osInfo="1"/>	
+	<item_0042 unique_id="4116561639" id="0xce5d68f4" name="VHOPreDetect"	 probability="100" amount="0"	time="0"  service="Z" osInfo="1"/>
+
+		<!-- NOT statistics, record for enabling or disabling SHA256 mode, currently enabled -->	
+	<item_0100 unique_id="4116561639" id="SHA256-MODE-CONTROL"	name="SHA256-MODE-CONTROL"	probability="100" amount="0" time="0" service="FR" params="0" usersPercent="100000"/>
+
+		<!-- Fake stats, CR 2419048 -->
+	<item_0101 unique_id="4116561639" id="DUPLICATE-CONTROL"	name="DUPLICATE-CONTROL"   	probability="100" amount="0" time="0" service="S" params="180"/>	
+	
+		<!-- NOT statistics, records for KSN SERVICES (for GDPR); service="S" parameter is ignored here -->
+	<item_0110 unique_id="4116561639" id="S"			name="S"			 probability="100" amount="0"	time="0" service="S"/>
+	<item_0111 unique_id="4116561639" id="Z"			name="Z"			 probability="100" amount="0"	time="0" service="S"/>
+	<item_0112 unique_id="4116561639" id="FR"			name="FR"			 probability="100" amount="0"	time="0" service="S"/>
+	<item_0113 unique_id="4116561639" id="P2P"			name="P2P"		 	 probability="100" amount="0"	time="0" service="S"/>
+	<item_0114 unique_id="4116561639" id="V"			name="V"			 probability="100" amount="0"	time="0" service="S"/>
+	
+	<item_0200 unique_id="4116561639" id="0x1413ab69"	name="AGR"			 probability="0"   amount="0"	time="0" service="Z"/>
+	
+  </items>
+  
+  <streamItems>
+		<!-- Persistent statistics, listed in alphabetical order -->
+	<!-- AGR -->
+		<item_0000 unique_id="684473791" id="0x1413ab69" sizeLimit="128"	overflowPolicy="0" service="Z"/>
+	<!-- LIN -->
+		<item_0002 unique_id="684473791" id="0x139ed45f" sizeLimit="10"		overflowPolicy="0" service="S"/>
+	<!-- Product_Dump_Info -->
+		<item_0003 unique_id="684473791" id="0x43bd1e8b" sizeLimit="50"		overflowPolicy="0" service="S"/>		
+	<!-- Raw -->
+		<item_0004 unique_id="684473791" id="0x45807187" sizeLimit="100"	overflowPolicy="0" service="S"/>
+	<!-- KSNQ_2 -->
+		<item_0005 unique_id="684473791" id="0x16445daf" sizeLimit="10"		overflowPolicy="0" service="S"/>
+  </streamItems>
+</root>

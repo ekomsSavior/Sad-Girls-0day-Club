@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Settings>
+	<AppVerifierSpecialUpdatableParams UntilPeriod="0" PageHeapRandomProbability="0" ProbabilityPercent="0"/>
+	
+	<MemoryWatchdogUpdatableParams WatchdogActivityProbability="1" TotalFreeMemoryLimitMb="256" OutOfMemoryWriteDumpProbability="100"/>
+
+  <DeadlockDetectorUpdatableParams ActivityProbability="5000" CheckPeriodSec="180"/>
+
+  <HungDetectorUpdatableParams ActivityProbability="10" LiveKernelDumpProbability="0" HungDetectTimeoutSec="3000"/>
+
+</Settings>

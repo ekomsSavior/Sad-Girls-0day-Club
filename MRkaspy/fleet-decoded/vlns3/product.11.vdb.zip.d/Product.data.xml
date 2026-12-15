@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Products>
+	<Product>
+		<VendorID>9</VendorID>
+		<Flag>106</Flag>
+		<ID>59568</ID>
+		<NameS>Mozilla Firefox ESR</NameS>
+	</Product>
+	<Product>
+		<VendorID>9</VendorID>
+		<Flag>96</Flag>
+		<ID>59569</ID>
+		<NameS>Mozilla Thunderbird ESR</NameS>
+	</Product>
+	<Product>
+		<VendorID>15127</VendorID>
+		<Flag>2</Flag>
+		<ID>59627</ID>
+		<NameS>2GIS</NameS>
+	</Product>
+</Products>

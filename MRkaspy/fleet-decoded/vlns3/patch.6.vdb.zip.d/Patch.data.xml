@@ -1,0 +1,653 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patchs>
+	<Patch>
+		<ProductVersionID>70902</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>60.0.3112.113</VersionAfterS>
+		<DescrS>Google Chrome 60.0.3112.113 x32</DescrS>
+		<ID>6006</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70904</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>60.0.3112.113</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 60.0.3112.113 x32</DescrS>
+		<ID>6008</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70905</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>60.0.3112.113</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 60.0.3112.113 x64</DescrS>
+		<ID>6009</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70909</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>60.0.3112.113</VersionAfterS>
+		<DescrS>Google Chrome 60.0.3112.113 x64</DescrS>
+		<ID>6013</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70912</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>55.0.3</VersionAfterS>
+		<DescrS>Mozilla Firefox 55.0.3</DescrS>
+		<ID>6019</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70913</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>55.0.3</VersionAfterS>
+		<DescrS>Mozilla Firefox 55.0.3 x64</DescrS>
+		<ID>6020</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70660</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>306</Flag>
+		<VersionAfterS>8.3.2.25013</VersionAfterS>
+		<DescrS>Foxit Reader 8.3.2.25013</DescrS>
+		<ID>6027</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70785</ProductVersionID>
+		<VersionBeforeS>4.</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>258</Flag>
+		<VersionAfterS>4.6.20173.38786</VersionAfterS>
+		<DescrS>Fiddler 4.6.20173.38786</DescrS>
+		<ID>6085</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70920</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>61.0.3163.100</VersionAfterS>
+		<DescrS>Google Chrome 61.0.3163.100 x32</DescrS>
+		<ID>6091</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70922</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>61.0.3163.100</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 61.0.3163.100 x32</DescrS>
+		<ID>6093</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70923</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>61.0.3163.100</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 61.0.3163.100 x64</DescrS>
+		<ID>6094</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70927</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>61.0.3163.100</VersionAfterS>
+		<DescrS>Google Chrome 61.0.3163.100 x64</DescrS>
+		<ID>6098</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>49161</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>3.51</VersionAfterS>
+		<DescrS>Radmin 3.51</DescrS>
+		<ID>6127</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70944</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>56.0.2</VersionAfterS>
+		<DescrS>Mozilla Firefox 56.0.2</DescrS>
+		<ID>6183</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70945</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>56.0.2</VersionAfterS>
+		<DescrS>Mozilla Firefox 56.0.2 x64</DescrS>
+		<ID>6184</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70960</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>62.0.3202.94</VersionAfterS>
+		<DescrS>Google Chrome 62.0.3202.94 x32</DescrS>
+		<ID>6249</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70963</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>62.0.3202.94</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 62.0.3202.94 x32</DescrS>
+		<ID>6251</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70964</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>62.0.3202.94</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 62.0.3202.94 x64</DescrS>
+		<ID>6252</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70968</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>62.0.3202.94</VersionAfterS>
+		<DescrS>Google Chrome 62.0.3202.94 x64</DescrS>
+		<ID>6256</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70764</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>12.0.88438</VersionAfterS>
+		<DescrS>TeamViewer 12.0.88438</DescrS>
+		<ID>6265</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70765</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>12.0.88438</VersionAfterS>
+		<DescrS>TeamViewer Host 12.0.88438</DescrS>
+		<ID>6266</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70994</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>1.1.4</VersionAfterS>
+		<DescrS>Gpg4win 1.1.4</DescrS>
+		<ID>6319</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>41015</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>2.3.4</VersionAfterS>
+		<DescrS>Gpg4win 2.3.4</DescrS>
+		<ID>6327</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>19126</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>2.2.8</VersionAfterS>
+		<DescrS>VLC media player 2.2.8</DescrS>
+		<ID>6350</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70326</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>2.2.8</VersionAfterS>
+		<DescrS>VLC media player 2.2.8 x64</DescrS>
+		<ID>6351</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>36042</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>8</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>3.5.2</VersionAfterS>
+		<DescrS>Remote Administrator (Radmin) 3.5.2</DescrS>
+		<ID>6376</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>49161</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>3.52</VersionAfterS>
+		<DescrS>Radmin 3.52</DescrS>
+		<ID>6377</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>36042</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>3.5.21</VersionAfterS>
+		<DescrS>Remote Administrator (Radmin) 3.5.21</DescrS>
+		<ID>6400</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>49161</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>3.52.1</VersionAfterS>
+		<DescrS>Radmin 3.52.1</DescrS>
+		<ID>6401</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71003</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>63.0.3239.132</VersionAfterS>
+		<DescrS>Google Chrome 63.0.3239.132 x32</DescrS>
+		<ID>6428</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71005</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>63.0.3239.132</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 63.0.3239.132 x32</DescrS>
+		<ID>6430</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71006</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>63.0.3239.132</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 63.0.3239.132 x64</DescrS>
+		<ID>6431</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71010</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>63.0.3239.132</VersionAfterS>
+		<DescrS>Google Chrome 63.0.3239.132 x64</DescrS>
+		<ID>6435</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70991</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>57.0.4</VersionAfterS>
+		<DescrS>Mozilla Firefox 57.0.4</DescrS>
+		<ID>6447</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70990</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>57.0.4</VersionAfterS>
+		<DescrS>Mozilla Firefox 57.0.4 x64</DescrS>
+		<ID>6449</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71023</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>58.0.2</VersionAfterS>
+		<DescrS>Mozilla Firefox 58.0.2</DescrS>
+		<ID>6530</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71024</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>58.0.2</VersionAfterS>
+		<DescrS>Mozilla Firefox 58.0.2 x64</DescrS>
+		<ID>6531</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71025</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>64.0.3282.186</VersionAfterS>
+		<DescrS>Google Chrome 64.0.3282.186 x32</DescrS>
+		<ID>6583</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71034</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>64.0.3282.186</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 64.0.3282.186 x32</DescrS>
+		<ID>6585</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71027</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>64.0.3282.186</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 64.0.3282.186 x64</DescrS>
+		<ID>6586</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71031</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>64.0.3282.186</VersionAfterS>
+		<DescrS>Google Chrome 64.0.3282.186 x64</DescrS>
+		<ID>6590</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71059</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>65.0.3325.181</VersionAfterS>
+		<DescrS>Google Chrome 65.0.3325.181 x32</DescrS>
+		<ID>6684</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71061</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>65.0.3325.181</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 65.0.3325.181 x32</DescrS>
+		<ID>6686</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71062</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>65.0.3325.181</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 65.0.3325.181 x64</DescrS>
+		<ID>6687</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71066</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>65.0.3325.181</VersionAfterS>
+		<DescrS>Google Chrome 65.0.3325.181 x64</DescrS>
+		<ID>6691</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>69898</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>306</Flag>
+		<VersionAfterS>7.41.101</VersionAfterS>
+		<DescrS>Skype for Windows 7.41.101</DescrS>
+		<ID>6694</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71070</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>59.0.3</VersionAfterS>
+		<DescrS>Mozilla Firefox 59.0.3</DescrS>
+		<ID>6809</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71071</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>59.0.3</VersionAfterS>
+		<DescrS>Mozilla Firefox 59.0.3 x64</DescrS>
+		<ID>6812</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71038</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>274</Flag>
+		<VersionAfterS>18.05</VersionAfterS>
+		<DescrS>7-Zip (MSI installer) 18.05 x32</DescrS>
+		<ID>6819</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71039</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>274</Flag>
+		<VersionAfterS>18.05</VersionAfterS>
+		<DescrS>7-Zip (MSI installer) 18.05 x64</DescrS>
+		<ID>6820</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>69764</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>8.0.52</VersionAfterS>
+		<DescrS>Apache Tomcat 8.0.52</DescrS>
+		<ID>6829</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70740</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>5.1.38</VersionAfterS>
+		<DescrS>Oracle VirtualBox 5.1.38</DescrS>
+		<ID>6856</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>53548</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>8</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>9.3.23.1</VersionAfterS>
+		<DescrS>PostgreSQL 9.3.23.1 x64</DescrS>
+		<ID>6860</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>18928</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>9.3.23.1</VersionAfterS>
+		<DescrS>PostgreSQL 9.3.23.1</DescrS>
+		<ID>6862</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71113</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>49.4.69</VersionAfterS>
+		<DescrS>Dropbox KSC 49.4.69</DescrS>
+		<ID>6867</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71095</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>66.0.3359.181</VersionAfterS>
+		<DescrS>Google Chrome 66.0.3359.181 x32</DescrS>
+		<ID>6868</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71097</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>66.0.3359.181</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 66.0.3359.181 x32</DescrS>
+		<ID>6870</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71098</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>66.0.3359.181</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 66.0.3359.181 x64</DescrS>
+		<ID>6871</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71102</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>66.0.3359.181</VersionAfterS>
+		<DescrS>Google Chrome 66.0.3359.181 x64</DescrS>
+		<ID>6875</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>70918</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>2</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>5.4.7.2</VersionAfterS>
+		<DescrS>LibreOffice 5.4.7.2</DescrS>
+		<ID>6878</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>40241</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>8</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>1.32</VersionAfterS>
+		<DescrS>Speccy 1.32</DescrS>
+		<ID>6889</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71118</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>50.4.71</VersionAfterS>
+		<DescrS>Dropbox KSC 50.4.71</DescrS>
+		<ID>6907</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71138</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>51.4.66</VersionAfterS>
+		<DescrS>Dropbox KSC 51.4.66</DescrS>
+		<ID>6952</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71108</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>60.0.2</VersionAfterS>
+		<DescrS>Mozilla Firefox 60.0.2</DescrS>
+		<ID>6970</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>71109</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>60.0.2</VersionAfterS>
+		<DescrS>Mozilla Firefox 60.0.2 x64</DescrS>
+		<ID>6973</ID>
+	</Patch>
+</Patchs>

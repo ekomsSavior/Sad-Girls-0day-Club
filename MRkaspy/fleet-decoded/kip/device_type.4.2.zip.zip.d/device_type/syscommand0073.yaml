@@ -1,0 +1,30 @@
+# Rules for NwChannel, stack type 73
+
+device_type_detects:
+    - device_type_detect:
+        id: NwChannel_NwChannelConnectionRequest_SenderIsScada
+        device_type: 17
+        system_command: NwChannelSysCommand_NwChannelConnectionRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: NwChannel_NwChannelConnectionResponse_ReceiverIsScada
+        device_type: 17
+        system_command: NwChannelSysCommand_NwChannelConnectionResponse
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: NwChannel_NwChannelDisconnectRequest_SenderIsScada
+        device_type: 17
+        system_command: NwChannelSysCommand_NwChannelDisconnectRequest
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: NwChannel_NwChannelDisconnectResponse_ReceiverIsScada
+        device_type: 17
+        system_command: NwChannelSysCommand_NwChannelDisconnectResponse
+        target: receiver
+        confidence: 100

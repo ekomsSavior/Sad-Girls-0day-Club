@@ -1,0 +1,28 @@
+<root unique_id="28781853">
+
+  <items>
+
+    <!-- VPN Statistics -->
+  <item_0010 unique_id="4116561639" id="0x39330a44" name="VPN_Ping"		probability="100" amount="0" time="0" service="Z" osInfo="1"/>
+
+    <!-- Also Install/Deinstall statistics are sent. They do not need a record in KSN Helper. Added just for information: -->
+  <item_0020 unique_id="4116561639" id="0x52b0556a" name="InstallEvent"	  probability="100" amount="0" time="0" service="Z"/>
+
+    <!-- NOT statistics, records for KSN SERVICES (for GDPR); service="S" parameter is ignored here -->
+  <item_0100 unique_id="4116561639" id="Z"		    name="Z"			 	probability="100" amount="0" time="0" service="S"/>
+  <item_0101 unique_id="4116561639" id="WFP"		  name="WFP"			probability="100" amount="0" time="0" service="S"/>
+
+    <!-- New stats in 2.0 -->
+  <item_0200 unique_id="4116561639" id="0x1413ab69" name="AGR"			    probability="100" amount="0" time="0" service="Z"/>
+
+  </items>
+
+  <streamItems>
+  <!-- Persistent statistics, listed in alphabetical order -->
+  <!-- AGR -->
+    <item_0000 unique_id="684473791" id="0x1413ab69" sizeLimit="128"	overflowPolicy="0" service="Z"/>
+  <!-- VPN_Ping -->
+    <item_0001 unique_id="684473791" id="0x39330a44" sizeLimit="10"		overflowPolicy="0" service="Z"/>
+  </streamItems>
+  
+</root>

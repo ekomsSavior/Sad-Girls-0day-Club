@@ -1,0 +1,19 @@
+itiketini-faktai.online#?#center:-abp-contains(Reklama)
+technologijos.lt#?#.portlet_block:-abp-contains(Partneriai)
+kaunozinios.lt#?##sidebar1 > div:-abp-contains(mods)
+xn--iauliinios-z9b5t9e.lt,klaipedoszinios.lt#?#.td_block_wrap:-abp-contains(/^Nuorodos/)
+/^.*$/$popup,domain=filmux.to
+/^(?:http(s)?:\/\/)?[\w.-]*betsafe\.lt(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*optibet\.lt(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*enlabspartners\.com(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup
+/^.*_adcash$/$popup
+/^(?:http(s)?:\/\/)?[\w.-]*topsport\.lt(?:[^\w._%-][\w%=:./?&#!-]*)?$/$popup,third-party
+autoplius.lt#?#.background[data-url*="ttps://bit.ly/"]:style(visibility: hidden !important;)
+lrytas.lt#?#.LStatic__inner:style(padding-top: 0 !important)
+torrent.lt,torrent.ai#?#.main>.fixed_userbar:style(margin-bottom: unset !important)
+torrent.lt,torrent.ai#?#.main>#header:style(margin-top: unset !important)
+m.delfi.lt#?##mdelfi_latest_news:style(min-height: unset !important)
+imones.lt#?#.brandpage-wrapper:style(margin-top: unset !important)
+15min.lt#?#.wrapper:style(margin-top: 0 !important)
+||15min.lt/cached/tgif$~third-party,redirect=1x1-transparent.gif
+tv3.lt#?##sidebar > div.custom-div:-abp-contains(REKLAMA)

@@ -1,0 +1,122 @@
+<root unique_id="28781853">
+
+  <items>
+    
+		  <!-- Misc statistics, listed in alphabetical order -->
+<!-- In PUB need to set all limitations back -->
+    <item_0000 unique_id="4116561639" id="0xb0b0137d"	name="FLP"					probability="100"  amount="0"  time="0"   service="S"/>
+    <item_0001 unique_id="4116561639" id="0xd1f52f69"	name="PCFSD"			    probability="100"  amount="0"  time="0"   service="S"/>
+    <item_0002 unique_id="4116561639" id="0x4c2be98f"	name="SUPD"					probability="10"   amount="10" time="24"  service="S"/>
+    <item_0003 unique_id="4116561639" id="0xa7778f0b"	name="SUPDR"				probability="10"   amount="10" time="24"  service="S"/>
+    <item_0004 unique_id="4116561639" id="0x3dffde67"	name="WLCQ-Common"	 		probability="100"  amount="0"  time="0"   service="S" serId="0x167f776c"/>
+    <item_0005 unique_id="4116561639" id="0xa861c525"	name="WLCQ-1" 		   		probability="1"	   amount="0"  time="0"   service="S" serId="0x167f776c" params="604800"/>
+    <item_0006 unique_id="4116561639" id="0x3168949f"	name="WLCQ-2" 		   		probability="100"  amount="0"  time="0"   service="S" serId="0x167f776c" params="604800"/>
+    
+		  <!-- NEW statistics for SafeKids for Windows version 1.0.2 -->
+    <item_0100 unique_id="4116561639" id="0x139ed45f"	name="LIN"			     	probability="100"  amount="0"  time="0"   service="S"/>
+
+		  <!-- NEW statistics for SafeKids for Windows version 1.0.5 -->
+
+    <item_0101 unique_id="4116561639" id="0x125d732a"	name="ProductState"			probability="100"  amount="0" time="0" service="S" osInfo="1" additionalInfo="0x8f17f238"/>
+		  <!-- CR 4277032 -->
+	<item_0102 unique_id="4116561639" id="0xbe9a217f"	name="ApplicationUsage"		probability="100"  amount="0" time="0" service="S" osInfo="1"/>
+	<item_0103 unique_id="4116561639" id="0xeb169662"	name="SearchRequest"		probability="100"  amount="0" time="0" service="S" osInfo="1"/>
+	<item_0104 unique_id="4116561639" id="0xcabed57b"	name="WebBrowsingRequest"	probability="100"  amount="0" time="0" service="S" osInfo="1"/>    
+
+		  <!-- GUI statistics -->	
+    <item_0110 unique_id="4116561639" id="0x4bd546c1"	name="ClickEvent"        probability="100" amount="0" time="0" service="S" usersPercent="10000" streamId="GUI"/>
+    <item_0111 unique_id="4116561639" id="0x6fa09683"	name="PageView"          probability="100" amount="0" time="0" service="S" usersPercent="10000" streamId="GUI"/>
+
+		  <!-- CR 3632061 -->	
+    <item_0120 unique_id="4116561639" id="0x63cd7f54"	name="FUPD"              probability="100" amount="0" time="0" service="S" osInfo="1"/>
+
+		  <!-- Also Install/Deinstall statistics are sent. They do not need a record in KSN Helper. Added just for information: -->	
+	<item_0130 unique_id="4116561639" id="0x52b0556a"	name="InstallEvent"      probability="100" amount="0" time="0" service="S"/>
+	<item_0131 unique_id="4116561639" id="0x914bc16a"	name="UninstallEvent"    probability="100" amount="0" time="0" service="S"/>
+
+    <item_0140 unique_id="4116561639" id="0x1413ab69"	name="AGR"               probability="100" amount="0" time="0" service="S"/>
+    <item_0141 unique_id="4116561639" id="0xc7c5dbd5"	name="ErrorWatch"        probability="100" amount="0" time="0" service="S" osInfo="1" streamId="ErrWatch" serId="0x3f4bc120"/>
+    <item_0142 unique_id="4116561639" id="0x43bd1e8b"	name="Product_Dump_Info" probability="100" amount="0" time="0" service="S"/>
+    
+    	<!-- CR 4461897 -->
+	<item_0150 unique_id="4116561639" id="0x9d1f0f96"	name="SearchSystemQueryTextSuggestion" probability="100" amount="0" time="0" service="S"/>
+
+		  <!-- CR 4530162, 4749960 -->	
+    <item_0160 unique_id="4116561639" id="0xf40490b9"	name="InjectWithoutAccess"   probability="1"   amount="0" time="0" service="S"/>
+    <item_0162 unique_id="4116561639" id="0xa78e706c"	name="UnhandledException"    probability="10" amount="0" time="0" service="S"/>
+    <item_0163 unique_id="4116561639" id="0xedb23664"	name="ScriptsError"          probability="1" amount="0" time="0" service="S"/>
+
+      <!-- CR 4912086 -->	
+    <item_0170 unique_id="4116561639" id="0x3251419c"	name="LicenseExtSafeKidsInfo"   probability="100" amount="0" time="0" service="S" osInfo="1" productInfo="1" additionalInfo="0xee96bdd1; 0x224ba655; 0x1413ab69"/>
+
+      <!-- CR 4818946 -->	
+    <item_0171 unique_id="4116561639" id="0x28c0bffb"	name="SurveyStat"   probability="100" amount="0" time="0" service="S" additionalInfo="0xee96bdd1; 0x224ba655"/>
+
+<!-- In PUB need to set prob=1 for VideoPlaybackStarted -->
+      <!-- CR 5283802 -->	
+    <item_0172 unique_id="4116561639" id="0xa66b72c6"	name="VideoPlaybackStarted"  probability="1" amount="0" time="0" service="S" />
+
+<!-- In PUB need to set probability="1" for HeartbeatEventBrowserStat statistics -->
+      <!-- CR 5338595 -->
+    <item_0173 unique_id="4116561639" id="0xfaed076d" name="HeartbeatEventBrowserStat"  probability="1"  amount="0"  time="0"  service="S"/>
+
+      <!-- CR 5450393 -->
+    <item_0300 unique_id="4116561639" id="0xa38e5722" name="HTTPTransportQuality"  probability="100"  amount="500"  time="1"  usersPercent="200"  service="S"/>
+    <item_0301 unique_id="4116561639" id="0x34be0ba8" name="UcpErrorStatistics"    probability="100"  amount="100"  time="1"  service="S"/>
+
+    <!-- CR 5750234 -->
+    <item_0113 unique_id="4116561639" id="0x701e6b9a" name="ProductUpdateEvent" probability="100" amount="0" time="0" service="S"/>
+
+    <!-- CR 5734976 -->
+    <item_0114 unique_id="4116561639" id="0x931f1b19" name="UPDQ" probability="100" amount="0" time="0" service="S"/>
+    <item_0115 unique_id="4116561639" id="0xd71b9a6a" name="DNSBQ" probability="100" amount="0" time="0" service="S"/>
+
+      <!-- NOT statistics, records for KSN SERVICES (for GDPR); service="S" parameter is ignored here -->
+    <item_0200 unique_id="4116561639" id="S"          name="S"   probability="100" amount="0" time="0" service="S"/>
+    <item_0201 unique_id="4116561639" id="U"          name="U"   probability="100" amount="0" time="0" service="S"/>
+    <item_0202 unique_id="4116561639" id="SRC"        name="SRC" probability="100" amount="0" time="0" service="S"/>
+    
+  </items>
+  
+  <streamItems>
+	<!-- Persistent statistics -->
+		  <!-- FilePopularity -->
+    <item_0000 unique_id="684473791" id="0xb0b0137d" sizeLimit="100"   overflowPolicy="0" service="S"/>
+		  <!-- GUI -->
+    <item_0001 unique_id="684473791" id="GUI"        sizeLimit="10000" overflowPolicy="1" service="S"/>		
+		  <!-- LIN -->
+    <item_0002 unique_id="684473791" id="0x139ed45f" sizeLimit="10"    overflowPolicy="0" service="S"/>
+		  <!-- AGR -->
+    <item_0003 unique_id="684473791" id="0x1413ab69" sizeLimit="128"   overflowPolicy="0" service="S"/>
+		  <!-- ErrWatch -->
+    <item_0004 unique_id="684473791" id="ErrWatch"   sizeLimit="500"   overflowPolicy="0" service="S"/>
+		  <!-- Product_Dump_Info -->
+    <item_0005 unique_id="684473791" id="0x43bd1e8b" sizeLimit="50"    overflowPolicy="0" service="S"/>
+		  <!-- Product State -->
+    <item_0006 unique_id="684473791" id="0x125d732a" sizeLimit="50"    overflowPolicy="0" service="S"/>
+		  <!-- ApplicationUsage -->
+    <item_0007 unique_id="684473791" id="0xbe9a217f" sizeLimit="37800" overflowPolicy="1" service="S"/>
+		  <!-- SearchRequest -->
+    <item_0008 unique_id="684473791" id="0xeb169662" sizeLimit="37800" overflowPolicy="1" service="S"/>
+		  <!-- WebBrowsingRequest -->
+    <item_0009 unique_id="684473791" id="0xcabed57b" sizeLimit="37800" overflowPolicy="1" service="S"/>
+		  <!-- InjectWithoutAccess -->
+    <item_0010 unique_id="684473791" id="0xf40490b9" sizeLimit="37800" overflowPolicy="1" service="S"/>
+		  <!-- UnhandledException -->
+    <item_0012 unique_id="684473791" id="0xa78e706c" sizeLimit="37800" overflowPolicy="1" service="S"/>
+    <!-- UcpErrorStatistics -->
+    <item_0011 unique_id="684473791" id="0x34be0ba8" sizeLimit="500"   overflowPolicy="0" service="S"/>
+  		<!-- ScriptsError -->
+    <item_0013 unique_id="684473791" id="0xedb23664" sizeLimit="37800" overflowPolicy="1" service="S"/>   
+     	<!-- LicenseExtSafeKidsInfo -->
+    <item_0014 unique_id="684473791" id="0x3251419c" sizeLimit="128"   overflowPolicy="0" service="S"/>    
+      <!-- SurveyStat -->
+    <item_0015 unique_id="684473791" id="0x28c0bffb" sizeLimit="1024"  overflowPolicy="0" service="S"/>
+    <!-- Product Update Event -->
+    <item_0016 unique_id="684473791" id="0x701e6b9a" sizeLimit="50"    overflowPolicy="0" service="S"/>
+    <!-- UPDQ -->
+    <item_0017 unique_id="684473791" id="0x931f1b19" sizeLimit="10"    overflowPolicy="0" service="S"/>
+    <!-- DNSBQ -->
+    <item_0018 unique_id="684473791" id="0xd71b9a6a" sizeLimit="10"    overflowPolicy="0" service="S"/>
+  </streamItems>
+</root>

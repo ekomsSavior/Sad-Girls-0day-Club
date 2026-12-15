@@ -1,0 +1,675 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Products>
+	<Product>
+		<VendorID>5</VendorID>
+		<Flag>0</Flag>
+		<ID>60928</ID>
+		<NameS>Adobe SVG Viewer</NameS>
+	</Product>
+	<Product>
+		<VendorID>5</VendorID>
+		<Flag>0</Flag>
+		<ID>60945</ID>
+		<NameS>Adobe Audition</NameS>
+	</Product>
+	<Product>
+		<VendorID>5</VendorID>
+		<Flag>66</Flag>
+		<ID>61131</ID>
+		<NameS>Adobe Acrobat Reader DC Continuous</NameS>
+	</Product>
+	<Product>
+		<VendorID>5</VendorID>
+		<Flag>2</Flag>
+		<ID>61427</ID>
+		<NameS>Adobe Acrobat Reader 2020</NameS>
+	</Product>
+	<Product>
+		<VendorID>6</VendorID>
+		<Flag>0</Flag>
+		<ID>61473</ID>
+		<NameS>Microsoft Visual Studio Code</NameS>
+	</Product>
+	<Product>
+		<VendorID>6</VendorID>
+		<Flag>2</Flag>
+		<ID>61474</ID>
+		<NameS>Microsoft SQL Server Management Studio</NameS>
+	</Product>
+	<Product>
+		<VendorID>6</VendorID>
+		<Flag>2</Flag>
+		<ID>1142</ID>
+		<NameS>Microsoft .NET Framework</NameS>
+	</Product>
+	<Product>
+		<VendorID>7</VendorID>
+		<Flag>66</Flag>
+		<ID>1106</ID>
+		<NameS>Wireshark</NameS>
+	</Product>
+	<Product>
+		<VendorID>9</VendorID>
+		<Flag>0</Flag>
+		<ID>60924</ID>
+		<NameS>Mozilla</NameS>
+	</Product>
+	<Product>
+		<VendorID>9</VendorID>
+		<Flag>0</Flag>
+		<ID>60934</ID>
+		<NameS>Mozilla 1.4</NameS>
+	</Product>
+	<Product>
+		<VendorID>9</VendorID>
+		<Flag>0</Flag>
+		<ID>60935</ID>
+		<NameS>Mozilla 1.2</NameS>
+	</Product>
+	<Product>
+		<VendorID>9</VendorID>
+		<Flag>0</Flag>
+		<ID>60936</ID>
+		<NameS>Mozilla 1.5</NameS>
+	</Product>
+	<Product>
+		<VendorID>9</VendorID>
+		<Flag>0</Flag>
+		<ID>60937</ID>
+		<NameS>Mozilla 1.6</NameS>
+	</Product>
+	<Product>
+		<VendorID>9</VendorID>
+		<Flag>98</Flag>
+		<ID>1138</ID>
+		<NameS>Mozilla Thunderbird</NameS>
+	</Product>
+	<Product>
+		<VendorID>9</VendorID>
+		<Flag>96</Flag>
+		<ID>1286</ID>
+		<NameS>Mozilla SeaMonkey</NameS>
+	</Product>
+	<Product>
+		<VendorID>9</VendorID>
+		<Flag>96</Flag>
+		<ID>59569</ID>
+		<NameS>Mozilla Thunderbird ESR</NameS>
+	</Product>
+	<Product>
+		<VendorID>12</VendorID>
+		<Flag>98</Flag>
+		<ID>1444</ID>
+		<NameS>Sun Java JRE 1.6.x</NameS>
+	</Product>
+	<Product>
+		<VendorID>14</VendorID>
+		<Flag>2</Flag>
+		<ID>27681</ID>
+		<NameS>RealVNC Viewer</NameS>
+	</Product>
+	<Product>
+		<VendorID>14</VendorID>
+		<Flag>2</Flag>
+		<ID>61271</ID>
+		<NameS>RealVNC Server</NameS>
+	</Product>
+	<Product>
+		<VendorID>19</VendorID>
+		<Flag>2</Flag>
+		<ID>1493</ID>
+		<NameS>Apple Bonjour for Windows</NameS>
+	</Product>
+	<Product>
+		<VendorID>19</VendorID>
+		<Flag>2</Flag>
+		<ID>1126</ID>
+		<NameS>Apple iTunes</NameS>
+	</Product>
+	<Product>
+		<VendorID>19</VendorID>
+		<Flag>2</Flag>
+		<ID>43435</ID>
+		<NameS>Apple Application Support</NameS>
+	</Product>
+	<Product>
+		<VendorID>19</VendorID>
+		<Flag>2</Flag>
+		<ID>61112</ID>
+		<NameS>Apple Mobile Device Support</NameS>
+	</Product>
+	<Product>
+		<VendorID>19</VendorID>
+		<Flag>2</Flag>
+		<ID>61126</ID>
+		<NameS>Apple Software Update</NameS>
+	</Product>
+	<Product>
+		<VendorID>20</VendorID>
+		<Flag>2</Flag>
+		<ID>1623</ID>
+		<NameS>Apache Tomcat</NameS>
+	</Product>
+	<Product>
+		<VendorID>23</VendorID>
+		<Flag>2</Flag>
+		<ID>1217</ID>
+		<NameS>OpenOffice.org</NameS>
+	</Product>
+	<Product>
+		<VendorID>26</VendorID>
+		<Flag>2</Flag>
+		<ID>1136</ID>
+		<NameS>WinRAR</NameS>
+	</Product>
+	<Product>
+		<VendorID>30</VendorID>
+		<Flag>2</Flag>
+		<ID>1237</ID>
+		<NameS>Google Picasa</NameS>
+	</Product>
+	<Product>
+		<VendorID>32</VendorID>
+		<Flag>2</Flag>
+		<ID>1158</ID>
+		<NameS>Skype for Windows</NameS>
+	</Product>
+	<Product>
+		<VendorID>38</VendorID>
+		<Flag>2</Flag>
+		<ID>1168</ID>
+		<NameS>WinSCP</NameS>
+	</Product>
+	<Product>
+		<VendorID>59</VendorID>
+		<Flag>2</Flag>
+		<ID>61214</ID>
+		<NameS>7-Zip (MSI installer)</NameS>
+	</Product>
+	<Product>
+		<VendorID>59</VendorID>
+		<Flag>2</Flag>
+		<ID>1207</ID>
+		<NameS>7-Zip</NameS>
+	</Product>
+	<Product>
+		<VendorID>66</VendorID>
+		<Flag>2</Flag>
+		<ID>1220</ID>
+		<NameS>Trillian Basic</NameS>
+	</Product>
+	<Product>
+		<VendorID>89</VendorID>
+		<Flag>2</Flag>
+		<ID>1256</ID>
+		<NameS>KeePass Password Safe</NameS>
+	</Product>
+	<Product>
+		<VendorID>97</VendorID>
+		<Flag>98</Flag>
+		<ID>60158</ID>
+		<NameS>Oracle Java JRE 1.8.x</NameS>
+	</Product>
+	<Product>
+		<VendorID>97</VendorID>
+		<Flag>2</Flag>
+		<ID>1600</ID>
+		<NameS>Oracle VirtualBox</NameS>
+	</Product>
+	<Product>
+		<VendorID>97</VendorID>
+		<Flag>102</Flag>
+		<ID>1690</ID>
+		<NameS>Oracle Java JRE 1.7.x</NameS>
+	</Product>
+	<Product>
+		<VendorID>97</VendorID>
+		<Flag>2</Flag>
+		<ID>1691</ID>
+		<NameS>Oracle Java JDK 1.7.x</NameS>
+	</Product>
+	<Product>
+		<VendorID>103</VendorID>
+		<Flag>2</Flag>
+		<ID>61433</ID>
+		<NameS>Cisco Jabber</NameS>
+	</Product>
+	<Product>
+		<VendorID>113</VendorID>
+		<Flag>66</Flag>
+		<ID>1313</ID>
+		<NameS>VLC media player</NameS>
+	</Product>
+	<Product>
+		<VendorID>114</VendorID>
+		<Flag>2</Flag>
+		<ID>1316</ID>
+		<NameS>PuTTY</NameS>
+	</Product>
+	<Product>
+		<VendorID>121</VendorID>
+		<Flag>2</Flag>
+		<ID>1335</ID>
+		<NameS>TortoiseSVN</NameS>
+	</Product>
+	<Product>
+		<VendorID>136</VendorID>
+		<Flag>2</Flag>
+		<ID>1366</ID>
+		<NameS>Pidgin</NameS>
+	</Product>
+	<Product>
+		<VendorID>139</VendorID>
+		<Flag>66</Flag>
+		<ID>1372</ID>
+		<NameS>TeamViewer</NameS>
+	</Product>
+	<Product>
+		<VendorID>139</VendorID>
+		<Flag>2</Flag>
+		<ID>61159</ID>
+		<NameS>TeamViewer Host</NameS>
+	</Product>
+	<Product>
+		<VendorID>144</VendorID>
+		<Flag>2</Flag>
+		<ID>1377</ID>
+		<NameS>Notepad++</NameS>
+	</Product>
+	<Product>
+		<VendorID>150</VendorID>
+		<Flag>2</Flag>
+		<ID>61414</ID>
+		<NameS>SetPoint x64</NameS>
+	</Product>
+	<Product>
+		<VendorID>150</VendorID>
+		<Flag>2</Flag>
+		<ID>61415</ID>
+		<NameS>SetPoint x32</NameS>
+	</Product>
+	<Product>
+		<VendorID>161</VendorID>
+		<Flag>2</Flag>
+		<ID>1405</ID>
+		<NameS>Foxit Reader</NameS>
+	</Product>
+	<Product>
+		<VendorID>226</VendorID>
+		<Flag>2</Flag>
+		<ID>32984</ID>
+		<NameS>Gpg4win</NameS>
+	</Product>
+	<Product>
+		<VendorID>244</VendorID>
+		<Flag>2</Flag>
+		<ID>1533</ID>
+		<NameS>UltraISO</NameS>
+	</Product>
+	<Product>
+		<VendorID>311</VendorID>
+		<Flag>2</Flag>
+		<ID>1671</ID>
+		<NameS>LibreOffice</NameS>
+	</Product>
+	<Product>
+		<VendorID>311</VendorID>
+		<Flag>2</Flag>
+		<ID>61263</ID>
+		<NameS>LibreOfficeHelpPack</NameS>
+	</Product>
+	<Product>
+		<VendorID>319</VendorID>
+		<Flag>34</Flag>
+		<ID>1683</ID>
+		<NameS>Klassniy Produkt</NameS>
+	</Product>
+	<Product>
+		<VendorID>319</VendorID>
+		<Flag>6</Flag>
+		<ID>61247</ID>
+		<NameS>Klassniy Extension</NameS>
+	</Product>
+	<Product>
+		<VendorID>10725</VendorID>
+		<Flag>2</Flag>
+		<ID>30541</ID>
+		<NameS>Hamachi</NameS>
+	</Product>
+	<Product>
+		<VendorID>10725</VendorID>
+		<Flag>2</Flag>
+		<ID>25990</ID>
+		<NameS>LogMeIn</NameS>
+	</Product>
+	<Product>
+		<VendorID>11572</VendorID>
+		<Flag>2</Flag>
+		<ID>26942</ID>
+		<NameS>EverNote</NameS>
+	</Product>
+	<Product>
+		<VendorID>11863</VendorID>
+		<Flag>2</Flag>
+		<ID>27712</ID>
+		<NameS>Recuva</NameS>
+	</Product>
+	<Product>
+		<VendorID>11863</VendorID>
+		<Flag>2</Flag>
+		<ID>32140</ID>
+		<NameS>Speccy</NameS>
+	</Product>
+	<Product>
+		<VendorID>11863</VendorID>
+		<Flag>2</Flag>
+		<ID>33100</ID>
+		<NameS>CCleaner</NameS>
+	</Product>
+	<Product>
+		<VendorID>12792</VendorID>
+		<Flag>6</Flag>
+		<ID>31654</ID>
+		<NameS>Dropbox</NameS>
+	</Product>
+	<Product>
+		<VendorID>13447</VendorID>
+		<Flag>2</Flag>
+		<ID>42936</ID>
+		<NameS>TightVNC</NameS>
+	</Product>
+	<Product>
+		<VendorID>13868</VendorID>
+		<Flag>2</Flag>
+		<ID>44171</ID>
+		<NameS>FAR Manager</NameS>
+	</Product>
+	<Product>
+		<VendorID>14393</VendorID>
+		<Flag>2</Flag>
+		<ID>45246</ID>
+		<NameS>GIMP</NameS>
+	</Product>
+	<Product>
+		<VendorID>15127</VendorID>
+		<Flag>2</Flag>
+		<ID>59627</ID>
+		<NameS>2GIS</NameS>
+	</Product>
+	<Product>
+		<VendorID>15729</VendorID>
+		<Flag>2</Flag>
+		<ID>60955</ID>
+		<NameS>Fiddler</NameS>
+	</Product>
+	<Product>
+		<VendorID>15788</VendorID>
+		<Flag>6</Flag>
+		<ID>61184</ID>
+		<NameS>ASPackage</NameS>
+	</Product>
+	<Product>
+		<VendorID>15802</VendorID>
+		<Flag>2</Flag>
+		<ID>61218</ID>
+		<NameS>qBittorrent</NameS>
+	</Product>
+	<Product>
+		<VendorID>15808</VendorID>
+		<Flag>6</Flag>
+		<ID>61226</ID>
+		<NameS>eWallet</NameS>
+	</Product>
+	<Product>
+		<VendorID>15828</VendorID>
+		<Flag>2</Flag>
+		<ID>61276</ID>
+		<NameS>Electrum</NameS>
+	</Product>
+	<Product>
+		<VendorID>15845</VendorID>
+		<Flag>2</Flag>
+		<ID>61323</ID>
+		<NameS>FastStone Image Viewer</NameS>
+	</Product>
+	<Product>
+		<VendorID>15887</VendorID>
+		<Flag>2</Flag>
+		<ID>61364</ID>
+		<NameS>EaseUS Todo Backup Free</NameS>
+	</Product>
+	<Product>
+		<VendorID>15888</VendorID>
+		<Flag>2</Flag>
+		<ID>61365</ID>
+		<NameS>Sublime Text</NameS>
+	</Product>
+	<Product>
+		<VendorID>15889</VendorID>
+		<Flag>2</Flag>
+		<ID>61366</ID>
+		<NameS>Vapm test System</NameS>
+	</Product>
+	<Product>
+		<VendorID>15889</VendorID>
+		<Flag>2</Flag>
+		<ID>61367</ID>
+		<NameS>Vapm test User</NameS>
+	</Product>
+	<Product>
+		<VendorID>15889</VendorID>
+		<Flag>6</Flag>
+		<ID>61463</ID>
+		<NameS>VAMP Prereq</NameS>
+	</Product>
+	<Product>
+		<VendorID>15889</VendorID>
+		<Flag>6</Flag>
+		<ID>61464</ID>
+		<NameS>VAPM Product with Prereq</NameS>
+	</Product>
+	<Product>
+		<VendorID>15889</VendorID>
+		<Flag>6</Flag>
+		<ID>61430</ID>
+		<NameS>Pups</NameS>
+	</Product>
+	<Product>
+		<VendorID>15891</VendorID>
+		<Flag>2</Flag>
+		<ID>61372</ID>
+		<NameS>Git for Windows</NameS>
+	</Product>
+	<Product>
+		<VendorID>15891</VendorID>
+		<Flag>2</Flag>
+		<ID>61375</ID>
+		<NameS>Git LFS</NameS>
+	</Product>
+	<Product>
+		<VendorID>15892</VendorID>
+		<Flag>6</Flag>
+		<ID>61373</ID>
+		<NameS>Telegram Desktop</NameS>
+	</Product>
+	<Product>
+		<VendorID>15893</VendorID>
+		<Flag>2</Flag>
+		<ID>61374</ID>
+		<NameS>DbVisualizer</NameS>
+	</Product>
+	<Product>
+		<VendorID>15897</VendorID>
+		<Flag>2</Flag>
+		<ID>61379</ID>
+		<NameS>Inkscape MSI</NameS>
+	</Product>
+	<Product>
+		<VendorID>15899</VendorID>
+		<Flag>2</Flag>
+		<ID>61382</ID>
+		<NameS>TeraCopy</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>2</Flag>
+		<ID>61403</ID>
+		<NameS>VATG blocking process sample All users</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>2</Flag>
+		<ID>61404</ID>
+		<NameS>VATG blocking process sample Current user</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>2</Flag>
+		<ID>61406</ID>
+		<NameS>VATG reboot operation sample</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>2</Flag>
+		<ID>61408</ID>
+		<NameS>VATG reboot code msi sample</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>2</Flag>
+		<ID>61409</ID>
+		<NameS>VATG ignore os sample</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>2</Flag>
+		<ID>61431</ID>
+		<NameS>VATGTUNES</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>2</Flag>
+		<ID>61429</ID>
+		<NameS>VATG msimsp product</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>2</Flag>
+		<ID>61398</ID>
+		<NameS>MPM test sample</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>2</Flag>
+		<ID>61422</ID>
+		<NameS>VATG important update sample</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>2</Flag>
+		<ID>61477</ID>
+		<NameS>VATG need deinstall</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>262144</Flag>
+		<ID>61478</ID>
+		<NameS>VAT ARM test sample</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>2</Flag>
+		<ID>61480</ID>
+		<NameS>WinSCPVATksc</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>2</Flag>
+		<ID>61481</ID>
+		<NameS>MonkeyVATksc</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>2</Flag>
+		<ID>61482</ID>
+		<NameS>AdobeReaderVAT</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>2</Flag>
+		<ID>61484</ID>
+		<NameS>Twet_VAT_ARM</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>2</Flag>
+		<ID>61434</ID>
+		<NameS>VATG bp diffarch sample</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>2</Flag>
+		<ID>61439</ID>
+		<NameS>VATG Lng sample</NameS>
+	</Product>
+	<Product>
+		<VendorID>15902</VendorID>
+		<Flag>2</Flag>
+		<ID>61440</ID>
+		<NameS>VATG Retcode sample</NameS>
+	</Product>
+	<Product>
+		<VendorID>15908</VendorID>
+		<Flag>2</Flag>
+		<ID>61413</ID>
+		<NameS>Cyberduck</NameS>
+	</Product>
+	<Product>
+		<VendorID>15909</VendorID>
+		<Flag>2</Flag>
+		<ID>61416</ID>
+		<NameS>PDF24 Creator MSI</NameS>
+	</Product>
+	<Product>
+		<VendorID>15909</VendorID>
+		<Flag>2</Flag>
+		<ID>61417</ID>
+		<NameS>PDF24 Creator EXE</NameS>
+	</Product>
+	<Product>
+		<VendorID>15911</VendorID>
+		<Flag>2</Flag>
+		<ID>61419</ID>
+		<NameS>OpenVPN2</NameS>
+	</Product>
+	<Product>
+		<VendorID>15911</VendorID>
+		<Flag>2</Flag>
+		<ID>61420</ID>
+		<NameS>OpenVPN x32</NameS>
+	</Product>
+	<Product>
+		<VendorID>15911</VendorID>
+		<Flag>2</Flag>
+		<ID>61421</ID>
+		<NameS>OpenVPN x64</NameS>
+	</Product>
+	<Product>
+		<VendorID>15914</VendorID>
+		<Flag>2</Flag>
+		<ID>61425</ID>
+		<NameS>PDFsam Basic</NameS>
+	</Product>
+	<Product>
+		<VendorID>15942</VendorID>
+		<Flag>2</Flag>
+		<ID>61469</ID>
+		<NameS>Flameshot</NameS>
+	</Product>
+	<Product>
+		<VendorID>15943</VendorID>
+		<Flag>0</Flag>
+		<ID>61483</ID>
+		<NameS>Bitrix24</NameS>
+	</Product>
+</Products>

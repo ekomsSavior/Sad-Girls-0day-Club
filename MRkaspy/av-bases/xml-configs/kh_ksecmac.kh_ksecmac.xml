@@ -1,0 +1,32 @@
+<root unique_id="28781853">
+
+  <items>
+  
+		<!-- Misc statistics, listed in alphabetical order -->
+	<item_0001 unique_id="4116561639" id="0x16445daf" name="KSNQ_2"			 probability="100" amount="0" time="0" checkKsn="1" service="S" usersPercent="100"/>
+	<item_0002 unique_id="4116561639" id="0x139ed45f" name="LIN"			 probability="100" amount="0" time="0" checkKsn="0" service="S"/>
+		
+		<!-- VPN Statistics -->
+	<item_0010 unique_id="4116561639" id="0x39330a44" name="VPN_Ping"		 probability="100" amount="0" time="0" checkKsn="0" service="Z" osInfo="1"/>
+	
+		<!-- Also Install/Deinstall statistics are sent. They do not need a record in KSN Helper. Added just for information: -->	
+	<item_0020 unique_id="4116561639" id="0x52b0556a" name="InstallEvent"	 probability="100" amount="0" time="0" checkKsn="0" service="Z"/>
+	<item_0021 unique_id="4116561639" id="0x914bc16a" name="UninstallEvent"	 probability="100" amount="0" time="0" checkKsn="0" service="Z"/>
+
+		<!-- NOT statistics, filtering record for WiFi Protection service -->	
+	<item_0100 unique_id="4116561639" id="WifiReq"	  name=""				 probability="100" amount="0" time="0" checkKsn="0" service="WFP"/>		
+	
+  </items>
+  
+  
+  <streamItems>
+		<!-- Persistent statistics, listed in alphabetical order -->
+	<!-- KSNQ_2 -->
+		<item_0001 unique_id="684473791" id="0x16445daf" sizeLimit="10"		overflowPolicy="0" service="S" checkKsn="1"/>
+	<!-- LIN -->
+		<item_0002 unique_id="684473791" id="0x139ed45f" sizeLimit="10"		overflowPolicy="0" service="S" checkKsn="0"/>	
+	<!-- VPN_Ping -->
+		<item_0003 unique_id="684473791" id="0x39330a44" sizeLimit="10"		overflowPolicy="0" service="Z" checkKsn="0"/>
+  </streamItems>
+  
+</root>

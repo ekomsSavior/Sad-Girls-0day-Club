@@ -1,0 +1,41 @@
+<root unique_id="28781853">
+
+  <items>
+
+    <!-- Statistics about detects -->
+    <item_0010 unique_id="4116561639" id="0xb67ffa93" name="MAV"			 probability="100"  amount="200"	time="1" service="S" />
+    <item_0011 unique_id="4116561639" id="0xa774e39a" name="OAS"			 probability="100"  amount="500"	time="1" service="S" osInfo="1"/>
+    <item_0012 unique_id="4116561639" id="0x3fd7948a" name="ODS"			 probability="100"  amount="500"	time="1" service="S" osInfo="1"/>
+    <item_0013 unique_id="4116561639"  id="0x38273a6f" name="WAV"			 probability="100"  amount="500"	time="1" service="S" />
+
+    <item_0014 unique_id="4116561639" id="0xc9875459" name="APHTTP"		 probability="100" amount="0"   time="0" service="S"/>
+    <item_0015 unique_id="4116561639" id="0xa707dad4" name="APMAIL"		 probability="100" amount="0"   time="0" service="S"/>
+
+    <!-- Other statistics used by AMR -->
+    <item_0020 unique_id="4116561639" id="0x90dbe9b1" name="KSNFA"			 probability="100" amount="500"	time="1" service="S" osInfo="1"/>
+
+    <!-- System Watcher statistics -->
+    <item_0031 unique_id="4116561639" id="0x8e012bb3" name="BSS2"			 probability="100" amount="500"	time="1" service="S" osInfo="1"/>
+
+    <!-- NOT statistics, records for KSN SERVICES (for GDPR); service="S" parameter is ignored here -->
+    <item_0060 unique_id="4116561639" id="S"			name="S"				 probability="100" amount="0"	time="0" service="S"/>
+    <item_0061 unique_id="4116561639" id="V"			name="V"				 probability="100" amount="0"	time="0" service="S"/>
+    <item_0062 unique_id="4116561639" id="U"			name="U"				 probability="100" amount="0"	time="0" service="S"/>
+    <item_0063 unique_id="4116561639" id="P2P"			name="P2P"				 probability="100" amount="0"	time="0" service="S"/>
+    <item_0064 unique_id="4116561639" id="CERTINFO"		name="CERTINFO"			 probability="100" amount="0"	time="0" service="S"/>
+    <item_0065 unique_id="4116561639" id="FR"			name="FR"				 probability="100" amount="0"	time="0" service="S"/>
+    <item_0066 unique_id="4116561639" id="I"			name="I"				 probability="100" amount="0"	time="0" service="S"/>
+
+    <!-- NOT statistics, record for enabling or disabling SHA256 mode, currently disabled -->
+    <item_0110 unique_id="4116561639" id="SHA256-MODE-CONTROL"	name=""		 probability="0"   amount="0"	time="0" service="FR" params="0" usersPercent="100000"/>
+
+    <!-- Fake stats, CR 2338125 and bug 2609549 -->
+    <item_0111 unique_id="4116561639" id="DUPLICATE-CONTROL" name="DUPLICATE-CONTROL"	probability="100" amount="0"	time="0" service="S" params="180"/>
+
+  </items>
+
+  <streamItems>
+    <!-- Persistent statistics, listed in alphabetical order -->
+
+  </streamItems>
+</root>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Products>
+	<Product>
+		<VendorID>10725</VendorID>
+		<Flag>2</Flag>
+		<ID>30541</ID>
+		<NameS>Hamachi</NameS>
+	</Product>
+	<Product>
+		<VendorID>11863</VendorID>
+		<Flag>2</Flag>
+		<ID>32140</ID>
+		<NameS>Speccy</NameS>
+	</Product>
+	<Product>
+		<VendorID>226</VendorID>
+		<Flag>2</Flag>
+		<ID>32984</ID>
+		<NameS>Gpg4win</NameS>
+	</Product>
+	<Product>
+		<VendorID>11863</VendorID>
+		<Flag>2</Flag>
+		<ID>33100</ID>
+		<NameS>CCleaner</NameS>
+	</Product>
+	<Product>
+		<VendorID>20</VendorID>
+		<Flag>10</Flag>
+		<ID>33532</ID>
+		<NameS>Apache HTTP Server</NameS>
+	</Product>
+</Products>

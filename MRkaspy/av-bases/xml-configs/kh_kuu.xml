@@ -1,0 +1,23 @@
+<root unique_id="28781853">
+
+  <items>
+	
+		<!-- Statistics about updates -->
+    <item_0000 unique_id="4116561639" id="0x4c2be98f" name="SUPD"			 probability="10"  amount="10"  time="24" service="S"/>
+    <item_0001 unique_id="4116561639" id="0xa7778f0b" name="SUPDR"		 probability="10"  amount="10"  time="24" service="S"/>
+    <item_0002 unique_id="4116561639" id="0x63cd7f54" name="FUPD"			 probability="100" amount="0"   time="0" service="S" osInfo="1"/>
+
+    <item_0005 unique_id="4116561639" id="0x1413ab69"	name="AGR"			 probability="0" amount="0"  	time="0" service="Z"/>
+					
+		<!-- NOT statistics, records for KSN SERVICES (for GDPR); service="S" parameter is ignored here -->
+	  <item_0010 unique_id="4116561639" id="S"			name="S"				 probability="100" amount="0"	time="0" service="S"/>
+	  <item_0011 unique_id="4116561639" id="Z"			name="Z"				 probability="100" amount="0"	time="0" service="Z"/>
+
+  </items>
+  
+  <streamItems>
+	<!-- Persistent statistics, listed in alphabetical order -->
+	<!-- AGR -->
+		<item_0000 unique_id="684473791" id="0x1413ab69" sizeLimit="128"	overflowPolicy="0" service="Z"/>	
+  </streamItems>
+</root>

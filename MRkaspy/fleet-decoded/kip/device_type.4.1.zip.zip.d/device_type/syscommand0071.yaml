@@ -1,0 +1,1710 @@
+# Rules for MmsBase, stack type 71
+
+device_type_detects:
+    - device_type_detect:
+        id: MmsBase_MmsCancelRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsCancelRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsCancelSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsCancelSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsCancelFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsCancelFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsStatusRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsStatusRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsStatusSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsStatusSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsStatusFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsStatusFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetNameListRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetNameListRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetNameListSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetNameListSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetNameListFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetNameListFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsIdentifyRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsIdentifyRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsIdentifySuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsIdentifySuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsIdentifyFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsIdentifyFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsRenameRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsRenameRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsRenameSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsRenameSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsRenameFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsRenameFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReadRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsReadRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReadSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsReadSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReadFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsReadFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsWriteRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsWriteRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsWriteSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsWriteSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsWriteFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsWriteFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetVariableAccessAttributesRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetVariableAccessAttributesRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetVariableAccessAttributesSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetVariableAccessAttributesSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetVariableAccessAttributesFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetVariableAccessAttributesFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineNamedVariableRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineNamedVariableRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineNamedVariableSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineNamedVariableSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsMmsDefineNamedVariableFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsMmsDefineNamedVariableFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineScatteredAccessRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineScatteredAccessRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineScatteredAccessSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineScatteredAccessSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineScatteredAccessFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineScatteredAccessFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetScatteredAccessAttributesRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetScatteredAccessAttributesRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetScatteredAccessAttributesSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetScatteredAccessAttributesSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetScatteredAccessAttributesFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetScatteredAccessAttributesFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteVariableAccessRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteVariableAccessRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteVariableAccessSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteVariableAccessSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteVariableAccessFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteVariableAccessFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineNamedVariableListRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineNamedVariableListRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineNamedVariableListSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineNamedVariableListSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineNamedVariableListFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineNamedVariableListFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetNamedVariableListAttributesRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetNamedVariableListAttributesRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetNamedVariableListAttributesSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetNamedVariableListAttributesSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetNamedVariableListAttributesFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetNamedVariableListAttributesFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteNamedVariableListRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteNamedVariableListRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteNamedVariableListSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteNamedVariableListSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteNamedVariableListFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteNamedVariableListFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineNamedTypeRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineNamedTypeRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineNamedTypeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineNamedTypeSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineNamedTypeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineNamedTypeFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetNamedTypeAttributesRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetNamedTypeAttributesRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetNamedTypeAttributesSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetNamedTypeAttributesSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetNamedTypeAttributesFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetNamedTypeAttributesFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteNamedTypeRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteNamedTypeRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteNamedTypeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteNamedTypeSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteNamedTypeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteNamedTypeFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsInputRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsInputRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsInputSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsInputSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsInputFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsInputFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsOutputRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsOutputRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsOutputSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsOutputSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsOutputFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsOutputFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsTakeControlRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTakeControlRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsTakeControlSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTakeControlSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsTakeControlFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTakeControlFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsRelinquishControlRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsRelinquishControlRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsRelinquishControlSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsRelinquishControlSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsRelinquishControlFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsRelinquishControlFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineSemaphoreRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineSemaphoreRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineSemaphoreSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineSemaphoreSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineSemaphoreFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineSemaphoreFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteSemaphoreRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteSemaphoreRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteSemaphoreSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteSemaphoreSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteSemaphoreFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteSemaphoreFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportSemaphoreStatusRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportSemaphoreStatusRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportSemaphoreStatusSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportSemaphoreStatusSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportSemaphoreStatusFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportSemaphoreStatusFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportPoolSemaphoreStatusRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportPoolSemaphoreStatusRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportPoolSemaphoreStatusSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportPoolSemaphoreStatusSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportPoolSemaphoreStatusFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportPoolSemaphoreStatusFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportSemaphoreEntryStatusRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportSemaphoreEntryStatusRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportSemaphoreEntryStatusSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportSemaphoreEntryStatusSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportSemaphoreEntryStatusFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportSemaphoreEntryStatusFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsInitiateDownloadSequenceRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsInitiateDownloadSequenceRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsInitiateDownloadSequenceSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsInitiateDownloadSequenceSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsInitiateDownloadSequenceFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsInitiateDownloadSequenceFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDownloadSegmentRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDownloadSegmentRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDownloadSegmentSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDownloadSegmentSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDownloadSegmentFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDownloadSegmentFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsTerminateDownloadSequenceRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTerminateDownloadSequenceRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsTerminateDownloadSequenceSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTerminateDownloadSequenceSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsTerminateDownloadSequenceFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTerminateDownloadSequenceFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsInitiateUploadSequenceRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsInitiateUploadSequenceRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsInitiateUploadSequenceSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsInitiateUploadSequenceSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsInitiateUploadSequenceFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsInitiateUploadSequenceFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsUploadSegmentRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsUploadSegmentRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsUploadSegmentSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsUploadSegmentSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsUploadSegmentFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsUploadSegmentFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsTerminateUploadSequenceRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTerminateUploadSequenceRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsTerminateUploadSequenceSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTerminateUploadSequenceSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsTerminateUploadSequenceFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTerminateUploadSequenceFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsRequestDomainDownloadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsRequestDomainDownloadRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsRequestDomainDownloadSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsRequestDomainDownloadSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsRequestDomainDownloadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsRequestDomainDownloadFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsRequestDomainUploadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsRequestDomainUploadRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsRequestDomainUploadSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsRequestDomainUploadSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsRequestDomainUploadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsRequestDomainUploadFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsLoadDomainContentRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsLoadDomainContentRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsLoadDomainContentSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsLoadDomainContentSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsLoadDomainContentFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsLoadDomainContentFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsStoreDomainContentRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsStoreDomainContentRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsStoreDomainContentSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsStoreDomainContentSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsStoreDomainContentFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsStoreDomainContentFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteDomainRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteDomainRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteDomainSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteDomainSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteDomainFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteDomainFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetDomainAttributesRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetDomainAttributesRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetDomainAttributesSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetDomainAttributesSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetDomainAttributesFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetDomainAttributesFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsCreateProgramInvocationRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsCreateProgramInvocationRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsCreateProgramInvocationSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsCreateProgramInvocationSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsCreateProgramInvocationFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsCreateProgramInvocationFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteProgramInvocationRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteProgramInvocationRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteProgramInvocationSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteProgramInvocationSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteProgramInvocationFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteProgramInvocationFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetProgramInvocationAttributesRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetProgramInvocationAttributesRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetProgramInvocationAttributesSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetProgramInvocationAttributesSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetProgramInvocationAttributesFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetProgramInvocationAttributesFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsObtainFileRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsObtainFileRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsObtainFileSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsObtainFileSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsObtainFileFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsObtainFileFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineEventConditionRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineEventConditionRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineEventConditionSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineEventConditionSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineEventConditionFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineEventConditionFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteEventConditionRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteEventConditionRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteEventConditionSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteEventConditionSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteEventConditionFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteEventConditionFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetEventConditionAttributesRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetEventConditionAttributesRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetEventConditionAttributesSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetEventConditionAttributesSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetEventConditionAttributesFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetEventConditionAttributesFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportEventConditionStatusRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportEventConditionStatusRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportEventConditionStatusSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportEventConditionStatusSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportEventConditionStatusFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportEventConditionStatusFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsAlterEventConditionMonitoringRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsAlterEventConditionMonitoringRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsAlterEventConditionMonitoringSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsAlterEventConditionMonitoringSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsAlterEventConditionMonitoringFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsAlterEventConditionMonitoringFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsTriggerEventRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTriggerEventRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsTriggerEventSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTriggerEventSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsTriggerEventFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsTriggerEventFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineEventActionRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineEventActionRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineEventActionSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineEventActionSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineEventActionFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineEventActionFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteEventActionRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteEventActionRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteEventActionSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteEventActionSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteEventActionFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteEventActionFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetEventActionAttributesRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetEventActionAttributesRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetEventActionAttributesSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetEventActionAttributesSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetEventActionAttributesFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetEventActionAttributesFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportEventActionStatusRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportEventActionStatusRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportEventActionStatusSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportEventActionStatusSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportEventActionStatusFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportEventActionStatusFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineEventEnrollmentRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineEventEnrollmentRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineEventEnrollmentSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineEventEnrollmentSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDefineEventEnrollmentFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDefineEventEnrollmentFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteEventEnrollmentRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteEventEnrollmentRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteEventEnrollmentSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteEventEnrollmentSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteEventEnrollmentFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteEventEnrollmentFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsAlterEventEnrollmentRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsAlterEventEnrollmentRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsAlterEventEnrollmentSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsAlterEventEnrollmentSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsAlterEventEnrollmentFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsAlterEventEnrollmentFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportEventEnrollmentStatusRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportEventEnrollmentStatusRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportEventEnrollmentStatusSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportEventEnrollmentStatusSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportEventEnrollmentStatusFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportEventEnrollmentStatusFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetEventEnrollmentAttributesRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetEventEnrollmentAttributesRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetEventEnrollmentAttributesSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetEventEnrollmentAttributesSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetEventEnrollmentAttributesFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetEventEnrollmentAttributesFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsAcknowledgeEventNotificationRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsAcknowledgeEventNotificationRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsAcknowledgeEventNotificationSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsAcknowledgeEventNotificationSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsAcknowledgeEventNotificationFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsAcknowledgeEventNotificationFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetAlarmSummaryRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetAlarmSummaryRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetAlarmSummarySuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetAlarmSummarySuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetAlarmSummaryFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetAlarmSummaryFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetAlarmEnrollmentSummaryRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetAlarmEnrollmentSummaryRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetAlarmEnrollmentSummarySuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetAlarmEnrollmentSummarySuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetAlarmEnrollmentSummaryFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsGetAlarmEnrollmentSummaryFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReadJournalRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReadJournalRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReadJournalSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReadJournalSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReadJournalFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReadJournalFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsWriteJournalRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsWriteJournalRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsWriteJournalSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsWriteJournalSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsWriteJournalFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsWriteJournalFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsInitializeJournalRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsInitializeJournalRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsInitializeJournalSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsInitializeJournalSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsInitializeJournalFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsInitializeJournalFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportJournalStatusRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportJournalStatusRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportJournalStatusSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportJournalStatusSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsReportJournalStatusFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsReportJournalStatusFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsCreateJournalRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsCreateJournalRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsCreateJournalSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsCreateJournalSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsCreateJournalFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsCreateJournalFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteJournalRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteJournalRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteJournalSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteJournalSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsDeleteJournalFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsDeleteJournalFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetCapabilityListRequest_SenderIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetCapabilityListRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetCapabilityListSuccess_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetCapabilityListSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsGetCapabilityListFailed_ReceiverIsScada
+        device_type: 17
+        system_command: MmsSysCommand_MmsGetCapabilityListFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileOpenRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileOpenRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileOpenSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileOpenSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileOpenFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileOpenFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileReadRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileReadRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileReadSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileReadSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileReadFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileReadFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileCloseRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileCloseRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileCloseSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileCloseSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileCloseFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileCloseFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileRenameRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileRenameRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileRenameSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileRenameSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileRenameFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileRenameFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileDeleteRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileDeleteRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileDeleteSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileDeleteSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileDeleteFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileDeleteFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileDirectoryRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileDirectoryRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileDirectorySuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileDirectorySuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsFileDirectoryFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsFileDirectoryFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsAdditionalServiceRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsAdditionalServiceRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsAdditionalServiceSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsAdditionalServiceSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsAdditionalServiceFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsAdditionalServiceFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsStartRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsStartRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsStartSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsStartSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsStartFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsStartFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsStopRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsStopRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsStopSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsStopSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsStopFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsStopFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsResumeRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsResumeRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsResumeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsResumeSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsResumeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsResumeFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsResetRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsResetRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsResetSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsResetSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsResetFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsResetFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsKillRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsKillRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsInitiateRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsInitiateRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsInitiateSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsInitiateSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsInitiateFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsInitiateFailed
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsConcludeRequest_SenderIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsConcludeRequest
+        target: sender
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsConcludeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsConcludeSuccess
+        target: receiver
+        confidence: 60
+
+    - device_type_detect:
+        id: MmsBase_MmsConcludeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: MmsSysCommand_MmsConcludeFailed
+        target: receiver
+        confidence: 60

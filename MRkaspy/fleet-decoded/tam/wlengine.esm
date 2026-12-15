@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<root>
+  <component clsid="0xCC9943CB" name="app_ctrl.application_investigator.WhitelistEngine" module="wlengine" module_category="TAM" tracer_prefix="appinv">
+    <interface iid="0xD11A8928" name="app_ctrl.IWhitelistEngine" />
+  </component>
+</root>

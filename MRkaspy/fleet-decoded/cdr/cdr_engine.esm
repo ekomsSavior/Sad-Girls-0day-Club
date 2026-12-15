@@ -1,0 +1,8 @@
+<root>
+    <component name="cftech.content_disarm.Engine" service_key="0x422f8e8d" flags="0x80000000" tracer_prefix="cftech.cdr" bases_category="CDR" clsid="0x422f8e8d" module="cdr_engine" module_category="CDR">
+        <interface iid="0x036fc634" name="cftech.content_disarm.ISessionFactory" />
+        <interface iid="0xe774d405" name="cftech.content_disarm.IUrlWhiteList" />
+        <interface iid="0x9ef7de81" name="cftech.content_disarm.IVersionInfo" />
+        <interface iid="0x6cb83bea" name="cftech.content_disarm.ISharedResources" />
+    </component>
+</root>

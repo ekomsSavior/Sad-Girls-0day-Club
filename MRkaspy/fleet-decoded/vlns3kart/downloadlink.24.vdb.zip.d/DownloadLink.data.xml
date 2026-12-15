@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadLinks>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Google Inc.</VendorS>
+		<PatchID>5652</PatchID>
+		<SigVendorID>30</SigVendorID>
+		<ProductS>Google Chrome Installer</ProductS>
+		<DownloadNameS>58.0.3029.110_chrome_installer.exe</DownloadNameS>
+		<FileNameS>58.0.3029.110_chrome_installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright 2016 Google Inc. All rights reserved.</CopyrightS>
+		<DescriptionS>Google Chrome Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>58.0.3029.110</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Google Chrome 58.x x32</DescrS>
+		<ID>24091</ID>
+		<FileVersionS>58.0.3029.110</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Google Inc.</VendorS>
+		<PatchID>5659</PatchID>
+		<SigVendorID>30</SigVendorID>
+		<ProductS>Google Chrome Installer</ProductS>
+		<DownloadNameS>58.0.3029.110_chrome_installer.exe</DownloadNameS>
+		<FileNameS>58.0.3029.110_chrome_installer.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright 2016 Google Inc. All rights reserved.</CopyrightS>
+		<DescriptionS>Google Chrome Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>58.0.3029.110</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Google Chrome 58.x x64</DescrS>
+		<ID>24098</ID>
+		<FileVersionS>58.0.3029.110</FileVersionS>
+	</DownloadLink>
+</DownloadLinks>

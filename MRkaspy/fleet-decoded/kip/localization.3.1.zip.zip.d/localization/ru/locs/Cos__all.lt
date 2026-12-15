@@ -1,0 +1,44 @@
+addr_lab_ip = 'IP-адрес'
+addr_descr_ip = 'IP-адрес контроллера'
+addr_lab_port = 'TCP-порт'
+addr_descr_port = 'TCP-порт сетевого сервиса'
+
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+col_dev_address = $ip + ':' + $port
+col_tag_address = $objectid + ':' + $variableid
+col_tag_type = $type
+col_tag_value = $value
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+
+dev_lab_config = 'Архив с конфигурацией'
+dev_descr_config = 'Архив с конфигурацией устройств COS'
+dev_lab_station_name = 'Имя станции в конфигурации'
+dev_descr_station_name = 'Имя станции в конфигурации устройств COS'
+
+err_dev_config = 'Файл с конфигурацией станции поврежден или имеет неизвестный формат'
+
+tag_lab_datatype = 'Тип данных'
+tag_descr_datatype = 'Тип данных значения тега'
+tag_lab_objectid = 'Идентификатор объекта'
+tag_descr_objectid = 'Идентификатор объекта'
+tag_lab_variableid = 'Идентификатор переменной'
+tag_descr_variableid = 'Идентификатор переменной'
+
+st_ValueType_Uint32 = 'unsigned int32'
+st_ValueType_String = 'string'
+
+tag_val_datatype_Uint32 = 'unsigned int32'
+tag_val_datatype_String = 'string'
+
+cosLoader_NoSuchStation = 'Станции с таким именем нет в конфигурации. Выберите одну из следующих станций: ' + $parameter
+cosLoader_FailedToReadArchive = 'Не удалось прочитать архив'
+cosLoader_FailedToUnpackArchive = 'Не удалось распаковать архив'
+cosLoader_RootFileNotFound = 'Не найден главный файл конфигурации станции'
+cosLoader_ReferencedFileNotFound = 'В конфигурации имеется ссылка на несуществующий файл ' + $parameter
+cosLoader_FailedToParseXml = 'Ошибка при разборе XML-файла. Описание ошибки: ' + $parameter
+cosLoader_FailedToParseNode = 'Ошибка при разборе XML-элемента с именем ' + $parameter
+cosLoader_ParentObjectTypeNotFound = 'Не найдено описание родительского класса для класса с именем ' + $parameter

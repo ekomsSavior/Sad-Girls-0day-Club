@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScriptLangs>
+	<ScriptLang>
+		<ID>1</ID>
+		<NameS>autoit</NameS>
+	</ScriptLang>
+	<ScriptLang>
+		<ID>2</ID>
+		<NameS>lua</NameS>
+	</ScriptLang>
+	<ScriptLang>
+		<ID>3</ID>
+		<NameS>cmd</NameS>
+	</ScriptLang>
+	<ScriptLang>
+		<ID>4</ID>
+		<NameS>reg</NameS>
+	</ScriptLang>
+	<ScriptLang>
+		<ID>6</ID>
+		<NameS>vb</NameS>
+	</ScriptLang>
+</ScriptLangs>

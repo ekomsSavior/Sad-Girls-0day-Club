@@ -1,0 +1,13 @@
+addr_lab_mac = 'MAC-адрес'
+addr_descr_mac = 'MAC-адрес контроллера'
+
+addr_lab_svId = 'SV ID'
+addr_descr_svId = 'Идентификатор SV-потока'
+
+dev_lab_confRev = 'Версия конфигурации'
+dev_lab_smpRate = 'Частота дискретизации'
+dev_lab_noAsdu = 'Значение noASDU'
+dev_lab_duration = 'Отклонение, %'
+
+col_dev_address = $svId
+

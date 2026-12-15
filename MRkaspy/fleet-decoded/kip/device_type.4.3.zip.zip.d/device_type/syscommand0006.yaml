@@ -1,0 +1,513 @@
+# Rules for EthernetIp, stack type 6
+
+device_type_detects:
+    - device_type_detect:
+        id: EthernetIp_GetPlcModel_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_GetPlcModel
+        target: sender
+        confidence: 50
+
+    - device_type_detect:
+        id: EthernetIp_ControllerSetProgramMode_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_ControllerSetProgramMode
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_ControllerSetRunMode_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_ControllerSetRunMode
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_ControllerSetTestMode_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_ControllerSetTestMode
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_CreateProgram_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_CreateProgram
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_EnableSfcForces_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_EnableSfcForces
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_DisableSfcForces_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_DisableSfcForces
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_EnableIoForces_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_EnableIoForces
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_DisableIoForces_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_DisableIoForces
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_DeviceReset_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_DeviceReset
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_ExecutableCreateRoutine_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_ExecutableCreateRoutine
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_ExecutableReadProgram_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_ExecutableReadProgram
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_CreateTask_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_CreateTask
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_PlcMemoryCreate_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_PlcMemoryCreate
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_PlcMemoryCreateSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_PlcMemoryCreateSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_PlcMemoryCreateFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_PlcMemoryCreateFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_PlcMemoryWrite_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_PlcMemoryWrite
+        target: sender
+        confidence: 50
+
+    - device_type_detect:
+        id: EthernetIp_PrepareFirmwareUpdate_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_PrepareFirmwareUpdate
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_StartFirmwareUpdate_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_StartFirmwareUpdate
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_DoFirmwareUpdate_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_DoFirmwareUpdate
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_SetDateTime_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_SetDateTime
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_PlcMemoryWriteSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_PlcMemoryWriteSuccess
+        target: receiver
+        confidence: 50
+
+    - device_type_detect:
+        id: EthernetIp_PlcMemoryWriteFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_PlcMemoryWriteFailed
+        target: receiver
+        confidence: 50
+
+    - device_type_detect:
+        id: EthernetIp_WriteUserDataDefinitions_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_WriteUserDataDefinitions
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_WriteUserDataDefinitionsSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_WriteUserDataDefinitionsSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_WriteUserDataDefinitionsFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_WriteUserDataDefinitionsFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_SetAttributeToClass_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_SetAttributeToClass
+        target: sender
+        confidence: 50
+
+    - device_type_detect:
+        id: EthernetIp_SetAttributeToClassSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_SetAttributeToClassSuccess
+        target: receiver
+        confidence: 50
+
+    - device_type_detect:
+        id: EthernetIp_SetAttributeToClassFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_SetAttributeToClassFailed
+        target: receiver
+        confidence: 50
+
+    - device_type_detect:
+        id: EthernetIp_CreateProgramSuccess_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_CreateProgramSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_CreateProgramFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_CreateProgramFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_EnableSfcForcesSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_EnableSfcForcesSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_EnableSfcForcesFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_EnableSfcForcesFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_DisableSfcForcesSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_DisableSfcForcesSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_DisableSfcForcesFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_DisableSfcForcesFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_ExecutableCreateRoutineSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_ExecutableCreateRoutineSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_ExecutableCreateRoutineFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_ExecutableCreateRoutineFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_ExecutableReadProgramSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_ExecutableReadProgramSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_ExecutableReadProgramFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_ExecutableReadProgramFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_ControllerSetProgramModeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_ControllerSetProgramModeSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_ControllerSetProgramModeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_ControllerSetProgramModeFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_ControllerSetRunModeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_ControllerSetRunModeSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_ControllerSetRunModeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_ControllerSetRunModeFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_ControllerSetTestModeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_ControllerSetTestModeSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_ControllerSetTestModeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_ControllerSetTestModeFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_DeviceResetSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_DeviceResetSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_DeviceResetFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_DeviceResetFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_PlcMemoryClearSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_PlcMemoryClearSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_PlcMemoryClearFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_PlcMemoryClearFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_EnableIoForcesSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_EnableIoForcesSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_EnableIoForcesFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_EnableIoForcesFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_DisableIoForcesSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_DisableIoForcesSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_DisableIoForcesFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_DisableIoForcesFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_GetPlcModelSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_GetPlcModelSuccess
+        target: receiver
+        confidence: 50
+
+    - device_type_detect:
+        id: EthernetIp_GetPlcModelFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_GetPlcModelFailed
+        target: receiver
+        confidence: 50
+
+    - device_type_detect:
+        id: EthernetIp_CreateTaskSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_CreateTaskSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_SetDateTimeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_SetDateTimeSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_SetDateTimeFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_SetDateTimeFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_GetDateTimeSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_GetDateTimeSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_GetHardwareRevisionSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_GetHardwareRevisionSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_GetPlcProjectNameSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_GetPlcProjectNameSuccess
+        target: receiver
+        confidence: 50
+
+    - device_type_detect:
+        id: EthernetIp_RockwelDeleteSubroutine_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_RockwelDeleteSubroutine
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_RockwelDeleteSubroutineSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_RockwelDeleteSubroutineSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_RockwelDeleteSubroutineFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_RockwelDeleteSubroutineFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_RockwelDeleteRung_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_RockwelDeleteRung
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_RockwelDeleteRungSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_RockwelDeleteRungSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_RockwelDeleteRungFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_RockwelDeleteRungFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_RockwelModifyRung_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_RockwelModifyRung
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_RockwelModifyRungSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_RockwelModifyRungSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_RockwelModifyRungFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_RockwelModifyRungFailed
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_RockwelInsertRung_SenderIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_RockwelInsertRung
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_RockwelInsertRungSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_RockwelInsertRungSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: EthernetIp_RockwelInsertRungFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: EthernetIpSysCommands_RockwelInsertRungFailed
+        target: receiver
+        confidence: 100

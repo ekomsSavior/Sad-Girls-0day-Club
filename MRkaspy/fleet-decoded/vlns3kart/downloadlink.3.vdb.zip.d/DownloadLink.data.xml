@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadLinks>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Apple Inc.</VendorS>
+		<PatchID>1944</PatchID>
+		<SigVendorID>19</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>Bonjour.msi</DownloadNameS>
+		<FileNameS>Bonjour.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>2</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Apple Bonjour for Windows</DescrS>
+		<ID>3084</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Apple Inc.</VendorS>
+		<PatchID>1945</PatchID>
+		<SigVendorID>19</SigVendorID>
+		<ProductS>NULL</ProductS>
+		<DownloadNameS>Bonjour64.msi</DownloadNameS>
+		<FileNameS>Bonjour64.msi</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>2</Flag>
+		<Num>1</Num>
+		<CopyrightS>NULL</CopyrightS>
+		<DescriptionS>NULL</DescriptionS>
+		<DownloadTypeID>1</DownloadTypeID>
+		<ProductVersionS>NULL</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Apple Bonjour for Windows</DescrS>
+		<ID>3085</ID>
+		<FileVersionS>NULL</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Piriform Ltd</VendorS>
+		<PatchID>1966</PatchID>
+		<SigVendorID>11863</SigVendorID>
+		<ProductS>Recuva</ProductS>
+		<DownloadNameS>rcsetup152.exe</DownloadNameS>
+		<FileNameS>rcsetup152.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright © 2006-2015 Piriform Ltd</CopyrightS>
+		<DescriptionS>Recuva Installer</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>1.0.0.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Recuva 1.x</DescrS>
+		<ID>3110</ID>
+		<FileVersionS>1.0.0.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS>Oracle Corporation</VendorS>
+		<PatchID>2170</PatchID>
+		<SigVendorID>97</SigVendorID>
+		<ProductS>Oracle VM VirtualBox</ProductS>
+		<DownloadNameS>VirtualBox-4.3.28-100309-Win.exe</DownloadNameS>
+		<FileNameS>VirtualBox-4.3.28-100309-Win.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS>Copyright (C) 2009-2015 Oracle Corporation</CopyrightS>
+		<DescriptionS>VirtualBox</DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS>4.3.28.0</ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Oracle VirtualBox 4.x</DescrS>
+		<ID>3331</ID>
+		<FileVersionS>4.3.28.0</FileVersionS>
+	</DownloadLink>
+	<DownloadLink>
+		<LangUrlCnvNameID>NULL</LangUrlCnvNameID>
+		<PathS>NULL</PathS>
+		<AutoItScriptID>NULL</AutoItScriptID>
+		<VendorS></VendorS>
+		<PatchID>2179</PatchID>
+		<SigVendorID>66</SigVendorID>
+		<ProductS></ProductS>
+		<DownloadNameS>trillian-v5.6.0.5.exe</DownloadNameS>
+		<FileNameS>trillian-v5.6.0.5.exe</FileNameS>
+		<IntPathS>NULL</IntPathS>
+		<Flag>0</Flag>
+		<Num>1</Num>
+		<CopyrightS></CopyrightS>
+		<DescriptionS></DescriptionS>
+		<DownloadTypeID>3</DownloadTypeID>
+		<ProductVersionS></ProductVersionS>
+		<Revision>NULL</Revision>
+		<DescrS>Trillian Basic 5.x</DescrS>
+		<ID>3341</ID>
+		<FileVersionS></FileVersionS>
+	</DownloadLink>
+</DownloadLinks>

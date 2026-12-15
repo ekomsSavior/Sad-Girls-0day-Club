@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patchs>
+	<Patch>
+		<ProductVersionID>72541</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>108.0.5359.125</VersionAfterS>
+		<DescrS>Google Chrome 108.0.5359.125</DescrS>
+		<ID>17014</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72543</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>108.0.5359.125</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 108.0.5359.125</DescrS>
+		<ID>17016</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72544</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>33</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>26</Flag>
+		<VersionAfterS>108.0.5359.125</VersionAfterS>
+		<DescrS>Google Chrome Enterprise 108.0.5359.125 x64</DescrS>
+		<ID>17017</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72548</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>282</Flag>
+		<VersionAfterS>108.0.5359.125</VersionAfterS>
+		<DescrS>Google Chrome 108.0.5359.125 x64</DescrS>
+		<ID>17021</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72555</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>163.4.5456</VersionAfterS>
+		<DescrS>Dropbox KSC 163.4.5456</DescrS>
+		<ID>17033</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72553</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>39</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>108.0.2</VersionAfterS>
+		<DescrS>Mozilla Firefox 108.0.2 x64</DescrS>
+		<ID>17090</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72552</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>55</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>108.0.2</VersionAfterS>
+		<DescrS>Mozilla Firefox 108.0.2</DescrS>
+		<ID>17091</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>18358</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>1</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>1.41</VersionAfterS>
+		<DescrS>KeePass Password Safe 1.41</DescrS>
+		<ID>17109</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>18500</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>6</Difficulty>
+		<Flag>16</Flag>
+		<VersionAfterS>2.14.12</VersionAfterS>
+		<DescrS>Pidgin 2.14.12</DescrS>
+		<ID>17111</ID>
+	</Patch>
+	<Patch>
+		<ProductVersionID>72570</ProductVersionID>
+		<VersionBeforeS>0</VersionBeforeS>
+		<OSmask>49</OSmask>
+		<Difficulty>4</Difficulty>
+		<Flag>18</Flag>
+		<VersionAfterS>165.4.4300</VersionAfterS>
+		<DescrS>Dropbox KSC 165.4.4300</DescrS>
+		<ID>17115</ID>
+	</Patch>
+</Patchs>

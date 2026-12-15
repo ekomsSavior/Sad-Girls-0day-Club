@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadURLs>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>24091</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://dl.google.com/release2/AJSxzH-c85i6/58.0.3029.110_chrome_installer.exe</UrlS>
+		<SHA256>9e1ffffcd2459af01e5ba5dabf16606d154812b79f4d8e2fec0adc29cf725506</SHA256>
+		<ID>24061</ID>
+		<Size>43834472</Size>
+	</DownloadURL>
+	<DownloadURL>
+		<LangCode>0</LangCode>
+		<DownloadLinkID>24098</DownloadLinkID>
+		<Flag>0</Flag>
+		<UrlS>https://dl.google.com/release2/NEMc4bk58xw/58.0.3029.110_chrome_installer.exe</UrlS>
+		<SHA256>c09cf3e8540b094c2883d3c09670d90112a4963bb5a369efe7712178f5ae20de</SHA256>
+		<ID>24068</ID>
+		<Size>47472744</Size>
+	</DownloadURL>
+</DownloadURLs>

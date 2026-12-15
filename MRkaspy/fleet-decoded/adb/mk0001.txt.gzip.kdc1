@@ -1,0 +1,768 @@
+! KL ADB processed on 2026-08-24 11:31 build 20260824.2
+[Adblock Plus 2.0]
+! Title: Macedonian adBlock Filters
+! Expires: 1 day
+! Last update: 01 Jan 2026
+! Issue tracker: https://github.com/DeepSpaceHarbor/Macedonian-adBlock-Filters/issues
+###kae_unique_id_0
+##.adsbygoogle
+24vesti.com.mk###block-views-kgn_advertisment-block_2
+24vesti.mk###block-views-kgn_advertisment-block_2 > .content
+a1on.mk###sidebar
+a1on.mk###text-103 > .widgetinner
+a1on.mk###text-105 > .widgetinner
+a1on.mk##.container > .row > .span12 > .sitebody > .primary-bottomads
+a1on.mk##.container > .row > .span12 > .sitebody > .site-header > .header_2ndrow > .headerbanner.pull-right
+about:blank$domain=press24.mk
+about:blank$subdocument,domain=reporter.mk
+aktuelno24.mk###venus-86521
+aktuelno24.mk##a[href^="http://block.s2block.com/click"]
+alsat.mk##.site_container > .page > .clearfix.page_layout > .page_margin_top.row > .column_1_3_responsive.column_right_no_padding.column_1_3.column > .banenrs-index-right
+alsat.mk##.site_container > .page > .clearfix.page_layout > .page_margin_top.row > .column_2_3_resposive.column_2_3.column > .banenrs-index-right
+autoinfo.mk###header > .header-banner
+autoinfo.mk###text-12
+autoinfo.mk###text-13
+autoinfo.mk###text-16
+avtoplus.mk###body > .content-container > .content-right > .banner-group:nth-of-type(4)
+bi.mk###frameworkad-111
+bi.mk###sidebar-standard
+blog.everest.mk###post-3037 > .td-container:nth-of-type(2) > .td-container-border > .td-pb-row > .td-main-sidebar.td-pb-span4 > .td-ss-main-sidebar > .td-a-rec-id-sidebar.td-a-rec
+blog.everest.mk###td-outer-wrap > .td-content-wrap.td-transition-content-and-menu > .td-container:nth-of-type(2) > .td-container-border > .td-pb-row.wpb_row.vc_row:nth-of-type(2) > .td-pb-span4.vc_column_container.wpb_column > .wpb_wrapper > .vc_align_left.wpb_content_element.wpb_single_image
+brkajrabota.mk###right_top > .moduletable:nth-of-type(3)
+daily.mk###fujitsu
+daily.mk###main > .resto:nth-of-type(4) > .sidebar > .sm:nth-of-type(2)
+daily.mk###main > .resto:nth-of-type(4) > .sidebar > .sm:nth-of-type(3)
+daily.mk###main > .sidebar > .sm:nth-of-type(4)
+daily.mk###main > .sidebar > .sm:nth-of-type(5) > a[href^="http://reklami.daily.mk/www/delivery/ck.php"]
+daily.mk###main > .sidebar > .sm:nth-of-type(6)
+daily.mk###main > .sidebar > a[href^="http://reklami.daily.mk/www/delivery/ck.php"]
+daily.mk###swiffycontainer_21122015_synapse
+daily.mk##.fullwidth.notextholder > .thesite > .common > header > .sm1 > a[href^="http://reklami.daily.mk/www/delivery/ck.php"]
+daily.mk##.fullwidth.notextholder > .thesite > a[href^="http://reklami.daily.mk/www/delivery/ck.php"]
+data:image/jpg;base64,/9j/4gicsundx1bst0zjteuaaqeaaaimbgntcwiqaabtbnryukdcifhzwiah3aababkaawapadlhy3nwqvbqtaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa9tyaaqaaaadtlwxjbxmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaapkzxnjaaaa/aaaaf5jchj0aaabxaaaaat3dhb0aaabaaaaabria3b0aaabfaaaabrywflaaaabkaaaabrnwflaaaabpaaaabriwflaaaabuaaaabryvfjdaaabzaaaaebnvfjdaaabzaaaaebivfjdaaabzaaaaebkzxnjaaaaaaaaaanjmgaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab0zxh0aaaaaezcaabywvogaaaaaaaa9tyaaqaaaadtlvhzwiaaaaaaaaadfgaaazmaaakkwflaiaaaaaaaag+iaaa49qaaa5bywvogaaaaaaaaypkaalefaaay2lhzwiaaaaaaaaakoaaad4qaalbpy3vydgaaaaaaaaaaaaaaywhja2mfkghrc/yqpxvrgzqh8smqmhg7kkyfuxdd7wtwegwjszp8rgm/fdpd6td////gabbkrklgaaebaabiaegaap/baemabwchbwchdachdbemdawrfxererexhhcxfxcxhiqehh4ehh4kjcqkjcqkjcsrkysrkziymjiyodg4odg4odg4op/baembcqkjdg0ogq0ngtsoisg7ozs7ozs7ozs7ozs7ozs7ozs7ozs7ozs7ozs7ozs7ozs7ozs7ozs7ozs7ozs7ozs7o//cabeiafoc2ambigaceqedeqh/xaabaaacawebaqaaaaaaaaaaaaaebqacawybb//eabkbaqebaqebaaaaaaaaaaaaaaabagmebf/aaawdaqaceamqaaab5tddbpbkfxmn/ajec4hq0tnvggz+ufmeueul91f208swzhkovi1ygv2lyl7gtfzbrcpplrj74xvfm/siprnsi/uuh/m0cn4mzpf61ns5k40liqrfyvr48nxuxuhecncko6xx2yl8c02t+n6ivxl7sar1krpza91iwrtvw3dtawjljfyeub4uu1lkxwgtffml0roc+k3mlnnmaxxzaqus9avcm7yjmxoxwbnmwybhpuqvpzmge64wzemj+3hltaunwrdffky7+a9s/fe2g2mqlrwnz6uoaq+08bna+l8tknnsrl60vnrew8kuzatozwt5xuqg7trek6vlqcr50di5i3rcedreuhs1up0a+nn4depucxlqrleljegptc70q8yzh5npiixvn5pafhlz3wlcnecyzrk2kisqkzzchxndhnsnrfegk3chcy0lzkj6y5r68+y1kb2ustrmmusxrxsp+iixzvlusjnx0uqzq/bcnhnjpjmvzktdtqkvqvqw8jkd79ccqzc0pad0kroer0soxlzavjuiso7ufkcj7awv2z1hh575wq9mbr1nqw5/3n6p3nczqauzy3otevhqyac5tfbl1ixxn5w9et30rlej50/mdovnze5mbxrvtssfbse8rmb+c5hmq+izmm4lrrzcoo5bhz30my3zclp+9my2wssxgl851zz/afzswnsw8y0x0v8avvlrbfmzvbdxxi52ghlxo6k4tjgznive+hc8tf7g351ecturpjqcudidfrzoq4u6yfqdbg/g7k1a953qe5hrkjdjwwtshuwahpj89jympnqhzdzvkn130zyzx5ywykvfjuf+dax5sg+zb34r5c8tsb+vylnzvjkr6lnem9nqqvkxuh8r+zfka41nm1rsqzaigampedjmncq2oylgv6bzv2hizxxz9kbcudbird1xk/c0wm8t5dmk3nc+queh2apikd6bqnqtmwyh8zp4vfxtpnlpflmzz3grokta5kklgqr9y3c1oekcf0bcgcszteujcokoyxav4axynnraf1fm3p2fse1nnitq+m4i8ezzd6wmcavaecytktnayppmfq5vp0yg60tslo5vaau+wa+p54juynepi7n+x3dwrlk6iqejjjznowumxnqu+elrvmdewxsszz3xgfx8l1y0jo5vj72fzzromongu3e+kix1pvp6trxas2ty5m9fyzzb4gvr+zvjonc53tsz742g3nvmucz0gpylwwsalcglwypixhjlq71hiowp1olm2vt5nelbzzenpjkpbxf0yt6uwuz6xlfah2+v08kmv/ect7ylcfm9axnmlv0eeppe/otpelbegvnamndqamg1f9cpmklsqhyni5038resotdc9mqc5m5ketlvsm02+aapivagvy8h9jtlz0hntcwztb//xaateaacagecbaycagmbaqaaaaabagadbbesbratirqvicixmjm0jtajnufcjp/aaagbaqabbqlucdsasztgwacy4enhi6s2gmkbtntpdnggeok26zzpbpngmyacatqza07z3cbjngmo4tc0g4z3yquyx9nabqcu7pjpnjpnjojte2rnqynde+jwupvy8dsz97cdutqln6zvz7zte7zxsk24cmxskfpnxfpaosroy7yra8nghq6rprpiagatscqxp4e2egsnhbj4a2gq1zq0yvfxcddas28ywenk9xmybyn25pe5mdv6b8qrdnbin1x7po2mlq1zn5yp6nc4h4wd1egsm/h9c8dhwz+gjzk8otbq8mnv4zorwydxhk6vdj1egrtw1pw3dqz5jizzhfmtlyfrdthc38kmvcz/ez+jmncj/ewvcoul1vlfioviipi953u+8z3ibtz3ug68inrdudxnzie5oo2jkqlierwbmjlwjfs154a8rkuekxkfuldmrzk6wfnjt05fgibjqzqvwkbnjpytmw1m0zaydpg+f+er+v+iarawjagdcio7t3g+v4+g+gdhhoi+kktfra5loxjnu/py/wdji6sptvqcrfccrcdrp7nigg9qxp0u1vdme1kftyn7wwnbory7ottyl1ywngyblerrowparw2cbmmcgbbk6nsli1z9c+onv/4u6ge6qduw/wbfn+r5j55whvj0jyhxk1uhc6urxi1ruuhhlgwuptwzni0ju8ovjhh1a4udxamqle67drcf13focq315k6tqtu0uaf0bhn81zpan1sfndjzwwfqaecc0u1bbkcys3yahjvijt02ygmpmybryxmvsmwxymi3eba7ovehk2qctj3+xzcxdyn74erwsghlghhyfsobmmjixg04ouaulwhl2lbi5futh+to1nqp4dlhrlpeatqzsatswd+l5p9ut/amyhfoat0ys3rb8yq2dmqrfh6q+aoqc+qydl/+5lwtl2uq5gzlrrmunw/ru/qj5d2lw3dlopvqjvm8zuztm2ul/kdrbelleyhdshsxbgndmrwhssumrsquugm26wtub0vsmdajlhlxinxdmx4dh0qtw1uzrj492okhd72i6y58bctii6hexsmvit/lfvbfrserdzmbitypx2vi5fv4j+36rf8awc0+3lasqoholqibnz3mwowadnd3m2att1xfoactijbt6nwm+bznszpns2zsdudfzgazqs0sk6e7a2hvza664x1jgn2h7mbub9pkx7fvbowrv4x7dldgdeqjh0sw8erwhngbpemqdbt1ycmrmpreix7ld6alntiyu4q4utpl2bmgnkzoyfsyuporotopn5humck8l7yorjo1jw+zinvnilprda0s+13tyllscm3hrkof4auzb/lxjpskbdzb4i6hq2pfkbrbbgkfafurnvmz3spvaymtkhsnjvs7k714yjhlv5lp0ns051pc6ib5ry0m2aehmgqz3la+so+fjkcj2heepgo2b0z3os01m3npk7rkuwoenkle8gdnwhsm6jzvvspnznk2tzpznoj+2lxvhp0itt5ed7p9xjv9w263fseza8vppu2ktg+afy3zisyux8qy2zgtfjvbkxo1m5miuk1dxyzxebcmy7k31lbfdf1lbb1ntdhazievcpccv9jpquqtnuxb+v/0iz8zsjgzviwywtuv4dmyvevtlmldshqeo2uw0iqmy4vh5slxjzdwsqsql41y1qjmpandplslhrtkjeezlvgk6z2malgv1yhqomu/tq9bjy0hpqcgw8tifm2m4ejjmk09wsxuovj8koq2fav6yxdduy40zu/c1dkhm5tftssnbywdfysrpc5tcnimwvwzz8q5nk11gbafgxzxerpfze8tkrrblahncu6s3uubbcikqfmp+gzprzzf1qqpeydhl6zvn4cxvjwvl1syxrsba0kynemrziua2gu6sutttargagogjbtiy7dtru/sof4qiytkscthnknfrywrxmgxrabfet0fhycg2dzy0gwaquohzmgsbzpz05kzsvfxl0u9olrlo91r7rhqq/lrrma2vz5xlgevz88uzz5dmwco4hr5bmty3nnluzplc2ew5s8tziehz8pc+ityrie8p4hpkc6dhofpkc+evz88qz4vcs2ew5s8tzy3c84zyrpnlwfbwy9zkwryfrbeburzbkq/h1h6skeeob1a78uy9gul1u39gdpctx42rxfudei1hsjl69vwqaq/hlzeymaxckcdb28smrru4t3qse6vsyzqtj66uwk3mzwtsbyfnyq2tumbdyemni9p8+j5gwaspvdzyahtoxgou6gh4hzgtwbhefbgknsst7jxibeemsy1ui7ijj22wfemeuvvplnuqnrcbzooa9tougwvsxnp69ieskqqdrydyqazaskcfulq09yyohaq6gbxaw01m6xvvoejudvw+tldrj5d6gn9oobchb6g9dc2ifb0f9hx/wcq/iz61/b04f4vrl/ms+tf2s+f+wfzfnmji/gmmyvtyh9b+oqlxrf7j9zr+gwdvcyorjxpks78zfsf/8qaixeaageeagidaqeaaaaaaaaaaaerahasicewazeyqveiqv/aaagbawebpwhteqf7gyr8eztjiqkosnsusssze6vacceqrpjjixcgq2pnvd0es6oi62qtpraet3m0bsst10si8du7qqqqqr0etl4llyaypjrtjwvupvcij/i3l4x+npsqp+4kxipkf55/t5umcypltbt66ettvuth0qmkleiecha4dskfwwqkhwr0xelo09s6ujwrq1ouir5hz0ysmrn0o3//xaaoeqacagecbqqcawaaaaaaaaaaaqirehahayawmvetikbbbdijqmh/2gaiaqibat8b5lemoo7lfctfhfhktohwhe+td2jzsgnw5rriv0rmzmzzmxst81a10fyr7awozeucutiz2eixf4b0yoylzxkczij2604/zyv8lslifc4m7xm0/wbiui0yq9ken/vkp/xk3a37j4f3rgkjuypt38jeubri5dj9o4i0svneq30j8kjawow2mj6a+9ptj4mi+cxggitwug9u9juv8pisxjajtcnvpwoenuyutjsxvos/hxtvqsgtenkxp//eaeaqaaecbaehcqugbgmbaaaaaaeaagmreiexebmimkfroqqgmdndyxgbohraqpgxi2jygopcjfjzwdhxu2ph8p/aaagbaqagpwjw6cyvz78ywxfy5cvisviscmkxqbnsgslusvj0gg22/ytmknuqdxtmrhx6eewyvjux0wi0rbbfifswqvinpq29yusodjvmdyk50r/e2ul23pxbeldt6vu0rfoswicfg/gq3z3gu29k7b0rtuc7b0rtvsu29ktnvsp0xhemlg7gsh8edees26s7b0rtvsu29k7b0rt/su39k7f0qmfefdd/2slwrhrmrkmodi87ryyyycvdshd5ktgqrnkmrjwupuyvitjdymozbjf3ayvkku4j44lj8je+cmiu1ic35hjlnyksr5jc+rauczbuuyviehvvunwmegpmvh/6srdeqepyqp3yv9m5hnpmhlekrvuztdat4kl4kfev1v29bn0kk6+lmpookoilepolp9ihznnbjtm8zu2j0xlnvnusbvtyglgh6iq2fcjhja2+pcovdxupdst4otzcr0nsm3/s9ljtf6l2z7jnyczdadxtxriqxkhsu4jkok37tcihsh9ynr2timlsbj/qcl/p9csvcjbutc/hdxcvu6/mg8msq41dnffzgsb2ivlq071omyy+6td1f+lormdnolg0ylezmxqe5vg7aeespjlln0asu3ieydfwq3nsmkwzieijzpowwpxczvoluu6fzvw22x2wlntdmvm3n0lqcqqxcrhp/w/b0gnnj/dmgnck1zqxvabkmnhgtdl33pzyjnfxqsdqdycpv1z796eokkmy0v8akhvbmcggixghna8ukkunev7xtvt5sumxotyrj/8alvte2smblvtikvtt22q7k6bdrnrbm87ug5np7/1yzcn7hdchbcahb1/eh/c+8djcvwrpyyx2mnjcqeugbu5ge27raoqxjpeprwtzq/4nfuqp2jy0bggsc0r0xjd5i8oi6ko/mo0tykhyuv8uanbesk6me8lksoni2rirfvzuabhelzbncwkbp8sojgiobsrb00rxkuxgjeykmnarkudszexrfszznno8uf8arft6ay0lbkoh5l+f6+6gextatj3bsylnfyvfdvk6zhcqrx8cl8k+a3ahejzw4a5failm3fwtgmcja4oe58zlajviutnrzrheu7k4ca6qd06jfc2vj245mw/nqes1ave9q1mjztsy4em9yewpeflfviug0zwchuab75iqhuqextszrrc0fmulk7chfokt3lcqi0d8sc5lxzmfgsfm/wdn+3ixju0xwz75lmwbawwsnvhbptwuniqnahaq34gpjhdpijdr8fni+oxqqowwwsotjtrlnaabdfjexrydiab/kfmpiim5bpkc1rrbqj3joove+id4rk35/rzzhjbpxzlrhjit6uq1ug8/7n0stuziscmpswyw5g/q/tqgzapvq8ld5s34tdf4e57vcj/4cm+iths033jsmydreqvtq/jnjn8cviqt7p3qtty1w/jnmjinfaxsg70xykbg+jtivax7ajekc920iekcocr+qxqdzvtvfcm/p9ctsgimzy4xcaht1jix2ru4hghuripxgycpejioicvslce5iuoso8kugy3yuookvni3qo1z6wjoxmnpas3fbzg2n8qjce24ez4kyvlffzcarjlrb+a3nevwxu71cdhbop5zdntusn639katkesnytelscvbapt2kejvjjkp2ftbkscmkwtcrxk1ypf6dxgclo5cxbvmybkpukmvyb8/1yxy8m/coegcpxcmbmdqragesvyr+qo7thifne0rdsgwfnqyjssxfvcoeuyfn053j3lzqdypjxrajnehkahcmhorcdjjp5b8nnlfejw5qs0z3+yj5hxdhis3frlpxlksdm4ezbcve/conlkwrbs8fot8gtl1zdumvpskudgnksr9hbozqakpqxndyapzj9u4r7kuqbwqur4hdxxc6vifehxc1oiwpxc6vifqcqttifqcqrq+ixv8qur4hxh8qur4hdxxc6vif1felq+iuzd4hanelq+ixv8qur4hdxxcnymuju8lbkk0ngk3mw4curekxjb1bqlnpz2vtnpvueneacxpnss3dyiy2gjsm2atix8k+kdohwcjskoahnytayqbfy2jtgsg9kfoiveybpeixrqjuqkfclz8ucnfhted6zlikg0s7liqxdfrwgtylox2kt8dipgqr4rgg5q0kx87r6axs2v1zaiu3mz5luqques7yrmzwkphsksrqyy921utwgtv6aynlmffjbjmzguksebn2o9sf5rswvdtbvwu5cufdb7h583y6mzr056i+pro8mn/xaaneaeaagibawmfaqebaaaaaaababehmuequwfxgfagkagx0chxmp/aaagbaqabpyf3gpajod0x0gdr5zi+ympqumdet0t0ddf3rjazg5vf7bfqr0hjffms5hnrc7oyzqgby87eejqxi1v0gcwbjp2xa0+dvl909tkd2u6t2z4p4ot94xgyj7qcuhivjhkea0tpvcnnlrkjwsacwuvvq7jrys0wjuctdkhyl1o3xriiuchi4eml5msjrkvlyd8pnopahjt1sdc/dkv6xlvvrhlrehcxdn4mxdlrallz0acwa102zozjzw7pqh6tccmwdfrcfunecppfyy6lbwuw4mzotrmj1pwxhrmxuaztadljt+oeflmvvc2evhbxymi/8t+od/j/afhow9sz4yeghhj44eohhhpell9xeqwghj+p/war+osiiib2iwbikcq9mk6qkkevzvlh10g41ig8qhzfqap6cukbeugm9nrhw95zrppcr7r6nbns7r/yngr2y09zdm3kd8rbshe4hqt+zvj9onvbtuag4tijpjlkdnmzsuqgkii4srhy9uwj5ol5iwrvnfxfnmdrcxjyyka1dsjvelnldtheeilf0n6s1rp6feugk6yjv9gomv1nlnqb5lw2o79pqqvelsutpio6bv9pwjfubs5lv4jlzo0lwklv2f8ahdvqlsc+8qtcvpvkzjo0qg91np2ygczowi7tgix6vzkt15vfs6dv0mnlrp6ipzh+ii05mtdkjc9rlahwuxkdpky9huqc6+rmquvnuul0qxeomppo0kx9d00frgwd+hnxtdynpghxk1lhbtlmw3emhljxgwqhow2szgclgnvjiw3qejvtsevbnirrlmo2g0wk3aiel03hjgvizrzvmdclfmimmrk7ls7hxwq7wlhgoohi9sh1vtarlw+zrvvcewmau/8awt5j2khcjcvtewleryu+sqmxzhce8bvvtu69yu7zwhvhmymu4jw1nzfzbdnudcbw7az94fau1nhmx57ssyhmaspwvi+xmfe1o/leydrz5h55dafxavd9zh6l5sqpn1pk/wdsrlb3jx31evdyi/p6u4esz/vgsmlzmvopgqb8+zsaefp51fs07i/gzzzzy96h+2inhmxpxkp3hb/lclbai1/b+y3rgjkm0yxi5eialuqvbh1yupgg3j/rd6gdbaqngdtuecwokgxy0tbk0pgxgbdefkz83altu6dma3lduqdhwqjznefdlplnkimpnvwxr+4qxgva2/dmxgwglrvpnzkf2qfrwolkux0uxmymduw4giu43kiez6+d6ktstwrxwj3ikbgu8tnwn8x2akhs9puteqx74fg9hcpydkjwtn6c7nruwugfl9jsah+zkzcrxphvbble4hxwyjdueuj7eeperfmuvl2+m4deduaw8r3qn54enz6cpc/avglqi2+3qiirl4mcwgqugdwys3bedhmxieyt8oxww0r8muknrwg5zbsafcmjquaqpnsjpkqjxz20eu4kp7fofrio+mr6dr1wxrc8o9am5zxokufim4eibqroshqvh2h0bwz6a702kwyz0b+lhmj4jw4nigmeglooubgptjihufptzo5f1veqlf2nm7pprhbahrgpbu0vrnat3vyhdxwzq+ozibwdoro/ptwlrcu8r2l396ubgahpcmdbddwautzracfzz2eee7dspqqrki1nouwv6dbi/waoucps6hi4akbvwdijwghefh5na/acthaphlvygmb2yafsjphpgfnzcx6kojkbxjwlopeix7rpuue0t0qtra8klfzavlz9lqwn6nrmxvfll1xp6rxnsgtywrzgo8xbxgibeg34gnzy9dqnlq/ih72amiz/aencqu4j8gqbrzthsqbaxdgamrkld7k9lqcgz8qo0makuo/wihkldrkwyei1znphx8ph5z99p+uari4lh9qbllmfo5uhcakrqy0aiy9desheb6lp2/7bveoidx+zz4s74qaystux0si1d94o3eljqjgwe1ae5idxdumzk596qb3hyx0+/lxbnyqbd0w5l+1m/xfjskwrvpmfbmbkilvxltqfjzzor0laumfqrvm60qjtnlubbegaqzmgyita6ahxuzcgc3lbgytavh4j1pvsyrg7fiasssahyjg+suhskuccnvfr2gbqiqxoor8isanwhuow9j+znxax7w9fqmnnke/p/wahyfj5eccnuhifm/3bfsurmvxz0wym6q/bkylqik43byfz/wdzudariu+8hxjmxpxddog98sk30ulutoq/crnsjsfph9jxva/ed2tlpbmrq2dlcwaq79r1kd0aymfekah5j3ey6cmxomsnymaoolxvkpi+3mbmkdfxncayvu3ceaugq6beelhui6z6rosrt3bmwajhsormchntx9dxw4qe76gqtyofaztr6yjpnl9zydmknxhlkin06aghlzakes1vo0ur1svafdu5ruvjlmfcuprtaduuf7hglkdrqzlah4rw0qgpj2ycq7cfyxthajajslope7rmvuvweloid0ocxvbfz0cvdi4pgfk/8l3uxxwc/wcqydefzf4jso3+onls0mi5n14e/seswtbyziuwua0rvovliu8cbu3rhha/xtpokylbbizkavsuymygcl8omx4oxzvyouvu/fxl73kump/ca2pzmiuwmd+wz781/gghxei3xiw8kkarvzv2lvdmo8ctbsr1qlsson6icatlmjxeyem3s1xbtqrghdunbpvwbmxnb9jnzo8ksxrcruwubnkuvgvjay5q4tc/djt8/wcz8n9inq3y7ztn8ez8f9j8v9jxr4pwfp8a0ny/0h8p/s1pn+stlt8+8eh5/whxp9x4/n9zyfn9z2vj9z83958/94v4xy3pj/ppm/pesyhy3pg/vpg/vhlc7avsejxzfuu8onriksnwbq8wjgohvek/mdmbypddh42ngzbsr3l6sne7pl7xqggz1xg5inygzfbwxuzdrwxxrczw6xmawbbybuihuo71uowcp7wlelstxlcfqz1fgayo43cnlqvkjgty9utltq7peywo83mc/wbt3jr2pdfxsekt1quwhwdmocq9q77fgiuik7kp2wqjuadmb9pqwnuh0xjkfmxnke77wbliqszinqczd0rs8yiqhqu/uekxwajgflsii9f5ejrfkix1ghmysu5nhcas/wvdnirm/xssag0awrb0z/lg6rwq5oergjkjdrezeykp1s702pa4ioycwf1mr+0wezmhwszkrsivfbm8ail2tcrnuuzz6pqg8i6ahm1weqvamlsokne2+iixm3q11ntx651r2mzoapq3+rq9cdr00hpatqjtho6beau89g8/a6ovrpuemk0/8bq6ebj4clfbewwnqnmh8wa47tjx8zg+8/xt/9oadambaaiaawaaabdyq3trhzvcny4/zzkl8ublhqf09mnmqljh2919ov0q9hsgdxbs08dncso+zx1dacbn7nno7z7zg64gnnjz97/vhwjpoukzpf7rjds4abkywydy5elpmgbzxhie/wdzdjtxewn+u43jrcmt6t9yrghoxjx7ab4ny8dcjjuevain0thj+dsnxxcfihzxmqvsnn6fkriq+8bqh82jd78wwtnn8j8k5yeagw7pycm3d9nocslptkkgxsgcbwyj9acs3qoexbj/rjz5k3smswn+pxfm/8qahxebaqeaawebaqebaqaaaaaaaqarecexqsbryxhw/9oacaedaqe/emc0tguxdhlucwccw9zloht1zbblsntmzejzrhsmmbi3rl1d5hyte9gzsh9t/j/cdgzideb67lv8rh9jrpwwttqajpwxxnlxyxrjiy2r8t/hzksy3se9l7/gr+2ps49k6sn8sztxs7zl/wajblvg2228bbdlrggtjaslt5dxu+8m8ny1/owfvghu9upo+4fghc+ecgwrq6cnrrggw8bbbbs/i59hb/420iemh/jb2ov5ki+nt2qceyyhqbl2cf8av8zwjmgfl0phu3hwho22beua9y5w9wt64yczleas/jm4h4bemb2syhamaeo7ahstd17h0j794n+zgmzqc7+wqqpbzgbesr21zshdqygm9sucbefyg8nu7t5+xk7ceqsihbv4fdwti/rylixb9wltlux3df4//8qaihebaqeaagibbqebaaaaaaaaaqarecexqsawuwfxkahr/9oacaecaqe/en5xln2lorouke6wlljloqwhgka8cyyebu6clc9omohspidmwnhjrhxi9wvrdmcdyjzykgz3gwk2xawyc7w3nzuwzggmrv9ymdhwxqfh+g/b5hf8eb0bgwc76noyyyw4/dlngwwwwwwsrx4sjaethhqfapetu3dqyyz6kmovcuvsudsnqpa/bbbbentu7u7sbgycwx9wkptevzdybdu0tb6pofquu8xlrpmrgbimgd7q0j/l936kp9ijjx9ryjwbv/lxoghzhrg3gmanhlttvwwyoczh592bunxssbgdtfturxcu+mey9dbdmvwl8t+qmwdsjuqdq93jj2fqwhdoe7ctukdmunnz88nje8twhaspaa64ofwnl3cy/u7lgwxvnemq3j//xaaneaeaagibawmeaweaaaaaaaababehmufryxeqgzghschwinhh8f/aaagbaqabpxavedori7uzc208gjdvnoskuhws2lrokkpecgyfv9glqapzclqxaqpg+j2t4ilwxcmahrrex+jbx9ccmpcr+k9vamqdhxuyoa6jcfxpay92bvpoksfkav4go1xy1kgh8w4mvs4fiolxboecztu7mifc6byynvxw5zknlzlpcaog8g1svxbiagdgjihrli0qai3zfgf5mtrmhz80/wcxpm+7l9j8scgewylw2otzwutqasjpud358fsabxv2dszv3+cipqoq7qrnxah7hgdkfmxnp5inj7k6xhrte2kpuyxwe7xhqpysfwlmj0fxfl/qlpopsyawdwenbe3avz39npqiy5d7wzhr0vpaz7zyekefb+vpmlrkdmkc2yyvd89iojvtza+k7uitzz7qxlx5zklsbfxze6fafm4bdbwn/ewbcvav6jlsnkc/macjkt9tx647crpjf0ubgql1ri7zrri+xmlgvuy6ruocaqhfmvngx0mxhhup9rb6htra5x4ndjvdd1edvnidw9l/akjqjy5gaaaigodmc5evvzuqdn/hleaa0st6swh5/wat6x+8fpl/mpzihzfqirglpkk4jrdptvbnuocq1x9pvg+slj+r/alejzgbvfpj4ikekozasitsaavbwfz/ajp9p+7/agn7v95/xp7t/g/2iv8at/aumh1ah3l8iact2eh3uaamuaru2mk+anafxzaxe/1ey778/wcpv/b/anrv92ef09jsmbja0cafqgi5fsbe4r5em/qwnugfkcx9fopmcg/f3diye9r3t15uulq+tudv7pdlcyetpevcwrkldsc4cdizldxnp9ynbbqy/rlud6muepg27xv6mxs+a6rk67zlofgx9xlt72lx3og6jtafiugnbnxxc6pyqftfoyqws+cz9oga7ulgu7aiwtuxnhaa82x65ce2ppm3xs4jbbfdm9zqv9jwu91ivbtwyirlexkkh5lq0gfimqw7eo2l0qr0ifzxhosunjbmauiklnpqr6nzeo0zfgnyvs1kg8xmaufdjgxlhxuwvedhwvoxe6csg55icylhaz8vqumbanclpgdcaz5gwzgnuvb+fxzm+a6nbmub99feitbmxaw77aibuqlhezmzmvk9d2xblurc8rlr4wu5zlduwvd6rigs0zxoawcj8xavioumwrxjsgghxq2rusvxdubm63tl/n8wffeq4/e8rvm1qq7bypg5uq1bz05byyyv3wcdjko5zv3iou+lvvag1nik5qtf5fkpemvxxbwqzk9jjrkj1hmc28tnpaeuzvdffxlalygnrqe29pniki72s+h8synhyfehev7ucyi6ohm3h3yfllfgiwiiorwprdnq+bgvmomkgteahylg2wdkp4mpbsupiexbrmdyoxhut8ejdnuyfane2+jotvdgk2hmcltnumwl8h1mf+ekd8+0v7t7vxiw9ybjnois4h1/ajiiusomwrjzmbirvqfhoq641qaq0epnyaaribsmq22s1aeo1g3et6awvikbsqu94b8c6vjdwiwrepogrkameuhq8nmlqkovsuw2q3n4g7obqv4knaoouoaqq9lzlki1pk77uvxuff2wuyvgkciddsuqbtzi/lsewkyt0fdxwusiusvuqx2pw+gjmfhjoz1fapznu6dfmjfpfsq67tcr6je8/wavay1opnozn+9atqlaeuiczmwg65+kgvilumzro2t7ilyebhzddhmvwifhjtq9okycpi4dl2itokisqpvjeoxoko62q+kugcfgdv2uypic2rxi0gzi0swtqvvekynrro4ag/ufmd46zru525tycvquiqdo9acb3zrww6eowjlhv4lfba8rmqwbstihbsnugcdbl4ixtjn8wlh70yifbevmzmd5syabxb4q6ctvmfacb/dea9ai3jvylmg8lxs34rbqddecs/hmbkoabl6mxahdjm40ldapv5dgxb3gaehqdvii/aww8gl4ukq5acpxweiprcm1vvvv2ikgaxwx4yj4cuyr6q6p2nyloqhswnxdrmbbp1elz/pldjewm77/ag9czhvue0iqszjcm/el3yjnnmwgbgp4aqekuba33idtofl+uinazlolgeu6lqcgx9kvxkuw7cvgux6enpebrgqj1a4oipvkusbhydac1dm13uoh1zhuq6gd11vmxoczakaumo9wiwuwqvjaba4gehm1kxamzvqncjtrkxsljowx2lujg3aqb6r8sjybmck1nkrxakuljman7oj6ijtkggge38toeca3pdnbb2inkvmo3cbl1qwuvn9lhns+i1mxjrnvqmzaikskwbdptnnnkjcnmkeciivmeu7bhkskroo8lorzzhibtpda7foe1e29bu2jey0gaunzpdv6yrobpihonbelvox95i11ig8ox3jtiyo+ozlhm6wydakerw7d2avw9y69i5yptwu4zlxbizvaccfhb7/aio2ubr2q+lv2hr0wx2nrmsedmokpa6vuvjby3l7sivddk1re+vovaiwqxynml5dqsqhdkpailtuzgcvlicag9qpexv3jj9jaorvtcaabaczrxjhboby64+kodbx1ma7xcetlqufgz1v7wd3c7zaxykgcqkm3idclcfo/wrhej6l938pvvt6e5pdlmihcywg+cta2pqyxclh0ny7mecz9b0zfmupfcxhblcxvb/eoqb8xbbyuw0albqu+haov0c429oqwwwuusjvslygvva5owpnvmokgyzi6fvxve2i9ohrfmvoq7rzwkz3cbgbgljcg9llqkpdyndk3vedtbyyxqgpz0xtdmihi8wd3v7kqtoa17e20cdiqlcatn/yzbvs+zu14nsjedfh37zmyuhuchla2i5wgbwxz3yq2fqdhek/crsandhsks/rgadqg6insao0uvw9buil9odajmu4rtjfijxieivqwyk0nd7paheufe7bwffwrr5am1lc7yl8qjakdiqab16ehwl5nd1cqrwxaakrsdoaqjd6jrdrgfegofplxiwlfvswaaow6xe0ace0ksukxszbml9o7vesnc8cy7sbtkaac+wwtjdvebl8dthecmnxi1fslqxjukqp2sz2emyb5zoh1q65ooxvw/mkaycqy0qrjtaunthnpgbxjv8nwy6lwqtoin4skzvegnlkqdftfsrxzjbponryjibeycqdr8rhciv7reoydad4lqtv1baxwp3ep9dlzwk3bj9yjfuji9h+kmcd/ajzclqo3o9j2/wctfxtddwkidv+nabygexac1exclvxfgjf0llu+cflywgiopvxwy1h0lzspxdsuint5hmf63wpyftxt9oncwfxuwcqbsrb2ig2eequybqsic7s9391brgagbxlddjfr7i2zgdjobuo6rhlxnbicnjpmks9dmsyaomj5llperovoegdivkj1agmcwyktmm4jzsopkjxwnxrgcc0flr7frakvpteeahwkio6qw0sn6wdl8ihhvacijfogogylizicj/masibd3fr6kzbwnqpl8n3tt5ebiljzum0wiqkn0sdgstti6uvvfuqbdrd7zfdqvuzbjroyg+6gbimvmomdf2eswzwzn73goyr5zm5uqatq1ch1lys6stqrozh0yfa2w8ewdacrzhaq8vtkexzokrqeggikjtgusooat90ll0za3n+de8ezihyjazf1z7y9q9i+raxe/kjvv1fmnxidyaihp0valf8apsv4ywcs8vwpyekog78694raywjgcrlrzlwhivvwzwl8dsgbog8rkgwt7z0p72l4udork2dsjnjcpjxilakbtgixaqaaq2uiqpf4tfutcv5jjukogyd4ikqafwh+n/imerlo/j/eisraxq5gcmhujppx2sru0t1puf1zgfpxobtqqx+jlpypxegamghwkpmsfcuxlycgwq51ogagluuffhbvmo0kcxhhwxj9n4ejkz7r+kadzdlssqe6wwwncx5ivufqryacmgpsr0ao6gjesqsabar+kwsx4cllwcqwdsj2td7qxwi6zff2gnpu54jqxs6q71zvqbp0igvmftyopkuehwlhnihfxhbssrowmrlex7gr3blwbswawibayoehhob/esoadmvx7kfr4/uuo1zdnsmfprq0q43/amgwyk2mxvfpksf0qgiwb9kzsxyzjbuswg8s3zuxzudtxlav7zqeq51cbaxzorb01eymngjuiruvmmixdvkiqhzgojfazuqaw/ljc0kusvmwzsy9olowbpcwwjqydnziu6tdpfbxjcpxliff6hascrf9egb6md+kpapqdkddj4jztbs4isdo65wylwufhsri1kjyvlkmahor6lhnudtefidwkainlck6o5aeb1ynlahxq7qiw1yqn9iyrjzd4juh6wr+yl/yo1qrl2o+iuiltdce7dhetsc3ujjbxy9gn1zk2xsb2rgj9x2dzhakvlyswf3sqdma9ajfq+gajtqch9fmcxjvlbdxelfprhcqc6ls7n1lrapd6ozsmi4lnj3wfbawxuek09c19osoiukndapya9pjyedys2hze2qquy2l9cj2lgjlbem1xthymnbfvldgodefgulnbsfn38ey7mcdvj5+jsdwz1zquvpxhyycujdaljl40oirvhtrfe4sn4ymbesr2ynihwbglfc4sejbi8tdnpuucklnq03gslhxfgkcm/w4+kzfkcbtt7svnqpv48wijsguotha+7b9ibhwk19fqyy+c7nlfrre8oi5x0p3b80qlpejncnqsjsqbhcaqgzi10crb031ljukba0rxsdzntmu7dejqnwdbhencraay/eydnmodob8s0mi36vgrqsnn4gv/ydqdjfxsbl47ycmevnnuohax1czc8ccrovdlekixwl0vspduadd095284d2z/uswq2yqjaqocqsvlyqiuwvmlfphpkvdmg4uebbmbvt5y7agpr81kki8lrt3db2gmhftg13xmcup4aptswqhrt+iiqf22kkdkraizceig/qzhh91is0ddf/smaesnpqzzbskwnxfw/rvgomwlbypepu8mbtqypxq0gt1fmqzcab4cnwmcg7fc/iz3zqshfba4cgintzmd8mqelrbuodvcqzalydv07lctscq97xr9ikcfq5hshnfbkooi4aagxoisauhdzckuvdjj3lirkngzlo7zufa+ugqvmeet7nhwsxrbvf2wg7hnfl3+zlikf5wafidnv1joamwgoitxg7w1hfdjvs9o/0j0tzyl0rannsdrkcghwwsqinoxwnuibbqdzmewn9z+hvyri+ppzfsbgchxmjnjodoajy6ygobdqxah6ktpjzhmb1dgwxlcrbmry9vwwtgcuh5y+rfiihzt+nrvwq7rurjoovxs/wgehfofsfn+ii58l9jpcmnos9xuqbkoscb04lxcaftsxhstxuophtt59ukaeb7mly5snmaz00+ox3yuqfa4i6guu0pfr7rvvvxd+iug3rwqlst1friiprfs3kzestecsdxl06wqtj606mnnwui4odrbkdxehkldogpe2bosapyxfwwgfdtiwzykni7bpopwcobjuotywoj7sxajwlcarbblmpjdn/af7wo3agv8bmekuvmklpta0zvwa1vvbskwoluytitdlt1l9amenl4jv31huashmthnprr8zj0mbk1hxnpmfw/waexn8z6chpcjfejbez9p6dzz6/ouh6ppzqynpuweafdn+z9aqconka29z9nppjw+fxpojxsmlrlt36dpij9v8adnsff/iy+rd4nkpppfqh8p79cbvafdt+pxyct+cevfetzf1zf26lrywjpzfms8ptpo5icnsei3e735q9k/74ape//9k=$domain=reporter.mk
+denar.mk###text-175 > .widgetinner > .textwidget > h3
+denar.mk###text-189 > .widgetinner > .textwidget > .sponzorirano.wp_bannerize > div
+denar.mk###text-189 > .widgetinner > .textwidget > div:nth-of-type(1)
+denar.mk###text-190
+denar.mk###text-232
+denar.mk###text-251
+denar.mk###text-259
+denar.mk###text-298
+denar.mk###text-299
+denar.mk##a[href^="http://hostiranje.mk/"]
+dokaz.mk###sb-site > .header-wraper > .header_main_wrapper > .row > .header-top-right.columns.eight > .widget > .ads728x90-thumb
+dokaz.mk###sidebar > .widget:nth-of-type(1) > .ads728x90-thumb
+dokaz.mk###sidebar > .widget:nth-of-type(5) > .ads300x250-thumb
+dokaz.mk###sidebar > .widget:nth-of-type(7) > .ads728x90-thumb
+dokaz.mk###sidebar > .widget:nth-of-type(8) > .ads300x250-thumb
+dokaz.mk###sidebar > .widget:nth-of-type(8) > .widget-title > h2
+duma.mk###rightcol > .moduletable:nth-of-type(4)
+ekipa.mk###content-outer > div:nth-of-type(5) > ins > iframe
+ekipa.mk###hstp_372_interstitial
+emagazin.mk###category-wrapper:nth-of-type(3) > div:nth-of-type(1)
+emagazin.mk###sidebar-baner
+enauka.mk###td-outer-wrap > .td-content-wrap.td-transition-content-and-menu > .td-container:nth-of-type(2) > .td-container-border > .td-pb-row.wpb_row.vc_row:nth-of-type(2) > .td-pb-span4.vc_column_container.wpb_column > .wpb_wrapper > .wpb_content_element.wpb_text_column:nth-of-type(3)
+enauka.mk###td-outer-wrap > .td-content-wrap.td-transition-content-and-menu > .td-container:nth-of-type(2) > .td-container-border > .td-pb-row.wpb_row.vc_row:nth-of-type(2) > .td-pb-span4.vc_column_container.wpb_column > .wpb_wrapper > .wpb_content_element.wpb_text_column:nth-of-type(4)
+enauka.mk###td-outer-wrap > .td-content-wrap.td-transition-content-and-menu > .td-container:nth-of-type(2) > .td-container-border > .td-pb-row:nth-of-type(2) > .td-main-sidebar.td-pb-span4 > .td-ss-main-sidebar > .widget_adrotate_widgets.widget
+enauka.mk###td-outer-wrap > .td-content-wrap.td-transition-content-and-menu > .td-header-style-1.td-header-wrap.td-header-container > .td-header-header.td-header-row > .td-header-sp-ads
+enauka.mk###td-outer-wrap > .td-content-wrap.td-transition-content-and-menu > .td-post-template-default.td-container > .td-container-border > .td-pb-row > .td-main-sidebar.td-pb-span4 > .td-ss-main-sidebar > .widget_adrotate_widgets.widget > .a-6.a-single
+evesti.mk###content-wrap\ pocetna-wrap > .home-sidebar-right:nth-of-type(5) > .widget.widget-ads:nth-of-type(8)
+evesti.mk###panorama-banner
+evesti.mk###sidebar > .widget.widget-ads:nth-of-type(9)
+exclusive.mk##.exclusivead
+faktor.mk###ads300_250-widget-13 > .e3lan-cell > ins > iframe
+faktor.mk###ads300_250-widget-17 > .e3lan-cell > ins > iframe
+faktor.mk###ads300_250-widget-5 > .e3lan-cell > ins > iframe
+faktor.mk###main-content > .close-icon[href="http://faktor.mk"] > span
+faktor.mk###main-content > .content > * > .post-inner > div:nth-of-type(4)
+faktor.mk##.sponsored_article
+fashionel.mk###sidebar > .pane-sidebar.pane-panels-mini.panel-pane > .content > .pane-block-6.pane-block.panel-pane
+film24.mk##body > a[href="http://www.cineplexx.mk/movie/the-brothers-grimsby/"]:nth-of-type(1)
+fokus.mk###adrotate_widgets-37
+fokus.mk###text-20
+fokus.mk###text-22 > .textwidget
+fokus.mk###text-7
+fokus.mk##.td-a-rec-id-sidebar.td-a-rec
+fokus.mk##.penci-sticky-sidebar.pcicon-right.pciconp-right.pcalign-left.style-12.penci-sidebar-content.penci-sidebar-left
+fokus.mk###sidebar > .theiaStickySidebar
+fokus.mk##.fokus-target
+fokus.mk##.penci-sidebar-right
+forum.kajgana.com###content > .pageWidth > .pageContent > aside > .sidebar > ins:nth-of-type(1) > iframe
+forum.kajgana.com###content > .pageWidth > .pageContent > aside > .sidebar > ins:nth-of-type(2) > iframe
+grid.mk###ad_1_3
+hitportal.com.mk###SC_TBlock_92849
+infomax.mk###text-21
+infomax.mk###text-23
+infomax.mk##.kopa-page-header > .header-top-2 > .clearfix.wrapper > .pull-right.top-banner
+istokpress.mk##.td-header-sp-recs
+istokpress.mk##.td-main-sidebar.td-pb-span4
+istokpress.mk##.wpb_wrapper > .td-a-rec-id-sidebar.td-a-rec
+it.mk###posledni-novosti > .alt.container > .row > .col-xs-12:nth-of-type(2) > .block-grid-md-4.block-grid-sm-2.block-grid-xs-1 > .block-grid-item:nth-of-type(4) > .main300 > ins > iframe
+it.mk###posledni-novosti > .alt.container > .row > .text-center.col-xs-12 > .main728 > ins > iframe
+javascript:$domain=mkd-news.com
+jugoinfo.mk###animation_container
+jugoinfo.mk##div.reklama2
+kajgana.com##section > .region-content.region > .page-super-wrapper > .metro.container-separate.container-white.container-padding.container > .row > .col-xs-24 > .pane-metro-1-metro-1-naslovna.pane-views-panes.panel-pane > .pane-content > .view-dom-id-d5f0deb0f1eda0f3d3c4a53adf748031.view-display-id-metro_1_naslovna.view-id-metro_1.view-metro-1.view > .view-header
+kanal77.mk###wrapper > .inner-wrapper > .e3lan-bottom.e3lan
+kanal77.mk##.theiaStickySidebar
+kapital.mk###enhancedtextwidget-13
+kapital.mk###enhancedtextwidget-25
+kapital.mk###enhancedtextwidget-30
+kapital.mk###enhancedtextwidget-36 > .widget-text.textwidget
+kapital.mk###enhancedtextwidget-8
+kapital.mk##.off-canvas-wrap > .inner-wrap > .hfeed.main-section > .header-wrap > .hide-for-small.row
+kumanovskimuabeti.mk###header-branding > .container > .row > .banner-src.text-right.col-sm-8
+kumanovskimuabeti.mk###main > .row-fluid.wpb_row.vc_row:nth-of-type(1)
+kumanovskimuabeti.mk###main > .row-fluid.wpb_row.vc_row:nth-of-type(8)
+kumanovskimuabeti.mk###main > .row-fluid.wpb_row.vc_row:nth-of-type(9)
+kumanovskimuabeti.mk###page-inner-wrap > .container:nth-of-type(3) > .text-center.ad-970x90.ad-top.ad
+kumanovskimuabeti.mk###sidebar > .theiaStickySidebar > .ad:nth-of-type(5)
+kumanovskimuabeti.mk###sidebar > .theiaStickySidebar > .ad:nth-of-type(6)
+kurir.mk###ireklama
+lider.mk###sponzorirani
+lisica.mk###banner
+lisica.mk###sp-right > .clearfix.sp-inner
+lisica.mk###sp-right1 > .module_text:nth-of-type(3) > .clearfix.mod-wrapper > .header
+lisica.mk###sp-right1 > .module_text:nth-of-type(5) > .clearfix.mod-wrapper > .header
+lokalno.mk###text-10
+lokalno.mk###text-13
+lokalno.mk###text-16
+lokalno.mk###text-17
+lokalno.mk###text-19
+lokalno.mk###text-7
+lokalno.mk###text-8
+majkatiitatkoti.com##.wp-image-54781.size-full.alignnone
+makborba.mk###right_top > .block.yt-position-inner
+makedonijadenes.com.mk##.e3lan-bottom.e3lan
+makedonijadenes.com.mk##.e3lan-top.e3lan
+makedonijadenes.com.mk##.theiaStickySidebar
+makfax.com.mk###content > .row:nth-of-type(2) > .col-sm-12.col-md-8 > .row.hide_b > .col-md-12 > a[href^="/Banner/RedirectTo"]
+makfax.com.mk###content > .row:nth-of-type(2) > .col-sm-12.col-md-8 > .row.hide_b:nth-of-type(3)
+makfax.com.mk###content > .row:nth-of-type(2) > .col-sm-12.col-md-8 > .row.hide_b:nth-of-type(6)
+makfax.com.mk###marketing_holder
+makfax.com.mk##.ar-placeholder
+maktel.mk###banners
+markukule.mk##.awac-wrapper
+markukule.mk##.col-md-4.sidebar-right
+markukule.mk##.nav-hidden.ml-slider.metaslider-39023.metaslider-flex.metaslider
+markukule.mk##.slides
+markukule.mk##.top-header-right-sidebar
+maxim.mk###Advertisement
+maxim.mk###block-views-kgn_advertisment-block_5
+mk.rbth.com##.wrapper > .clearfix.container_12 > .no-print.sidebar.omega.grid_4 > .no-print.adv:nth-of-type(2)
+mk.rbth.com##.wrapper > .clearfix.container_12 > .no-print.sidebar.omega.grid_4 > .no-print.adv:nth-of-type(4)
+mk.rbth.com##.wrapper > .clearfix.container_12 > .no-print.sidebar.omega.grid_4 > .no-print.adv:nth-of-type(9)
+mkd-news.com###__switch_placeholder_1
+mkd-news.com###__switch_placeholder_2
+mkd-news.com###__switch_placeholder_3
+mkd-news.com###header
+mkd-news.com###SC_TBlock_92097 > div:nth-of-type(1)
+mkd-news.com###switch_pp_override_1_289093
+mkd-news.com###switch_pp_override_2_344856
+mkd-news.com###switch_pp_override_3_399861
+mkd-news.com###switch_pp_override_3_833039
+mkd-news.com###switch_pp_override_4_573232
+mkd-news.com###text-17
+mkd-news.com###text-28 > .textwidget
+mkd-news.com###text-29
+mkd-news.com###text-30 > .textwidget
+motori.com.mk###Mod182 > .module-inner > .module-ct > .bannergroup > .bannerfooter
+motori.com.mk###Mod205 > .module-inner > .module-ct > .bannergroup > .bannerfooter
+motori.com.mk###t3-mainbody > .equal-height.grid-view.magazine-list.row:nth-of-type(2) > .t3-sidebar.col-md-4.col
+netpress.com.mk###home-content-wrap > .clear.home-content > .ad4-area
+netpress.com.mk###post-204559 > .latrondigital
+netpress.com.mk###sidebar-ad:nth-of-type(3)
+netpress.com.mk###sidebar-ad:nth-of-type(4)
+netpress.com.mk###sidebar-ad:nth-of-type(5) > .sidebar-ad-inner
+netpress.com.mk##.widget.widget-ads
+nmd.mk###\32 59[href^="/modules/redirect.aspx"]
+nmd.mk###content_wrapper > .googAdsWrapper
+nmd.mk###ctl00 > .wrapper > .content_wrapper > .center > div > .banner_article > .banner > .marketing_banner_wrapper
+nmd.mk###ctl00 > .wrapper > .content_wrapper > .center > div > .googAdsWrapper
+nmd.mk###ctl00 > .wrapper > .content_wrapper > .margin_top.right > .banners_wrapper
+nmd.mk###ctl00 > .wrapper > .header_wrapper > .top_marketing_banner
+nmd.mk###ctl00 > .wrapper > .header_wrapper > div:nth-of-type(4)
+nmd.mk###SC_TBlock_90911 > div:nth-of-type(1)
+nmd.mk###selected_article_paging > .list_view_wrapper > div:nth-of-type(4)
+novatv.mk###mh-wrapper > .mh-group.mh-section.home > .home-sidebar
+novatv.mk###top-news > .sb-widget
+novatv.mk##.mh-sidebar
+off.net.mk###desno-gore-300x250-2 > div > div > a[href^="http://ads.off.net.mk/www/delivery/ck.php"]
+off.net.mk###desno-gore-300x250-2 > div > div > iframe
+off.net.mk###nad-header > .jumbo-banner
+off.net.mk###trendolend-banner
+ohridsky.com###adwidget_imagewidget-31
+ohridsky.com###adwidget_imagewidget-60
+ohridsky.com###page-sidebar > .sidebar-inner
+ohridsky.com###page-wrapper > .vwpc-row.row:nth-of-type(4) > .vwpc-section-latest_category > .col-md-4.col-sm-5 > .sidebar-wrapper > .sidebar-inner
+ohridsky.com###page-wrapper > .vwpc-row.row:nth-of-type(5)
+ohridsky.com###text-2 > .textwidget > div
+panika.be###form1 > * > * > * > * > .panikaad
+plusinfo.mk###banner-flash
+plusinfo.mk###div-gpt-ad-1434823289232-0
+plusinfo.mk###Form1 > .main_content > .main_content_left > .leftSide.flt > .top5news > .top4news > .glavnaVest > .rubriki_left_banner:nth-of-type(14)
+plusinfo.mk###Form1 > .main_content > .main_content_left > .leftSide.flt > .top5news > .top4news > .glavnaVest > div:nth-of-type(9)
+plusinfo.mk###Form1 > .main_content > .main_content_right > div:nth-of-type(1)
+plusinfo.mk###Form1 > .main_content > .main_content_right > div:nth-of-type(3) > center > div
+plusinfo.mk###main210d31973a
+plusinfo.mk##.recent-ban:nth-of-type(11)
+plusinfo.mk##a[href^="http://www.fxlider.com/mk/"]
+pozitiv.mk###text-12
+pozitiv.mk###text-14
+pozitiv.mk###text-15
+pozitiv.mk###text-17
+pozitiv.mk###text-18
+pozitiv.mk###text-8
+pozitiv.mk###text-9
+pozitiv.mk##.mkdf-sidebar
+pozitiv.mk##.vc_col-sm-4.vc_column_container.wpb_column > .vc_column-inner > .wpb_wrapper
+press24.mk###block-block-43
+press24.mk###block-block-60 > .content
+press24.mk###hstp_5345_interstitial_div
+press24.mk###node-199636 > .content > .field-label-hidden.field-type-text-long.field-name-field-like.field > .field-items > .even.field-item
+press24.mk##.brandingWrapper > div > .branding
+puls24.mk###leftcontent > .bannerholder
+puls24.mk###leftcontent > div:nth-of-type(1) > div:nth-of-type(8)
+puls24.mk###main210d31973a > div:nth-of-type(2)
+puls24.mk###rightcontent
+reklama5.mk###dvBanner2
+reporter.mk###aas_widget-6
+reporter.mk###aq-block-134-1
+reporter.mk###mep_0 > .mejs-inner > .mejs-layers > .mejs-overlay-play.mejs-layer.mejs-overlay
+reporter.mk###post-154499 > .post_content > div > center
+reporter.mk###post-154499 > .post_content > iframe
+reporter.mk###post-154499 > .related-posts > .widget-title
+reporter.mk###sb-site > .header-wraper > .header_main_wrapper > .row > .header-top-right.columns.eight
+reporter.mk###text-60 > .textwidget
+reporter.mk###text-66
+republika.mk###content-wrap > .home-sidebar-right:nth-of-type(12) > .widget.widget-ads:nth-of-type(3)
+republika.mk###content-wrap > .home-sidebar-right:nth-of-type(12) > .widget.widget-ads:nth-of-type(4)
+republika.mk###content-wrap > .home-sidebar-right:nth-of-type(5)
+republika.mk###keepadeye
+republika.mk###sidebar
+republika.mk###text-101
+republika.mk###text-52
+republika.mk###text-55
+republika.mk##.home-ad-area
+sdk.mk###bg-exit
+sdk.mk###td-outer-wrap > .td-content-wrap.td-transition-content-and-menu > .td-header-style-9.td-header-wrap > .td-banner-bg.td-banner-wrap-full
+sdk.mk###td-outer-wrap > .td-content-wrap.td-transition-content-and-menu > .td-main-content-wrap > .td-post-template-default.td-container > .td-pb-row > .td-main-sidebar.td-pb-span4 > .td-ss-main-sidebar > .td-a-rec-id-custom_ad_2.td-a-rec
+sdk.mk###td-outer-wrap > .td-content-wrap.td-transition-content-and-menu > .td-main-page-wrap.td-main-content-wrap > .td-container:nth-of-type(1) > .td-pb-row.wpb_row.vc_row > .vc_column_container.wpb_column.td-pb-span3:nth-of-type(3) > .wpb_wrapper > .td-a-rec-id-sidebar.td-a-rec
+sdk.mk###text-9 > .textwidget
+sezadeca.com###ad-space
+sezadeca.com###position-7 > .banner-pos-6.module > .module-inner > .clearfix.module-content
+sezadeca.com###position-7 > .banner_2014.module:nth-of-type(1)
+sezadeca.com###position-7 > .banner_2014.szd-banner-sidebar.module
+sezadeca.com###position-b > .bitolsko.banner_2014.module > .module-inner > .clearfix.module-content > .clearfix.custom > .bitolsko.banner_2014.bannergroup > .banneritem
+sky.mk###articlepxfontsize1 > div:nth-of-type(3)
+sky.mk###Mod458 > .module-inner
+stipka.com.mk###jm-right > .count_9.right-column > .row:nth-of-type(1)
+strumicadenes.mk##.banner720x100_1
+strumicadenes.mk##.col-sm-4.sidebar
+strumicadenes.mk##.container.wrap > div:nth-of-type(4)
+strumicadenes.mk##.sitewrap > div:nth-of-type(1)
+svedok.org.mk##a[href="http://medium3.mk/"]
+telma.com.mk###content > .section .pane-1.pane-custom.panel-pane
+telma.com.mk###content > .section > .region-content.region > .clearfix.panels-flexible-23.panel-flexible > .panels-flexible-23-inside.panel-flexible-inside > .clearfix.panels-flexible-row-23-2.panels-flexible-row > .clearfix.panels-flexible-row-23-2-inside.panels-flexible-row-inside.inside > .panels-flexible-row-23-2-right > .panels-flexible-region-last.panels-flexible-region-23-sidebar_.panels-flexible-region > .panels-flexible-region-inside-last.panels-flexible-region-23-sidebar_-inside.panels-flexible-region-inside.inside > .banner-mal.pane-2.pane-custom.panel-pane
+telma.com.mk###content > .section > .region-content.region > .clearfix.panels-flexible-24.panel-flexible > .panels-flexible-24-inside.panel-flexible-inside > .clearfix.panels-flexible-row-last.panels-flexible-row-first.panels-flexible-row-24-sidebar.panels-flexible-row > .clearfix.panels-flexible-row-inside-last.panels-flexible-row-inside-first.panels-flexible-row-24-sidebar-inside.panels-flexible-row-inside.inside > .panels-flexible-row-24-main-row-right > .sidebar.panels-flexible-region-last.panels-flexible-region-24-sidebar.panels-flexible-region > .panels-flexible-region-inside-last.panels-flexible-region-24-sidebar-inside.panels-flexible-region-inside.inside > .pane-block-15.pane-block.panel-pane > .pane-content
+telma.com.mk###content > .section > .region-content.region > .clearfix.panels-flexible-25.panel-flexible > .panels-flexible-25-inside.panel-flexible-inside > .clearfix.panels-flexible-row-last.panels-flexible-row-first.panels-flexible-row-25-sidebar.panels-flexible-row > .clearfix.panels-flexible-row-inside-last.panels-flexible-row-inside-first.panels-flexible-row-25-sidebar-inside.panels-flexible-row-inside.inside > .panels-flexible-row-25-main-row-right > .panels-flexible-region-last.panels-flexible-region-25-sidebar.panels-flexible-region > .panels-flexible-region-inside-last.panels-flexible-region-25-sidebar-inside.panels-flexible-region-inside.inside > .pane-block-15.pane-block.panel-pane > .pane-content
+telma.com.mk###content > .section > .region-content.region > .clearfix.panels-flexible-27.panel-flexible > .panels-flexible-27-inside.panel-flexible-inside > .clearfix.panels-flexible-row-last.panels-flexible-row-first.panels-flexible-row-27-sidebar.panels-flexible-row > .clearfix.panels-flexible-row-inside-last.panels-flexible-row-inside-first.panels-flexible-row-27-sidebar-inside.panels-flexible-row-inside.inside > .panels-flexible-row-27-main-row-right > .panels-flexible-region-last.panels-flexible-region-27-sidebar.panels-flexible-region > .panels-flexible-region-inside-last.panels-flexible-region-27-sidebar-inside.panels-flexible-region-inside.inside > .pane-block-15.pane-block.panel-pane > .pane-content
+telma.com.mk###content > .section > .region-content.region > .clearfix.panels-flexible-28.panel-flexible > .panels-flexible-28-inside.panel-flexible-inside > .clearfix.panels-flexible-row-last.panels-flexible-row-first.panels-flexible-row-28-sidebar.panels-flexible-row > .clearfix.panels-flexible-row-inside-last.panels-flexible-row-inside-first.panels-flexible-row-28-sidebar-inside.panels-flexible-row-inside.inside > .panels-flexible-row-28-main-row-right > .panels-flexible-region-last.panels-flexible-region-28-sidebar.panels-flexible-region > .panels-flexible-region-inside-last.panels-flexible-region-28-sidebar-inside.panels-flexible-region-inside.inside > .pane-block-15.pane-block.panel-pane > .pane-content
+telma.com.mk###content > .section > .region-content.region > .clearfix.panels-flexible-3.panel-flexible > .panels-flexible-3-inside.panel-flexible-inside > .clearfix.panels-flexible-row-last.panels-flexible-row-first.panels-flexible-row-3-sidebar.panels-flexible-row > .clearfix.panels-flexible-row-inside-last.panels-flexible-row-inside-first.panels-flexible-row-3-sidebar-inside.panels-flexible-row-inside.inside > .panels-flexible-row-3-main-row-right > .node-sidebar.panels-flexible-region-last.panels-flexible-region-3-sidebar.panels-flexible-region > .panels-flexible-region-inside-last.panels-flexible-region-3-sidebar-inside.panels-flexible-region-inside.inside > .pane-2.pane-custom.panel-pane
+telma.com.mk###content > .section > .region-content.region > .clearfix.panels-flexible-3.panel-flexible > .panels-flexible-3-inside.panel-flexible-inside > .clearfix.panels-flexible-row-last.panels-flexible-row-first.panels-flexible-row-3-sidebar.panels-flexible-row > .clearfix.panels-flexible-row-inside-last.panels-flexible-row-inside-first.panels-flexible-row-3-sidebar-inside.panels-flexible-row-inside.inside > .panels-flexible-row-3-main-row-right > .node-sidebar.panels-flexible-region-last.panels-flexible-region-3-sidebar.panels-flexible-region > .panels-flexible-region-inside-last.panels-flexible-region-3-sidebar-inside.panels-flexible-region-inside.inside > .pane-block-15.pane-block.panel-pane > .pane-content
+telma.mk##.pane-block-15.pane-block.panel-pane
+tera.mk###inner-wrap > .td-page-wrap.container > .row > .span12 > .td-grid-wrap > .container-fluid > .row-fluid > .td-no-pagination.column_container.span12 > .td-page-text-content > .row-fluid.wpb_row > .column_container.wpb_column.span4 > .wpb_wrapper > .wpb_content_element.wpb_text_column:nth-of-type(1) > .wpb_wrapper > p:nth-of-type(1)
+tera.mk###inner-wrap > .td-page-wrap.container > .row > .span12 > .td-grid-wrap > .container-fluid > .row-fluid > .td-no-pagination.column_container.span12 > .td-page-text-content > .row-fluid.wpb_row > .column_container.wpb_column.span4 > .wpb_wrapper > .wpb_content_element.wpb_text_column:nth-of-type(6)
+tera.mk##.td-a-rec-id-header.td-a-rec
+time.mk###adpos_branding
+tirekovmirece.com###ads_region3
+tirekovmirece.com##.container > .row > .col-md-8.col-xs-12 > .main.row > .col-xs-12:nth-of-type(1)
+tocka.com.mk###td_body_levo > table:nth-of-type(5) > tbody > tr > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)
+tocka.com.mk###td_body_levo > table:nth-of-type(5) > tbody > tr > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3)
+turlitava.com###content > .home-boxes > .home-ads.box-home
+turlitava.com###header-ads
+turlitava.com###SC_TBlock_101394
+turlitava.com###sidebar
+turlitava.com##div:nth-of-type(4) > .lazyloaded
+tv21.tv##.td-visible-desktop
+tvm.mk##.tm-page-bg > .uk-container-center.uk-container > .tm-container > .tm-block-bottom > .tm-grid-block.uk-grid.tm-bottom-b > .uk-width-1-4:nth-of-type(1) > .uk-panel-box.uk-panel
+tvm.mk##.tm-page-bg > .uk-container-center.uk-container > .tm-container > .tm-block-bottom > .tm-grid-block.uk-grid.tm-bottom-b > .uk-width-1-4:nth-of-type(3) > .uk-panel-box.uk-panel
+tvm.mk##.tm-page-bg > .uk-container-center.uk-container > .tm-container > .uk-grid.tm-middle > .uk-width-medium-1-4.tm-sidebar-b > .uk-panel-box.uk-panel:nth-of-type(2)
+tvnova.mk##.padding-0.col-md-12:nth-of-type(3)
+tvnova.mk##.relative.text-center.ad-content
+tvorbis.com.mk##.td-a-rec-id-content_bottom.td-a-rec
+vecer.mk###block-system-main > .content > .clearfix.two-75-25.vecer-panel > .region-first.region-75.region > .pane-block-9.pane-block.panel-pane > .pane-content > .banner:nth-of-type(2)
+vecer.mk###close-btn[href="javascript:window.history.back()"]
+weather4all.com.mk###article > p:nth-of-type(21)
+weather4all.com.mk###article > p:nth-of-type(31)
+webtv.vip.mk##.well > p:nth-of-type(2)
+aberdzija.com###bdv_DSK_top1
+aberdzija.com###bdvifrmloc1789583
+aberdzija.com###component > div:nth-of-type(1)
+aberdzija.com###gk-highlighter
+aberdzija.com###gk-main > .cbottom.cleft.ctop.inner > .clearfix.gk-mass-top.gk-mass
+aberdzija.com###gk-right > .clearfix.gk-mass-top.gk-mass > .moduletable:nth-of-type(7)
+aberdzija.com###gk-right > .clearfix.gk-mass-top.gk-mass > .moduletabledark:nth-of-type(1)
+aberdzija.com###gk-right > .clearfix.gk-mass-top.gk-mass > .moduletabledark:nth-of-type(11)
+aberdzija.com###gk-right > .clearfix.gk-mass-top.gk-mass > .moduletabledark:nth-of-type(12)
+aberdzija.com###gk-right > .clearfix.gk-mass-top.gk-mass > .moduletabledark:nth-of-type(13)
+aberdzija.com###gk-right > .clearfix.gk-mass-top.gk-mass > .moduletabledark:nth-of-type(14)
+aberdzija.com###gk-right > .clearfix.gk-mass-top.gk-mass > .moduletabledark:nth-of-type(3)
+aberdzija.com###gk-right > .clearfix.gk-mass-top.gk-mass > .moduletabledark:nth-of-type(5)
+aberdzija.com###gk-right > .clearfix.gk-mass-top.gk-mass > .moduletabledark:nth-of-type(6)
+aberdzija.com###gk-right > .clearfix.gk-mass-top.gk-mass > .moduletabledark:nth-of-type(8)
+akademik.mk##.main-wrapper > .sidebar-inside > .singlesid.sidebar > .sidebar-ad:nth-of-type(5) > embed
+alsat-m.tv##.ad350x300:nth-of-type(1)
+alsat-m.tv##.ad350x300:nth-of-type(3)
+biznisvesti.mk###text-30
+biznisvesti.mk###text-32
+biznisvesti.mk###text-69 > .widget-container
+brif.mk###banner-5
+brif.mk##.banner-image
+carclub.mk###header-banner
+carclub.mk###main > div:nth-of-type(1) > iframe
+carclub.mk###sidebar > .widget:nth-of-type(4) > .textwidget > a[href="http://malikovski.com"]
+carclub.mk###sidebar > .widget:nth-of-type(4) > .textwidget > a[href="http://www.lagermax.mk"]
+carclub.mk###sidebar > .widget:nth-of-type(4) > .textwidget > a[href="http://www.sportinn.mk"]
+carclub.mk###sidebar > .widget:nth-of-type(6)
+crnobelo.com###col-right > .moduletable-sidebar-a
+dokaz.mk###sidebar > .widget:nth-of-type(4) > .ads728x90-thumb
+dokazm.mk###text-2
+exclusive.mk##.adwidget
+exclusive.mk##.clearfix.post-wrapper > .dolg_bn_g
+exclusive.mk##.clearfix.sidebar > div:nth-of-type(1)
+fakulteti.mk###aspnetForm > .clearfix.page-shadow > .clearfix.wrapper > .clearfix.main-content > .sidebar > .f-banner:nth-of-type(1)
+fakulteti.mk###swiffycontainer > div
+femina.mk###floater > a[href^="http://ads.ereklama.mk/www/delivery/ck.php"]
+femina.mk###ja-masscol > .sublogin > .m-bottom
+femina.mk###ja-masscol > .sublogin > .m-content
+femina.mk###ja-masscol > .sublogin > .m-top
+kavadar4e.com###topwrap
+koli.com.mk###form1 > table > tbody > tr > td > table:nth-of-type(1) > tbody > tr:nth-of-type(5) > td:nth-of-type(2) > table:nth-of-type(1) > tbody > .txt_11_siv > .pading_novi_naslovna
+koli.com.mk###form1 > table > tbody > tr > td > table:nth-of-type(1) > tbody > tr:nth-of-type(5) > td:nth-of-type(2) > table:nth-of-type(1) > tbody > tr:nth-of-type(3) > td
+libertas.mk###dat-menu > .dat-menu-container > .dat-menu-padding.dat-menu-wrapper > .boxed > .content > .wrapper > .big-sidebar-right.main-content-wrapper > .main-content > .mob.def-panel:nth-of-type(1) > .shortocde-content.panel-content > div:nth-of-type(3)
+libertas.mk###dat-menu > .dat-menu-container > .dat-menu-padding.dat-menu-wrapper > .boxed > .footer > .wrapper > div
+libertas.mk###dat-menu > .dat-menu-container > .dat-menu-padding.dat-menu-wrapper > .boxed > .header > .wrapper > .header-block > .header-banner
+libertas.mk###main210d31973a
+libertas.mk###sidebar
+libertas.mk##.shortocde-content.panel-content > div:nth-of-type(4)
+macedoniasky.mk###home-left > ul > .home-widget:nth-of-type(1)
+macedoniasky.mk###leader-wrapper
+macedoniasky.mk###sidebar-wrapper > ul
+mkd.mk###mini-panel-sidebar_top > .region-one-main.region > .clearfix.region-inner > .panel-pane-odd.pane-mkd-ads-250x208-3.pane-block.panel-pane
+mkd.mk###mini-panel-sidebar_top > .region-one-main.region > .clearfix.region-inner > .panel-pane-odd.responsive.pane-mkd-ads-250x208-1.pane-block.panel-pane
+mobile24.mk###main-wrapper > .content:nth-of-type(3)
+mobile24.mk###main-wrapper > .content:nth-of-type(4)
+navalica.com###ads300_600-widget-2 > .widget-container
+ohridnews.com###main > aside
+pazar3.mk###div-gpt-ad-1396109584850-0
+pazar3.mk###div-gpt-ad-1396109584850-1
+pazar3.mk###div-gpt-ad-1396109584850-2
+pazar3.mk###div-gpt-ad-1396109584850-4
+pazar3.mk###div-gpt-ad-1396109584850-5
+pazar3.mk###div-gpt-ad-1396109584850-6
+pazar3.mk###div-gpt-ad-1396109584850-7
+pazar3.mk###div-gpt-ad-1396109584850-8
+pazar3.mk###google_ads_iframe_\/77487658\/Pazar3\.mk_Bottom_Leaderboard_0__container__
+pazar3.mk###google_ads_iframe_\/77487658\/Pazar3\.mk_Leaderboard_0__container__
+pazar3.mk###google_ads_iframe_\/77487658\/Pazar3\.mk_Small_Rectangle_0__container__
+pazar3.mk###google_ads_iframe_\/77487658\/Pazar3\.mk_Small_Skyscraper_0
+pazar3.mk###google_ads_iframe_\/77487658\/Pazar3\.mk_Vertical_0__container__
+pazar3.mk###google_ads_iframe_\/77487658\/Right_Side_0__container__
+pozitivo.net###ads300_250-widget-10
+pozitivo.net###ads300_250-widget-2
+pozitivo.net###ads300_250-widget-3
+pozitivo.net###ads300_250-widget-4
+pozitivo.net###ads300_250-widget-9
+pozitivo.net###cornerpeel-bg
+pozitivo.net###cornerpeel-peel
+pozitivo.net###cornerpeel-peel-cover
+pozitivo.net###cornerpeel-tiny
+pozitivo.net###main-content > .content > .e3lan-post.e3lan
+pozitivo.net###popuppress-12795 > .pps-wrap > .pps-content
+pozitivo.net###theme-header > .header-content > .e3lan-top.e3lan
+pozitivo.net###wrapper > .inner-wrapper > .e3lan-bottom.e3lan
+pravdiko.mk###leftContent > .group.post > div:nth-of-type(3)
+pravdiko.mk###leftContent > .group.post > div:nth-of-type(4)
+pravdiko.mk###main > .clearfix:nth-of-type(1) > .ad_position5_1_post
+pravdiko.mk###main > .clearfix:nth-of-type(1) > .ad_position5_post
+pravdiko.mk###main > .clearfix:nth-of-type(1) > .widget:nth-of-type(11)
+press24.mk###block-block-25
+radiofortuna.com.mk###equal_col_left > .col-module-style2.col-module:nth-of-type(4)
+radiomk.com###ads-menu
+radiomk.com###reklami
+radiomk.com###text-6 > .textwidget
+radiomof.mk###text-12
+radiomof.mk###text-4
+radiomof.mk###text-5
+radiomof.mk##.main-wrap > .logos
+sky.mk###articlepxfontsize1 > div:nth-of-type(5)
+sky.mk###hstp_5650_interstitial_div
+sky.mk###Mod462 > .module-inner
+srekja.mk###aswift_0
+srekja.mk###kae_unique_id_0_parent_div
+srekja.mk###sidebar > .clearfix.widget_text.sidebar-box:nth-of-type(2) > .textwidget > p:nth-of-type(1)
+srekja.mk###sidebar > .clearfix.widget_text.sidebar-box:nth-of-type(2) > .textwidget > p:nth-of-type(2)
+telegraf.mk###content > .cf.fl.main-content > .cf.mb.single-post > .cf.mb.post-content > .cf.mb.content-banner
+telegraf.mk###content > .cf.fl.mb.sidebar > .cf.widget:nth-of-type(1) > .textwidget
+telegraf.mk###content > .cf.fl.mb.sidebar > .widget-aktuelno.widget:nth-of-type(1) > .textwidget
+telegraf.mk###content > .cf.fl.mb.sidebar > .widget-aktuelno.widget:nth-of-type(4)
+telegraf.mk###content > .cf.fl.sidebar:nth-of-type(5) > .cf.widget:nth-of-type(1)
+time.mk###adpos1
+time.mk###ads_pane
+vipmarket5.mk###topBanner[href="http://olimpiko.com.mk/"]
+vrabotuvanje.com.mk###formAll > .global > .content > .side > .sideBanner
+zase.mk###div-gpt-ad-1416060558272-2
+zase.mk###div-gpt-ad-1416060558272-3
+zase.mk###div-gpt-ad-1426343616905-0
+zase.mk###google_ads_iframe_\/13327072\/pod_vest_kocka_3_0__container__
+zase.mk###google_ads_iframe_\/13327072\/pozicija_4_0__container__
+zase.mk###google_ads_iframe_\/13327072\/vnatresna_nad_naslov_0__container__
+zase.mk###google_ads_iframe_\/13327072\/zase_pozicija_7_0__container__
+zase.mk##a[href^="http://ads.zase.mk/"]
+zk.mk##.maincontainer > .olamazi > .justcontent > .ishome_false.static_detect.content > .innercontainer.container.searchresults > table > tbody > tr > .right > iframe
+zk.mk##.maincontainer > .olamazi > .justcontent > .ishome_true.static_detect.content > .container:nth-of-type(3) > .shad1.rad_all.basecontainer.coupons > .couponcontainer
+||10bez10.com/ads/
+||10bez10.com/images/banners/
+||a.kajgana.mk/
+||a.press24.mk/
+||ad.fakulteti.mk/
+||admin.grid.mk/services/banners/
+||ads.ereklama.mk^
+||ads.foxmedia.mk/
+||ads.kajgana.mk/
+||ads.kanal77.com.mk/
+||ads.mpm.com.mk^
+||ads.off.net.mk/
+||ads.popularno.mk^
+||ads.puls24.mk^
+||ads.slobodenpecat.mk/
+||ads.sportmedia.mk/
+||ads.telefoni.mk/
+||ads.vecer.mk/
+||ads.zase.mk/$image
+||adserver.novamakedonija.com.mk/
+||apps.obiani.com/
+||autoinfo.mk/banners/
+||avtoplus.mk/html_banners/
+||avtoplus.mk/images/banners/
+||banner-ads.different.com.mk/
+||bi.mk/baneri/
+||biznisvesti.mk/wp-content/banners/
+||cdn.adman.itea.mk/
+||cdn.grouper.mk/files/widgets/$subdocument
+||cdn.marketkonekt.com/makedonija/
+||cdn.zk.mk/sites/zk/templates/responsive/img/kuponwidgettop.png
+||cdnmm.hyperpromote.com$subdocument
+||duma.mk/images/stories/baneri/
+||emagazin.mk/images-banner/$image
+||enauka.mk/ad/
+||evesti.mk/wp-content/uploads/banners/
+||exclusive.mk/banners/^
+||files.bannersnack.net/
+||form.jotformeu.com/
+||formacedonia.com/banner/
+||grid.mk/adsgrid$subdocument
+||gsm.mk/reklami/
+||hitportal.com.mk/banners/
+||http://212.13.64.105/
+||http://pl.panelmk.gemius.com/
+||images.kumanovonews.com/reklami/
+||jugoinfo.mk/images/reklami/$image
+||kajgana.com/_ad/
+||kariera.mk/images/banners/
+||kavadar4e.com/images/galerija/
+||keepaneyeadmk.hit.gemius.pl^
+||koli.com.mk/baneri_html5/
+||kurir.mk/banners/
+||libertas.mk/wp-content/uploads/2015/09/banner-unet-web-300x250.swf
+||libertas.mk/wp-content/uploads/2015/10/300x250.gif
+||libertas.mk/wp-content/uploads/2015/10/diners300.jpg
+||libertas.mk/wp-content/uploads/2015/10/fon300.png
+||libertas.mk/wp-content/uploads/2015/12/alarm-29-so-link-1.swf
+||lider.mk/wp-content/uploads/banners/
+||lisica.mk/images/banners/
+||lokalno.mk/wp-content/uploads/*/*/*.html
+||majkatiitatkoti.com/reklami/$image
+||makfax.com.mk/upload/banners/
+||media.ohridnews.com/klienti/
+||metar2.mk/banner/
+||mk.marketkonekt.com/mk/
+||mkd-news.com/baneri/
+||mkd.mk/epp/
+||motori.com.mk/images/stories/joomlart/banners/
+||negotinoinfo.mk/baneri/$image
+||netpress.com.mk/wp-content/uploads/banners/
+||nmd.mk/modules/images/marketing_transparent.png
+||panika.be/banners/
+||plusinfo.mk/upload/banners/*.
+||press24.mk/sites/default/files/goethe-banner-950x90/
+||puls24.mk/2014/puls24/baneri/
+||puls24.mk/2015/baneri/
+||puls24.mk/2016/baneri/
+||puls24.mk/2017/baneri/
+||puls24.mk/upload/puls24/flash/
+||reklama5.mk/img/banner/
+||reklami.digitalpresent.mk/
+||reklami.pixel.mk/
+||reporter.mk/ads/
+||reporter.mk/wp-content/uploads/2015/03/advokat-banner-300x250-px-2.png
+||reporter.mk/wp-content/uploads/2015/03/dummybanner.jpg
+||reporter.mk/wp-content/uploads/2015/03/dummybanner2.jpg
+||reporter.mk/wp-content/uploads/2015/03/trodat.jpg
+||reporter.mk/wp-content/uploads/2015/10/crven-baner-300-250.jpg
+||reporter.mk/wp-content/uploads/2015/11/208_noemvri-2015_300x250.html
+||reporter.mk/wp-content/uploads/2016/01/208-728x90_januari-2016.html
+||reporter.mk/wp-content/uploads/2016/02/508_300x250px_fevruari_2016_.html
+||reporter.mk/wp-content/uploads/2016/04/308-2008-300x250px_april-2016.html$subdocument
+||republika.mk/wp-content/uploads/banners/
+||sdk.mk/sdk-adv/
+||sky.mk/images/januari_2015/_d_/
+||stipka.com.mk/images/businesswomen.gif
+||stipka.com.mk/images/stories/banercinja/
+||strumicadenes.mk/banners/$image
+||t.adonly.com/
+||tera.mk/wp-content/uploads/2015/07/aries.jpg$image
+||tera.mk/wp-content/uploads/2015/07/telekabel_logo.jpg$image
+||tera.mk/wp-content/uploads/2016/01/fer-komp.jpg$image
+||tera.mk/wp-content/uploads/2016/01/josifov.jpg$image
+||tera.mk/wp-content/uploads/2016/07/13695099_1253805737965440_1652189031_n.jpg$image
+||tera.mk/wp-content/uploads/2016/11/logo.png$image
+||tera.mk/wp-content/uploads/2016/11/logo_faktor.png$image
+||time.mk/ads/
+||time.mk/widget/$subdocument
+||tzm.mk/upload/pixelbanner/
+||vesti.mk/banner/
+||vremeto.mk/widget.php
+||webtv.vip.mk/kanali-img/tv-presentment_vip-now.jpg
+||webtv.vip.mk/kanali-img/viptv-banner-small1.png
+||www.24vesti.mk/sites/default/files/2013/12/27/31706/images/98681.jpg
+||www.24vesti.mk/sites/default/files/2014/10/20/45129/images/98679.jpg
+||www.24vesti.mk/sites/default/files/2015/04/15/51801/images/108154.swf
+||www.24vesti.mk/sites/default/files/2015/08/17/56267/images/126921.gif
+||www.24vesti.mk/sites/default/files/2015/10/13/58238/images/125179.swf
+||www.24vesti.mk/sites/default/files/2015/11/19/59604/images/123346.jpg
+||www.24vesti.mk/sites/default/files/2016/01/15/61283/images/126646.jpg
+||www.advertisia.net/
+||www.akademik.mk/wp-content/uploads/*/*/*.swf
+||www.avtobanda.com.mk/images/flash/
+||www.barnorama.com/ads/
+||www.barnorama.com/tab.html
+||www.brkajrabota.mk/images/banners/
+||www.carclub.mk/flash/
+||www.carclub.mk/m/pb/randomizer.php
+||www.dokazm.mk/wp-content/uploads/2017/05/smartservice-gif.gif$image
+||www.exclusive.mk/newsmanagement/upload/banners/
+||www.fakulteti.mk/custom/widgets/
+||www.fakulteti.mk/reklami/
+||www.fama.mk/images/banners/$image
+||www.femina.mk/images/banners/763/
+||www.kavadar4e.com/flash/
+||www.kavadar4e.com/images/flash/
+||www.kavadar4e.com/images/reklami/
+||www.koli.com.mk/baneri/
+||www.ladybook.mk/images/banners/
+||www.mktrack.com^
+||www.mobile24.mk/ads/
+||www.mobile24.mk/iframe-ads.php
+||www.motika.com.mk/reklami/
+||www.najdidom.mk/widget/$subdocument
+||www.oglasnik24.mk/baners/
+||www.pazar3.mk/wgdata/$subdocument
+||www.pozitivo.net/wp-content/plugins/cornerpeel/peel.png
+||www.srekja.mk/wp-content/uploads/2015/11/lapaj-logo-srekja-300x250.jpg
+||www.tripadvisor.com/widgetembed-cdsgeohighlights
+||www.vipmarket5.mk/themes/airlija/images/banners/
+||www.vipponuda.com/abans/
+||www.vrabotuvanje.com.mk/content/dataimages/banners/
+! Borrowed from https://github.com/cchevy/macedonian-pi-hole-blocklist, which is maintained by https://github.com/cchevy
+||10bet.com^
+||a.sitel.com.mk^
+||acadv.net^
+||adxbid.info^
+||adxpremium.services^
+||ad.mox.tv^
+||adexchange.mk^
+||adocean.pl^
+||ads.1cm.com.mk^
+||ads.360stepeni.mk^
+||ads.365.mk^
+||ads.com.mk^
+||ads.crnobelo.mk^
+||ads.deca.mk^
+||ads.ekipa.mk^
+||ads.emedia.mk^
+||ads.exdynsrv.com^
+||ads.faktor.mk^
+||ads.fakulteti.mk^
+||ads.fashionel.mk^
+||ads.fokus.mk^
+||ads.foxit.mk^
+||ads.grouper.mk^
+||ads.idividi.com.mk^
+||ads.it.mk^
+||ads.kafepauza.mk^
+||ads.kajgana.com^
+||ads.kanal77.mk^
+||ads.lokalno.mk^
+||ads.mkd.mk^
+||ads.nexage.com^
+||ads.novatv.mk^
+||ads.plusinfo.mk^
+||ads.press24.mk^
+||ads.programattik.com^
+||ads.pubmatic.com^
+||ads.skopjeinfo.mk^
+||ads.sport1.mk^
+||ads.sportclub.mk^
+||ads.stankov.me^
+||ads.studenti.mk^
+||ads.tocka.com.mk^
+||ads.trendolend.mk^
+||ads.vrabotuvanje.com.mk^
+||adsdms.mk^
+||adserver.mk^
+||adserver.neotel.mk^
+||adservice.google.mk^
+||advertiseserve.com^
+||aplikacii.com^
+||baneri.24fudbal.com.mk^
+||bttrack.com^
+||clevernt.com^
+||clickattack.mk^
+||cm.adskeeper.co.uk^
+||coinmedia.tk^
+||d.agkn.com^
+||doubleclick.net^
+||ds-aksb-a.akamaihd.net^
+||eadsrv.com^
+||easyads.bg^
+||hipersushiads.com^
+||httpool.com^
+||httpool.com.mk^
+||ib.adnxs.com^
+||ireklama.mk^
+||jsc.adskeeper.co.uk^
+||keepaneye.mk^
+||keepaneyegdemk.hit.gemius.pl^
+||lacmus.mk^
+||live.acads.net^
+||load77.exelator.com^
+||loadm.exelator.com^
+||marketgid.com^
+||marketing.centar.com.mk^
+||marketing.utrinskivesnik.mk^
+||mas.nth.ch^
+||match.adsrvr.org^
+||match.taboola.com^
+||mgid.com^
+||midas-network.com^
+||mobi-promo.com^
+||mozzart.ideaplus.mk^
+||n.ads-adnow.com^
+||n.ads1-adnow.com^
+||n.ads2-adnow.com^
+||n.ads3-adnow.com^
+||n.ads4-adnow.com^
+||n.ads5-adnow.com^
+||nativemedia.rs^
+||net-ads.mk^
+||onesignal.com^
+||pixel.onaudience.com^
+||pixel.quantserve.com^
+||pubpress.net^
+||r.denar.mk^
+||reklami.daily.mk^
+||reklami.gbccom.com.mk^
+||rev.balkanmediagroup.com^
+||revcontent.com^
+||revive.futura.net.mk^
+||rtb.mfadsrvr.com^
+||s-img.adskeeper.co.uk^
+||s.pubmine.com^
+||s0.2mdn.net^
+||s1.adform.net^
+||s2blosh.com^
+||sa.daily.mk^
+||servicer.adskeeper.co.uk^
+||serving-sys.com^
+||smartadserver.com^
+||st-n.ads1-adnow.com^
+||st-n.ads2-adnow.com^
+||st-n.ads3-adnow.com^
+||st-n.ads4-adnow.com^
+||st-n.ads5-adnow.com^
+||st-n.gsasd.info^
+||static.off.mk^
+||storygize.net^
+||tags.bluekai.com^
+||toboads.com^
+||tv21macedonia.xyz^
+||vdads2019.com^
+||vionservices.com^
+||bid.aero^
+||x.bidswitch.net^
+alsat.mk##.theiaStickySidebar
+tera.mk##div.active.owl-item > .carousel-slider__item
+tera.mk##.wp-block-carousel-slider-slider
+tera.mk##.owl-stage
+tera.mk##.py-0.my-0.block-commercial
+republika.mk##.block__advertising-content
+republika.mk##.sidebar-inner
+hitportal.com.mk##.textwidget
+hitportal.com.mk##.td-a-rec-id-content_top.td-a-rec
+hitportal.com.mk##.td-a-rec-id-content_bottom.td-a-rec
+bitolanews.mk##.size-full.attachment-full
+bitolanews.mk##.ngg-fancybox
+bitolanews.mk##.size-full.alignnone
+alsat.mk##[href^="https://linker.mk/link.php"]
+||a.kajgana.com/*.$image
+kajgana.com##[href^="https://a.kajgana.com/www/delivery/ck.php"]
+bitolanews.mk##.sidebar > div.inner > section.widget_media_image
+bitolanews.mk##.sidebar > div.inner > section.widget_slideshow
+bitolanews.mk##.widget-area-above-main
+bitolanews.mk##.clever-core-ads
+fokus.mk,alsat.mk##div[data-advadstrackid]
+||adserver.piksel.mk/
+||tagx.bambarmedia.com/
+tera.mk##.block-commercial
+tera.mk##.carousel-slider-outer-image-carousel
+hitportal.com.mk##.textwidget > a[target="_BLANK"] > img
+republika.mk,hitportal.com.mk##p > a[target="_BLANK"] > img
+||republika.mk/banners/
+republika.mk##.monadplug-native-grid-wrapper
+stream.mk#@#.ad-placement
+||sportski.mk/wp-content/uploads/*/1920x1080-1.png
+sportski.mk###icegram_messages_container
+||free.xjs.lol^
+fokus.mk##.elementor-widget-sidebar
+republika.mk##[title^="Sponzorirano"]
+||images.gorivo.mk/000web/
+24.mk##[href^="ad.php"]
+24.mk##div.text-center.widget > .img-fluid.banner
+stanica.mk##.header-html-inner
+stanica.mk##.sidebar-inner-wrap
+stanica.mk##.a-single
+stanica.mk##.gofollow
+sdk.mk##.custom-position.fixed.active.pum-position-fixed.size-custom.theme-211946.popmake.pum-container
+24.mk##[href^="/ad.php"]
+##[href^="https://d.linker.mk/link"]
+||tera.mk/wp-content/uploads/2023/06/baner_300-x-250-1.gif$image
+www.ohridnews.com##.after-nav-ad.container
+kapital.mk###mvp-leader-wrap
+kapital.mk##.gofollow
+||kapital.mk/wp-content/uploads/2024/02/baner-res-fevruari-2024.gif$image
+fokus.mk##[src="https://fokus.mk/wp-content/uploads/2024/04/970x250-sednat-1.png"]
+marketing365.mk##.gofollow
+lom.com.mk###reklamaLink1
+lom.com.mk###reklamaLink110
+lom.com.mk###reklamaLink15
+lom.com.mk###reklamaLink112
+lom.com.mk###reklamaLink111
+lom.com.mk###reklamaLink6
+fokus.mk##[src="https://fokus.mk/wp-content/uploads/2024/09/Triglav-banner-300px-x-250px.gif"]
+duma.mk###media_image-9
+duma.mk##.wp-image-80647
+||skopje1.mk/storage/ads/
+fokus.mk##a.a2t-link[data-no-instant][href][rel][aria-label] > img
+! KL ADB EOF 2026-08-24 11:31 build 20260824.2

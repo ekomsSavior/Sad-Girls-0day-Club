@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CmdParams>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>Word</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install MS Word</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR10%</KeyFormatS>
+		<CmdID>147</CmdID>
+		<Num>10</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>46</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>Excel</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install MS Excel</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR2%</KeyFormatS>
+		<CmdID>147</CmdID>
+		<Num>2</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>47</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>Access</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install MS Access</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR3%</KeyFormatS>
+		<CmdID>147</CmdID>
+		<Num>3</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>48</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>Outlook</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install MS Outlook</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR4%</KeyFormatS>
+		<CmdID>147</CmdID>
+		<Num>4</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>49</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>Powerpoint</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install MS Powerpoint</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR5%</KeyFormatS>
+		<CmdID>147</CmdID>
+		<Num>5</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>50</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>OneNote</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install MS OneNote</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR6%</KeyFormatS>
+		<CmdID>147</CmdID>
+		<Num>6</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>51</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>Publisher</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install MS Publisher</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR7%</KeyFormatS>
+		<CmdID>147</CmdID>
+		<Num>7</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>52</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>SharePoint</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install MS SharePoint</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR8%</KeyFormatS>
+		<CmdID>147</CmdID>
+		<Num>8</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>53</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>InfoPath</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install MS InfoPath</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR9%</KeyFormatS>
+		<CmdID>147</CmdID>
+		<Num>9</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>54</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>Key</TitleS>
+		<KeyTypeID>3</KeyTypeID>
+		<DescrS>MS Office license key</DescrS>
+		<Flag>258</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR1%</KeyFormatS>
+		<CmdID>147</CmdID>
+		<Num>1</Num>
+		<AllowCharS>(^[\d\w]{25}$)|(^0$)</AllowCharS>
+		<KeyDefValS>0</KeyDefValS>
+		<ID>57</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>Install Word</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install Microsoft Office Word</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR10%</KeyFormatS>
+		<CmdID>150</CmdID>
+		<Num>10</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>71</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>Install Excel</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install Microsoft Office Excel</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR2%</KeyFormatS>
+		<CmdID>150</CmdID>
+		<Num>2</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>72</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>Install Access</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install Microsoft Office Access</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR3%</KeyFormatS>
+		<CmdID>150</CmdID>
+		<Num>3</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>73</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>Install Outlook</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install Microsoft Office Outlook</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR4%</KeyFormatS>
+		<CmdID>150</CmdID>
+		<Num>4</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>74</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>Install Powerpoint</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install Microsoft Office Powerpoint</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR5%</KeyFormatS>
+		<CmdID>150</CmdID>
+		<Num>5</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>75</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>Install OneNote</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install Microsoft Office OneNote</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR6%</KeyFormatS>
+		<CmdID>150</CmdID>
+		<Num>6</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>76</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>Install Publisher</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install Microsoft Office Publisher</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR7%</KeyFormatS>
+		<CmdID>150</CmdID>
+		<Num>7</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>77</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>Install SharePoint</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install Microsoft Office SharePoint</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR8%</KeyFormatS>
+		<CmdID>150</CmdID>
+		<Num>8</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>78</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>Install InfoPath</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install Microsoft Office InfoPath</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR9%</KeyFormatS>
+		<CmdID>150</CmdID>
+		<Num>9</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>79</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>Key</TitleS>
+		<KeyTypeID>3</KeyTypeID>
+		<DescrS>Microsoft Office license key : 25-character string or 0</DescrS>
+		<Flag>258</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR1%</KeyFormatS>
+		<CmdID>150</CmdID>
+		<Num>1</Num>
+		<AllowCharS>(^[\d\w]{25}$)|(^0$)</AllowCharS>
+		<KeyDefValS>0</KeyDefValS>
+		<ID>80</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>LCID</TitleS>
+		<KeyTypeID>3</KeyTypeID>
+		<DescrS>ICQ language</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR1%</KeyFormatS>
+		<CmdID>159</CmdID>
+		<Num>1</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>en-US</KeyDefValS>
+		<ID>81</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>SILENT_INSTALL</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Installation in silent (non-interactive) mode.
+Default value: Enable</DescrS>
+		<Flag>18</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR1%</KeyFormatS>
+		<CmdID>203</CmdID>
+		<Num>1</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>82</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>STATIC</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Run static installation.
+Default value: Disable</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR3%</KeyFormatS>
+		<CmdID>203</CmdID>
+		<Num>3</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>0</KeyDefValS>
+		<ID>84</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>AUTO_UPDATE</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Turn on the auto-update feature.
+Default value: Disable.</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR4%</KeyFormatS>
+		<CmdID>203</CmdID>
+		<Num>4</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>0</KeyDefValS>
+		<ID>85</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>WEB_JAVA</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Configure installation so that downloaded Java applications are allowed to run (or blocked from running) in a web browser or through Java Web Start.
+Default value: Enable</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR5%</KeyFormatS>
+		<CmdID>203</CmdID>
+		<Num>5</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>86</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>WEB_JAVA_SECURITY_LEVEL</TitleS>
+		<KeyTypeID>3</KeyTypeID>
+		<DescrS>Set the security level of installation for Java applications running in a browser or run through Java Web Start.
+Default value: H</DescrS>
+		<Flag>66</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR6%</KeyFormatS>
+		<CmdID>203</CmdID>
+		<Num>6</Num>
+		<AllowCharS>H|VH</AllowCharS>
+		<KeyDefValS>H</KeyDefValS>
+		<ID>87</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>WEB_ANALYTICS</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Allow the installer to send (or block the installer from sending) installation statistics to an Oracle server.
+Default value: Enable</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR7%</KeyFormatS>
+		<CmdID>203</CmdID>
+		<Num>7</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>88</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>EULA</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>If a Java applet or Java Web Start is running, prompt the user to accept the End-User License Agreement (EULA).
+Default value: Disable</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR8%</KeyFormatS>
+		<CmdID>203</CmdID>
+		<Num>8</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>0</KeyDefValS>
+		<ID>89</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>REBOOT</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Allow auto-reboot after completing installation.
+Default value: Disable.</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR9%</KeyFormatS>
+		<CmdID>203</CmdID>
+		<Num>9</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>0</KeyDefValS>
+		<ID>90</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>NOSTARTMENU</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Specify whether the installer installs JRE without setting up Java startup items.
+Default value: Disable</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR10%</KeyFormatS>
+		<CmdID>203</CmdID>
+		<Num>10</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>0</KeyDefValS>
+		<ID>91</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>SPONSORS</TitleS>
+		<KeyTypeID>5</KeyTypeID>
+		<DescrS>Install Java without being presented with any third party sponsor offers.
+Default value: Enable</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR11%</KeyFormatS>
+		<CmdID>203</CmdID>
+		<Num>11</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>92</ID>
+	</CmdParam>
+	<CmdParam>
+		<LenMax>0</LenMax>
+		<TitleS>REMOVEOLDERJRES</TitleS>
+		<KeyTypeID>4</KeyTypeID>
+		<DescrS>Enables uninstallation of existing old JRE instances during JRE installation.
+Using REMOVEOLDERJRES=0 leaves all old Java versions on the system. Using REMOVEOLDERJRES=1 removes all old Java versions from the system.
+Example: Running jre1.8.0_60.exe /s REMOVEOLDERJRES=1  removes all JRE instances below the security baseline.</DescrS>
+		<Flag>2</Flag>
+		<KeyValueS>NULL</KeyValueS>
+		<LenMin>0</LenMin>
+		<KeyFormatS>%PAR12%</KeyFormatS>
+		<CmdID>203</CmdID>
+		<Num>12</Num>
+		<AllowCharS>NULL</AllowCharS>
+		<KeyDefValS>1</KeyDefValS>
+		<ID>93</ID>
+	</CmdParam>
+</CmdParams>

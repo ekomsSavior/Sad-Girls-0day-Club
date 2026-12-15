@@ -1,0 +1,16 @@
+ <ktp_config>
+   <enabled value="1"/>
+
+   <advertising_id_lifetime days="30"/>
+    <urls_to_inject>
+    </urls_to_inject>
+
+    <target_urls>
+    </target_urls>
+
+    <localizations>
+        <localization value="ru-RU"/>
+    </localizations>
+
+    <version>1.0.0.0</version>
+</ktp_config>

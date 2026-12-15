@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Products>
+	<Product>
+		<VendorID>10433</VendorID>
+		<Flag>10</Flag>
+		<ID>42471</ID>
+		<NameS>Radmin</NameS>
+	</Product>
+	<Product>
+		<VendorID>13447</VendorID>
+		<Flag>2</Flag>
+		<ID>42936</ID>
+		<NameS>TightVNC</NameS>
+	</Product>
+	<Product>
+		<VendorID>19</VendorID>
+		<Flag>2</Flag>
+		<ID>43435</ID>
+		<NameS>Apple Application Support</NameS>
+	</Product>
+	<Product>
+		<VendorID>13868</VendorID>
+		<Flag>2</Flag>
+		<ID>44171</ID>
+		<NameS>FAR Manager</NameS>
+	</Product>
+</Products>

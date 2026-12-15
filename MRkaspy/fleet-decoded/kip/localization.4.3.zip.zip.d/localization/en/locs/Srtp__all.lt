@@ -1,0 +1,71 @@
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+col_dev_address = $ip + ':' + $port
+
+col_tag_type = $type
+col_tag_value = $value
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+col_tag_address = $area + $index
+col_tag_address_Bool = '%' + $area + $index + '.' + $bitReference
+
+tag_lab_datatype = 'Data type'
+tag_descr_datatype = 'Tag value data type'
+tag_lab_area = 'Memory area'
+tag_descr_area = 'Tag memory area'
+tag_lab_index = 'Index'
+tag_descr_index = 'Tag index'
+tag_lab_bitReference = 'Bit number'
+tag_descr_bitReference = 'Bit number'
+tag_lab_strlen = 'String length'
+tag_descr_strlen = 'Tag data string length'
+
+st_ValueType_Bool = 'bool'
+st_ValueType_Int8 = 'int8'
+st_ValueType_Uint8 = 'unsigned int8'
+st_ValueType_Int16 = 'int16'
+st_ValueType_Uint16 = 'unsigned int16'
+st_ValueType_Int32 = 'int32'
+st_ValueType_Uint32 = 'unsigned int32'
+st_ValueType_Int64 = 'int64'
+st_ValueType_Uint64 = 'unsigned int64'
+st_ValueType_Float = 'float'
+st_ValueType_Double = 'double'
+st_ValueType_String = 'string'
+
+tag_val_datatype_Bool = 'bool'
+tag_val_datatype_Int8 = 'int8'
+tag_val_datatype_Uint8 = 'unsigned int8'
+tag_val_datatype_Int16 = 'int16'
+tag_val_datatype_Uint16 = 'unsigned int16'
+tag_val_datatype_Int32 = 'int32'
+tag_val_datatype_Uint32 = 'unsigned int32'
+tag_val_datatype_Int64 = 'int64'
+tag_val_datatype_Uint64 = 'unsigned int64'
+tag_val_datatype_Float = 'float'
+tag_val_datatype_Double = 'double'
+tag_val_datatype_String = 'string'
+
+tag_val_area_I = 'I'
+tag_val_area_Q = 'Q'
+tag_val_area_T = 'T'
+tag_val_area_M = 'M'
+tag_val_area_G = 'G'
+tag_val_area_AI = 'AI'
+tag_val_area_AQ = 'AQ'
+tag_val_area_R = 'R'
+tag_val_area_P = 'P'
+tag_val_area_L = 'L'
+tag_val_area_W = 'W'
+
+dev_lab_port = 'Network service TCP port'
+dev_lab_netAddress = 'Network address'
+dev_lab_stationAddress = 'Station address'
+dev_lab_moduleAddress = 'Module address'
+
+addr_lab_ip = 'IP address'
+addr_descr_ip = 'Controller IP address'
+addr_lab_port = 'TCP port'
+addr_descr_port = 'Network service TCP port'

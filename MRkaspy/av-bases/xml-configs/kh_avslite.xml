@@ -1,0 +1,13 @@
+<root unique_id="28781853">
+
+  <items>
+
+    <item_0000 unique_id="4116561639" id="0x3fd7948a"  name="ODS"    probability="100"  amount="0"  time="0"  checkKsn="1"  service="S"/>
+    <item_0001 unique_id="4116561639" id="0x90dbe9b1"  name="KSNFA"  probability="100"  amount="0"  time="0"  checkKsn="1"  service="S"/>
+   
+      <!-- NOT statistics, filtering records for Fnew (FR) service -->
+    <item_0010 unique_id="4116561639" id="FileRepReq"  name="FNew"   probability="100"  amount="0"  time="0"  checkKsn="0"  service="FR"/>
+  
+</items>
+
+</root>

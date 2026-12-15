@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DownloadTypes>
+	<DownloadType>
+		<ID>1</ID>
+		<NameS>msi</NameS>
+	</DownloadType>
+	<DownloadType>
+		<ID>2</ID>
+		<NameS>msp</NameS>
+	</DownloadType>
+	<DownloadType>
+		<ID>3</ID>
+		<NameS>exe</NameS>
+	</DownloadType>
+	<DownloadType>
+		<ID>4</ID>
+		<NameS>bat</NameS>
+	</DownloadType>
+	<DownloadType>
+		<ID>5</ID>
+		<NameS>reg</NameS>
+	</DownloadType>
+	<DownloadType>
+		<ID>6</ID>
+		<NameS>mar</NameS>
+	</DownloadType>
+	<DownloadType>
+		<ID>7</ID>
+		<NameS>zip</NameS>
+	</DownloadType>
+	<DownloadType>
+		<ID>9</ID>
+		<NameS>tar</NameS>
+	</DownloadType>
+	<DownloadType>
+		<ID>10</ID>
+		<NameS>dmg</NameS>
+	</DownloadType>
+</DownloadTypes>

@@ -1,0 +1,44 @@
+addr_lab_ip = 'IP address'
+addr_descr_ip = 'Controller IP address'
+addr_lab_port = 'TCP port'
+addr_descr_port = 'Network service TCP port'
+
+col_descr_ts = ''
+col_descr_ts_status = ''
+col_descr_data_status = ''
+col_descr_initiator = ''
+col_descr_cause_of_transmission = ''
+col_dev_address = $ip + ':' + $port
+col_tag_address = $objectid + ':' + $variableid
+col_tag_type = $type
+col_tag_value = $value
+col_tag_values = 'value: ' + $value + ', type: ' + $type
+
+dev_lab_config = 'Configuration archive'
+dev_descr_config = 'COS device configuration archive'
+dev_lab_station_name = 'Station name in configuration'
+dev_descr_station_name = 'Station name in COS device configuration'
+
+err_dev_config = 'Station configuration file is corrupt or has an unknown format'
+
+tag_lab_datatype = 'Data type'
+tag_descr_datatype = 'Tag value data type'
+tag_lab_objectid = 'Object ID'
+tag_descr_objectid = 'Object ID'
+tag_lab_variableid = 'Variable ID'
+tag_descr_variableid = 'Variable ID'
+
+st_ValueType_Uint32 = 'unsigned int32'
+st_ValueType_String = 'string'
+
+tag_val_datatype_Uint32 = 'unsigned int32'
+tag_val_datatype_String = 'string'
+
+cosLoader_NoSuchStation = 'The configuration has no station with this name. Select one of the following stations: ' + $parameter
+cosLoader_FailedToReadArchive = 'Failed to read archive'
+cosLoader_FailedToUnpackArchive = 'Failed to unpack archive'
+cosLoader_RootFileNotFound = 'Main configuration file of station not found'
+cosLoader_ReferencedFileNotFound = 'The configuration references non-existent file ' + $parameter
+cosLoader_FailedToParseXml = 'Error parsing XML file. Error description: ' + $parameter
+cosLoader_FailedToParseNode = 'Error parsing XML element named ' + $parameter
+cosLoader_ParentObjectTypeNotFound = 'Parent class description not found for class named ' + $parameter

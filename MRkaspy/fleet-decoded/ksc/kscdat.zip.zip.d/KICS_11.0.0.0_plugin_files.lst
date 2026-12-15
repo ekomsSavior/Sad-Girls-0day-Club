@@ -1,0 +1,59 @@
+[https://products.s.kaspersky-labs.com/special/kicsnodes2.0/4.5.0.637/chinese_simplified-INT-21.23.8.637.0.295.0/404b5a7ee2394cea2f704b2dfe095ceb/klcfginst.msi]
+LCID=2052
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=zh-hans
+platform=2
+product=KICS
+product_name=Kaspersky Industrial CyberSecurity for Nodes 4.5.0
+readme=https://products.s.kaspersky-labs.com/special/kicsnodes2.0/4.5.0.637/chinese_simplified-INT-21.23.8.637.0.295.0/d0adaf1d4ab29783acb6b4085aa217a0/Release_notes_kics_zh-Hans.txt
+sha256=cc4bb1ce20111b9d942adba83d584b9df958479dbc6352bbb170f3f213d7b75c
+timestamp=2026-04-15 17:56:28
+type=2
+uid=404b5a7e-e239-4cea-2f70-4b2dfe095ceb
+version=4.5.0.637
+
+[https://products.s.kaspersky-labs.com/special/kicsnodes2.0/4.5.0.637/english-INT-21.23.8.637.0.286.0/abae0e06cd7eb946d711dec1e5240654/klcfginst.msi]
+LCID=1033
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=en
+platform=2
+product=KICS
+product_name=Kaspersky Industrial CyberSecurity for Nodes 4.5.0
+readme=https://products.s.kaspersky-labs.com/special/kicsnodes2.0/4.5.0.637/english-INT-21.23.8.637.0.286.0/d480738536907c416b3935d08014c18d/Release_notes_kics_en.txt
+sha256=5fe3f33c77bea33abf0a38440a9127e1d34742c4fa8f3b784a7d55bd59a3470e
+timestamp=2026-04-15 17:56:28
+type=2
+uid=abae0e06-cd7e-b946-d711-dec1e5240654
+version=4.5.0.637
+
+[https://products.s.kaspersky-labs.com/special/kicsnodes2.0/4.5.0.637/korean-INT-21.23.8.637.0.290.0/4783a94d9ba87a316849beaf49879cdd/klcfginst.msi]
+LCID=1042
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=ko
+platform=2
+product=KICS
+product_name=Kaspersky Industrial CyberSecurity for Nodes 4.5.0
+readme=https://products.s.kaspersky-labs.com/special/kicsnodes2.0/4.5.0.637/korean-INT-21.23.8.637.0.290.0/ff68b5e8f488d0cff7d0dc164f22bbc7/Release_notes_kics_ko.txt
+sha256=4fcd423b09bcc236e6d3bb96776916e11111bc0dd031893cf8759e3d7e36aa43
+timestamp=2026-04-15 17:56:28
+type=2
+uid=4783a94d-9ba8-7a31-6849-beaf49879cdd
+version=4.5.0.637
+
+[https://products.s.kaspersky-labs.com/special/kicsnodes2.0/4.5.0.637/russian-INT-21.23.8.637.0.293.0/84facce67f9d01ea19b692994e0cb9b5/klcfginst.msi]
+LCID=1049
+extract_unsupported=2
+internal_version=11.0.0.0
+lang=ru
+platform=2
+product=KICS
+product_name=Kaspersky Industrial CyberSecurity for Nodes 4.5.0
+readme=https://products.s.kaspersky-labs.com/special/kicsnodes2.0/4.5.0.637/russian-INT-21.23.8.637.0.293.0/5e07c77c9279d0f6f886b0241066ff17/Release_notes_kics_ru.txt
+sha256=15f1d94a74c8077d606532f82a2ffdfabe084c2efaecc0892e0320ed8f76e16b
+timestamp=2026-04-15 17:56:28
+type=2
+uid=84facce6-7f9d-01ea-19b6-92994e0cb9b5
+version=4.5.0.637

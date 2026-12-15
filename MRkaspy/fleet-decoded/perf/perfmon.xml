@@ -1,0 +1,1863 @@
+<perfmon>
+  <version>1.9.172.0</version>
+  <settings
+			unique_id="0x53f65c29"
+			settingsVersion="5"
+			perfmonVersion="1.9.172.0"
+			trustedDomain  = "avp.ru"
+			/>
+  <kav
+	unique_id="0x90c9009"
+	>
+	<default
+		unique_id="0x368fd1e0"
+		>
+	  <settings
+			unique_id="0x53f65c29"
+			settingsVersion="5"
+			runInVirtualEnvironment="0"
+			mainProbabilityBase="2000"
+			probabilityXperf="10"
+			probabilityPostAnalyzing="10"
+			xperfDurationInSec="60"
+			xperfMaxIncidents="2"
+			xperfPeriodInMinutes="87840"
+			xperfFreeSpaceMb="10240"
+			reportTraceSending="1"
+			ksnAutoSending="0"
+			zipEtlFile="0"
+			reloggingEtl="0"
+			relogUsername="0"
+			filterEtlOnPostAnalysis="1"
+			perfmonVersion="1.9.172.0"
+			trustedDomain  = "avp.ru"
+			ksnPrefixInfo = ""
+			>
+		<supportedOsVersion
+		  unique_id = "0x3cbe426" major="6" minor="2"/>
+		<sessions>
+		  <item_0000
+			unique_id = "0x1bcb2a40"
+			type="user"
+			guid="720D1C6A9E984B4ABEE8F814DFAF4313"
+			sessionName="KL Perfmon"
+			traceMode="0x00000100"
+			>
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="0f67e49ffe514e9fb4906f2948cc6027" name="Microsoft-Windows-Kernel-Processor-Power" minCpuNum="2" keywordMaskAny="0x2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="12"/>
+				</eventsFilter>
+			  </item_0000>
+			  <item_0001 unique_id = "0x24778f70" guid="c7bde69ae1e04177b6ef283ad1525271" name="Microsoft-Windows-Kernel-Disk" minCpuNum="2" minRamMb="3000"/>
+			  <item_0002 unique_id = "0x24778f70" guid="22fb2cd60e7b422ba0c72fad1fd0e716" name="Microsoft-Windows-Kernel-Process" minCpuNum="2" keywordMaskAny="0x90"/>
+			  <item_0003 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x08"/>
+			  <item_0004 unique_id = "0x24778f70" guid="2f07e2ee15db40f190ef9d7ba282188a" name="Microsoft-Windows-TCPIP" minCpuNum="2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1332"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="1074"/>
+				</eventsFilter>
+			  </item_0004>	
+			  <item_0005 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0006 unique_id = "0x24778f70" guid="58782eb6ba5d4d92b111c959559daaae" name="Kaspersky-TrafficProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="8"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="9"/>
+				</eventsFilter>
+			  </item_0006>
+			  <item_0007 unique_id = "0x24778f70" guid="eb94905c83704e848ed7c43dfb6b1056" name="KasperskyLab.UI.Platform.Services.Statistics.UIEtwPublisher" />
+			  <item_0008 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher" keywordMaskAny="0x8" />
+			  <item_0009 unique_id = "0x24778f70" guid="d1d93ef7e1f24f45994303d245fe6c00" name="Microsoft-Windows-Kernel-Memory" minCpuNum="2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="2"/>
+				</eventsFilter>
+			  </item_0009>
+			  <item_0010 unique_id = "0x24778f70" guid="64be5cc44a8c4071a67ecf34e276dde8" name="KasperskyLab.Perftest" />		  
+			  <item_0011 unique_id = "0x24778f70" guid="09ee543674ca4fafba5d924eb4b9aaa7" name="Kaspersky-SslProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="6"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="7"/>
+				</eventsFilter>
+			  </item_0011>
+			</providers>
+		  </item_0000>
+		</sessions>
+		<xperf>
+		  <item_0000
+			unique_id = "0x1bcb2a40"
+			type="user"
+			guid="0B29BDAB318C4CCDAF632E33931C7356"
+			sessionName="KL User Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "8"
+			etwMaxBuffers = "16"
+			maxLogFileSizeInMb = "512"
+			fileName="%DataRoot%/temp/user.etl"
+			traceMode="0x00000002"
+			>
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="0f67e49ffe514e9fb4906f2948cc6027" name="Microsoft-Windows-Kernel-Processor-Power" keywordMaskAny="0x2">
+				<eventsFilter>
+				  <event unique_id = "0xa09c0c9c" id="12"/>
+				</eventsFilter>
+			  </item_0000>
+			  <item_0001 unique_id = "0x24778f70" guid="c7bde69ae1e04177b6ef283ad1525271" name="Microsoft-Windows-Kernel-Disk"/>
+			  <item_0002 unique_id = "0x24778f70" guid="22fb2cd60e7b422ba0c72fad1fd0e716" name="Microsoft-Windows-Kernel-Process" keywordMaskAny="0x90"/>
+			  <item_0003 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x08"/>
+			  <item_0004 unique_id = "0x24778f70" guid="59ef7e6e44d84c9da6805f392b7fc8c4" name="KLPerfmon"/>
+			  <item_0005 unique_id = "0x24778f70" guid="f3adfbc139074373ae4154cd03d45622" name="Kaspersky-Avtech" keywordMaskAny="0x1">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1"/>
+				</eventsFilter>
+			  </item_0005>	
+			  <item_0006 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0007 unique_id = "0x24778f70" guid="eb94905c83704e848ed7c43dfb6b1056" name="KasperskyLab.UI.Platform.Services.Statistics.UIEtwPublisher"/>
+			  <item_0008 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher"/>
+			  <item_0009 unique_id = "0x24778f70" guid="cf1bec7e81284264a60a524adc7f7fe6" name="KIS_UI"/>
+			  <item_0010 unique_id = "0x24778f70" guid="8322993672d34f2bbd18fd40ad3e8967" name="Kaspersky-HttpProcessingProvider"/>
+			  <item_0011 unique_id = "0x24778f70" guid="6a8b72eab32649ff9a12d6883f20830a" name="Kaspersky-ProcessMonitor"/>
+			  <item_0012 unique_id = "0x24778f70" guid="407ba70d8e19402eb6333059b6cf1e6e" name="Kaspersky-Hips"/>
+			  <item_0013 unique_id = "0x24778f70" guid="58782eb6ba5d4d92b111c959559daaae" name="Kaspersky-TrafficProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="8"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="9"/>
+				</eventsFilter>
+			  </item_0013>
+			  <item_0014 unique_id = "0x24778f70" guid="d1d93ef7e1f24f45994303d245fe6c00" name="Microsoft-Windows-Kernel-Memory">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="2"/>
+				</eventsFilter>
+			  </item_0014>	
+			  <item_0015 unique_id = "0x24778f70" guid="09ee543674ca4fafba5d924eb4b9aaa7" name="Kaspersky-SslProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="6"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="7"/>
+				</eventsFilter>
+			  </item_0015>
+			</providers>
+		  </item_0000>
+		  <item_0001
+			unique_id = "0x1bcb2a40"
+			type="kernel"
+			guidW7="9e814aad320411d29a82006008a86939"
+			guid="FF34282537144E0185A59111705D4D10"
+			sessionNameW7="NT Kernel Logger"
+			sessionName="KL Kernel Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "80"
+			etwMaxBuffers = "160"
+			maxLogFileSizeInMb = "1536"
+			fileName="%DataRoot%/temp/kernel.etl"
+			traceMode="0x02000000"
+			>
+			  <enableKernelFlag> 
+				<item_0000 unique_id="0x161ba6f3" val="0x03" pos="0x00" ind="0x1" type="PROC_THREAD" />
+				<item_0001 unique_id="0x161ba6f3" val="0x04" pos="0x00" ind="0x1" type="LOADER" />
+				<item_0002 unique_id="0x161ba6f3" val="0x02" pos="0x01" ind="0x1" type="FILENAME" />
+				<item_0003 unique_id="0x161ba6f3" val="0x03" pos="0x01" ind="0x1" type="DISK_IO" />
+				<item_0004 unique_id="0x161ba6f3" val="0x04" pos="0x01" ind="0x1" type="DISK_IO_INIT" />
+				<item_0005 unique_id="0x161ba6f3" val="0x20" pos="0x01" ind="0x1" type="HARD_FAULTS" />
+				<item_0006 unique_id="0x161ba6f3" val="0x02" pos="0x03" ind="0x1" type="FILE_IO" />
+				<item_0007 unique_id="0x161ba6f3" val="0x04" pos="0x03" ind="0x1" type="FILE_IO_INIT" />
+				<item_0008 unique_id="0x161ba6f3" val="0x02" pos="0x04" ind="0x1" type="PROFILE" />
+				<item_0009 unique_id="0x161ba6f3" val="0x04" pos="0x04" ind="0x1" type="CSWITCH" />
+				<item_0010 unique_id="0x161ba6f3" val="0x02" pos="0x05" ind="0x1" type="DISPATCHER" />
+			  </enableKernelFlag>
+			  <stackWalk> 
+				<item_0000 unique_id="0xef931ff5" val="0x0F2E" ind="0x3" type="Profile" />
+				<item_0001 unique_id="0xef931ff5" val="0x0524" ind="0x3" type="CSwitch" />
+				<item_0002 unique_id="0xef931ff5" val="0x0532" ind="0x3" type="ReadyThread" />
+			  </stackWalk>
+			</item_0001>
+		</xperf>
+		<processesOfInterest>
+		  <item_0000 unique_id = "0x53ccc9a9" name="avp.exe"		  pathSubstring="" />
+		  <item_0001 unique_id = "0x53ccc9a9" name="avpui.exe"		pathSubstring="" />
+		  <item_0002 unique_id = "0x53ccc9a9" name="ksde.exe"		 pathSubstring="kaspersky" />
+		  <item_0003 unique_id = "0x53ccc9a9" name="ksdeui.exe"	   pathSubstring="kaspersky" />
+		  <item_0004 unique_id = "0x53ccc9a9" name="perfmon_tool.exe" pathSubstring="" />
+		  <item_0005 unique_id = "0x53ccc9a9" name="avpsb.exe"		pathSubstring="kaspersky" />
+		  <item_0006 unique_id = "0x53ccc9a9" name="node.exe"		 pathSubstring="kaspersky" />
+		  <item_0007 unique_id = "0x53ccc9a9" name="kpm_service.exe"  pathSubstring="kaspersky" />
+		  <item_0008 unique_id = "0x53ccc9a9" name="kpm.exe"		  pathSubstring="kaspersky" />
+		  <item_0009 unique_id = "0x53ccc9a9" name="klcsldcl.exe"	 pathSubstring="kaspersky" />
+		  <item_0010 unique_id = "0x53ccc9a9" name="up2date.exe"	  pathSubstring="kaspersky" />
+		  <item_0011 unique_id = "0x53ccc9a9" name="avpsus.exe"	   pathSubstring="kaspersky" />
+		  <item_0012 unique_id = "0x53ccc9a9" name="kpm_tray.exe"	 pathSubstring="kaspersky" />
+		</processesOfInterest>
+		<analyzers>
+		  <item_0000 unique_id = "0x62e37fc9" type="cpu" probability="50" overuseThresholdValue="18" overuseThresholdDurationInSec="12" immunityIntervalInSec="300"/>
+		  <item_0001 unique_id = "0x62e37fc9" type="disk" probability="50" overuseThresholdValue="30" overuseThresholdDurationInSec="18" immunityIntervalInSec="300"/>
+		  <item_0002 unique_id = "0x62e37fc9" type="klif" probability="100" overuseDurationInMs="9500" immunityIntervalInSec="300"/>
+		  <item_0003 unique_id = "0x62e37fc9" type="klsw" probability="50" overuseDurationInMs="4500" immunityIntervalInSec="300"/>
+		  <item_0004 unique_id = "0x62e37fc9" type="klgui" probability="0" overuseDurationInMs="60000" immunityIntervalInSec="0"/>
+		  <item_0005 unique_id = "0x62e37fc9" type="mem" probability="20" overuseThresholdValue="262144" overuseThresholdDurationInSec="1" immunityIntervalInSec="300"/>
+		  <item_0006 unique_id = "0x62e37fc9" type="kltp" probability="20" overuseDurationInMs="9500" immunityIntervalInSec="300" detectReportType="0x02" />
+		  <item_0007 unique_id = "0x62e37fc9" type="perftest" probability="100" overuseDurationInMs="1000" immunityIntervalInSec="0"/>
+		  <item_0008 unique_id = "0x62e37fc9" type="diskops" probability="20" overuseThresholdValue="300" overuseThresholdDurationInSec="1" immunityIntervalInSec="1" intervalLengthMs="300000" />
+		  <item_0009 unique_id = "0x62e37fc9" type="update" probability="4" immunityIntervalInSec="300" />
+		  <item_0010 unique_id = "0x62e37fc9" type="kltp_no_ssl" probability="20" overuseDurationInMs="9500" immunityIntervalInSec="300" />
+		</analyzers>
+	  </settings>
+	</default>
+	<trustedDomain
+	  unique_id="0x202aab09"
+	  >
+	  <settings
+		unique_id="0x53f65c29"
+		settingsVersion="5"
+		runInVirtualEnvironment="0"
+		mainProbabilityBase="6"
+		probabilityXperf="1"
+		probabilityPostAnalyzing="100"
+		xperfDurationInSec="60"
+		xperfMaxIncidents="2"
+		xperfPeriodInMinutes="87840"
+		xperfFreeSpaceMb="10240"
+		reportTraceSending="0"
+		ksnAutoSending="1"
+		zipEtlFile="1"
+		reloggingEtl="1"
+		relogUsername="1"
+		filterEtlOnPostAnalysis="1"
+		perfmonVersion="1.9.172.0"
+		trustedDomain  = "avp.ru"
+		ksnPrefixInfo = "TrustedDomain"
+		>
+		<supportedOsVersion
+		  unique_id = "0x3cbe426" major="6" minor="2"/>
+		<sessions>
+		  <item_0000
+			  unique_id = "0x1bcb2a40"
+			  type="user"
+			  guid="720D1C6A9E984B4ABEE8F814DFAF4313"
+			  sessionName="KL Perfmon"
+			  traceMode="0x00000100"
+			  >
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="0f67e49ffe514e9fb4906f2948cc6027" name="Microsoft-Windows-Kernel-Processor-Power" minCpuNum="2" keywordMaskAny="0x2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="12"/>
+				</eventsFilter>
+			  </item_0000>
+			  <item_0001 unique_id = "0x24778f70" guid="c7bde69ae1e04177b6ef283ad1525271" name="Microsoft-Windows-Kernel-Disk" minCpuNum="2" minRamMb="3000"/>
+			  <item_0002 unique_id = "0x24778f70" guid="22fb2cd60e7b422ba0c72fad1fd0e716" name="Microsoft-Windows-Kernel-Process" minCpuNum="2" keywordMaskAny="0x90"/>
+			  <item_0003 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x08"/>
+			  <item_0004 unique_id = "0x24778f70" guid="2f07e2ee15db40f190ef9d7ba282188a" name="Microsoft-Windows-TCPIP" minCpuNum="2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1332"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="1074"/>
+				</eventsFilter>
+			  </item_0004>
+			  <item_0005 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0006 unique_id = "0x24778f70" guid="58782eb6ba5d4d92b111c959559daaae" name="Kaspersky-TrafficProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="8"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="9"/>
+				</eventsFilter>
+			  </item_0006>
+			  <item_0007 unique_id = "0x24778f70" guid="eb94905c83704e848ed7c43dfb6b1056" name="KasperskyLab.UI.Platform.Services.Statistics.UIEtwPublisher" />
+			  <item_0008 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher" keywordMaskAny="0x8" />
+			  <item_0009 unique_id = "0x24778f70" guid="d1d93ef7e1f24f45994303d245fe6c00" name="Microsoft-Windows-Kernel-Memory" minCpuNum="2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="2"/>
+				</eventsFilter>
+			  </item_0009>
+			  <item_0010 unique_id = "0x24778f70" guid="64be5cc44a8c4071a67ecf34e276dde8" name="KasperskyLab.Perftest" />
+			  <item_0011 unique_id = "0x24778f70" guid="09ee543674ca4fafba5d924eb4b9aaa7" name="Kaspersky-SslProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="6"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="7"/>
+				</eventsFilter>
+			  </item_0011>
+			</providers>
+		  </item_0000>
+		</sessions>
+		<xperf>
+		  <item_0000
+			unique_id = "0x1bcb2a40"
+			type="user"
+			guid="0B29BDAB318C4CCDAF632E33931C7356"
+			sessionName="KL User Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "8"
+			etwMaxBuffers = "16"
+			maxLogFileSizeInMb = "512"
+			fileName="%DataRoot%/temp/user.etl"
+			traceMode="0x00000002"
+			>
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="0f67e49ffe514e9fb4906f2948cc6027" name="Microsoft-Windows-Kernel-Processor-Power" keywordMaskAny="0x2">
+				<eventsFilter>
+				  <event unique_id = "0xa09c0c9c" id="12"/>
+				</eventsFilter>
+			  </item_0000>
+			  <item_0001 unique_id = "0x24778f70" guid="c7bde69ae1e04177b6ef283ad1525271" name="Microsoft-Windows-Kernel-Disk"/>
+			  <item_0002 unique_id = "0x24778f70" guid="22fb2cd60e7b422ba0c72fad1fd0e716" name="Microsoft-Windows-Kernel-Process" keywordMaskAny="0x90"/>
+			  <item_0003 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x08"/>
+			  <item_0004 unique_id = "0x24778f70" guid="59ef7e6e44d84c9da6805f392b7fc8c4" name="KLPerfmon"/>
+			  <item_0005 unique_id = "0x24778f70" guid="f3adfbc139074373ae4154cd03d45622" name="Kaspersky-Avtech" keywordMaskAny="0x1">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1"/>
+				</eventsFilter>
+			  </item_0005>			  			  
+			  <item_0006 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0007 unique_id = "0x24778f70" guid="eb94905c83704e848ed7c43dfb6b1056" name="KasperskyLab.UI.Platform.Services.Statistics.UIEtwPublisher"/>
+			  <item_0008 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher"/>
+			  <item_0009 unique_id = "0x24778f70" guid="cf1bec7e81284264a60a524adc7f7fe6" name="KIS_UI"/>
+			  <item_0010 unique_id = "0x24778f70" guid="8322993672d34f2bbd18fd40ad3e8967" name="Kaspersky-HttpProcessingProvider"/>
+			  <item_0011 unique_id = "0x24778f70" guid="6a8b72eab32649ff9a12d6883f20830a" name="Kaspersky-ProcessMonitor"/>
+			  <item_0012 unique_id = "0x24778f70" guid="407ba70d8e19402eb6333059b6cf1e6e" name="Kaspersky-Hips"/>
+			  <item_0013 unique_id = "0x24778f70" guid="58782eb6ba5d4d92b111c959559daaae" name="Kaspersky-TrafficProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="8"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="9"/>
+				</eventsFilter>
+			  </item_0013>
+			  <item_0014 unique_id = "0x24778f70" guid="d1d93ef7e1f24f45994303d245fe6c00" name="Microsoft-Windows-Kernel-Memory">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="2"/>
+				</eventsFilter>
+			  </item_0014>
+			  <item_0015 unique_id = "0x24778f70" guid="09ee543674ca4fafba5d924eb4b9aaa7" name="Kaspersky-SslProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="6"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="7"/>
+				</eventsFilter>
+			  </item_0015>
+			</providers>
+		  </item_0000>
+		  <item_0001
+			unique_id = "0x1bcb2a40"
+			type="kernel"
+			guidW7="9e814aad320411d29a82006008a86939"
+			guid="FF34282537144E0185A59111705D4D10"
+			sessionNameW7="NT Kernel Logger"
+			sessionName="KL Kernel Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "80"
+			etwMaxBuffers = "160"
+			maxLogFileSizeInMb = "1536"
+			fileName="%DataRoot%/temp/kernel.etl"
+			traceMode="0x02000000"
+			>
+			  <enableKernelFlag>
+				<item_0000 unique_id="0x161ba6f3" val="0x03" pos="0x00" ind="0x1" type="PROC_THREAD" />
+				<item_0001 unique_id="0x161ba6f3" val="0x04" pos="0x00" ind="0x1" type="LOADER" />
+				<item_0002 unique_id="0x161ba6f3" val="0x02" pos="0x01" ind="0x1" type="FILENAME" />
+				<item_0003 unique_id="0x161ba6f3" val="0x03" pos="0x01" ind="0x1" type="DISK_IO" />
+				<item_0004 unique_id="0x161ba6f3" val="0x04" pos="0x01" ind="0x1" type="DISK_IO_INIT" />
+				<item_0005 unique_id="0x161ba6f3" val="0x20" pos="0x01" ind="0x1" type="HARD_FAULTS" />
+				<item_0006 unique_id="0x161ba6f3" val="0x02" pos="0x03" ind="0x1" type="FILE_IO" />
+				<item_0007 unique_id="0x161ba6f3" val="0x04" pos="0x03" ind="0x1" type="FILE_IO_INIT" />
+				<item_0008 unique_id="0x161ba6f3" val="0x02" pos="0x04" ind="0x1" type="PROFILE" />
+				<item_0009 unique_id="0x161ba6f3" val="0x04" pos="0x04" ind="0x1" type="CSWITCH" />
+				<item_0010 unique_id="0x161ba6f3" val="0x02" pos="0x05" ind="0x1" type="DISPATCHER" />
+			  </enableKernelFlag>
+			  <stackWalk>
+				<item_0000 unique_id="0xef931ff5" val="0x0F2E" ind="0x3" type="Profile" />
+				<item_0001 unique_id="0xef931ff5" val="0x0524" ind="0x3" type="CSwitch" />
+				<item_0002 unique_id="0xef931ff5" val="0x0532" ind="0x3" type="ReadyThread" />
+			  </stackWalk>
+			</item_0001>
+		</xperf>
+		<processesOfInterest>
+		  <item_0000 unique_id = "0x53ccc9a9" name="avp.exe"		  pathSubstring="" />
+		  <item_0001 unique_id = "0x53ccc9a9" name="avpui.exe"		pathSubstring="" />
+		  <item_0002 unique_id = "0x53ccc9a9" name="ksde.exe"		 pathSubstring="kaspersky" />
+		  <item_0003 unique_id = "0x53ccc9a9" name="ksdeui.exe"	   pathSubstring="kaspersky" />
+		  <item_0004 unique_id = "0x53ccc9a9" name="perfmon_tool.exe" pathSubstring="" />
+		  <item_0005 unique_id = "0x53ccc9a9" name="avpsb.exe"		pathSubstring="kaspersky" />
+		  <item_0006 unique_id = "0x53ccc9a9" name="node.exe"		 pathSubstring="kaspersky" />
+		  <item_0007 unique_id = "0x53ccc9a9" name="kpm_service.exe"  pathSubstring="kaspersky" />
+		  <item_0008 unique_id = "0x53ccc9a9" name="kpm.exe"		  pathSubstring="kaspersky" />
+		  <item_0009 unique_id = "0x53ccc9a9" name="klcsldcl.exe"	 pathSubstring="kaspersky" />
+		  <item_0010 unique_id = "0x53ccc9a9" name="up2date.exe"	  pathSubstring="kaspersky" />
+		  <item_0011 unique_id = "0x53ccc9a9" name="avpsus.exe"	   pathSubstring="kaspersky" />
+		  <item_0012 unique_id = "0x53ccc9a9" name="kpm_tray.exe"	 pathSubstring="kaspersky" />
+		</processesOfInterest>
+		<analyzers>
+		  <item_0000 unique_id = "0x62e37fc9" type="cpu" probability="50" overuseThresholdValue="18" overuseThresholdDurationInSec="12" immunityIntervalInSec="300"/>
+		  <item_0001 unique_id = "0x62e37fc9" type="disk" probability="50" overuseThresholdValue="30" overuseThresholdDurationInSec="18" immunityIntervalInSec="300"/>
+		  <item_0002 unique_id = "0x62e37fc9" type="klif" probability="100" overuseDurationInMs="3000" immunityIntervalInSec="300"/>
+		  <item_0003 unique_id = "0x62e37fc9" type="klsw" probability="50" overuseDurationInMs="4500" immunityIntervalInSec="300"/>
+		  <item_0004 unique_id = "0x62e37fc9" type="klgui" probability="0" overuseDurationInMs="60000" immunityIntervalInSec="0"/>
+		  <item_0005 unique_id = "0x62e37fc9" type="mem" probability="20" overuseThresholdValue="262144" overuseThresholdDurationInSec="1" immunityIntervalInSec="300"/>
+		  <item_0006 unique_id = "0x62e37fc9" type="kltp" probability="20" overuseDurationInMs="9500" immunityIntervalInSec="300" detectReportType="0x02" />
+		  <item_0007 unique_id = "0x62e37fc9" type="perftest" probability="100" overuseDurationInMs="1000" immunityIntervalInSec="0"/>
+		  <item_0008 unique_id = "0x62e37fc9" type="diskops" probability="20" overuseThresholdValue="300" overuseThresholdDurationInSec="1" immunityIntervalInSec="1" intervalLengthMs="300000" />
+		  <item_0009 unique_id = "0x62e37fc9" type="update" probability="4" immunityIntervalInSec="300" />
+		  <item_0010 unique_id = "0x62e37fc9" type="kltp_no_ssl" probability="20" overuseDurationInMs="9500" immunityIntervalInSec="300" />
+		</analyzers>
+	  </settings>
+	</trustedDomain>
+  </kav>
+  <kes
+	unique_id="0x90c9009"
+	>
+	<default
+		unique_id="0x368fd1e0"
+		>
+	  <settings
+		unique_id="0x53f65c29"
+		settingsVersion="5"
+		runInVirtualEnvironment="0"
+		mainProbabilityBase="2000"
+		probabilityXperf="0"
+		probabilityPostAnalyzing="10"
+		xperfDurationInSec="60"
+		xperfMaxIncidents="2"
+		xperfPeriodInMinutes="87840"
+		xperfFreeSpaceMb="10240"
+		reportTraceSending="0"
+		ksnAutoSending="0"
+		zipEtlFile="0"
+		reloggingEtl="0"
+		relogUsername="0"
+		filterEtlOnPostAnalysis="1"
+		perfmonVersion="1.9.172.0"
+		trustedDomain  = "avp.ru"
+		ksnPrefixInfo = ""
+			>
+		<supportedOsVersion
+		  unique_id = "0x3cbe426" major="6" minor="2"/>
+		<sessions>
+		  <item_0000
+			unique_id = "0x1bcb2a40"
+			type="user"
+			guid="720D1C6A9E984B4ABEE8F814DFAF4313"
+			sessionName="KL Perfmon"
+			traceMode="0x00000100"
+					>
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="0f67e49ffe514e9fb4906f2948cc6027" name="Microsoft-Windows-Kernel-Processor-Power" minCpuNum="2" keywordMaskAny="0x2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="12"/>
+				</eventsFilter>
+			  </item_0000>
+			  <item_0001 unique_id = "0x24778f70" guid="c7bde69ae1e04177b6ef283ad1525271" name="Microsoft-Windows-Kernel-Disk" minCpuNum="2" minRamMb="3000"/>
+			  <item_0002 unique_id = "0x24778f70" guid="22fb2cd60e7b422ba0c72fad1fd0e716" name="Microsoft-Windows-Kernel-Process" minCpuNum="2" keywordMaskAny="0x90"/>
+			  <item_0003 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x0A"/>
+			  <item_0004 unique_id = "0x24778f70" guid="2f07e2ee15db40f190ef9d7ba282188a" name="Microsoft-Windows-TCPIP" minCpuNum="2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1332"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="1074"/>
+				</eventsFilter>
+			  </item_0004>
+			  <item_0005 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0006 unique_id = "0x24778f70" guid="58782eb6ba5d4d92b111c959559daaae" name="Kaspersky-TrafficProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="8"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="9"/>
+				</eventsFilter>
+			  </item_0006>
+			  <item_0007 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher" keywordMaskAny="0x8" />
+			  <item_0008 unique_id = "0x24778f70" guid="d1d93ef7e1f24f45994303d245fe6c00" name="Microsoft-Windows-Kernel-Memory" minCpuNum="2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="2"/>
+				</eventsFilter>
+			  </item_0008>
+			  <item_0009 unique_id = "0x24778f70" guid="64be5cc44a8c4071a67ecf34e276dde8" name="KasperskyLab.Perftest" />
+			  <item_0010 unique_id = "0x24778f70" guid="09ee543674ca4fafba5d924eb4b9aaa7" name="Kaspersky-SslProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="6"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="7"/>
+				</eventsFilter>
+			  </item_0010>
+			</providers>
+		  </item_0000>
+		</sessions>
+		<xperf>
+		  <item_0000
+			unique_id = "0x1bcb2a40"
+			type="user"
+			guid="0B29BDAB318C4CCDAF632E33931C7356"
+			sessionName="KL User Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "8"
+			etwMaxBuffers = "16"
+			maxLogFileSizeInMb = "512"
+			fileName="%DataRoot%/temp/user.etl"
+			traceMode="0x00000002"
+					>
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="0f67e49ffe514e9fb4906f2948cc6027" name="Microsoft-Windows-Kernel-Processor-Power" keywordMaskAny="0x2">
+				<eventsFilter>
+				  <event unique_id = "0xa09c0c9c" id="12"/>
+				</eventsFilter>
+			  </item_0000>
+			  <item_0001 unique_id = "0x24778f70" guid="c7bde69ae1e04177b6ef283ad1525271" name="Microsoft-Windows-Kernel-Disk"/>
+			  <item_0002 unique_id = "0x24778f70" guid="22fb2cd60e7b422ba0c72fad1fd0e716" name="Microsoft-Windows-Kernel-Process" keywordMaskAny="0x90"/>
+			  <item_0003 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x0A"/>
+			  <item_0004 unique_id = "0x24778f70" guid="59ef7e6e44d84c9da6805f392b7fc8c4" name="KLPerfmon"/>
+			  <item_0005 unique_id = "0x24778f70" guid="f3adfbc139074373ae4154cd03d45622" name="Kaspersky-Avtech" keywordMaskAny="0x1">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1"/>
+				</eventsFilter>
+			  </item_0005>			  			  
+			  <item_0006 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0007 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher"/>
+			  <item_0008 unique_id = "0x24778f70" guid="cf1bec7e81284264a60a524adc7f7fe6" name="KIS_UI"/>
+			  <item_0009 unique_id = "0x24778f70" guid="8322993672d34f2bbd18fd40ad3e8967" name="Kaspersky-HttpProcessingProvider"/>
+			  <item_0010 unique_id = "0x24778f70" guid="6a8b72eab32649ff9a12d6883f20830a" name="Kaspersky-ProcessMonitor"/>
+			  <item_0011 unique_id = "0x24778f70" guid="407ba70d8e19402eb6333059b6cf1e6e" name="Kaspersky-Hips"/>
+			  <item_0012 unique_id = "0x24778f70" guid="58782eb6ba5d4d92b111c959559daaae" name="Kaspersky-TrafficProcessingProvider"/>
+					<item_0013 unique_id = "0x24778f70" guid="d1d93ef7e1f24f45994303d245fe6c00" name="Microsoft-Windows-Kernel-Memory" minCpuNum="2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="2"/>
+				</eventsFilter>
+			  </item_0013>
+			  <item_0014 unique_id = "0x24778f70" guid="09ee543674ca4fafba5d924eb4b9aaa7" name="Kaspersky-SslProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="6"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="7"/>
+				</eventsFilter>
+			  </item_0014>
+			</providers>
+		  </item_0000>
+		  <item_0001
+			unique_id = "0x1bcb2a40"
+			type="kernel"
+			guidW7="9e814aad320411d29a82006008a86939"
+			guid="FF34282537144E0185A59111705D4D10"
+			sessionNameW7="NT Kernel Logger"
+			sessionName="KL Kernel Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "80"
+			etwMaxBuffers = "160"
+			maxLogFileSizeInMb = "1536"
+			fileName="%DataRoot%/temp/kernel.etl"
+			traceMode="0x02000000"
+			>
+			  <enableKernelFlag> 
+				<item_0000 unique_id="0x161ba6f3" val="0x03" pos="0x00" ind="0x1" type="PROC_THREAD" />
+				<item_0001 unique_id="0x161ba6f3" val="0x04" pos="0x00" ind="0x1" type="LOADER" />
+				<item_0002 unique_id="0x161ba6f3" val="0x02" pos="0x01" ind="0x1" type="FILENAME" />
+				<item_0003 unique_id="0x161ba6f3" val="0x03" pos="0x01" ind="0x1" type="DISK_IO" />
+				<item_0004 unique_id="0x161ba6f3" val="0x04" pos="0x01" ind="0x1" type="DISK_IO_INIT" />
+				<item_0005 unique_id="0x161ba6f3" val="0x20" pos="0x01" ind="0x1" type="HARD_FAULTS" />
+				<item_0006 unique_id="0x161ba6f3" val="0x02" pos="0x03" ind="0x1" type="FILE_IO" />
+				<item_0007 unique_id="0x161ba6f3" val="0x04" pos="0x03" ind="0x1" type="FILE_IO_INIT" />
+				<item_0008 unique_id="0x161ba6f3" val="0x02" pos="0x04" ind="0x1" type="PROFILE" />
+				<item_0009 unique_id="0x161ba6f3" val="0x04" pos="0x04" ind="0x1" type="CSWITCH" />
+				<item_0010 unique_id="0x161ba6f3" val="0x02" pos="0x05" ind="0x1" type="DISPATCHER" />
+			  </enableKernelFlag>
+			  <stackWalk> 
+				<item_0000 unique_id="0xef931ff5" val="0x0F2E" ind="0x3" type="Profile" />
+				<item_0001 unique_id="0xef931ff5" val="0x0524" ind="0x3" type="CSwitch" />
+				<item_0002 unique_id="0xef931ff5" val="0x0532" ind="0x3" type="ReadyThread" />
+			  </stackWalk>
+		  </item_0001>
+		</xperf>
+
+		<processesOfInterest>
+		  <item_0000 unique_id = "0x53ccc9a9" name="avp.exe"		   pathSubstring="" />
+		  <item_0001 unique_id = "0x53ccc9a9" name="avpui.exe"		 pathSubstring="" />
+		  <item_0002 unique_id = "0x53ccc9a9" name="ksde.exe"		  pathSubstring="kaspersky" />
+		  <item_0003 unique_id = "0x53ccc9a9" name="ksdeui.exe"		pathSubstring="kaspersky" />
+		  <item_0004 unique_id = "0x53ccc9a9" name="perfmon_tool.exe"  pathSubstring="" />
+		  <item_0005 unique_id = "0x53ccc9a9" name="avpdtagt.exe"	  pathSubstring="kaspersky" />
+		  <item_0006 unique_id = "0x53ccc9a9" name="getsysteminfo.exe" pathSubstring="kaspersky" />
+		  <item_0007 unique_id = "0x53ccc9a9" name="klcsldcl.exe"	  pathSubstring="kaspersky" />
+		  <item_0008 unique_id = "0x53ccc9a9" name="klcspxy.exe"	   pathSubstring="kaspersky" />
+		  <item_0009 unique_id = "0x53ccc9a9" name="kldumper.exe"	  pathSubstring="kaspersky" />
+		  <item_0010 unique_id = "0x53ccc9a9" name="klnagchk.exe"	  pathSubstring="kaspersky" />
+		  <item_0011 unique_id = "0x53ccc9a9" name="klnagent.exe"	  pathSubstring="kaspersky" />
+		  <item_0012 unique_id = "0x53ccc9a9" name="klnagwds.exe"	  pathSubstring="kaspersky" />
+		  <item_0013 unique_id = "0x53ccc9a9" name="klrbtagt.exe"	  pathSubstring="kaspersky" />
+		  <item_0014 unique_id = "0x53ccc9a9" name="klriwrap.exe"	  pathSubstring="kaspersky" />
+		  <item_0015 unique_id = "0x53ccc9a9" name="klshwmsg.exe"	  pathSubstring="kaspersky" />
+		  <item_0016 unique_id = "0x53ccc9a9" name="klwnstman.exe"	 pathSubstring="kaspersky" />
+		  <item_0017 unique_id = "0x53ccc9a9" name="lsexec.exe"		pathSubstring="kaspersky" />
+		  <item_0018 unique_id = "0x53ccc9a9" name="tslauncher.exe"	pathSubstring="kaspersky" />
+		  <item_0019 unique_id = "0x53ccc9a9" name="up2date.exe"	   pathSubstring="kaspersky" />
+		  <item_0020 unique_id = "0x53ccc9a9" name="vapm.exe"		  pathSubstring="kaspersky" />
+		  <item_0021 unique_id = "0x53ccc9a9" name="node.exe"		  pathSubstring="kaspersky" />
+		  <item_0022 unique_id = "0x53ccc9a9" name="kpm_service.exe"   pathSubstring="kaspersky" />
+		  <item_0023 unique_id = "0x53ccc9a9" name="kpm.exe"		   pathSubstring="kaspersky" />
+		  <item_0024 unique_id = "0x53ccc9a9" name="avpsus.exe"	   pathSubstring="kaspersky" />
+		  <item_0025 unique_id = "0x53ccc9a9" name="kpm_tray.exe"	 pathSubstring="kaspersky" />
+		</processesOfInterest>
+		<analyzers>
+		  <item_0000 unique_id = "0x62e37fc9" type="cpu" probability="50" overuseThresholdValue="18" overuseThresholdDurationInSec="12" immunityIntervalInSec="300"/>
+		  <item_0001 unique_id = "0x62e37fc9" type="disk" probability="50" overuseThresholdValue="30" overuseThresholdDurationInSec="18" immunityIntervalInSec="300"/>
+		  <item_0002 unique_id = "0x62e37fc9" type="klif" probability="100" overuseDurationInMs="9500" immunityIntervalInSec="300"/>
+		  <item_0003 unique_id = "0x62e37fc9" type="klsw" probability="50" overuseDurationInMs="4500" immunityIntervalInSec="300"/>
+		  <item_0004 unique_id = "0x62e37fc9" type="klgui" probability="0" overuseDurationInMs="60000" immunityIntervalInSec="0"/>
+		  <item_0005 unique_id = "0x62e37fc9" type="mem" probability="20" overuseThresholdValue="262144" overuseThresholdDurationInSec="1" immunityIntervalInSec="300"/>
+		  <item_0006 unique_id = "0x62e37fc9" type="kltp" probability="20" overuseDurationInMs="9500" immunityIntervalInSec="300" detectReportType="0x02" />
+		  <item_0007 unique_id = "0x62e37fc9" type="perftest" probability="100" overuseDurationInMs="1000" immunityIntervalInSec="0"/>
+		  <item_0008 unique_id = "0x62e37fc9" type="diskops" probability="20" overuseThresholdValue="300" overuseThresholdDurationInSec="1" immunityIntervalInSec="1" intervalLengthMs="300000" />
+		  <item_0009 unique_id = "0x62e37fc9" type="update" probability="4" immunityIntervalInSec="300" />
+		  <item_0010 unique_id = "0x62e37fc9" type="kltp_no_ssl" probability="20" overuseDurationInMs="9500" immunityIntervalInSec="300" />
+		</analyzers>
+	  </settings>
+	</default>
+	<trustedDomain
+	  unique_id="0x202aab09"
+		>
+	  <settings
+		unique_id="0x53f65c29"
+		settingsVersion="5"
+		runInVirtualEnvironment="0"
+		mainProbabilityBase="6"
+		probabilityXperf="200"
+		probabilityPostAnalyzing="100"
+		xperfDurationInSec="60"
+		xperfMaxIncidents="2"
+		xperfPeriodInMinutes="87840"
+		xperfFreeSpaceMb="10240"
+		reportTraceSending="0"
+		ksnAutoSending="1"
+		zipEtlFile="1"
+		reloggingEtl="1"
+		relogUsername="1"
+		filterEtlOnPostAnalysis="1"
+		perfmonVersion="1.9.172.0"
+		trustedDomain  = "avp.ru"
+		ksnPrefixInfo = "TrustedDomain"
+			>
+		<supportedOsVersion
+		  unique_id = "0x3cbe426" major="6" minor="2"/>
+		<sessions>
+		  <item_0000
+			unique_id = "0x1bcb2a40"
+			type="user"
+			guid="720D1C6A9E984B4ABEE8F814DFAF4313"
+			sessionName="KL Perfmon"
+			traceMode="0x00000100"
+					>
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="0f67e49ffe514e9fb4906f2948cc6027" name="Microsoft-Windows-Kernel-Processor-Power" minCpuNum="2" keywordMaskAny="0x2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="12"/>
+				</eventsFilter>
+			  </item_0000>
+			  <item_0001 unique_id = "0x24778f70" guid="c7bde69ae1e04177b6ef283ad1525271" name="Microsoft-Windows-Kernel-Disk" minCpuNum="2" minRamMb="3000"/>
+			  <item_0002 unique_id = "0x24778f70" guid="22fb2cd60e7b422ba0c72fad1fd0e716" name="Microsoft-Windows-Kernel-Process" minCpuNum="2" keywordMaskAny="0x90"/>
+			  <item_0003 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x0A"/>
+			  <item_0004 unique_id = "0x24778f70" guid="2f07e2ee15db40f190ef9d7ba282188a" name="Microsoft-Windows-TCPIP" minCpuNum="2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1332"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="1074"/>
+				</eventsFilter>
+			  </item_0004>
+			  <item_0005 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0006 unique_id = "0x24778f70" guid="58782eb6ba5d4d92b111c959559daaae" name="Kaspersky-TrafficProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="8"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="9"/>
+				</eventsFilter>
+			  </item_0006>
+			  <item_0007 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher" keywordMaskAny="0x8" />
+			  <item_0008 unique_id = "0x24778f70" guid="d1d93ef7e1f24f45994303d245fe6c00" name="Microsoft-Windows-Kernel-Memory" minCpuNum="2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="2"/>
+				</eventsFilter>
+			  </item_0008>
+			  <item_0009 unique_id = "0x24778f70" guid="64be5cc44a8c4071a67ecf34e276dde8" name="KasperskyLab.Perftest" />
+			  <item_0010 unique_id = "0x24778f70" guid="09ee543674ca4fafba5d924eb4b9aaa7" name="Kaspersky-SslProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="6"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="7"/>
+				</eventsFilter>
+			  </item_0010>
+			</providers>
+		  </item_0000>
+		</sessions>
+		<xperf>
+		  <item_0000
+			unique_id = "0x1bcb2a40"
+			type="user"
+			guid="0B29BDAB318C4CCDAF632E33931C7356"
+			sessionName="KL User Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "8"
+			etwMaxBuffers = "16"
+			maxLogFileSizeInMb = "512"
+			fileName="%DataRoot%/temp/user.etl"
+			traceMode="0x00000002"
+					>
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="0f67e49ffe514e9fb4906f2948cc6027" name="Microsoft-Windows-Kernel-Processor-Power" keywordMaskAny="0x2">
+				<eventsFilter>
+				  <event unique_id = "0xa09c0c9c" id="12"/>
+				</eventsFilter>
+			  </item_0000>
+			  <item_0001 unique_id = "0x24778f70" guid="c7bde69ae1e04177b6ef283ad1525271" name="Microsoft-Windows-Kernel-Disk"/>
+			  <item_0002 unique_id = "0x24778f70" guid="22fb2cd60e7b422ba0c72fad1fd0e716" name="Microsoft-Windows-Kernel-Process" keywordMaskAny="0x90"/>
+			  <item_0003 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x0A"/>
+			  <item_0004 unique_id = "0x24778f70" guid="59ef7e6e44d84c9da6805f392b7fc8c4" name="KLPerfmon"/>
+			  <item_0005 unique_id = "0x24778f70" guid="f3adfbc139074373ae4154cd03d45622" name="Kaspersky-Avtech" keywordMaskAny="0x1">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1"/>
+				</eventsFilter>
+			  </item_0005>			  
+			  <item_0006 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0007 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher"/>
+			  <item_0008 unique_id = "0x24778f70" guid="cf1bec7e81284264a60a524adc7f7fe6" name="KIS_UI"/>
+			  <item_0009 unique_id = "0x24778f70" guid="8322993672d34f2bbd18fd40ad3e8967" name="Kaspersky-HttpProcessingProvider"/>
+			  <item_0010 unique_id = "0x24778f70" guid="6a8b72eab32649ff9a12d6883f20830a" name="Kaspersky-ProcessMonitor"/>
+			  <item_0011 unique_id = "0x24778f70" guid="407ba70d8e19402eb6333059b6cf1e6e" name="Kaspersky-Hips"/>
+			  <item_0012 unique_id = "0x24778f70" guid="58782eb6ba5d4d92b111c959559daaae" name="Kaspersky-TrafficProcessingProvider"/>
+			  <item_0013 unique_id = "0x24778f70" guid="d1d93ef7e1f24f45994303d245fe6c00" name="Microsoft-Windows-Kernel-Memory"/>
+			  <item_0014 unique_id = "0x24778f70" guid="09ee543674ca4fafba5d924eb4b9aaa7" name="Kaspersky-SslProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="6"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="7"/>
+				</eventsFilter>
+			  </item_0014>
+			</providers>
+		  </item_0000>
+		  <item_0001
+			unique_id = "0x1bcb2a40"
+			type="kernel"
+			guidW7="9e814aad320411d29a82006008a86939"
+			guid="FF34282537144E0185A59111705D4D10"
+			sessionNameW7="NT Kernel Logger"
+			sessionName="KL Kernel Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "80"
+			etwMaxBuffers = "160"
+			maxLogFileSizeInMb = "1536"
+			fileName="%DataRoot%/temp/kernel.etl"
+			traceMode="0x02000000"
+			>
+			  <enableKernelFlag> 
+				<item_0000 unique_id="0x161ba6f3" val="0x03" pos="0x00" ind="0x1" type="PROC_THREAD" />
+				<item_0001 unique_id="0x161ba6f3" val="0x04" pos="0x00" ind="0x1" type="LOADER" />
+				<item_0002 unique_id="0x161ba6f3" val="0x02" pos="0x01" ind="0x1" type="FILENAME" />
+				<item_0003 unique_id="0x161ba6f3" val="0x03" pos="0x01" ind="0x1" type="DISK_IO" />
+				<item_0004 unique_id="0x161ba6f3" val="0x04" pos="0x01" ind="0x1" type="DISK_IO_INIT" />
+				<item_0005 unique_id="0x161ba6f3" val="0x20" pos="0x01" ind="0x1" type="HARD_FAULTS" />
+				<item_0006 unique_id="0x161ba6f3" val="0x02" pos="0x03" ind="0x1" type="FILE_IO" />
+				<item_0007 unique_id="0x161ba6f3" val="0x04" pos="0x03" ind="0x1" type="FILE_IO_INIT" />
+				<item_0008 unique_id="0x161ba6f3" val="0x02" pos="0x04" ind="0x1" type="PROFILE" />
+				<item_0009 unique_id="0x161ba6f3" val="0x04" pos="0x04" ind="0x1" type="CSWITCH" />
+				<item_0010 unique_id="0x161ba6f3" val="0x02" pos="0x05" ind="0x1" type="DISPATCHER" />
+			  </enableKernelFlag>
+			  <stackWalk> 
+				<item_0000 unique_id="0xef931ff5" val="0x0F2E" ind="0x3" type="Profile" />
+				<item_0001 unique_id="0xef931ff5" val="0x0524" ind="0x3" type="CSwitch" />
+				<item_0002 unique_id="0xef931ff5" val="0x0532" ind="0x3" type="ReadyThread" />
+			  </stackWalk>
+		  </item_0001>
+		</xperf>
+
+		<processesOfInterest>
+		  <item_0000 unique_id = "0x53ccc9a9" name="avp.exe"		   pathSubstring="" />
+		  <item_0001 unique_id = "0x53ccc9a9" name="avpui.exe"		 pathSubstring="" />
+		  <item_0002 unique_id = "0x53ccc9a9" name="ksde.exe"		  pathSubstring="kaspersky" />
+		  <item_0003 unique_id = "0x53ccc9a9" name="ksdeui.exe"		pathSubstring="kaspersky" />
+		  <item_0004 unique_id = "0x53ccc9a9" name="perfmon_tool.exe"  pathSubstring="" />
+		  <item_0005 unique_id = "0x53ccc9a9" name="avpdtagt.exe"	  pathSubstring="kaspersky" />
+		  <item_0006 unique_id = "0x53ccc9a9" name="getsysteminfo.exe" pathSubstring="kaspersky" />
+		  <item_0007 unique_id = "0x53ccc9a9" name="klcsldcl.exe"	  pathSubstring="kaspersky" />
+		  <item_0008 unique_id = "0x53ccc9a9" name="klcspxy.exe"	   pathSubstring="kaspersky" />
+		  <item_0009 unique_id = "0x53ccc9a9" name="kldumper.exe"	  pathSubstring="kaspersky" />
+		  <item_0010 unique_id = "0x53ccc9a9" name="klnagchk.exe"	  pathSubstring="kaspersky" />
+		  <item_0011 unique_id = "0x53ccc9a9" name="klnagent.exe"	  pathSubstring="kaspersky" />
+		  <item_0012 unique_id = "0x53ccc9a9" name="klnagwds.exe"	  pathSubstring="kaspersky" />
+		  <item_0013 unique_id = "0x53ccc9a9" name="klrbtagt.exe"	  pathSubstring="kaspersky" />
+		  <item_0014 unique_id = "0x53ccc9a9" name="klriwrap.exe"	  pathSubstring="kaspersky" />
+		  <item_0015 unique_id = "0x53ccc9a9" name="klshwmsg.exe"	  pathSubstring="kaspersky" />
+		  <item_0016 unique_id = "0x53ccc9a9" name="klwnstman.exe"	 pathSubstring="kaspersky" />
+		  <item_0017 unique_id = "0x53ccc9a9" name="lsexec.exe"		pathSubstring="kaspersky" />
+		  <item_0018 unique_id = "0x53ccc9a9" name="tslauncher.exe"	pathSubstring="kaspersky" />
+		  <item_0019 unique_id = "0x53ccc9a9" name="up2date.exe"	   pathSubstring="kaspersky" />
+		  <item_0020 unique_id = "0x53ccc9a9" name="vapm.exe"		  pathSubstring="kaspersky" />
+		  <item_0020 unique_id = "0x53ccc9a9" name="avpsb.exe"		 pathSubstring="kaspersky" />
+		  <item_0021 unique_id = "0x53ccc9a9" name="node.exe"		  pathSubstring="kaspersky" />
+		  <item_0022 unique_id = "0x53ccc9a9" name="kpm_service.exe"   pathSubstring="kaspersky" />
+		  <item_0023 unique_id = "0x53ccc9a9" name="kpm.exe"		   pathSubstring="kaspersky" />
+		  <item_0024 unique_id = "0x53ccc9a9" name="avpsus.exe"	   pathSubstring="kaspersky" />
+		  <item_0025 unique_id = "0x53ccc9a9" name="kpm_tray.exe"	 pathSubstring="kaspersky" />
+		</processesOfInterest>
+		<analyzers>
+		  <item_0000 unique_id = "0x62e37fc9" type="cpu" probability="50" overuseThresholdValue="18" overuseThresholdDurationInSec="12" immunityIntervalInSec="300"/>
+		  <item_0001 unique_id = "0x62e37fc9" type="disk" probability="50" overuseThresholdValue="30" overuseThresholdDurationInSec="18" immunityIntervalInSec="300"/>
+		  <item_0002 unique_id = "0x62e37fc9" type="klif" probability="100" overuseDurationInMs="3000" immunityIntervalInSec="300"/>
+		  <item_0003 unique_id = "0x62e37fc9" type="klsw" probability="50" overuseDurationInMs="4500" immunityIntervalInSec="300"/>
+		  <item_0004 unique_id = "0x62e37fc9" type="klgui" probability="0" overuseDurationInMs="60000" immunityIntervalInSec="0"/>
+		  <item_0005 unique_id = "0x62e37fc9" type="mem" probability="20" overuseThresholdValue="262144" overuseThresholdDurationInSec="1" immunityIntervalInSec="300"/>
+		  <item_0006 unique_id = "0x62e37fc9" type="kltp" probability="20" overuseDurationInMs="9500" immunityIntervalInSec="300" detectReportType="0x02" />
+		  <item_0007 unique_id = "0x62e37fc9" type="perftest" probability="100" overuseDurationInMs="1000" immunityIntervalInSec="0"/>
+		  <item_0008 unique_id = "0x62e37fc9" type="diskops" probability="20" overuseThresholdValue="300" overuseThresholdDurationInSec="1" immunityIntervalInSec="1" intervalLengthMs="300000" />
+		  <item_0009 unique_id = "0x62e37fc9" type="update" probability="4" immunityIntervalInSec="300" />
+		  <item_0010 unique_id = "0x62e37fc9" type="kltp_no_ssl" probability="20" overuseDurationInMs="9500" immunityIntervalInSec="300" />
+		</analyzers>
+	  </settings>
+	</trustedDomain>
+  </kes>
+  <kar
+	unique_id="0x90c9009"
+	>
+	<default
+		unique_id="0x368fd1e0"
+		>
+	  <settings
+			unique_id="0x53f65c29"
+			settingsVersion="5"
+			runInVirtualEnvironment="0"
+			mainProbabilityBase="20"
+			probabilityXperf="10"
+			probabilityPostAnalyzing="10"
+			xperfDurationInSec="60"
+			xperfMaxIncidents="2"
+			xperfPeriodInMinutes="87840"
+			xperfFreeSpaceMb="10240"
+			reportTraceSending="1"
+			ksnAutoSending="0"
+			zipEtlFile="0"
+			reloggingEtl="0"
+			relogUsername="0"
+			filterEtlOnPostAnalysis="1"
+			perfmonVersion="1.9.172.0"
+			trustedDomain  = "avp.ru"
+			ksnPrefixInfo = "kar"
+			>
+		<supportedOsVersion
+		  unique_id = "0x3cbe426" major="6" minor="2"/>
+		<sessions>
+		  <item_0000
+			unique_id = "0x1bcb2a40"
+			type="user"
+			guid="720D1C6A9E984B4ABEE8F814DFAF4313"
+			sessionName="KL Perfmon"
+			traceMode="0x00000100"
+			>
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="0f67e49ffe514e9fb4906f2948cc6027" name="Microsoft-Windows-Kernel-Processor-Power" minCpuNum="2" keywordMaskAny="0x2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="12"/>
+				</eventsFilter>
+			  </item_0000>
+			  <item_0001 unique_id = "0x24778f70" guid="c7bde69ae1e04177b6ef283ad1525271" name="Microsoft-Windows-Kernel-Disk" minCpuNum="2" minRamMb="3000"/>
+			  <item_0002 unique_id = "0x24778f70" guid="22fb2cd60e7b422ba0c72fad1fd0e716" name="Microsoft-Windows-Kernel-Process" minCpuNum="2" keywordMaskAny="0x90"/>
+			  <item_0003 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x08"/>
+			  <item_0004 unique_id = "0x24778f70" guid="2f07e2ee15db40f190ef9d7ba282188a" name="Microsoft-Windows-TCPIP" minCpuNum="2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1332"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="1074"/>
+				</eventsFilter>
+			  </item_0004>
+			  <item_0005 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0006 unique_id = "0x24778f70" guid="58782eb6ba5d4d92b111c959559daaae" name="Kaspersky-TrafficProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="8"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="9"/>
+				</eventsFilter>
+			  </item_0006>
+			  <item_0007 unique_id = "0x24778f70" guid="eb94905c83704e848ed7c43dfb6b1056" name="KasperskyLab.UI.Platform.Services.Statistics.UIEtwPublisher" />
+			  <item_0008 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher" keywordMaskAny="0x8" />
+			  <item_0009 unique_id = "0x24778f70" guid="d1d93ef7e1f24f45994303d245fe6c00" name="Microsoft-Windows-Kernel-Memory" minCpuNum="2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="2"/>
+				</eventsFilter>
+			  </item_0009>
+			  <item_0010 unique_id = "0x24778f70" guid="64be5cc44a8c4071a67ecf34e276dde8" name="KasperskyLab.Perftest" />
+			  <item_0011 unique_id = "0x24778f70" guid="09ee543674ca4fafba5d924eb4b9aaa7" name="Kaspersky-SslProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="6"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="7"/>
+				</eventsFilter>
+			  </item_0011>
+			</providers>
+		  </item_0000>
+		</sessions>
+		<xperf>
+		  <item_0000
+			unique_id = "0x1bcb2a40"
+			type="user"
+			guid="0B29BDAB318C4CCDAF632E33931C7356"
+			sessionName="KL User Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "8"
+			etwMaxBuffers = "16"
+			maxLogFileSizeInMb = "512"
+			fileName="%DataRoot%/temp/user.etl"
+			traceMode="0x00000002"
+			>
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="0f67e49ffe514e9fb4906f2948cc6027" name="Microsoft-Windows-Kernel-Processor-Power" keywordMaskAny="0x2">
+				<eventsFilter>
+				  <event unique_id = "0xa09c0c9c" id="12"/>
+				</eventsFilter>
+			  </item_0000>
+			  <item_0001 unique_id = "0x24778f70" guid="c7bde69ae1e04177b6ef283ad1525271" name="Microsoft-Windows-Kernel-Disk"/>
+			  <item_0002 unique_id = "0x24778f70" guid="22fb2cd60e7b422ba0c72fad1fd0e716" name="Microsoft-Windows-Kernel-Process" keywordMaskAny="0x90"/>
+			  <item_0003 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x08"/>
+			  <item_0004 unique_id = "0x24778f70" guid="59ef7e6e44d84c9da6805f392b7fc8c4" name="KLPerfmon"/>
+			  <item_0005 unique_id = "0x24778f70" guid="f3adfbc139074373ae4154cd03d45622" name="Kaspersky-Avtech" keywordMaskAny="0x1">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1"/>
+				</eventsFilter>
+			  </item_0005>			  			  
+			  <item_0006 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0007 unique_id = "0x24778f70" guid="eb94905c83704e848ed7c43dfb6b1056" name="KasperskyLab.UI.Platform.Services.Statistics.UIEtwPublisher"/>
+			  <item_0008 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher"/>
+			  <item_0009 unique_id = "0x24778f70" guid="cf1bec7e81284264a60a524adc7f7fe6" name="KIS_UI"/>
+			  <item_0010 unique_id = "0x24778f70" guid="8322993672d34f2bbd18fd40ad3e8967" name="Kaspersky-HttpProcessingProvider"/>
+			  <item_0011 unique_id = "0x24778f70" guid="6a8b72eab32649ff9a12d6883f20830a" name="Kaspersky-ProcessMonitor"/>
+			  <item_0012 unique_id = "0x24778f70" guid="407ba70d8e19402eb6333059b6cf1e6e" name="Kaspersky-Hips"/>
+			  <item_0013 unique_id = "0x24778f70" guid="58782eb6ba5d4d92b111c959559daaae" name="Kaspersky-TrafficProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="8"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="9"/>
+				</eventsFilter>
+			  </item_0013>
+			  <item_0014 unique_id = "0x24778f70" guid="d1d93ef7e1f24f45994303d245fe6c00" name="Microsoft-Windows-Kernel-Memory">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="2"/>
+				</eventsFilter>
+			  </item_0014>
+			  <item_0015 unique_id = "0x24778f70" guid="09ee543674ca4fafba5d924eb4b9aaa7" name="Kaspersky-SslProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="6"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="7"/>
+				</eventsFilter>
+			  </item_0015>
+			</providers>
+		  </item_0000>
+		  <item_0001
+			unique_id = "0x1bcb2a40"
+			type="kernel"
+			guidW7="9e814aad320411d29a82006008a86939"
+			guid="FF34282537144E0185A59111705D4D10"
+			sessionNameW7="NT Kernel Logger"
+			sessionName="KL Kernel Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "80"
+			etwMaxBuffers = "160"
+			maxLogFileSizeInMb = "1536"
+			fileName="%DataRoot%/temp/kernel.etl"
+			traceMode="0x02000000"
+			>
+			  <enableKernelFlag> 
+				<item_0000 unique_id="0x161ba6f3" val="0x03" pos="0x00" ind="0x1" type="PROC_THREAD" />
+				<item_0001 unique_id="0x161ba6f3" val="0x04" pos="0x00" ind="0x1" type="LOADER" />
+				<item_0002 unique_id="0x161ba6f3" val="0x02" pos="0x01" ind="0x1" type="FILENAME" />
+				<item_0003 unique_id="0x161ba6f3" val="0x03" pos="0x01" ind="0x1" type="DISK_IO" />
+				<item_0004 unique_id="0x161ba6f3" val="0x04" pos="0x01" ind="0x1" type="DISK_IO_INIT" />
+				<item_0005 unique_id="0x161ba6f3" val="0x20" pos="0x01" ind="0x1" type="HARD_FAULTS" />
+				<item_0006 unique_id="0x161ba6f3" val="0x02" pos="0x03" ind="0x1" type="FILE_IO" />
+				<item_0007 unique_id="0x161ba6f3" val="0x04" pos="0x03" ind="0x1" type="FILE_IO_INIT" />
+				<item_0008 unique_id="0x161ba6f3" val="0x02" pos="0x04" ind="0x1" type="PROFILE" />
+				<item_0009 unique_id="0x161ba6f3" val="0x04" pos="0x04" ind="0x1" type="CSWITCH" />
+				<item_0010 unique_id="0x161ba6f3" val="0x02" pos="0x05" ind="0x1" type="DISPATCHER" />
+			  </enableKernelFlag>
+			  <stackWalk> 
+				<item_0000 unique_id="0xef931ff5" val="0x0F2E" ind="0x3" type="Profile" />
+				<item_0001 unique_id="0xef931ff5" val="0x0524" ind="0x3" type="CSwitch" />
+				<item_0002 unique_id="0xef931ff5" val="0x0532" ind="0x3" type="ReadyThread" />
+			  </stackWalk>
+			</item_0001>
+		</xperf>
+		<processesOfInterest>
+		  <item_0000 unique_id = "0x53ccc9a9" name="avp.exe"		  pathSubstring="" />
+		  <item_0001 unique_id = "0x53ccc9a9" name="avpui.exe"		pathSubstring="" />
+		  <item_0002 unique_id = "0x53ccc9a9" name="ksde.exe"		 pathSubstring="kaspersky" />
+		  <item_0003 unique_id = "0x53ccc9a9" name="ksdeui.exe"	   pathSubstring="kaspersky" />
+		  <item_0004 unique_id = "0x53ccc9a9" name="perfmon_tool.exe" pathSubstring="" />
+		  <item_0005 unique_id = "0x53ccc9a9" name="avpsb.exe"		pathSubstring="kaspersky" />
+		  <item_0006 unique_id = "0x53ccc9a9" name="node.exe"		 pathSubstring="kaspersky" />
+		  <item_0007 unique_id = "0x53ccc9a9" name="kpm_service.exe"  pathSubstring="kaspersky" />
+		  <item_0008 unique_id = "0x53ccc9a9" name="kpm.exe"		  pathSubstring="kaspersky" />
+		  <item_0009 unique_id = "0x53ccc9a9" name="klcsldcl.exe"	 pathSubstring="kaspersky" />
+		  <item_0010 unique_id = "0x53ccc9a9" name="up2date.exe"	  pathSubstring="kaspersky" />
+		  <item_0011 unique_id = "0x53ccc9a9" name="avpsus.exe"	   pathSubstring="kaspersky" />
+		  <item_0012 unique_id = "0x53ccc9a9" name="kpm_tray.exe"	 pathSubstring="kaspersky" />
+		  <item_0013 unique_id = "0x53ccc9a9" name="anti_ransom.exe"	   pathSubstring="" />
+		  <item_0014 unique_id = "0x53ccc9a9" name="anti_ransom_gui.exe"	 pathSubstring="" />		  
+		</processesOfInterest>
+		<analyzers>
+		  <item_0000 unique_id = "0x62e37fc9" type="cpu" probability="50" overuseThresholdValue="18" overuseThresholdDurationInSec="12" immunityIntervalInSec="300"/>
+		  <item_0001 unique_id = "0x62e37fc9" type="disk" probability="50" overuseThresholdValue="30" overuseThresholdDurationInSec="18" immunityIntervalInSec="300"/>
+		  <item_0002 unique_id = "0x62e37fc9" type="klif" probability="100" overuseDurationInMs="9500" immunityIntervalInSec="300"/>
+		  <item_0003 unique_id = "0x62e37fc9" type="klsw" probability="50" overuseDurationInMs="4500" immunityIntervalInSec="300"/>
+		  <item_0004 unique_id = "0x62e37fc9" type="klgui" probability="0" overuseDurationInMs="60000" immunityIntervalInSec="0"/>
+		  <item_0005 unique_id = "0x62e37fc9" type="mem" probability="20" overuseThresholdValue="262144" overuseThresholdDurationInSec="1" immunityIntervalInSec="300"/>
+		  <item_0006 unique_id = "0x62e37fc9" type="kltp" probability="20" overuseDurationInMs="9500" immunityIntervalInSec="300" detectReportType="0x02" />
+		  <item_0007 unique_id = "0x62e37fc9" type="perftest" probability="100" overuseDurationInMs="1000" immunityIntervalInSec="0"/>
+		  <item_0008 unique_id = "0x62e37fc9" type="diskops" probability="20" overuseThresholdValue="300" overuseThresholdDurationInSec="1" immunityIntervalInSec="1" intervalLengthMs="300000" />
+		  <item_0009 unique_id = "0x62e37fc9" type="update" probability="4" immunityIntervalInSec="300" />
+		  <item_0010 unique_id = "0x62e37fc9" type="kltp_no_ssl" probability="20" overuseDurationInMs="9500" immunityIntervalInSec="300" />
+		</analyzers>
+	  </settings>
+	</default>
+	<trustedDomain
+	  unique_id="0x202aab09"
+	  >
+	  <settings
+		unique_id="0x53f65c29"
+		settingsVersion="5"
+		runInVirtualEnvironment="0"
+		mainProbabilityBase="6"
+		probabilityXperf="0"
+		probabilityPostAnalyzing="100"
+		xperfDurationInSec="60"
+		xperfMaxIncidents="2"
+		xperfPeriodInMinutes="87840"
+		xperfFreeSpaceMb="10240"
+		reportTraceSending="1"
+		ksnAutoSending="0"
+		zipEtlFile="0"
+		reloggingEtl="0"
+		relogUsername="0"
+		filterEtlOnPostAnalysis="1"
+		perfmonVersion="1.9.172.0"
+		trustedDomain  = "avp.ru"
+		ksnPrefixInfo = "kar_TrustedDomain"
+		>
+		<supportedOsVersion
+		  unique_id = "0x3cbe426" major="6" minor="2"/>
+		<sessions>
+		  <item_0000
+			  unique_id = "0x1bcb2a40"
+			  type="user"
+			  guid="720D1C6A9E984B4ABEE8F814DFAF4313"
+			  sessionName="KL Perfmon"
+			  traceMode="0x00000100"
+			  >
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="0f67e49ffe514e9fb4906f2948cc6027" name="Microsoft-Windows-Kernel-Processor-Power" minCpuNum="2" keywordMaskAny="0x2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="12"/>
+				</eventsFilter>
+			  </item_0000>
+			  <item_0001 unique_id = "0x24778f70" guid="c7bde69ae1e04177b6ef283ad1525271" name="Microsoft-Windows-Kernel-Disk" minCpuNum="2" minRamMb="3000"/>
+			  <item_0002 unique_id = "0x24778f70" guid="22fb2cd60e7b422ba0c72fad1fd0e716" name="Microsoft-Windows-Kernel-Process" minCpuNum="2" keywordMaskAny="0x90"/>
+			  <item_0003 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x08"/>
+			  <item_0004 unique_id = "0x24778f70" guid="2f07e2ee15db40f190ef9d7ba282188a" name="Microsoft-Windows-TCPIP" minCpuNum="2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1332"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="1074"/>
+				</eventsFilter>
+			  </item_0004>
+			  <item_0005 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0006 unique_id = "0x24778f70" guid="58782eb6ba5d4d92b111c959559daaae" name="Kaspersky-TrafficProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="8"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="9"/>
+				</eventsFilter>
+			  </item_0006>
+			  <item_0007 unique_id = "0x24778f70" guid="eb94905c83704e848ed7c43dfb6b1056" name="KasperskyLab.UI.Platform.Services.Statistics.UIEtwPublisher" />
+			  <item_0008 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher" keywordMaskAny="0x8" />
+			  <item_0009 unique_id = "0x24778f70" guid="d1d93ef7e1f24f45994303d245fe6c00" name="Microsoft-Windows-Kernel-Memory" minCpuNum="2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="2"/>
+				</eventsFilter>
+			  </item_0009>
+			  <item_0010 unique_id = "0x24778f70" guid="64be5cc44a8c4071a67ecf34e276dde8" name="KasperskyLab.Perftest" />
+			  <item_0011 unique_id = "0x24778f70" guid="09ee543674ca4fafba5d924eb4b9aaa7" name="Kaspersky-SslProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="6"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="7"/>
+				</eventsFilter>
+			  </item_0011>
+			</providers>
+		  </item_0000>
+		</sessions>
+		<xperf>
+		  <item_0000
+			unique_id = "0x1bcb2a40"
+			type="user"
+			guid="0B29BDAB318C4CCDAF632E33931C7356"
+			sessionName="KL User Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "8"
+			etwMaxBuffers = "16"
+			maxLogFileSizeInMb = "512"
+			fileName="%DataRoot%/temp/user.etl"
+			traceMode="0x00000002"
+			>
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="0f67e49ffe514e9fb4906f2948cc6027" name="Microsoft-Windows-Kernel-Processor-Power" keywordMaskAny="0x2">
+				<eventsFilter>
+				  <event unique_id = "0xa09c0c9c" id="12"/>
+				</eventsFilter>
+			  </item_0000>
+			  <item_0001 unique_id = "0x24778f70" guid="c7bde69ae1e04177b6ef283ad1525271" name="Microsoft-Windows-Kernel-Disk"/>
+			  <item_0002 unique_id = "0x24778f70" guid="22fb2cd60e7b422ba0c72fad1fd0e716" name="Microsoft-Windows-Kernel-Process" keywordMaskAny="0x90"/>
+			  <item_0003 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x08"/>
+			  <item_0004 unique_id = "0x24778f70" guid="59ef7e6e44d84c9da6805f392b7fc8c4" name="KLPerfmon"/>
+			  <item_0005 unique_id = "0x24778f70" guid="f3adfbc139074373ae4154cd03d45622" name="Kaspersky-Avtech" keywordMaskAny="0x1">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1"/>
+				</eventsFilter>
+			  </item_0005>			  
+			  <item_0006 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0007 unique_id = "0x24778f70" guid="eb94905c83704e848ed7c43dfb6b1056" name="KasperskyLab.UI.Platform.Services.Statistics.UIEtwPublisher"/>
+			  <item_0008 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher"/>
+			  <item_0009 unique_id = "0x24778f70" guid="cf1bec7e81284264a60a524adc7f7fe6" name="KIS_UI"/>
+			  <item_0010 unique_id = "0x24778f70" guid="8322993672d34f2bbd18fd40ad3e8967" name="Kaspersky-HttpProcessingProvider"/>
+			  <item_0011 unique_id = "0x24778f70" guid="6a8b72eab32649ff9a12d6883f20830a" name="Kaspersky-ProcessMonitor"/>
+			  <item_0012 unique_id = "0x24778f70" guid="407ba70d8e19402eb6333059b6cf1e6e" name="Kaspersky-Hips"/>
+			  <item_0013 unique_id = "0x24778f70" guid="58782eb6ba5d4d92b111c959559daaae" name="Kaspersky-TrafficProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="8"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="9"/>
+				</eventsFilter>
+			  </item_0013>
+			  <item_0014 unique_id = "0x24778f70" guid="d1d93ef7e1f24f45994303d245fe6c00" name="Microsoft-Windows-Kernel-Memory">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="2"/>
+				</eventsFilter>
+			  </item_0014>
+			  <item_0015 unique_id = "0x24778f70" guid="09ee543674ca4fafba5d924eb4b9aaa7" name="Kaspersky-SslProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="6"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="7"/>
+				</eventsFilter>
+			  </item_0015>
+			</providers>
+		  </item_0000>
+		  <item_0001
+			unique_id = "0x1bcb2a40"
+			type="kernel"
+			guidW7="9e814aad320411d29a82006008a86939"
+			guid="FF34282537144E0185A59111705D4D10"
+			sessionNameW7="NT Kernel Logger"
+			sessionName="KL Kernel Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "80"
+			etwMaxBuffers = "160"
+			maxLogFileSizeInMb = "1536"
+			fileName="%DataRoot%/temp/kernel.etl"
+			traceMode="0x02000000"
+			>
+			  <enableKernelFlag>
+				<item_0000 unique_id="0x161ba6f3" val="0x03" pos="0x00" ind="0x1" type="PROC_THREAD" />
+				<item_0001 unique_id="0x161ba6f3" val="0x04" pos="0x00" ind="0x1" type="LOADER" />
+				<item_0002 unique_id="0x161ba6f3" val="0x02" pos="0x01" ind="0x1" type="FILENAME" />
+				<item_0003 unique_id="0x161ba6f3" val="0x03" pos="0x01" ind="0x1" type="DISK_IO" />
+				<item_0004 unique_id="0x161ba6f3" val="0x04" pos="0x01" ind="0x1" type="DISK_IO_INIT" />
+				<item_0005 unique_id="0x161ba6f3" val="0x20" pos="0x01" ind="0x1" type="HARD_FAULTS" />
+				<item_0006 unique_id="0x161ba6f3" val="0x02" pos="0x03" ind="0x1" type="FILE_IO" />
+				<item_0007 unique_id="0x161ba6f3" val="0x04" pos="0x03" ind="0x1" type="FILE_IO_INIT" />
+				<item_0008 unique_id="0x161ba6f3" val="0x02" pos="0x04" ind="0x1" type="PROFILE" />
+				<item_0009 unique_id="0x161ba6f3" val="0x04" pos="0x04" ind="0x1" type="CSWITCH" />
+				<item_0010 unique_id="0x161ba6f3" val="0x02" pos="0x05" ind="0x1" type="DISPATCHER" />
+			  </enableKernelFlag>
+			  <stackWalk>
+				<item_0000 unique_id="0xef931ff5" val="0x0F2E" ind="0x3" type="Profile" />
+				<item_0001 unique_id="0xef931ff5" val="0x0524" ind="0x3" type="CSwitch" />
+				<item_0002 unique_id="0xef931ff5" val="0x0532" ind="0x3" type="ReadyThread" />
+			  </stackWalk>
+			</item_0001>
+		</xperf>
+		<processesOfInterest>
+		  <item_0000 unique_id = "0x53ccc9a9" name="avp.exe"		  pathSubstring="" />
+		  <item_0001 unique_id = "0x53ccc9a9" name="avpui.exe"		pathSubstring="" />
+		  <item_0002 unique_id = "0x53ccc9a9" name="ksde.exe"		 pathSubstring="kaspersky" />
+		  <item_0003 unique_id = "0x53ccc9a9" name="ksdeui.exe"	   pathSubstring="kaspersky" />
+		  <item_0004 unique_id = "0x53ccc9a9" name="perfmon_tool.exe" pathSubstring="" />
+		  <item_0005 unique_id = "0x53ccc9a9" name="avpsb.exe"		pathSubstring="kaspersky" />
+		  <item_0006 unique_id = "0x53ccc9a9" name="node.exe"		 pathSubstring="kaspersky" />
+		  <item_0007 unique_id = "0x53ccc9a9" name="kpm_service.exe"  pathSubstring="kaspersky" />
+		  <item_0008 unique_id = "0x53ccc9a9" name="kpm.exe"		  pathSubstring="kaspersky" />
+		  <item_0009 unique_id = "0x53ccc9a9" name="klcsldcl.exe"	 pathSubstring="kaspersky" />
+		  <item_0010 unique_id = "0x53ccc9a9" name="up2date.exe"	  pathSubstring="kaspersky" />
+		  <item_0011 unique_id = "0x53ccc9a9" name="avpsus.exe"	   pathSubstring="kaspersky" />
+		  <item_0012 unique_id = "0x53ccc9a9" name="kpm_tray.exe"	 pathSubstring="kaspersky" />		  
+		  <item_0013 unique_id = "0x53ccc9a9" name="anti_ransom.exe"	   pathSubstring="" />
+		  <item_0014 unique_id = "0x53ccc9a9" name="anti_ransom_gui.exe"	 pathSubstring="" />	
+		</processesOfInterest>
+		<analyzers>
+		  <item_0000 unique_id = "0x62e37fc9" type="cpu" probability="50" overuseThresholdValue="18" overuseThresholdDurationInSec="12" immunityIntervalInSec="300"/>
+		  <item_0001 unique_id = "0x62e37fc9" type="disk" probability="50" overuseThresholdValue="30" overuseThresholdDurationInSec="18" immunityIntervalInSec="300"/>
+		  <item_0002 unique_id = "0x62e37fc9" type="klif" probability="100" overuseDurationInMs="3000" immunityIntervalInSec="300"/>
+		  <item_0003 unique_id = "0x62e37fc9" type="klsw" probability="50" overuseDurationInMs="4500" immunityIntervalInSec="300"/>
+		  <item_0004 unique_id = "0x62e37fc9" type="klgui" probability="0" overuseDurationInMs="60000" immunityIntervalInSec="0"/>
+		  <item_0005 unique_id = "0x62e37fc9" type="mem" probability="20" overuseThresholdValue="262144" overuseThresholdDurationInSec="1" immunityIntervalInSec="300"/>
+		  <item_0006 unique_id = "0x62e37fc9" type="kltp" probability="20" overuseDurationInMs="9500" immunityIntervalInSec="300" detectReportType="0x02" />
+		  <item_0007 unique_id = "0x62e37fc9" type="perftest" probability="100" overuseDurationInMs="1000" immunityIntervalInSec="0"/>
+		  <item_0008 unique_id = "0x62e37fc9" type="diskops" probability="20" overuseThresholdValue="300" overuseThresholdDurationInSec="1" immunityIntervalInSec="1" intervalLengthMs="300000" />
+		  <item_0009 unique_id = "0x62e37fc9" type="update" probability="4" immunityIntervalInSec="300" />
+		  <item_0010 unique_id = "0x62e37fc9" type="kltp_no_ssl" probability="20" overuseDurationInMs="9500" immunityIntervalInSec="300" />
+		</analyzers>
+	  </settings>
+	</trustedDomain>
+  </kar>  
+  <karh
+	unique_id="0x90c9009"
+	>
+	<default
+		unique_id="0x368fd1e0"
+		>
+	  <settings
+			unique_id="0x53f65c29"
+			settingsVersion="5"
+			runInVirtualEnvironment="0"
+			mainProbabilityBase="20"
+			probabilityXperf="10"
+			probabilityPostAnalyzing="10"
+			xperfDurationInSec="60"
+			xperfMaxIncidents="2"
+			xperfPeriodInMinutes="87840"
+			xperfFreeSpaceMb="10240"
+			reportTraceSending="1"
+			ksnAutoSending="0"
+			zipEtlFile="0"
+			reloggingEtl="0"
+			relogUsername="0"
+			filterEtlOnPostAnalysis="1"
+			perfmonVersion="1.9.172.0"
+			trustedDomain  = "avp.ru"
+			ksnPrefixInfo = "karh"
+			>
+		<supportedOsVersion
+		  unique_id = "0x3cbe426" major="6" minor="2"/>
+		<sessions>
+		  <item_0000
+			unique_id = "0x1bcb2a40"
+			type="user"
+			guid="720D1C6A9E984B4ABEE8F814DFAF4313"
+			sessionName="KL Perfmon"
+			traceMode="0x00000100"
+			>
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="0f67e49ffe514e9fb4906f2948cc6027" name="Microsoft-Windows-Kernel-Processor-Power" minCpuNum="2" keywordMaskAny="0x2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="12"/>
+				</eventsFilter>
+			  </item_0000>
+			  <item_0001 unique_id = "0x24778f70" guid="c7bde69ae1e04177b6ef283ad1525271" name="Microsoft-Windows-Kernel-Disk" minCpuNum="2" minRamMb="3000"/>
+			  <item_0002 unique_id = "0x24778f70" guid="22fb2cd60e7b422ba0c72fad1fd0e716" name="Microsoft-Windows-Kernel-Process" minCpuNum="2" keywordMaskAny="0x90"/>
+			  <item_0003 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x08"/>
+			  <item_0004 unique_id = "0x24778f70" guid="2f07e2ee15db40f190ef9d7ba282188a" name="Microsoft-Windows-TCPIP" minCpuNum="2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1332"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="1074"/>
+				</eventsFilter>
+			  </item_0004>
+			  <item_0005 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0006 unique_id = "0x24778f70" guid="58782eb6ba5d4d92b111c959559daaae" name="Kaspersky-TrafficProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="8"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="9"/>
+				</eventsFilter>
+			  </item_0006>
+			  <item_0007 unique_id = "0x24778f70" guid="eb94905c83704e848ed7c43dfb6b1056" name="KasperskyLab.UI.Platform.Services.Statistics.UIEtwPublisher" />
+			  <item_0008 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher" keywordMaskAny="0x8" />
+			  <item_0009 unique_id = "0x24778f70" guid="d1d93ef7e1f24f45994303d245fe6c00" name="Microsoft-Windows-Kernel-Memory" minCpuNum="2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="2"/>
+				</eventsFilter>
+			  </item_0009>
+			  <item_0010 unique_id = "0x24778f70" guid="64be5cc44a8c4071a67ecf34e276dde8" name="KasperskyLab.Perftest" />
+			  <item_0011 unique_id = "0x24778f70" guid="09ee543674ca4fafba5d924eb4b9aaa7" name="Kaspersky-SslProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="6"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="7"/>
+				</eventsFilter>
+			  </item_0011>
+			</providers>
+		  </item_0000>
+		</sessions>
+		<xperf>
+		  <item_0000
+			unique_id = "0x1bcb2a40"
+			type="user"
+			guid="0B29BDAB318C4CCDAF632E33931C7356"
+			sessionName="KL User Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "8"
+			etwMaxBuffers = "16"
+			maxLogFileSizeInMb = "512"
+			fileName="%DataRoot%/temp/user.etl"
+			traceMode="0x00000002"
+			>
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="0f67e49ffe514e9fb4906f2948cc6027" name="Microsoft-Windows-Kernel-Processor-Power" keywordMaskAny="0x2">
+				<eventsFilter>
+				  <event unique_id = "0xa09c0c9c" id="12"/>
+				</eventsFilter>
+			  </item_0000>
+			  <item_0001 unique_id = "0x24778f70" guid="c7bde69ae1e04177b6ef283ad1525271" name="Microsoft-Windows-Kernel-Disk"/>
+			  <item_0002 unique_id = "0x24778f70" guid="22fb2cd60e7b422ba0c72fad1fd0e716" name="Microsoft-Windows-Kernel-Process" keywordMaskAny="0x90"/>
+			  <item_0003 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x08"/>
+			  <item_0004 unique_id = "0x24778f70" guid="59ef7e6e44d84c9da6805f392b7fc8c4" name="KLPerfmon"/>
+			  <item_0005 unique_id = "0x24778f70" guid="f3adfbc139074373ae4154cd03d45622" name="Kaspersky-Avtech" keywordMaskAny="0x1">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1"/>
+				</eventsFilter>
+			  </item_0005>			  			  
+			  <item_0006 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0007 unique_id = "0x24778f70" guid="eb94905c83704e848ed7c43dfb6b1056" name="KasperskyLab.UI.Platform.Services.Statistics.UIEtwPublisher"/>
+			  <item_0008 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher"/>
+			  <item_0009 unique_id = "0x24778f70" guid="cf1bec7e81284264a60a524adc7f7fe6" name="KIS_UI"/>
+			  <item_0010 unique_id = "0x24778f70" guid="8322993672d34f2bbd18fd40ad3e8967" name="Kaspersky-HttpProcessingProvider"/>
+			  <item_0011 unique_id = "0x24778f70" guid="6a8b72eab32649ff9a12d6883f20830a" name="Kaspersky-ProcessMonitor"/>
+			  <item_0012 unique_id = "0x24778f70" guid="407ba70d8e19402eb6333059b6cf1e6e" name="Kaspersky-Hips"/>
+			  <item_0013 unique_id = "0x24778f70" guid="58782eb6ba5d4d92b111c959559daaae" name="Kaspersky-TrafficProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="8"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="9"/>
+				</eventsFilter>
+			  </item_0013>
+			  <item_0014 unique_id = "0x24778f70" guid="d1d93ef7e1f24f45994303d245fe6c00" name="Microsoft-Windows-Kernel-Memory">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="2"/>
+				</eventsFilter>
+			  </item_0014>
+			  <item_0015 unique_id = "0x24778f70" guid="09ee543674ca4fafba5d924eb4b9aaa7" name="Kaspersky-SslProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="6"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="7"/>
+				</eventsFilter>
+			  </item_0015>
+			</providers>
+		  </item_0000>
+		  <item_0001
+			unique_id = "0x1bcb2a40"
+			type="kernel"
+			guidW7="9e814aad320411d29a82006008a86939"
+			guid="FF34282537144E0185A59111705D4D10"
+			sessionNameW7="NT Kernel Logger"
+			sessionName="KL Kernel Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "80"
+			etwMaxBuffers = "160"
+			maxLogFileSizeInMb = "1536"
+			fileName="%DataRoot%/temp/kernel.etl"
+			traceMode="0x02000000"
+			>
+			  <enableKernelFlag> 
+				<item_0000 unique_id="0x161ba6f3" val="0x03" pos="0x00" ind="0x1" type="PROC_THREAD" />
+				<item_0001 unique_id="0x161ba6f3" val="0x04" pos="0x00" ind="0x1" type="LOADER" />
+				<item_0002 unique_id="0x161ba6f3" val="0x02" pos="0x01" ind="0x1" type="FILENAME" />
+				<item_0003 unique_id="0x161ba6f3" val="0x03" pos="0x01" ind="0x1" type="DISK_IO" />
+				<item_0004 unique_id="0x161ba6f3" val="0x04" pos="0x01" ind="0x1" type="DISK_IO_INIT" />
+				<item_0005 unique_id="0x161ba6f3" val="0x20" pos="0x01" ind="0x1" type="HARD_FAULTS" />
+				<item_0006 unique_id="0x161ba6f3" val="0x02" pos="0x03" ind="0x1" type="FILE_IO" />
+				<item_0007 unique_id="0x161ba6f3" val="0x04" pos="0x03" ind="0x1" type="FILE_IO_INIT" />
+				<item_0008 unique_id="0x161ba6f3" val="0x02" pos="0x04" ind="0x1" type="PROFILE" />
+				<item_0009 unique_id="0x161ba6f3" val="0x04" pos="0x04" ind="0x1" type="CSWITCH" />
+				<item_0010 unique_id="0x161ba6f3" val="0x02" pos="0x05" ind="0x1" type="DISPATCHER" />
+			  </enableKernelFlag>
+			  <stackWalk> 
+				<item_0000 unique_id="0xef931ff5" val="0x0F2E" ind="0x3" type="Profile" />
+				<item_0001 unique_id="0xef931ff5" val="0x0524" ind="0x3" type="CSwitch" />
+				<item_0002 unique_id="0xef931ff5" val="0x0532" ind="0x3" type="ReadyThread" />
+			  </stackWalk>
+			</item_0001>
+		</xperf>
+		<processesOfInterest>
+		  <item_0000 unique_id = "0x53ccc9a9" name="avp.exe"		  pathSubstring="" />
+		  <item_0001 unique_id = "0x53ccc9a9" name="avpui.exe"		pathSubstring="" />
+		  <item_0002 unique_id = "0x53ccc9a9" name="ksde.exe"		 pathSubstring="kaspersky" />
+		  <item_0003 unique_id = "0x53ccc9a9" name="ksdeui.exe"	   pathSubstring="kaspersky" />
+		  <item_0004 unique_id = "0x53ccc9a9" name="perfmon_tool.exe" pathSubstring="" />
+		  <item_0005 unique_id = "0x53ccc9a9" name="avpsb.exe"		pathSubstring="kaspersky" />
+		  <item_0006 unique_id = "0x53ccc9a9" name="node.exe"		 pathSubstring="kaspersky" />
+		  <item_0007 unique_id = "0x53ccc9a9" name="kpm_service.exe"  pathSubstring="kaspersky" />
+		  <item_0008 unique_id = "0x53ccc9a9" name="kpm.exe"		  pathSubstring="kaspersky" />
+		  <item_0009 unique_id = "0x53ccc9a9" name="klcsldcl.exe"	 pathSubstring="kaspersky" />
+		  <item_0010 unique_id = "0x53ccc9a9" name="up2date.exe"	  pathSubstring="kaspersky" />
+		  <item_0011 unique_id = "0x53ccc9a9" name="avpsus.exe"	   pathSubstring="kaspersky" />
+		  <item_0012 unique_id = "0x53ccc9a9" name="kpm_tray.exe"	 pathSubstring="kaspersky" />
+		  <item_0013 unique_id = "0x53ccc9a9" name="anti_ransom.exe"	   pathSubstring="" />
+		  <item_0014 unique_id = "0x53ccc9a9" name="anti_ransom_gui.exe"	 pathSubstring="" />		  
+		</processesOfInterest>
+		<analyzers>
+		  <item_0000 unique_id = "0x62e37fc9" type="cpu" probability="50" overuseThresholdValue="18" overuseThresholdDurationInSec="12" immunityIntervalInSec="300"/>
+		  <item_0001 unique_id = "0x62e37fc9" type="disk" probability="50" overuseThresholdValue="30" overuseThresholdDurationInSec="18" immunityIntervalInSec="300"/>
+		  <item_0002 unique_id = "0x62e37fc9" type="klif" probability="100" overuseDurationInMs="9500" immunityIntervalInSec="300"/>
+		  <item_0003 unique_id = "0x62e37fc9" type="klsw" probability="50" overuseDurationInMs="4500" immunityIntervalInSec="300"/>
+		  <item_0004 unique_id = "0x62e37fc9" type="klgui" probability="0" overuseDurationInMs="60000" immunityIntervalInSec="0"/>
+		  <item_0005 unique_id = "0x62e37fc9" type="mem" probability="20" overuseThresholdValue="262144" overuseThresholdDurationInSec="1" immunityIntervalInSec="300"/>
+		  <item_0006 unique_id = "0x62e37fc9" type="kltp" probability="20" overuseDurationInMs="9500" immunityIntervalInSec="300" detectReportType="0x02" />
+		  <item_0007 unique_id = "0x62e37fc9" type="perftest" probability="100" overuseDurationInMs="1000" immunityIntervalInSec="0"/>
+		  <item_0008 unique_id = "0x62e37fc9" type="diskops" probability="20" overuseThresholdValue="300" overuseThresholdDurationInSec="1" immunityIntervalInSec="1" intervalLengthMs="300000" />
+		  <item_0009 unique_id = "0x62e37fc9" type="update" probability="4" immunityIntervalInSec="300" />
+		  <item_0010 unique_id = "0x62e37fc9" type="kltp_no_ssl" probability="20" overuseDurationInMs="9500" immunityIntervalInSec="300" />
+		</analyzers>
+	  </settings>
+	</default>
+	<trustedDomain
+	  unique_id="0x202aab09"
+	  >
+	  <settings
+		unique_id="0x53f65c29"
+		settingsVersion="5"
+		runInVirtualEnvironment="0"
+		mainProbabilityBase="6"
+		probabilityXperf="0"
+		probabilityPostAnalyzing="100"
+		xperfDurationInSec="60"
+		xperfMaxIncidents="2"
+		xperfPeriodInMinutes="87840"
+		xperfFreeSpaceMb="10240"
+		reportTraceSending="1"
+		ksnAutoSending="0"
+		zipEtlFile="0"
+		reloggingEtl="0"
+		relogUsername="0"
+		filterEtlOnPostAnalysis="1"
+		perfmonVersion="1.9.172.0"
+		trustedDomain  = "avp.ru"
+		ksnPrefixInfo = "kar_TrustedDomain"
+		>
+		<supportedOsVersion
+		  unique_id = "0x3cbe426" major="6" minor="2"/>
+		<sessions>
+		  <item_0000
+			  unique_id = "0x1bcb2a40"
+			  type="user"
+			  guid="720D1C6A9E984B4ABEE8F814DFAF4313"
+			  sessionName="KL Perfmon"
+			  traceMode="0x00000100"
+			  >
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="0f67e49ffe514e9fb4906f2948cc6027" name="Microsoft-Windows-Kernel-Processor-Power" minCpuNum="2" keywordMaskAny="0x2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="12"/>
+				</eventsFilter>
+			  </item_0000>
+			  <item_0001 unique_id = "0x24778f70" guid="c7bde69ae1e04177b6ef283ad1525271" name="Microsoft-Windows-Kernel-Disk" minCpuNum="2" minRamMb="3000"/>
+			  <item_0002 unique_id = "0x24778f70" guid="22fb2cd60e7b422ba0c72fad1fd0e716" name="Microsoft-Windows-Kernel-Process" minCpuNum="2" keywordMaskAny="0x90"/>
+			  <item_0003 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x08"/>
+			  <item_0004 unique_id = "0x24778f70" guid="2f07e2ee15db40f190ef9d7ba282188a" name="Microsoft-Windows-TCPIP" minCpuNum="2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1332"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="1074"/>
+				</eventsFilter>
+			  </item_0004>
+			  <item_0005 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0006 unique_id = "0x24778f70" guid="58782eb6ba5d4d92b111c959559daaae" name="Kaspersky-TrafficProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="8"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="9"/>
+				</eventsFilter>
+			  </item_0006>
+			  <item_0007 unique_id = "0x24778f70" guid="eb94905c83704e848ed7c43dfb6b1056" name="KasperskyLab.UI.Platform.Services.Statistics.UIEtwPublisher" />
+			  <item_0008 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher" keywordMaskAny="0x8" />
+			  <item_0009 unique_id = "0x24778f70" guid="d1d93ef7e1f24f45994303d245fe6c00" name="Microsoft-Windows-Kernel-Memory" minCpuNum="2">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="2"/>
+				</eventsFilter>
+			  </item_0009>
+			  <item_0010 unique_id = "0x24778f70" guid="64be5cc44a8c4071a67ecf34e276dde8" name="KasperskyLab.Perftest" />
+			  <item_0011 unique_id = "0x24778f70" guid="09ee543674ca4fafba5d924eb4b9aaa7" name="Kaspersky-SslProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="6"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="7"/>
+				</eventsFilter>
+			  </item_0011>
+			</providers>
+		  </item_0000>
+		</sessions>
+		<xperf>
+		  <item_0000
+			unique_id = "0x1bcb2a40"
+			type="user"
+			guid="0B29BDAB318C4CCDAF632E33931C7356"
+			sessionName="KL User Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "8"
+			etwMaxBuffers = "16"
+			maxLogFileSizeInMb = "512"
+			fileName="%DataRoot%/temp/user.etl"
+			traceMode="0x00000002"
+			>
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="0f67e49ffe514e9fb4906f2948cc6027" name="Microsoft-Windows-Kernel-Processor-Power" keywordMaskAny="0x2">
+				<eventsFilter>
+				  <event unique_id = "0xa09c0c9c" id="12"/>
+				</eventsFilter>
+			  </item_0000>
+			  <item_0001 unique_id = "0x24778f70" guid="c7bde69ae1e04177b6ef283ad1525271" name="Microsoft-Windows-Kernel-Disk"/>
+			  <item_0002 unique_id = "0x24778f70" guid="22fb2cd60e7b422ba0c72fad1fd0e716" name="Microsoft-Windows-Kernel-Process" keywordMaskAny="0x90"/>
+			  <item_0003 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x08"/>
+			  <item_0004 unique_id = "0x24778f70" guid="59ef7e6e44d84c9da6805f392b7fc8c4" name="KLPerfmon"/>
+			  <item_0005 unique_id = "0x24778f70" guid="f3adfbc139074373ae4154cd03d45622" name="Kaspersky-Avtech" keywordMaskAny="0x1">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1"/>
+				</eventsFilter>
+			  </item_0005>			  			  
+			  <item_0006 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0007 unique_id = "0x24778f70" guid="eb94905c83704e848ed7c43dfb6b1056" name="KasperskyLab.UI.Platform.Services.Statistics.UIEtwPublisher"/>
+			  <item_0008 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher"/>
+			  <item_0009 unique_id = "0x24778f70" guid="cf1bec7e81284264a60a524adc7f7fe6" name="KIS_UI"/>
+			  <item_0010 unique_id = "0x24778f70" guid="8322993672d34f2bbd18fd40ad3e8967" name="Kaspersky-HttpProcessingProvider"/>
+			  <item_0011 unique_id = "0x24778f70" guid="6a8b72eab32649ff9a12d6883f20830a" name="Kaspersky-ProcessMonitor"/>
+			  <item_0012 unique_id = "0x24778f70" guid="407ba70d8e19402eb6333059b6cf1e6e" name="Kaspersky-Hips"/>
+			  <item_0013 unique_id = "0x24778f70" guid="58782eb6ba5d4d92b111c959559daaae" name="Kaspersky-TrafficProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="8"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="9"/>
+				</eventsFilter>
+			  </item_0013>
+			  <item_0014 unique_id = "0x24778f70" guid="d1d93ef7e1f24f45994303d245fe6c00" name="Microsoft-Windows-Kernel-Memory">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="2"/>
+				</eventsFilter>
+			  </item_0014>
+			  <item_0015 unique_id = "0x24778f70" guid="09ee543674ca4fafba5d924eb4b9aaa7" name="Kaspersky-SslProcessingProvider">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="6"/>
+				  <item_0001 unique_id = "0xa09c0c9c" id="7"/>
+				</eventsFilter>
+			  </item_0015>
+			</providers>
+		  </item_0000>
+		  <item_0001
+			unique_id = "0x1bcb2a40"
+			type="kernel"
+			guidW7="9e814aad320411d29a82006008a86939"
+			guid="FF34282537144E0185A59111705D4D10"
+			sessionNameW7="NT Kernel Logger"
+			sessionName="KL Kernel Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "80"
+			etwMaxBuffers = "160"
+			maxLogFileSizeInMb = "1536"
+			fileName="%DataRoot%/temp/kernel.etl"
+			traceMode="0x02000000"
+			>
+			  <enableKernelFlag>
+				<item_0000 unique_id="0x161ba6f3" val="0x03" pos="0x00" ind="0x1" type="PROC_THREAD" />
+				<item_0001 unique_id="0x161ba6f3" val="0x04" pos="0x00" ind="0x1" type="LOADER" />
+				<item_0002 unique_id="0x161ba6f3" val="0x02" pos="0x01" ind="0x1" type="FILENAME" />
+				<item_0003 unique_id="0x161ba6f3" val="0x03" pos="0x01" ind="0x1" type="DISK_IO" />
+				<item_0004 unique_id="0x161ba6f3" val="0x04" pos="0x01" ind="0x1" type="DISK_IO_INIT" />
+				<item_0005 unique_id="0x161ba6f3" val="0x20" pos="0x01" ind="0x1" type="HARD_FAULTS" />
+				<item_0006 unique_id="0x161ba6f3" val="0x02" pos="0x03" ind="0x1" type="FILE_IO" />
+				<item_0007 unique_id="0x161ba6f3" val="0x04" pos="0x03" ind="0x1" type="FILE_IO_INIT" />
+				<item_0008 unique_id="0x161ba6f3" val="0x02" pos="0x04" ind="0x1" type="PROFILE" />
+				<item_0009 unique_id="0x161ba6f3" val="0x04" pos="0x04" ind="0x1" type="CSWITCH" />
+				<item_0010 unique_id="0x161ba6f3" val="0x02" pos="0x05" ind="0x1" type="DISPATCHER" />
+			  </enableKernelFlag>
+			  <stackWalk>
+				<item_0000 unique_id="0xef931ff5" val="0x0F2E" ind="0x3" type="Profile" />
+				<item_0001 unique_id="0xef931ff5" val="0x0524" ind="0x3" type="CSwitch" />
+				<item_0002 unique_id="0xef931ff5" val="0x0532" ind="0x3" type="ReadyThread" />
+			  </stackWalk>
+			</item_0001>
+		</xperf>
+		<processesOfInterest>
+		  <item_0000 unique_id = "0x53ccc9a9" name="avp.exe"		  pathSubstring="" />
+		  <item_0001 unique_id = "0x53ccc9a9" name="avpui.exe"		pathSubstring="" />
+		  <item_0002 unique_id = "0x53ccc9a9" name="ksde.exe"		 pathSubstring="kaspersky" />
+		  <item_0003 unique_id = "0x53ccc9a9" name="ksdeui.exe"	   pathSubstring="kaspersky" />
+		  <item_0004 unique_id = "0x53ccc9a9" name="perfmon_tool.exe" pathSubstring="" />
+		  <item_0005 unique_id = "0x53ccc9a9" name="avpsb.exe"		pathSubstring="kaspersky" />
+		  <item_0006 unique_id = "0x53ccc9a9" name="node.exe"		 pathSubstring="kaspersky" />
+		  <item_0007 unique_id = "0x53ccc9a9" name="kpm_service.exe"  pathSubstring="kaspersky" />
+		  <item_0008 unique_id = "0x53ccc9a9" name="kpm.exe"		  pathSubstring="kaspersky" />
+		  <item_0009 unique_id = "0x53ccc9a9" name="klcsldcl.exe"	 pathSubstring="kaspersky" />
+		  <item_0010 unique_id = "0x53ccc9a9" name="up2date.exe"	  pathSubstring="kaspersky" />
+		  <item_0011 unique_id = "0x53ccc9a9" name="avpsus.exe"	   pathSubstring="kaspersky" />
+		  <item_0012 unique_id = "0x53ccc9a9" name="kpm_tray.exe"	 pathSubstring="kaspersky" />		  
+		  <item_0013 unique_id = "0x53ccc9a9" name="anti_ransom.exe"	   pathSubstring="" />
+		  <item_0014 unique_id = "0x53ccc9a9" name="anti_ransom_gui.exe"	 pathSubstring="" />	
+		</processesOfInterest>
+		<analyzers>
+		  <item_0000 unique_id = "0x62e37fc9" type="cpu" probability="50" overuseThresholdValue="18" overuseThresholdDurationInSec="12" immunityIntervalInSec="300"/>
+		  <item_0001 unique_id = "0x62e37fc9" type="disk" probability="50" overuseThresholdValue="30" overuseThresholdDurationInSec="18" immunityIntervalInSec="300"/>
+		  <item_0002 unique_id = "0x62e37fc9" type="klif" probability="100" overuseDurationInMs="3000" immunityIntervalInSec="300"/>
+		  <item_0003 unique_id = "0x62e37fc9" type="klsw" probability="50" overuseDurationInMs="4500" immunityIntervalInSec="300"/>
+		  <item_0004 unique_id = "0x62e37fc9" type="klgui" probability="0" overuseDurationInMs="60000" immunityIntervalInSec="0"/>
+		  <item_0005 unique_id = "0x62e37fc9" type="mem" probability="20" overuseThresholdValue="262144" overuseThresholdDurationInSec="1" immunityIntervalInSec="300"/>
+		  <item_0006 unique_id = "0x62e37fc9" type="kltp" probability="20" overuseDurationInMs="9500" immunityIntervalInSec="300" detectReportType="0x02" />
+		  <item_0007 unique_id = "0x62e37fc9" type="perftest" probability="100" overuseDurationInMs="1000" immunityIntervalInSec="0"/>
+		  <item_0008 unique_id = "0x62e37fc9" type="diskops" probability="20" overuseThresholdValue="300" overuseThresholdDurationInSec="1" immunityIntervalInSec="1" intervalLengthMs="300000" />
+		  <item_0009 unique_id = "0x62e37fc9" type="update" probability="4" immunityIntervalInSec="300" />
+		  <item_0010 unique_id = "0x62e37fc9" type="kltp_no_ssl" probability="20" overuseDurationInMs="9500" immunityIntervalInSec="300" />
+		</analyzers>
+	  </settings>
+	</trustedDomain>
+  </karh>  
+
+  <manualTraces
+	unique_id="0xa8dac1be"
+	minSizeInMb="100"
+	>
+	<traces>
+	  <item_0000
+		unique_id = "0xaa69d39a"
+		name = "KLGeneralLight"
+		xperfFileName = "%TraceRoot%/%EtlGeneratedManualName%"
+		xperfDurationInSec="4294967295"
+		>
+		<sessions>
+		  <item_0000
+			unique_id = "0x1bcb2a40"
+			type="user"
+			guid="9468A4DBC5A24DD785478842D0D54BD8"
+			sessionName="KL User Manual Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "8"
+			etwMaxBuffers = "16"
+			fileName="%DataRoot%/temp/manual_user.etl"
+			traceMode="0x00000000"
+			>
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x08"/>
+			  <item_0001 unique_id = "0x24778f70" guid="f3adfbc139074373ae4154cd03d45622" name="Kaspersky-Avtech" keywordMaskAny="0x1">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1"/>
+				</eventsFilter>
+			  </item_0001>			  
+			  <item_0002 unique_id = "0x24778f70" guid="e7ef96be969f414f97d73ddb7b558ccc" name="Microsoft-Windows-Win32k" keywordMaskAny="0x2000"/>
+			  <item_0003 unique_id = "0x24778f70" guid="c2e1965fa06543c280da6576f70638b1" name="TrustedInstallerProvider"/>
+			</providers>
+		  </item_0000>
+		  <item_0001
+			unique_id = "0x1bcb2a40"
+			type="kernel"
+			guidW7="9e814aad320411d29a82006008a86939"
+			guid="BC61288CDC564E12AF2AD14B4DC6DD38"
+			sessionNameW7="NT Kernel Logger"
+			sessionName="KL Kernel Manual Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "80"
+			etwMaxBuffers = "160"
+			fileName="%DataRoot%/temp/manual_kernel.etl"
+			traceMode="0x02000000"
+			>
+			  <enableKernelFlag> 
+				<item_0000 unique_id="0x161ba6f3" val="0x07" pos="0x00" ind="0x1" type="Part0" />
+				<item_0001 unique_id="0x161ba6f3" val="0x27" pos="0x01" ind="0x1" type="Part1" />
+				<item_0002 unique_id="0x161ba6f3" val="0x00" pos="0x02" ind="0x1" type="Part2" />
+				<item_0003 unique_id="0x161ba6f3" val="0x06" pos="0x03" ind="0x1" type="Part3" />
+				<item_0004 unique_id="0x161ba6f3" val="0x86" pos="0x04" ind="0x1" type="Part4" />
+				<item_0005 unique_id="0x161ba6f3" val="0x60" pos="0x05" ind="0x1" type="Part5" />
+				<item_0006 unique_id="0x161ba6f3" val="0x88" pos="0x06" ind="0x1" type="Part6" />
+				<item_0007 unique_id="0x161ba6f3" val="0x01" pos="0x05" ind="0x1" type="COMPACT_CSWITCH" />
+			  </enableKernelFlag>
+		  </item_0001>
+		</sessions>
+	  </item_0000>
+	  <item_0001
+		unique_id = "0xaa69d39a"
+		name = "KLGeneralDetailed"
+		xperfFileName = "%TraceRoot%/%EtlGeneratedManualName%"
+		xperfDurationInSec="4294967295"
+		>
+		<sessions>
+		  <item_0000
+			unique_id = "0x1bcb2a40"
+			type="user"
+			guid="9468A4DBC5A24DD785478842D0D54BD8"
+			sessionName="KL User Manual Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "8"
+			etwMaxBuffers = "16"
+			fileName="%DataRoot%/temp/manual_user.etl"
+			traceMode="0x00000000"
+			>
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x800000000008"/>
+  			  <item_0001 unique_id = "0x24778f70" guid="f3adfbc139074373ae4154cd03d45622" name="Kaspersky-Avtech" keywordMaskAny="0x1">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1"/>
+				</eventsFilter>
+			  </item_0001>			  
+			  <item_0002 unique_id = "0x24778f70" guid="e7ef96be969f414f97d73ddb7b558ccc" name="Microsoft-Windows-Win32k" keywordMaskAny="0x2000"/>
+			  <item_0003 unique_id = "0x24778f70" guid="c2e1965fa06543c280da6576f70638b1" name="TrustedInstallerProvider"/>
+			  <item_0004 unique_id = "0x24778f70" guid="de7b24ea73c84a09985d5bdadcfa9017" name="Microsoft-Windows-TaskScheduler"/>
+			  <item_0005 unique_id = "0x24778f70" guid="0063715beeda40079429ad526f62696e" name="Microsoft-Windows-Services"/>
+			  <item_0006 unique_id = "0x24778f70" guid="4ee76bd83cf444a0a0ac3937643e37a3" name="Microsoft-Windows-CodeIntegrity"/>
+			  <item_0007 unique_id = "0x24778f70" guid="5bbca4a8b20948dca8c7b23d3e5216fb" name="Microsoft-Windows-CAPI2"/>
+			  <item_0008 unique_id = "0x24778f70" guid="43d1a55c76d64f7e995c64c711e5cafe" name="Microsoft-Windows-WinINet"/>
+			  <item_0009 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher"/>
+			  <item_0010 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0011 unique_id = "0x24778f70" guid="9e3b3947ca5d461491a27b624e0e7244" name="Microsoft-IE" keywordMaskAny="0xffffb7f7"/>
+			  <item_0012 unique_id = "0x24778f70" guid="5c8bb950959e4309890867961a1205d5" name="Microsoft-IEFRAME"/>
+			  <item_0013 unique_id = "0x24778f70" guid="b2a40f1fa05a4dfd886a4c4f18c4334c" name="Microsoft-Perftrack-IEFRAME"/>
+			  <item_0014 unique_id = "0x24778f70" guid="ffdb988680f34540aa8bb85192217ddf" name="Microsoft-PerfTrack-MSHTML"/>
+			</providers>
+		  </item_0000>
+		  <item_0001
+			unique_id = "0x1bcb2a40"
+			type="kernel"
+			guidW7="9e814aad320411d29a82006008a86939"
+			guid="BC61288CDC564E12AF2AD14B4DC6DD38"
+			sessionNameW7="NT Kernel Logger"
+			sessionName="KL Kernel Manual Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "80"
+			etwMaxBuffers = "160"
+			fileName="%DataRoot%/temp/manual_kernel.etl"
+			traceMode="0x02000000"
+			>
+			<enableKernelFlag> 
+			  <item_0000 unique_id="0x161ba6f3" val="0x07" pos="0x00" ind="0x1" type="Part0" />
+			  <item_0001 unique_id="0x161ba6f3" val="0x27" pos="0x01" ind="0x1" type="Part1" />
+			  <item_0002 unique_id="0x161ba6f3" val="0x01" pos="0x02" ind="0x1" type="Part2" />
+			  <item_0003 unique_id="0x161ba6f3" val="0x06" pos="0x03" ind="0x1" type="Part3" />
+			  <item_0004 unique_id="0x161ba6f3" val="0x86" pos="0x04" ind="0x1" type="Part4" />
+			  <item_0005 unique_id="0x161ba6f3" val="0x62" pos="0x05" ind="0x1" type="Part5" />
+			  <item_0006 unique_id="0x161ba6f3" val="0x88" pos="0x06" ind="0x1" type="Part6" />
+			</enableKernelFlag>
+			<stackWalk> 
+			  <item_0000 unique_id="0xef931ff5" val="0x0F2E" ind="0x3" type="Profile" />
+			  <item_0001 unique_id="0xef931ff5" val="0x0524" ind="0x3" type="CSwitch" />
+			  <item_0002 unique_id="0xef931ff5" val="0x0532" ind="0x3" type="ReadyThread" />
+			  <item_0003 unique_id="0xef931ff5" val="0x0440" ind="0x3" type="FileCreate" />
+			</stackWalk>
+		  </item_0001>
+		</sessions>
+	  </item_0001>
+	  <item_0002
+		unique_id = "0xaa69d39a"
+		name = "KLOnBootlLight"
+		xperfFileName = "%TraceRoot%/%EtlGeneratedManualName%"
+		xperfDurationInSec="4294967295"
+		>
+		<sessions>
+		  <item_0000
+			unique_id = "0x1bcb2a40"
+			type="bootuser"
+			guid="9468A4DBC5A24DD785478842D0D54BD8"
+			sessionName="KL User Manual Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "8"
+			etwMaxBuffers = "16"
+			fileName="%SystemRoot%\System32\LogFiles\user.etl"
+			traceMode="0x00000000"
+			>
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x08"/>
+			  <item_0001 unique_id = "0x24778f70" guid="f3adfbc139074373ae4154cd03d45622" name="Kaspersky-Avtech" keywordMaskAny="0x1">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1"/>
+				</eventsFilter>
+			  </item_0001>			  
+			  <item_0002 unique_id = "0x24778f70" guid="e7ef96be969f414f97d73ddb7b558ccc" name="Microsoft-Windows-Win32k" keywordMaskAny="0x2000"/>
+			  <item_0003 unique_id = "0x24778f70" guid="c2e1965fa06543c280da6576f70638b1" name="TrustedInstallerProvider"/>
+			  <item_0004 unique_id = "0x24778f70" guid="331c3b3a200544c2ac5e77220c37d6b4" name="Microsoft-Windows-Kernel-Power"/>
+			  <item_0005 unique_id = "0x24778f70" guid="9c205a391250487dabd7e831c6290539" name="Microsoft-Windows-Kernel-PnP"/>
+			  <item_0006 unique_id = "0x24778f70" guid="de7b24ea73c84a09985d5bdadcfa9017" name="Microsoft-Windows-TaskScheduler"/>
+			  <item_0007 unique_id = "0x24778f70" guid="dbe9b3837cf3433191cca3cb16a3b538" name="Microsoft-Windows-Winlogon"/>
+			  <item_0008 unique_id = "0x24778f70" guid="0063715beeda40079429ad526f62696e" name="Microsoft-Windows-Services"/>
+			  <item_0009 unique_id = "0x24778f70" guid="4ee76bd83cf444a0a0ac3937643e37a3" name="Microsoft-Windows-CodeIntegrity"/>
+			  <item_0010 unique_id = "0x24778f70" guid="15ca44ff4d7a4baabba50998955e531e" name="Microsoft-Windows-Kernel-Boot"/>
+			  <item_0011 unique_id = "0x24778f70" guid="aea1b4fa97d145f2a64c4d69fffd92c9" name="Microsoft-Windows-GroupPolicy"/>
+			  <item_0012 unique_id = "0x24778f70" guid="e6307a09292c497eaad6498f68e2b619" name="Microsoft-Windows-ReadyBoost"/>
+			  <item_0013 unique_id = "0x24778f70" guid="5322d61a9efa4bc3a3f914be95c144f8" name="Microsoft-Windows-Kernel-Prefetch"/>
+			  <item_0014 unique_id = "0x24778f70" guid="30336ed4e327447c9de051b652c86108" name="Microsoft-Windows-Shell-Core"/>
+			  <item_0015 unique_id = "0x24778f70" guid="030f2f57abd04427bcf13a3587d7dc7d" name="Microsoft-Windows-Diagnostics-PerfTrack"/>
+			  <item_0016 unique_id = "0x24778f70" guid="43e63da541d14fbfaded1bbed98fdd1d" name="Microsoft-Windows-Subsys-SMSS"/>
+			  <item_0017 unique_id = "0x24778f70" guid="06184c975201480e92af3a3626c5b140" name="Microsoft-Windows-Services-Svchost"/>
+			  <item_0018 unique_id = "0x24778f70" guid="2a27431042d54019b816e4b8c7abe95c" name="Microsoft-Windows-ReadyBoostDriver"/>
+			  <item_0019 unique_id = "0x24778f70" guid="63d2bb1de39a41b89a3d52dd06677588" name="Microsoft-Windows-Shell-AuthUI"/>
+			</providers>
+		  </item_0000>
+		  <item_0001
+			unique_id = "0x1bcb2a40"
+			type="bootkernel"
+			guidW7="9e814aad320411d29a82006008a86939"
+			guid="BC61288CDC564E12AF2AD14B4DC6DD38"
+			sessionNameW7="NT Kernel Logger"
+			sessionName="KL Kernel Manual Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "80"
+			etwMaxBuffers = "160"
+			fileName="%SystemRoot%\System32\LogFiles\kernel.etl"
+			traceMode="0x02000000"
+			>
+			<enableKernelFlag> 
+			  <item_0000 unique_id="0x161ba6f3" val="0x07" pos="0x00" ind="0x1" type="Part0" />
+			  <item_0001 unique_id="0x161ba6f3" val="0x27" pos="0x01" ind="0x1" type="Part1" />
+			  <item_0002 unique_id="0x161ba6f3" val="0x00" pos="0x02" ind="0x1" type="Part2" />
+			  <item_0003 unique_id="0x161ba6f3" val="0x06" pos="0x03" ind="0x1" type="Part3" />
+			  <item_0004 unique_id="0x161ba6f3" val="0x86" pos="0x04" ind="0x1" type="Part4" />
+			  <item_0005 unique_id="0x161ba6f3" val="0x60" pos="0x05" ind="0x1" type="Part5" />
+			  <item_0006 unique_id="0x161ba6f3" val="0x88" pos="0x06" ind="0x1" type="Part6" />
+			  <item_0007 unique_id="0x161ba6f3" val="0x01" pos="0x05" ind="0x1" type="COMPACT_CSWITCH" />
+			</enableKernelFlag>
+		  </item_0001>
+		</sessions>
+	  </item_0002>
+	  <item_0003
+		unique_id = "0xaa69d39a"
+		name = "KLOnBootDetailed"
+		xperfFileName = "%TraceRoot%/%EtlGeneratedManualName%"
+		xperfDurationInSec="4294967295"
+		>
+		<sessions>
+		  <item_0000
+			unique_id = "0x1bcb2a40"
+			type="bootuser"
+			guid="9468A4DBC5A24DD785478842D0D54BD8"
+			sessionName="KL User Manual Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "8"
+			etwMaxBuffers = "16"
+			fileName="%SystemRoot%\System32\LogFiles\user.etl"
+			traceMode="0x00000000"
+			>
+			<providers>
+			  <item_0000 unique_id = "0x24778f70" guid="b2bd0b65c5f24c86b24ac7749ce30e49" name="KlifXperf" keywordMaskAny="0x800000000008"/>
+			  <item_0001 unique_id = "0x24778f70" guid="f3adfbc139074373ae4154cd03d45622" name="Kaspersky-Avtech" keywordMaskAny="0x1">
+				<eventsFilter>
+				  <item_0000 unique_id = "0xa09c0c9c" id="1"/>
+				</eventsFilter>
+			  </item_0001>			  			  			  			  			  
+			  <item_0002 unique_id = "0x24778f70" guid="e7ef96be969f414f97d73ddb7b558ccc" name="Microsoft-Windows-Win32k" keywordMaskAny="0x2000"/>
+			  <item_0003 unique_id = "0x24778f70" guid="c2e1965fa06543c280da6576f70638b1" name="TrustedInstallerProvider"/>
+			  <item_0004 unique_id = "0x24778f70" guid="331c3b3a200544c2ac5e77220c37d6b4" name="Microsoft-Windows-Kernel-Power"/>
+			  <item_0005 unique_id = "0x24778f70" guid="9c205a391250487dabd7e831c6290539" name="Microsoft-Windows-Kernel-PnP"/>
+			  <item_0006 unique_id = "0x24778f70" guid="de7b24ea73c84a09985d5bdadcfa9017" name="Microsoft-Windows-TaskScheduler"/>
+			  <item_0007 unique_id = "0x24778f70" guid="dbe9b3837cf3433191cca3cb16a3b538" name="Microsoft-Windows-Winlogon"/>
+			  <item_0008 unique_id = "0x24778f70" guid="0063715beeda40079429ad526f62696e" name="Microsoft-Windows-Services"/>
+			  <item_0009 unique_id = "0x24778f70" guid="4ee76bd83cf444a0a0ac3937643e37a3" name="Microsoft-Windows-CodeIntegrity"/>
+			  <item_0010 unique_id = "0x24778f70" guid="15ca44ff4d7a4baabba50998955e531e" name="Microsoft-Windows-Kernel-Boot"/>
+			  <item_0011 unique_id = "0x24778f70" guid="aea1b4fa97d145f2a64c4d69fffd92c9" name="Microsoft-Windows-GroupPolicy"/>
+			  <item_0012 unique_id = "0x24778f70" guid="e6307a09292c497eaad6498f68e2b619" name="Microsoft-Windows-ReadyBoost"/>
+			  <item_0013 unique_id = "0x24778f70" guid="5322d61a9efa4bc3a3f914be95c144f8" name="Microsoft-Windows-Kernel-Prefetch"/>
+			  <item_0014 unique_id = "0x24778f70" guid="30336ed4e327447c9de051b652c86108" name="Microsoft-Windows-Shell-Core"/>
+			  <item_0015 unique_id = "0x24778f70" guid="030f2f57abd04427bcf13a3587d7dc7d" name="Microsoft-Windows-Diagnostics-PerfTrack"/>
+			  <item_0016 unique_id = "0x24778f70" guid="43e63da541d14fbfaded1bbed98fdd1d" name="Microsoft-Windows-Subsys-SMSS"/>
+			  <item_0017 unique_id = "0x24778f70" guid="06184c975201480e92af3a3626c5b140" name="Microsoft-Windows-Services-Svchost"/>
+			  <item_0018 unique_id = "0x24778f70" guid="2a27431042d54019b816e4b8c7abe95c" name="Microsoft-Windows-ReadyBoostDriver"/>
+			  <item_0019 unique_id = "0x24778f70" guid="63d2bb1de39a41b89a3d52dd06677588" name="Microsoft-Windows-Shell-AuthUI"/>
+			  <item_0020 unique_id = "0x24778f70" guid="5bbca4a8b20948dca8c7b23d3e5216fb" name="Microsoft-Windows-CAPI2"/>
+			  <item_0021 unique_id = "0x24778f70" guid="43d1a55c76d64f7e995c64c711e5cafe" name="Microsoft-Windows-WinINet"/>
+			  <item_0022 unique_id = "0x24778f70" guid="b7dda755ed734d49acafbcfadbd2fa9b" name="Kaspersky-SystemWatcher"/>
+			  <item_0023 unique_id = "0x24778f70" guid="dd57dd95b0264b1da181fec0c5a7854d" name="Kaspersky-ApplicationInfrastructureProvider"/>
+			  <item_0024 unique_id = "0x24778f70" guid="9e3b3947ca5d461491a27b624e0e7244" name="Microsoft-IE" keywordMaskAny="0xffffb7f7"/>
+			  <item_0025 unique_id = "0x24778f70" guid="5c8bb950959e4309890867961a1205d5" name="Microsoft-IEFRAME"/>
+			  <item_0026 unique_id = "0x24778f70" guid="b2a40f1fa05a4dfd886a4c4f18c4334c" name="Microsoft-Perftrack-IEFRAME"/>
+			  <item_0027 unique_id = "0x24778f70" guid="ffdb988680f34540aa8bb85192217ddf" name="Microsoft-PerfTrack-MSHTML"/>
+			</providers>
+		  </item_0000>
+		  <item_0001
+			unique_id = "0x1bcb2a40"
+			type="bootkernel"
+			guidW7="9e814aad320411d29a82006008a86939"
+			guid="BC61288CDC564E12AF2AD14B4DC6DD38"
+			sessionNameW7="NT Kernel Logger"
+			sessionName="KL Kernel Manual Logger"
+			bufferSize = "1024"
+			etwMinBuffers = "80"
+			etwMaxBuffers = "160"
+			fileName="%SystemRoot%\System32\LogFiles\kernel.etl"
+			traceMode="0x02000000"
+			>
+			<enableKernelFlag> 
+			  <item_0000 unique_id="0x161ba6f3" val="0x07" pos="0x00" ind="0x1" type="Part0" />
+			  <item_0001 unique_id="0x161ba6f3" val="0x27" pos="0x01" ind="0x1" type="Part1" />
+			  <item_0002 unique_id="0x161ba6f3" val="0x01" pos="0x02" ind="0x1" type="Part2" />
+			  <item_0003 unique_id="0x161ba6f3" val="0x06" pos="0x03" ind="0x1" type="Part3" />
+			  <item_0004 unique_id="0x161ba6f3" val="0x86" pos="0x04" ind="0x1" type="Part4" />
+			  <item_0005 unique_id="0x161ba6f3" val="0x62" pos="0x05" ind="0x1" type="Part5" />
+			  <item_0006 unique_id="0x161ba6f3" val="0x88" pos="0x06" ind="0x1" type="Part6" />
+			</enableKernelFlag>
+			<stackWalk> 
+			  <item_0000 unique_id="0xef931ff5" val="0x0F2E" ind="0x3" type="Profile" />
+			  <item_0001 unique_id="0xef931ff5" val="0x0524" ind="0x3" type="CSwitch" />
+			  <item_0002 unique_id="0xef931ff5" val="0x0532" ind="0x3" type="ReadyThread" />
+			  <item_0003 unique_id="0xef931ff5" val="0x0440" ind="0x3" type="FileCreate" />
+			</stackWalk>
+		  </item_0001>
+		</sessions>
+	  </item_0003>
+	</traces>
+  </manualTraces>
+</perfmon>
+
+<!--2024-11-18 15:29:00-->

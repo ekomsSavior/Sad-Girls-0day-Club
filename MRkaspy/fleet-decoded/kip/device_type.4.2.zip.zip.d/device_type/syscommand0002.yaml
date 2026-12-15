@@ -1,0 +1,51 @@
+# Rules for S7commPlus, stack type 2
+
+device_type_detects:
+    - device_type_detect:
+        id: S7CommPlus_PlcListBlocks_SenderIsEngineering
+        device_type: 22
+        system_command: S7CommPlusSysCommand_PlcListBlocks
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: S7CommPlus_PlcSetMemoryArea_SenderIsEngineering
+        device_type: 22
+        system_command: S7CommPlusSysCommand_PlcSetMemoryArea
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: S7CommPlus_PlcCreateTag_SenderIsEngineering
+        device_type: 22
+        system_command: S7CommPlusSysCommand_PlcCreateTag
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: S7CommPlus_PlcCreateUdt_SenderIsEngineering
+        device_type: 22
+        system_command: S7CommPlusSysCommand_PlcCreateUdt
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: S7CommPlus_S7CommPlusSendFwBlock_SenderIsEngineering
+        device_type: 22
+        system_command: S7CommPlusSysCommand_S7CommPlusSendFwBlock
+        target: sender
+        confidence: 100
+
+    - device_type_detect:
+        id: S7CommPlus_S7CommPlusSendFwBlockSuccess_ReceiverIsEngineering
+        device_type: 22
+        system_command: S7CommPlusSysCommand_S7CommPlusSendFwBlockSuccess
+        target: receiver
+        confidence: 100
+
+    - device_type_detect:
+        id: S7CommPlus_S7CommPlusSendFwBlockFailed_ReceiverIsEngineering
+        device_type: 22
+        system_command: S7CommPlusSysCommand_S7CommPlusSendFwBlockFailed
+        target: receiver
+        confidence: 100

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProductVersions>
+	<ProductVersion>
+		<Probability>0</Probability>
+		<MajorVersionS>3</MajorVersionS>
+		<PlatformS>NULL</PlatformS>
+		<BrowserType>0</BrowserType>
+		<LangCnvNameID>NULL</LangCnvNameID>
+		<ID>36042</ID>
+		<OsMask>49</OsMask>
+		<BundleTime>0</BundleTime>
+		<Flag>266</Flag>
+		<UrlS>NULL</UrlS>
+		<InstallLocationS>NULL</InstallLocationS>
+		<NextPrVerID>NULL</NextPrVerID>
+		<DisplayProductS>Remote Administrator (Radmin) 3.x</DisplayProductS>
+		<Class>0</Class>
+		<ProductID>23957</ProductID>
+	</ProductVersion>
+	<ProductVersion>
+		<Probability>0</Probability>
+		<MajorVersionS>1</MajorVersionS>
+		<PlatformS>NULL</PlatformS>
+		<BrowserType>0</BrowserType>
+		<LangCnvNameID>NULL</LangCnvNameID>
+		<ID>36270</ID>
+		<OsMask>49</OsMask>
+		<BundleTime>0</BundleTime>
+		<Flag>258</Flag>
+		<UrlS>https://www.piriform.com/recuva/download</UrlS>
+		<InstallLocationS>NULL</InstallLocationS>
+		<NextPrVerID>NULL</NextPrVerID>
+		<DisplayProductS>Recuva 1.x</DisplayProductS>
+		<Class>0</Class>
+		<ProductID>27712</ProductID>
+	</ProductVersion>
+	<ProductVersion>
+		<Probability>0</Probability>
+		<MajorVersionS>2</MajorVersionS>
+		<PlatformS>NULL</PlatformS>
+		<BrowserType>0</BrowserType>
+		<LangCnvNameID>NULL</LangCnvNameID>
+		<ID>38841</ID>
+		<OsMask>49</OsMask>
+		<BundleTime>0</BundleTime>
+		<Flag>258</Flag>
+		<UrlS>https://secure.logmein.com/support/hamachi/</UrlS>
+		<InstallLocationS>NULL</InstallLocationS>
+		<NextPrVerID>NULL</NextPrVerID>
+		<DisplayProductS>Hamachi 2.x</DisplayProductS>
+		<Class>0</Class>
+		<ProductID>30541</ProductID>
+	</ProductVersion>
+	<ProductVersion>
+		<Probability>0</Probability>
+		<MajorVersionS>6</MajorVersionS>
+		<PlatformS>NULL</PlatformS>
+		<BrowserType>0</BrowserType>
+		<LangCnvNameID>NULL</LangCnvNameID>
+		<ID>39791</ID>
+		<OsMask>0</OsMask>
+		<BundleTime>0</BundleTime>
+		<Flag>266</Flag>
+		<UrlS>NULL</UrlS>
+		<InstallLocationS>NULL</InstallLocationS>
+		<NextPrVerID>51116</NextPrVerID>
+		<DisplayProductS>Google Earth 6.x</DisplayProductS>
+		<Class>0</Class>
+		<ProductID>1164</ProductID>
+	</ProductVersion>
+</ProductVersions>

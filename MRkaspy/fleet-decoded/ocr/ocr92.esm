@@ -1,0 +1,13 @@
+<root>
+    <component name="cfr.text_recognition.DocumentAnalyzerImpl" service_key="0x4076b346" flags="0x80000000" tracer_prefix="wdpa.ocr" clsid="0x3afff86d" module="ocr92" module_category="OCR">
+        <interface iid="0x613940e6" name="cfr.text_recognition.IDocumentAnalyzer" />
+        <interface iid="0x3d8c4ddc" name="cfr.text_recognition.IDocumentAnalyzerSessionFactory" />
+        <interface iid="0xdaa80f12" name="cfr.text_recognition.IMultipageDocumentAnalyzerAsync" />
+    </component>
+    <component name="cfr.text_recognition.MultipageDocumentInfoImpl" service_key="0x44b36b27" flags="0x80000000" tracer_prefix="wdpa.ocr.doc_info" clsid="0x85831b7d" module="ocr92" module_category="OCR">
+        <interface iid="0x2daacada" name="cfr.text_recognition.IMultipageDocumentInfo" />
+    </component>
+    <component name="cfr.text_recognition.DocumentAnalyzerComponentVersion" service_key="0xda3b1380" flags="0x80000000" tracer_prefix="wdpa.ocr.version" clsid="0x396c995d" module="ocr92" module_category="OCR">
+        <interface iid="0x8e5af0d1" name="cfr.IUpdatableComponentVersion" />
+    </component>
+</root>
